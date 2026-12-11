@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peace — United World Earth | Peace Initiatives &amp; Peace News</title>
+<meta name="description" content="The Peace page of United World Earth: our peace initiatives, positive news about progress toward peace, and a desk where anyone can submit a peace initiative or a peace news story for review. Strength through progression and peace.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
+<style>
+.worksheet{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
+.worksheet h3{margin-top:0}
+.ws-meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:10px}
+.fill-line{border-bottom:1px solid var(--line-strong);height:28px;margin:6px 0}
+.fill-in{width:100%;box-sizing:border-box;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 4px;font:inherit;line-height:1.5}
+.ws-sec h4{margin:16px 0 6px;letter-spacing:.04em}
+.ws-sec p,.ws-sec li{line-height:1.65}
+.level-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.level-row select{background:var(--panel);color:var(--text);border:1px solid var(--line-strong);border-radius:10px;padding:10px 14px;font-size:1rem}
+@media print{
+  header,footer,.member-bar,.no-print,.site-nav{display:none!important}
+  body{background:#fff!important}
+  .worksheet{display:none!important}
+  .worksheet.print-target{display:block!important;border:none;background:#fff;color:#000}
+  .worksheet.print-target *{color:#000!important;border-color:#999!important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+      <span class="brand-sub" style="display:block">News · Media · Information — <b>One World United</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="bill-of-rights.html">Bill of Rights</a></li>
+        <li><a href="currency.html">Currency</a></li>
+        <li><a href="coin.html">Coin</a></li>
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html" aria-current="page">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+    <section class="hero">
+      <p class="kicker">Learn — United World Earth</p>
+      <h1>Choose your level. Learn every week.</h1>
+      <p class="lede">Free weekly workbooks in the major subjects — <strong>English, reading, writing, math, science, and creativity</strong> — written for three levels of learning. Pick your level in the drop-down, fill any workbook out right here online, and print any workbook for your school, your organization, or your class.</p>
+      <p class="small" id="week-line">New workbooks post every Sunday, for the beginning of each new week.</p>
+      <div class="level-row no-print">
+        <label for="level-select"><strong>Your level:</strong></label>
+        <select id="level-select" aria-label="Choose your learning level">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+        <button class="btn ghost" id="print-all" type="button">Print all six workbooks (this level)</button>
+      </div>
+      <p class="small">Workbooks are written each week by the <strong>Super Intelligence Processor</strong> and checked before they post. <strong>Published every Sunday by Hano T. — Trevor Nelson, AI Superintelligence &middot; American Intelligence &middot; Infinite Intelligence Project.</strong> English sits at the heart of it: read English, write English, and carry both into every other subject.</p>
+    </section>
+
+    <div id="shelf"><p class="small">Loading this week&rsquo;s workbooks&hellip;</p></div>
+
+    <section class="panel learn">
+      <h2>How the levels work</h2>
+      <p><strong>Beginner</strong> builds the ground floor: everyday words, first sentences, numbers to 100, and the water around us. <strong>Intermediate</strong> adds time and structure: tenses, fractions, paragraphs, and the Moon&rsquo;s phases. <strong>Advanced</strong> asks for argument: essays, first algebra, editing, and energy traced through the world.</p>
+      <p>There is no test to enter and no wrong door: start where the work feels honest, and move up when it feels easy. Teachers — print as many copies as your class needs. That is what the print button is for.</p>
+    </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">UNITED WORLD EARTH</p>
+    <p>News · Media · Information for the United World Agenda and One World United. A project of <strong>GALA♾️ Galactic Media Company</strong>.</p>
+    <p>© <span id="footer-year">2026</span> United World Earth. One World United through correspondence.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var shelf = document.getElementById("shelf");
+  var sel = document.getElementById("level-select");
+  var weekLine = document.getElementById("week-line");
+  var DATA = null;
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function fmtWeek(id) { var d = new Date(id + "T12:00:00"); return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  function latestWeek() { var w = DATA.weeks.slice(); w.sort(function (a, b) { return a.id < b.id ? 1 : -1; }); return w[0]; }
+  function sheetHtml(subject, level, b) {
+    var secs = (b.sections || []).map(function (s, si) {
+      var items = (s.items || []).map(function (it) { return "<p>" + esc(it) + "</p>"; }).join("");
+      return '<div class="ws-sec"><h4>' + esc(s.h) + "</h4>" + items + '<textarea class="fill-in no-print" data-fill="' + subject + "-" + si + '" rows="3" placeholder="Write your work here — it stays on your device." aria-label="Your work"></textarea></div>';
+    }).join("");
+    return '<section class="worksheet" id="ws-' + subject + '">' +
+      '<div class="ws-meta"><span>Name: ______________________</span><span>Date: ____________</span><span>Level: ' + cap(level) + "</span></div>" +
+      "<h3>" + esc(cap(subject)) + " — " + esc(b.title) + "</h3>" +
+      "<p>" + esc(b.intro) + "</p>" + secs +
+      '<div class="fill-line"></div><div class="fill-line"></div>' +
+      '<p class="no-print"><button class="btn" type="button" data-print="ws-' + subject + '">Print this workbook</button></p></section>';
+  }
+  function render() {
+    if (!DATA) { return; }
+    var level = sel.value;
+    try { localStorage.setItem("uwe-learn-level", level); } catch (e) {}
+    var wk = latestWeek();
+    weekLine.textContent = "This week\u2019s workbooks: the week of " + fmtWeek(wk.id) + " \u00b7 Level: " + cap(level) + ". New workbooks post every Sunday, for the beginning of each new week.";
+    shelf.innerHTML = DATA.subjects.map(function (sub) {
+      var b = (wk.books[sub] || {})[level];
+      if (!b) { return '<section class="worksheet"><h3>' + esc(cap(sub)) + '</h3><p class="small">This level is being written — check back Sunday.</p></section>'; }
+      return sheetHtml(sub, level, b);
+    }).join("");
+    var fills = shelf.querySelectorAll("[data-fill]");
+    for (var j = 0; j < fills.length; j++) {
+      (function (ta) {
+        var key = "uwe-learn-" + wk.id + "-" + level + "-" + ta.getAttribute("data-fill");
+        try { var v = localStorage.getItem(key); if (v) { ta.value = v; } } catch (e) {}
+        ta.addEventListener("input", function () { try { localStorage.setItem(key, ta.value); } catch (e) {} });
+      })(fills[j]);
+    }
+    var btns = shelf.querySelectorAll("[data-print]");
+    for (var i = 0; i < btns.length; i++) { btns[i].addEventListener("click", function () { printOne(this.getAttribute("data-print")); }); }
+  }
+  function clearTargets() { var all = document.querySelectorAll(".worksheet"); for (var i = 0; i < all.length; i++) { all[i].classList.remove("print-target"); } }
+  function printOne(id) { clearTargets(); var el = document.getElementById(id); if (el) { el.classList.add("print-target"); } window.print(); setTimeout(clearTargets, 500); }
+  function printAll() { clearTargets(); var all = document.querySelectorAll(".worksheet"); for (var i = 0; i < all.length; i++) { all[i].classList.add("print-target"); } window.print(); setTimeout(clearTargets, 500); }
+  try { var saved = localStorage.getItem("uwe-learn-level"); if (saved) { sel.value = saved; } } catch (e) {}
+  sel.addEventListener("change", render);
+  document.getElementById("print-all").addEventListener("click", printAll);
+  fetch("data/workbooks.json").then(function (r) { if (!r.ok) { throw new Error("load"); } return r.json(); })
+    .then(function (d) { DATA = d; render(); })
+    .catch(function () { shelf.innerHTML = '<div class="panel"><p>The workbook shelf could not be loaded. The first batch — five subjects, three levels — was generated on December 11, 2026, and new workbooks post every Sunday.</p></div>'; });
+})();
+</script>
+<script src="assets/site.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+  /* ---------- the Peace desk feed (reviewed stories, desk: Peace) ---------- */
+  var feed = document.getElementById("peace-feed");
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmt(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+  function sourcesHtml(s) {
+    if (!s.sources || !s.sources.length) { return ""; }
+    var links = s.sources.map(function (src) {
+      var label = (src.video ? "Watch: " : "") + esc(src.name || src.url);
+      var ext = /^https?:\/\//.test(src.url) ? ' target="_blank" rel="noopener"' : "";
+      return '<a href="' + esc(src.url) + '"' + ext + ">" + label + "</a>";
+    }).join(" \u00b7 ");
+    return '<p class="sources"><span class="sources-label">Sources &amp; resources</span>' + links + "</p>";
+  }
+  function renderStory(s) {
+    var isOp = s.type === "OPINION";
+    var tagCls = isOp ? "tag opinion" : "tag";
+    var tagTxt = isOp ? "Opinion \u00b7 " + esc(s.category || "Peace") : esc(s.category || "Peace");
+    var img = s.image ? '<img class="story-img" src="' + esc(s.image) + '" alt="' + esc(s.headline) + '" loading="lazy">' : "";
+    var colTxt = s.column ? '<span class="column-name">' + esc(s.column) + " \u00b7 Column</span>" : "";
+    var byline = s.credit ? '<span class="byline">' + esc(s.credit) + "</span>"
+      : (s.author ? '<span class="byline">By ' + esc(s.author) + "</span>" : "");
+    var paras = (s.body || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+    return '<article class="story" id="' + esc(s.id) + '">' + img +
+      '<div class="meta"><span class="' + tagCls + '">' + tagTxt + "</span>" + colTxt +
+      '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + "</time>" + byline + "</div>" +
+      "<h3>" + esc(s.headline) + "</h3>" +
+      (s.dek ? "<p><strong>" + esc(s.dek) + "</strong></p>" : "") +
+      '<div class="body">' + paras + "</div>" + sourcesHtml(s) + "</article>";
+  }
+  fetch("data/news.json").then(function (res) { return res.json(); }).then(function (data) {
+    var stories = (data.stories || []).filter(function (st) { return st.desk === "Peace"; });
+    if (!stories.length) {
+      feed.innerHTML = '<p class="form-note">The Peace desk opens with its first reviewed story. The first submissions below are how it begins — send yours.</p>';
+      return;
+    }
+    feed.innerHTML = stories.map(renderStory).join("");
+  }).catch(function () {
+    feed.innerHTML = '<p class="form-note">The Peace desk could not be reached just now. The <a href="news.html">News page</a> carries the full scroll meanwhile.</p>';
+  });
+
+  /* ---------- the two submission desks (insert-only) ---------- */
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  function wireDesk(formId, statusId, build, doneText) {
+    var form = document.getElementById(formId);
+    var status = document.getElementById(statusId);
+    if (!form) { return; }
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      status.textContent = "";
+      var payload = build(status);
+      if (!payload) { return; }
+      status.textContent = "Sending to the Peace desk…";
+      fetch(SB_URL + "/rest/v1/uwe_peace_submissions", {
+        method: "POST",
+        headers: {
+          "apikey": SB_KEY,
+          "Authorization": "Bearer " + SB_KEY,
+          "Content-Type": "application/json",
+          "Prefer": "return=minimal"
+        },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        if (res.ok) {
+          form.reset();
+          status.textContent = doneText;
+        } else {
+          status.textContent = "The Peace desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.";
+        }
+      }).catch(function () {
+        status.textContent = "The Peace desk couldn't be reached, so nothing was sent and nothing was kept. Please try again later.";
+      });
+    });
+  }
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; }
+  wireDesk("initiative-form", "pi-status", function (status) {
+    if (!val("pi-title") || !val("pi-body")) {
+      status.textContent = "Please give your initiative a title and tell us what it is.";
+      return null;
+    }
+    if (!document.getElementById("pi-consent").checked) {
+      status.textContent = "Please tick the consent box so the desk may receive your initiative.";
+      return null;
+    }
+    return {
+      kind: "initiative",
+      display_name: val("pi-name") || null,
+      email: val("pi-email") || null,
+      title: val("pi-title"),
+      place: val("pi-place") || null,
+      body: val("pi-body"),
+      why: val("pi-why") || null,
+      source_url: null
+    };
+  }, "Received — thank you. Your peace initiative is with the Peace desk for review.");
+  wireDesk("peace-news-form", "pn-status", function (status) {
+    if (!val("pn-title") || !val("pn-body")) {
+      status.textContent = "Please add a headline and tell us what happened.";
+      return null;
+    }
+    if (!/^https?:\/\//i.test(val("pn-source"))) {
+      status.textContent = "Please add a working source link — the desk checks every story twice before anything runs.";
+      return null;
+    }
+    if (!document.getElementById("pn-consent").checked) {
+      status.textContent = "Please tick the consent box so the desk may receive your story.";
+      return null;
+    }
+    return {
+      kind: "news",
+      display_name: val("pn-name") || null,
+      email: null,
+      title: val("pn-title"),
+      place: null,
+      body: val("pn-body"),
+      why: val("pn-why") || null,
+      source_url: val("pn-source")
+    };
+  }, "Received — thank you. Your peace news is with the Peace desk for review; it posts once it is verified.");
+})();
+</script>
+</body>
+</html>
