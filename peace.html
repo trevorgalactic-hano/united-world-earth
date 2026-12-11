@@ -14,7 +14,7 @@
   <div class="wrap header-in">
     <a class="brand" href="index.html" aria-label="United World Earth — home">
       <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
-      <span class="brand-sub" style="display:block">News · Media · Information — <b>One World United</b></span>
+      <span class="brand-sub" style="display:block">United World News · Media · Information · United World</span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav class="main-nav" id="main-nav" aria-label="Main">
@@ -151,6 +151,19 @@
         <textarea id="pn-why" rows="3"></textarea>
       </div>
       <div class="check-field">
+        <input type="checkbox" id="pn-agree">
+        <label for="pn-agree">I agree to the <b>Contributor Agreement</b>: United World Earth may post my article and my image with it, under my public name as given. I keep ownership of my work, and I can ask for its removal at any time.</label>
+        <details class="agree-details"><summary>Read the Contributor Agreement</summary>
+        <div class="agree-text">
+          <p><b>Contributor Agreement — United World Earth.</b> By ticking the agreement box and sending your work, you agree:</p>
+          <p>1 · The article and any image you send are your own work, or you have the right to share them.</p>
+          <p>2 · You give United World Earth permission to publish your article and your image on unitedworldearth.com and its channels — including the Radio cast and the site&rsquo;s pages — under the public name you give, or with no name if you leave it blank.</p>
+          <p>3 · You keep ownership of your work. This permission is not exclusive, and it is not a sale.</p>
+          <p>4 · No payment is promised for a submission. Publishing is the desk&rsquo;s choice, and not every submission is published.</p>
+          <p>5 · You may ask for your work to be removed at any time through the removal form on the Join page, and the desk will take it down.</p>
+          <p>6 · Send only work and images that are kind, true, and family-friendly — the desk double-checks everything before it posts.</p>
+        </div>
+        </details>
         <input type="checkbox" id="pn-consent">
         <label for="pn-consent">I understand my story goes to the Peace desk for review, and it is posted only if the desk verifies it.</label>
       </div>
@@ -289,6 +302,10 @@
     }
     if (!/^https?:\/\//i.test(val("pn-source"))) {
       status.textContent = "Please add a working source link — the desk checks every story twice before anything runs.";
+      return null;
+    }
+    if (!document.getElementById("pn-agree").checked) {
+      status.textContent = "Please tick the Contributor Agreement box — it gives the desk permission to post your article and your image with it.";
       return null;
     }
     if (!document.getElementById("pn-consent").checked) {
