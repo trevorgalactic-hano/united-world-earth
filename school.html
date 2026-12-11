@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School — Daily Assignments | United World Earth</title>
+<meta name="description" content="The United World Earth School: a fresh set of daily assignments — what you are seeing in your country and state, and what you want to see in our United World Earth. Fill them out online and submit them to the school desk.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+      <span class="brand-sub" style="display:block">News · Media · Information — <b>One World United</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="bill-of-rights.html">Bill of Rights</a></li>
+        <li><a href="currency.html">Currency</a></li>
+        <li><a href="coin.html">Coin</a></li>
+        <li><a href="school.html" aria-current="page">School</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="kicker">United World Earth School</p>
+  <h1>Today's assignments</h1>
+  <p class="lede">A fresh set of assignments every day — the same for the whole world, answered from wherever you stand. Look at your own country and state, write what you are seeing, and write what you want to see in our United World Earth. Fill them out online and submit them to the school desk.</p>
+  <p><strong>Today is <span id="school-date">today</span>.</strong> A new set appears at midnight, your time. There are no grades and no wrong answers — only honest seeing, and hope with its eyes open.</p>
+
+  <div class="grid cols-2" id="assignment-grid">
+    <div class="card">
+      <h3>1 · What I'm Seeing</h3>
+      <p>From your country and your state: what is happening around you today — in your town, your school, your street? Write what you are truly seeing.</p>
+    </div>
+    <div class="card">
+      <h3>2 · What I Want to See</h3>
+      <p>Now the other half: what do you want to see in our United World Earth? Name it plainly — a change in your town, your nation, or the whole world.</p>
+    </div>
+    <div class="card">
+      <h3>3 · The World Lesson</h3>
+      <p id="lesson-text">Today's lesson loads with the date.</p>
+    </div>
+    <div class="card">
+      <h3>4 · One Source, Checked Twice</h3>
+      <p>Find one real source about today's lesson — a news report, a book, an official page — and check it against a second source before you trust it. That is the newsroom rule on this site: <strong>every article is double-checked before it is posted, and nothing illicit is ever posted.</strong> Bring the link with your submission.</p>
+    </div>
+    <div class="card">
+      <h3>5 · One Act of Unity</h3>
+      <p id="act-text">Today's act loads with the date.</p>
+    </div>
+    <div class="card">
+      <h3>How the school desk works</h3>
+      <p>Submissions go to the United World Earth school desk — a human-monitored desk, read by the project's team. Nothing is published automatically. The strongest seeing, and the clearest hopes, may be carried into the news scroller by the desk, with your first name only, and only the way you wrote them.</p>
+    </div>
+  </div>
+
+  <section class="panel" aria-label="Submit today's assignments" style="margin-top:28px">
+    <p class="kicker gold">Fill out &amp; submit</p>
+    <h2 style="margin-top:0">Your assignments, in your words</h2>
+    <form class="join-form" id="school-form" novalidate>
+      <div class="field">
+        <label for="sc-country">Your country</label>
+        <input type="text" id="sc-country" name="country" autocomplete="country-name" required>
+      </div>
+      <div class="field">
+        <label for="sc-region">Your state / region</label>
+        <input type="text" id="sc-region" name="region" autocomplete="address-level1">
+      </div>
+      <div class="field">
+        <label for="sc-seeing">1 · What I'm seeing</label>
+        <textarea id="sc-seeing" name="seeing" rows="4" required></textarea>
+      </div>
+      <div class="field">
+        <label for="sc-wanting">2 · What I want to see in our United World Earth</label>
+        <textarea id="sc-wanting" name="wanting" rows="4" required></textarea>
+      </div>
+      <div class="field">
+        <label for="sc-reflection">3 · The World Lesson — what it taught me</label>
+        <textarea id="sc-reflection" name="reflection" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label for="sc-source">4 · My source (a link you checked twice)</label>
+        <input type="url" id="sc-source" name="source_url" placeholder="https://">
+      </div>
+      <div class="field">
+        <label for="sc-name">Your name (optional — first name is plenty)</label>
+        <input type="text" id="sc-name" name="display_name" autocomplete="given-name">
+      </div>
+      <div class="check-field">
+        <input type="checkbox" id="sc-consent" name="consent" required>
+        <label for="sc-consent">Send this to the United World Earth school desk. I understand it is read by the project team and is not published automatically.</label>
+      </div>
+      <p class="form-error" id="school-status" role="alert"></p>
+      <button class="btn" type="submit">Submit today's assignments</button>
+    </form>
+    <p class="form-note" style="margin-top:14px">The desk reads every submission. If the desk is not connected yet, this form will tell you honestly and keep nothing — write your answers down and send them when it opens.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for the United World Agenda and One World United. A project of <strong>GALA♾️ Galactic Media Company</strong>.</p>
+        <p>Founded by Trevor Hanold (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+          <li><a href="agenda.html">The Agenda</a></li>
+          <li><a href="constitution.html">Constitution Project</a></li>
+          <li><a href="bill-of-rights.html">Planetary Bill of Rights</a></li>
+          <li><a href="currency.html">United World Currency</a></li>
+          <li><a href="coin.html">United World Earth Coin</a></li>
+          <li><a href="school.html">School</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>The United World Agenda is a policy vision and a set of proposals for public debate. It is not the position of any government or of the United Nations. Draft documents are proposals and are labeled as such. News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> GALA♾️ Galactic Media Company · United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+  var now = new Date();
+  var dateEl = document.getElementById("school-date");
+  try {
+    dateEl.textContent = now.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  } catch (e) { dateEl.textContent = now.toDateString(); }
+
+  /* Deterministic daily rotation: the same set for everyone, all day. */
+  var dayIndex = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+  var lessons = [
+    "Peace is not the absence of strength. Read the Agenda page, then write: where do strength and peace guard each other in your own town?",
+    "Every nation on Earth shares one sky. Look up your nation's weather on the Weather page, then write what the whole world's weather is doing today — and what it teaches about sharing one planet.",
+    "Rights come before power. Read one article of the Planetary Bill of Rights, then write what that right protects in your own street, in your own words.",
+    "Correspondence builds the world: the agenda advances by letters, messages, and honest words — never by force. Write one honest paragraph to someone far away about the world you want to see.",
+    "Unity in diversity: find one custom, food, song, or celebration from a nation not your own, learn how it works, and write what it taught you.",
+    "Tending, not leaving: the world is kept by the people who stay and care for it. Write about one place near you that is tended well — and one that needs tending.",
+    "Fairness is the foundation: man and woman, every race and nationality, treated fairly and equally. Write where you saw fairness win this week — or where it still needs to."
+  ];
+  var acts = [
+    "Thank one person who tends a shared place — a cleaner, a gardener, a crossing guard — by name if you can.",
+    "Learn to say 'peace' in one new language today, and use it once.",
+    "Pick up one piece of litter that is not yours, in a place everyone shares.",
+    "Ask someone older than you what your town was like when they were young. Listen to the whole answer.",
+    "Share one true, good piece of news with someone who has not heard it — with its source.",
+    "Write down one thing your country does well for the world, and one thing it could do better. Keep both honest.",
+    "Leave one place cleaner, kinder, or clearer than you found it — and say nothing about it."
+  ];
+  var li = ((dayIndex % lessons.length) + lessons.length) % lessons.length;
+  var ai = ((dayIndex % acts.length) + acts.length) % acts.length;
+  document.getElementById("lesson-text").textContent = lessons[li];
+  document.getElementById("act-text").textContent = acts[ai];
+
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  var form = document.getElementById("school-form");
+  var status = document.getElementById("school-status");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    status.textContent = "";
+    var seeing = document.getElementById("sc-seeing").value.trim();
+    var wanting = document.getElementById("sc-wanting").value.trim();
+    var country = document.getElementById("sc-country").value.trim();
+    if (!country || !seeing || !wanting) {
+      status.textContent = "Please fill in your country, what you're seeing, and what you want to see — those three carry the day.";
+      return;
+    }
+    if (!document.getElementById("sc-consent").checked) {
+      status.textContent = "Please tick the consent box so the desk may receive your work.";
+      return;
+    }
+    var payload = {
+      country: country,
+      region: document.getElementById("sc-region").value.trim() || null,
+      seeing: seeing,
+      wanting: wanting,
+      reflection: document.getElementById("sc-reflection").value.trim() || null,
+      source_url: document.getElementById("sc-source").value.trim() || null,
+      display_name: document.getElementById("sc-name").value.trim() || null
+    };
+    status.textContent = "Sending to the school desk…";
+    fetch(SB_URL + "/rest/v1/uwe_school_submissions", {
+      method: "POST",
+      headers: {
+        "apikey": SB_KEY,
+        "Authorization": "Bearer " + SB_KEY,
+        "Content-Type": "application/json",
+        "Prefer": "return=minimal"
+      },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      if (res.ok) {
+        form.reset();
+        status.textContent = "Received — thank you. The school desk has today's assignments. See you tomorrow for the next set.";
+      } else {
+        status.textContent = "The school desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.";
+      }
+    }).catch(function () {
+      status.textContent = "The school desk couldn't be reached, so nothing was sent and nothing was kept. Please try again later.";
+    });
+  });
+})();
+</script>
+</body>
+</html>
