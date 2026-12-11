@@ -1,0 +1,522 @@
+{
+ "about": "Weekly workbooks for United World Earth — Learn. Six subjects (English, reading, writing, math, science, creativity), three levels. A new batch posts every Sunday for the week ahead. Workbooks can be filled out online (answers stay on the learner's device) or printed. Written by the Super Intelligence Processor and checked before posting.",
+ "subjects": [
+  "english",
+  "reading",
+  "writing",
+  "math",
+  "science",
+  "creativity"
+ ],
+ "levels": [
+  "beginner",
+  "intermediate",
+  "advanced"
+ ],
+ "weeks": [
+  {
+   "id": "2026-12-06",
+   "books": {
+    "english": {
+     "beginner": {
+      "title": "Everyday Words and Simple Sentences",
+      "intro": "English begins with small, strong sentences. This week we learn greeting words, action words, and how to build a sentence that says exactly what you mean.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "hello — a greeting: “Hello, my name is Ana.”",
+         "please — a kind word when you ask: “Water, please.”",
+         "thank you — a kind word when you receive",
+         "friend — a person you like and trust",
+         "read — to look at words and understand them",
+         "write — to put words on paper"
+        ]
+       },
+       {
+        "h": "Build the sentence",
+        "items": [
+         "A sentence starts with a capital letter and ends with a period. Example: The dog runs.",
+         "Write a sentence about a cat.",
+         "Write a sentence about your home.",
+         "Write a sentence about a friend."
+        ]
+       },
+       {
+        "h": "Fill in the word",
+        "items": [
+         "I ___ happy today. (am / is)",
+         "She ___ a book. (read / reads)",
+         "We ___ to school. (go / goes)",
+         "The sun ___ in the morning. (rise / rises)"
+        ]
+       },
+       {
+        "h": "Your turn",
+        "items": [
+         "Write three sentences about your day. Read them out loud. Clear words, spoken proudly — that is English beginning to work for you."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Sentences That Work: Tenses and Paragraphs",
+      "intro": "This week we put time into our sentences — past, present, and future — and build a paragraph that holds together.",
+      "sections": [
+       {
+        "h": "The three times",
+        "items": [
+         "Present: I walk to the market. Past: I walked to the market. Future: I will walk to the market.",
+         "Change this sentence to the past: “She writes a letter.”",
+         "Change this sentence to the future: “They build a house.”",
+         "Write one sentence in each tense about your work."
+        ]
+       },
+       {
+        "h": "Joining sentences",
+        "items": [
+         "Use and, but, and because to join ideas: “I stayed home because the rain was strong.”",
+         "Join: “The team practiced.” + “The team won the game.”",
+         "Join with but: “The road was long.” + “We did not stop.”"
+        ]
+       },
+       {
+        "h": "Build a paragraph",
+        "items": [
+         "A paragraph = one topic sentence + three supporting sentences + one closing sentence. Write a paragraph about a place you love, following that shape exactly. Then underline your topic sentence."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Clear, Strong English: Clauses, Punctuation, Editing",
+      "intro": "Advanced English is editing English. This week: clauses, the comma that changes meaning, and cutting every word that does no work.",
+      "sections": [
+       {
+        "h": "Clauses",
+        "items": [
+         "An independent clause can stand alone; a dependent clause cannot. Mark each: (a) “when the bell rang” (b) “the students stood” (c) “because the road was closed”.",
+         "Combine into one strong sentence: “The harvest was late. The rains had failed. The village shared what it had.”"
+        ]
+       },
+       {
+        "h": "The comma that changes meaning",
+        "items": [
+         "“Let's eat, Grandma” is dinner. “Let's eat Grandma” is a crime. Place the commas: (a) “After the game we went home.” (b) “My brother, a pilot, flies at dawn.” — explain what each comma does."
+        ]
+       },
+       {
+        "h": "Cut the dead words",
+        "items": [
+         "Rewrite in half the words: “Due to the fact that the meeting was postponed, we made the decision to return at a later point in time.”",
+         "Edit your paragraph from this week: circle every word you can remove without losing meaning. Remove them. Read both versions aloud — keep the stronger one."
+        ]
+       }
+      ]
+     }
+    },
+    "reading": {
+     "beginner": {
+      "title": "The Little Library",
+      "intro": "Read the story slowly. Then answer in full sentences.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "On a quiet street in Green Bay stood a little library no bigger than a mailbox. It had a small door, two shelves, and a sign that said: Take a book. Leave a book.",
+         "Every morning, Mrs. Alvarez placed a book inside. Every afternoon, children stopped on their way home. Some took adventure stories. Some left picture books they had outgrown.",
+         "One winter day, a boy named Sam found the library empty. He ran home, chose his favorite book about the Moon, and placed it inside for someone else. “Now it is somebody else's turn to dream,” he said."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Where did the little library stand?",
+         "What did the sign say?",
+         "Why did Sam put his Moon book inside?",
+         "What book would you leave in a little library? Why?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Night the River Rose",
+      "intro": "A true-style story of neighbors, water, and a town that held together. Read, then answer.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "The rain began on a Tuesday and did not stop. By Friday night the river had climbed its banks, and the radio told every family on River Road to be ready.",
+         "Mr. Okafor knocked on doors up and down the street. “We move together,” he said. Teenagers carried boxes. Grandmothers directed traffic from porch chairs like generals. By midnight, every family was safe on the hill at the school.",
+         "The water took gardens and fences, but it did not take the town. On Sunday, when the river fell, the people of River Road walked home together — and the first thing they rebuilt was not a house. It was the shared kitchen, so everyone could eat while they worked."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "banks — the raised edges of a river",
+         "directed — gave orders and guidance",
+         "rebuilt — built again"
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What warning did the radio give?",
+         "Name two ways neighbors helped each other.",
+         "Why do you think the town rebuilt the kitchen first?",
+         "What is the lesson of this story? Write it in one sentence."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Why We Remember: Reading to Think",
+      "intro": "An essay about memory — and questions that ask you to argue back.",
+      "sections": [
+       {
+        "h": "The essay",
+        "items": [
+         "A town remembers the way a person does: not everything, and not always accurately. It keeps the flood and forgets the quiet years. It carves the hero's name in stone and lets the cook's name fade, though the hero ate her bread like everyone else.",
+         "This is why records matter. A written record — a ledger, a letter, a dated page in a notebook — does not remember better than we do. It remembers differently. It holds what the heart would have edited.",
+         "The task of a reader is to hold both: the story the town tells, and the record it kept, and to ask, with respect, where they differ."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What is the author's main claim? State it in your own words.",
+         "What does “remembers differently” mean? Give an example from the essay.",
+         "Where might the town's story and its record differ? Invent one example of each kind.",
+         "Do you agree that records matter more as time passes? Argue your answer in five sentences."
+        ]
+       }
+      ]
+     }
+    },
+    "writing": {
+     "beginner": {
+      "title": "My Sentence, My Story",
+      "intro": "Writing begins with one honest sentence. This week we practice starters, then build a five-sentence story.",
+      "sections": [
+       {
+        "h": "Sentence starters",
+        "items": [
+         "Today I …",
+         "My favorite place is … because …",
+         "I can …",
+         "One day I want to …"
+        ]
+       },
+       {
+        "h": "The five-sentence story",
+        "items": [
+         "Sentence 1: Who is in your story? Sentence 2: Where are they? Sentence 3: What do they want? Sentence 4: What happens? Sentence 5: How does it end?",
+         "Write your five sentences now. Give your story a title."
+        ]
+       },
+       {
+        "h": "Read it aloud",
+        "items": [
+         "Read your story to someone, or to the room. Mark the sentence you like best with a star. Next week, we make it even stronger."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Paragraph Builder and the Friendly Letter",
+      "intro": "One strong paragraph, one real letter. Both follow a shape you can reuse forever.",
+      "sections": [
+       {
+        "h": "The paragraph shape",
+        "items": [
+         "Topic sentence — say your point. Evidence — a fact, example, or story. Explanation — why it matters. Conclusion — restate it, shorter and stronger.",
+         "Write a paragraph arguing for something your town needs. Follow the shape in order."
+        ]
+       },
+       {
+        "h": "The friendly letter",
+        "items": [
+         "Top right: your town and the date. Greeting: Dear ___, Body: three short paragraphs — news, a question, an invitation. Closing: Your friend, + your name.",
+         "Write a letter to a friend in another town describing your place as it truly is. Use the shape above."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "The Essay Workshop: Thesis, Structure, Revision",
+      "intro": "An essay is an argument with manners. This week: a thesis worth defending, a structure that carries it, and a revision pass that cuts a tenth of the words.",
+      "sections": [
+       {
+        "h": "Thesis",
+        "items": [
+         "A thesis is a claim someone could disagree with. “Water is important” is not a thesis. “A town that shares its water fairly will outlast a richer town that does not” is.",
+         "Write three thesis statements on topics you care about. Star the one you can defend with evidence."
+        ]
+       },
+       {
+        "h": "Structure",
+        "items": [
+         "Introduction (claim + map) · Three body movements (point, evidence, counterpoint answered) · Conclusion (the claim, earned).",
+         "Outline your starred thesis into that structure — one line per movement."
+        ]
+       },
+       {
+        "h": "Revision",
+        "items": [
+         "Write the essay (600–800 words). Then cut 10% of the words without cutting a single idea. Note what you cut and why. The cut list is the lesson."
+        ]
+       }
+      ]
+     }
+    },
+    "math": {
+     "beginner": {
+      "title": "Numbers to 100: Adding and Taking Away",
+      "intro": "Count, add, and take away with confidence. Show your work — the work is the learning.",
+      "sections": [
+       {
+        "h": "Warm-up",
+        "items": [
+         "Count by tens to 100: 10, 20, …",
+         "Write the number that comes after 47. After 89. Before 60."
+        ]
+       },
+       {
+        "h": "Practice",
+        "items": [
+         "24 + 13 = ?",
+         "56 + 32 = ?",
+         "78 − 25 = ?",
+         "90 − 47 = ?",
+         "35 + 35 = ?",
+         "64 − 29 = ?"
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "A baker makes 40 rolls in the morning and 35 in the afternoon. How many rolls in all?",
+         "There are 92 apples. 48 are sold. How many remain?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Multiplication, Division, and First Fractions",
+      "intro": "Times tables become tools this week, and fractions stop being scary.",
+      "sections": [
+       {
+        "h": "Practice",
+        "items": [
+         "7 × 8 = ?",
+         "9 × 6 = ?",
+         "56 ÷ 7 = ?",
+         "81 ÷ 9 = ?",
+         "12 × 4 = ?",
+         "96 ÷ 8 = ?"
+        ]
+       },
+       {
+        "h": "Fractions",
+        "items": [
+         "Shade half of a pizza drawn in 8 slices: how many slices is that?",
+         "Which is bigger, 1/2 or 1/4? Explain in one sentence.",
+         "3/4 of 20 = ?",
+         "Write 2/3 as a part of a 12-egg carton."
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "A class has 6 rows of 7 chairs. How many chairs?",
+         "144 books are shared equally by 12 shelves. How many per shelf?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Percents, First Algebra, and Multi-Step Problems",
+      "intro": "Three tools of adult mathematics, practiced until they are yours.",
+      "sections": [
+       {
+        "h": "Percents",
+        "items": [
+         "What is 15% of 200?",
+         "A $80 jacket is 25% off. What do you pay?",
+         "A town grows from 2,000 to 2,300 people. What is the percent increase?"
+        ]
+       },
+       {
+        "h": "First algebra",
+        "items": [
+         "Solve: x + 9 = 17.",
+         "Solve: 3y = 24.",
+         "Solve: 2x − 5 = 11.",
+         "Write an equation: “A number doubled, plus 4, equals 20.” Then solve it."
+        ]
+       },
+       {
+        "h": "Multi-step",
+        "items": [
+         "A train travels 3 hours at 60 miles per hour, then 2 hours at 45. Total distance?",
+         "You earn $15/hour, work 26 hours, and save 30% of it. How much do you save? Show every step."
+        ]
+       }
+      ]
+     }
+    },
+    "science": {
+     "beginner": {
+      "title": "The Water Around Us",
+      "intro": "Water wears three costumes. Learn to spot each one.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "Water can be a solid — ice. It can be a liquid — the water in your glass. And it can be a gas — the steam rising from soup, invisible in the air until it cools.",
+         "Heat turns ice to liquid and liquid to steam. Cold walks the path backward: steam to water, water to ice. This endless round trip is called the water cycle."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Name the three states of water.",
+         "What turns ice into liquid water?",
+         "Where have you seen steam this week?",
+         "Draw the water cycle: sun, cloud, rain, river. Label each part."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Moon and Its Phases",
+      "intro": "The Moon does not change shape — the sunlight on it does. This week we learn the pattern.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "The Moon makes no light of its own; it reflects the Sun's. As the Moon circles Earth — about once every 29.5 days — we see different lit portions: new Moon, crescent, half, gibbous, full, and back again.",
+         "Sailors, farmers, and calendar-makers have read this clock in the sky for thousands of years. It is the oldest calendar humanity owns."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Where does moonlight come from?",
+         "Put in order: full, crescent, new, half.",
+         "How long is one full cycle of phases?",
+         "Observe: draw the Moon tonight and write the date. Predict its shape in one week."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Energy Moves the World",
+      "intro": "Energy is never created or destroyed — only moved and changed. This week we trace it.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "A lifted stone holds potential energy. Released, it falls: potential becomes kinetic — the energy of motion. It strikes the ground; some energy becomes sound, some heat, a little moves the earth itself. Nothing vanished. Everything changed form.",
+         "Every engine, muscle, and storm is this same bookkeeping. The law — conservation of energy — has never once been caught failing."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Define potential and kinetic energy in your own words.",
+         "Trace the energy in a bicycle ride downhill: name three changes of form.",
+         "A battery “dies.” Where did its energy go? Answer precisely.",
+         "Design a small experiment to show energy changing form. List materials, steps, and what you would observe."
+        ]
+       }
+      ]
+     }
+    },
+    "creativity": {
+     "beginner": {
+      "title": "Imagine and Make",
+      "intro": "Creativity is a muscle. This week we warm it up: finish pictures with words, invent a character, and turn ordinary things into adventures.",
+      "sections": [
+       {
+        "h": "Finish it with words",
+        "items": [
+         "A circle, a line, and a dot. In words, turn them into three different things — a sun, a face, anything you see.",
+         "Look at a chair. Now describe it as if it were a creature. What does it eat? Where does it sleep?"
+        ]
+       },
+       {
+        "h": "Invent a character",
+        "items": [
+         "Name your character. How old are they? What do they love? What is their one big dream?",
+         "Draw or describe what your character wears, and the tool or treasure they always carry."
+        ]
+       },
+       {
+        "h": "Story sparks",
+        "items": [
+         "Finish this story in four sentences: “The door had never been opened. Today, it stood open.”",
+         "Invent a holiday that does not exist. What do people eat, sing, and celebrate?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Idea Workshop: Combining and Building Worlds",
+      "intro": "New ideas are old ideas combined. This week we practice combining, then build a small world with rules of its own.",
+      "sections": [
+       {
+        "h": "Combine two things",
+        "items": [
+         "Combine a library and a ship. Describe the result: who works there, what it carries, where it goes.",
+         "Combine music and weather. Invent the instrument, the forecast, and the concert."
+        ]
+       },
+       {
+        "h": "Build a world",
+        "items": [
+         "Name your world. Write its three rules — things that are always true there, however strange.",
+         "Who lives there? What do they celebrate? What problem does your world still need to solve?"
+        ]
+       },
+       {
+        "h": "Make the thing",
+        "items": [
+         "Choose one: a one-page comic, a song chorus, or a poster for your world. Make the first rough version this week. Rough is allowed — finished starts as rough."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Create Like a Professional: Constraints, Iteration, Judgment",
+      "intro": "Professionals do not wait for inspiration. They set a constraint, make many versions, and judge their own work honestly. This week, so do you.",
+      "sections": [
+       {
+        "h": "Constraints as fuel",
+        "items": [
+         "Pick a hard constraint: a story in exactly 50 words; a drawing with one line never lifted; a song built from three notes. Make the work inside the constraint.",
+         "Write what the constraint forced you to invent that freedom would never have found."
+        ]
+       },
+       {
+        "h": "Iteration",
+        "items": [
+         "Take one piece you have made — any piece. Make three new versions: bolder, quieter, and stranger. Keep all four.",
+         "Choose the strongest version and defend the choice in five sentences. Judgment, stated clearly, is a creative skill."
+        ]
+       },
+       {
+        "h": "The one-week project",
+        "items": [
+         "Plan a creative project you can finish in seven days: the work, the daily step, the finished form, and who will see it.",
+         "Write the first step so small you cannot fail it. Begin it today."
+        ]
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}
