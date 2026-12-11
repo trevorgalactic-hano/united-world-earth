@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Join the Supporter Roll — United World Earth</title>
-<meta name="description" content="Add your name to the United World Agenda supporter roll — counted publicly at 1,000, 10,000, and 100,000 supporters. No dues, nothing to buy.">
+<title>Join United World Earth — Membership</title>
+<meta name="description" content="Join United World Earth with an email and a password — your email is your login. Membership adds you to the member roll and mailing list, and opens your United World Earth Coin wallet.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -20,54 +20,98 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="news.html">News</a></li>
+        <li><a href="weather.html">Weather</a></li>
         <li><a href="agenda.html">Agenda</a></li>
         <li><a href="constitution.html">Constitution</a></li>
         <li><a href="bill-of-rights.html">Bill of Rights</a></li>
         <li><a href="currency.html">Currency</a></li>
+        <li><a href="coin.html">Coin</a></li>
         <li><a href="join.html" aria-current="page">Join</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
 </header>
 
 <main class="wrap">
 
-  <p class="kicker gold">Join</p>
-  <h1>Add your name to the supporter roll</h1>
-  <p class="lede">A union by consent starts with names, freely given. The supporter roll is the count of people who stand with the United World Agenda — reported honestly at 1,000, 10,000, and 100,000 names, and never inflated.</p>
-  <p>There are no dues and nothing to buy. Your name joins the roll that began with the first sign-up at TrevorGalactic.com, and you may ask to be removed at any time.</p>
+  <p class="kicker gold">Join · Membership</p>
+  <h1>Join United World Earth</h1>
+  <p class="lede">A union by consent starts with names, freely given. Membership is two fields — an email and a password. <strong>Your email address is your login.</strong> Joining adds you to the member roll and the United World Earth mailing list, and opens your member wallet: United World Earth Coins, earned by presence at 100 coins per hour, live in the wallet your login creates.</p>
+  <p>There are no dues and nothing to buy. You may be removed at any time — the removal form is at the bottom of this page.</p>
 
-  <form class="join-form" id="join-form" novalidate>
-    <div class="field">
-      <label for="f-name">Your name</label>
-      <input type="text" id="f-name" name="name" autocomplete="name" required>
-    </div>
-    <div class="field">
-      <label for="f-email">Email address</label>
-      <input type="email" id="f-email" name="email" autocomplete="email" required>
-    </div>
-    <div class="field">
-      <label for="f-country">Country</label>
-      <input type="text" id="f-country" name="country" autocomplete="country-name" required>
-    </div>
-    <div class="check-field">
-      <input type="checkbox" id="f-support" name="support" required>
-      <label for="f-support">I support the United World Agenda — a voluntary, constitutional One World United, with rights first and power limited — and I ask to be counted on the supporter roll.</label>
-    </div>
-    <p class="form-error" id="form-error" role="alert"></p>
-    <button class="btn" type="submit">Add my name</button>
-    <p class="form-note" style="margin-top:14px">Your details are used only for the supporter roll and occasional project updates. They are never sold or shared. Ask at any time to be removed, and your name comes off the roll.</p>
-  </form>
+  <div id="auth-forms">
+    <form class="join-form" id="join-form" novalidate>
+      <h2 style="margin-top:0">Create your account</h2>
+      <div class="field">
+        <label for="j-name">Your name (optional)</label>
+        <input type="text" id="j-name" name="name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="j-email">Email address — your login</label>
+        <input type="email" id="j-email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="j-password">Password</label>
+        <input type="password" id="j-password" name="password" autocomplete="new-password" required>
+      </div>
+      <div class="check-field">
+        <input type="checkbox" id="j-consent" name="consent" required>
+        <label for="j-consent">Add me to the United World Earth member roll and the United World Earth mailing list. I understand my email address is my login, and I can be removed at any time — the removal form is on this page.</label>
+      </div>
+      <p class="form-error" id="j-status" role="alert"></p>
+      <button class="btn" type="submit">Create my account</button>
+      <p class="form-note" style="margin-top:14px">Your password is handled only by the site's sign-in service (Supabase Auth), which stores it hashed — this page never stores it, logs it, or sends it anywhere else. Your email joins the member roll and mailing list; the roll is insert-only from this site, so no visitor can ever read the list back.</p>
+    </form>
 
-  <div class="form-done" id="form-done" hidden>
-    <h3 style="margin-top:0">Thank you — your name is ready to join the roll.</h3>
-    <p style="margin-bottom:0">This founding edition of the site is being connected to the supporter database. Your sign-up was prepared on this device only and has <strong>not</strong> been transmitted yet — when the roll opens on this site, sign-up will complete here in one step. Until then, the live roll is the supporter sign-up at TrevorGalactic.com, and the milestones will be reported on the <a href="news.html">news desk</a> as they are honestly reached.</p>
+    <hr class="rule">
+
+    <form class="join-form" id="signin-form" novalidate>
+      <h2 style="margin-top:0">Already a member? Sign in</h2>
+      <div class="field">
+        <label for="s-email">Email address</label>
+        <input type="email" id="s-email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="s-password">Password</label>
+        <input type="password" id="s-password" name="password" autocomplete="current-password" required>
+      </div>
+      <p class="form-error" id="s-status" role="alert"></p>
+      <button class="btn ghost" type="submit">Sign in</button>
+    </form>
   </div>
+
+  <div id="member-area" hidden>
+    <h2 style="margin-top:0" id="m-name">Welcome.</h2>
+    <p>You're signed in as <strong id="m-email"></strong> — your email is your login. Your presence on this site is mining United World Earth Coins into your wallet right now, in blocks of ten coins per six minutes.</p>
+    <div class="member-wallet">
+      <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 6px">Your wallet</p>
+      <p class="wallet-balance"><span class="js-balance">—</span> <span class="wallet-unit">United World Earth Coins</span></p>
+      <p style="margin-bottom:0">The live mining desk, your hash-chained ledger, and wallet-to-wallet sends live in your wallet at its own address.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://coin.unitedworldearth.com/">Open your wallet → coin.unitedworldearth.com</a>
+        <button class="btn ghost" type="button" id="m-signout">Sign out</button>
+      </div>
+    </div>
+  </div>
+
+  <h2>Remove me</h2>
+  <p>Ask once, and if your address is on the roll it comes off — the member roll and the mailing list alike. Removal requests are processed by hand, the same way as the supporter roll's.</p>
+  <form class="join-form" id="removal-form" novalidate>
+    <div class="field">
+      <label for="r-email">Email address you joined with</label>
+      <input type="email" id="r-email" name="email" autocomplete="email" required>
+    </div>
+    <p class="form-error" id="r-status" role="alert"></p>
+    <button class="btn ghost" type="submit">Request removal</button>
+  </form>
 
   <div class="learn">
     <p class="learn-label">What this page teaches</p>
-    <p><strong>Consent of the governed, in miniature:</strong> a supporter roll is the smallest form of the principle the whole agenda rests on — authority that exists because people freely gave it, counted honestly, and removable on request. A roll that inflates its numbers would break the very principle it claims to serve, so this one never will.</p>
+    <p><strong>Consent of the governed, in miniature:</strong> a member roll is the smallest form of the principle the whole agenda rests on — authority that exists because people freely gave it, counted honestly, and removable on request. A roll that inflated its numbers, or a list that could be read by strangers, would break the very principle it claims to serve — so this one never will.</p>
   </div>
 
 </main>
@@ -84,10 +128,12 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
           <li><a href="agenda.html">The Agenda</a></li>
           <li><a href="constitution.html">Constitution Project</a></li>
           <li><a href="bill-of-rights.html">Planetary Bill of Rights</a></li>
           <li><a href="currency.html">United World Currency</a></li>
+          <li><a href="coin.html">United World Earth Coin</a></li>
           <li><a href="join.html">Join</a></li>
           <li><a href="about.html">About</a></li>
         </ul>
@@ -105,41 +151,7 @@
 </footer>
 
 <script src="assets/site.js"></script>
-<script>
-/* Supporter sign-up — FRONT-END ONLY in this founding edition.
-   The form validates locally and shows the honest "not yet transmitted"
-   state. Wire the marked block to the supporter backend (the same store
-   behind the TrevorGalactic.com supporter sign-up) at deploy time. */
-(function () {
-  "use strict";
-  var form = document.getElementById("join-form");
-  var done = document.getElementById("form-done");
-  var err = document.getElementById("form-error");
-  if (!form) { return; }
-  form.addEventListener("submit", function (ev) {
-    ev.preventDefault();
-    var name = document.getElementById("f-name").value.trim();
-    var email = document.getElementById("f-email").value.trim();
-    var country = document.getElementById("f-country").value.trim();
-    var support = document.getElementById("f-support").checked;
-    err.textContent = "";
-    if (!name) { err.textContent = "Please add your name."; return; }
-    if (!email || email.indexOf("@") < 1 || email.indexOf(".") < 0) {
-      err.textContent = "Please add a valid email address."; return;
-    }
-    if (!country) { err.textContent = "Please add your country."; return; }
-    if (!support) { err.textContent = "Please tick the support box to join the roll."; return; }
-    var signup = { name: name, email: email, country: country, support: support, site: "unitedworldearth.com" };
-    /* === BACKEND WIRING POINT ===
-       POST `signup` as JSON to the supporter endpoint when it is connected.
-       Until then nothing is transmitted and nothing is stored. */
-    void signup;
-    form.hidden = true;
-    done.hidden = false;
-    done.setAttribute("tabindex", "-1");
-    done.focus();
-  });
-})();
-</script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
 </body>
 </html>

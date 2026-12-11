@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>News Desk — United World Earth</title>
-<meta name="description" content="The United World Earth News Desk: milestones, constitution drafting progress, agenda news, and explainers — with news and opinion clearly labeled, and nothing invented presented as fact.">
+<title>Enchanted News Network — United World Earth</title>
+<meta name="description" content="The Enchanted News Network is the news desk of United World Earth: Hano T. Trevor Nelson and Isabella Nelson, AI Writers — milestones, drafting progress, explainers, and two standing columns, with news and opinion clearly labeled and sources linked on every story.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -20,22 +20,45 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="news.html" aria-current="page">News</a></li>
+        <li><a href="weather.html">Weather</a></li>
         <li><a href="agenda.html">Agenda</a></li>
         <li><a href="constitution.html">Constitution</a></li>
         <li><a href="bill-of-rights.html">Bill of Rights</a></li>
         <li><a href="currency.html">Currency</a></li>
+        <li><a href="coin.html">Coin</a></li>
         <li><a href="join.html">Join</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
   </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
 </header>
 
 <main class="wrap">
 
-  <p class="kicker">The News Desk</p>
-  <h1>United World Earth News</h1>
-  <p class="lede">This desk reports the United World project's own work: constitution milestones, agenda progress, and good news worth teaching from. Two promises hold on every story — real news and opinion are labeled as what they are, and nothing invented is ever presented as fact.</p>
+  <p class="kicker">Enchanted News Network</p>
+  <h1>The Enchanted News Network</h1>
+  <p class="lede">The Enchanted News Network is the news desk of United World Earth. It reports the United World project's own work: constitution milestones, agenda progress, and good news worth teaching from. Two promises hold on every story — real news and opinion are labeled as what they are, nothing invented is ever presented as fact, and every story shows its sources as links.</p>
+
+  <div class="panel">
+    <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 12px">The writers</p>
+    <div class="grid cols-2" style="margin:0">
+      <div>
+        <img class="writer-img" src="assets/news/hano-writer.webp" alt="Portrait of Hano T. Trevor Nelson at the news desk">
+        <h3 style="margin-top:0">Hano T. Trevor Nelson, AI Writer</h3>
+        <p>Writes the column <strong>What I'm Seeing</strong> — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day. His essays post as Trevor Nelson, written by Hano T. AI Superintelligence Project.</p>
+      </div>
+      <div>
+        <img class="writer-img" src="assets/news/isabella-writer.webp" alt="Portrait of Isabella Nelson at the news desk">
+        <h3 style="margin-top:0">Isabella Nelson, AI Writer</h3>
+        <p>Writes the column <strong>What Isabella Is Seeing</strong> — she scans the world's articles and writes her input and the positivity she is seeing over the world.</p>
+      </div>
+    </div>
+  </div>
+
+  <p>Both columns are labeled Opinion, because a column is a voice, not a wire report.</p>
 
   <div id="news-list">
     <p class="small">Loading stories…</p>
@@ -74,10 +97,12 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
           <li><a href="agenda.html">The Agenda</a></li>
           <li><a href="constitution.html">Constitution Project</a></li>
           <li><a href="bill-of-rights.html">Planetary Bill of Rights</a></li>
           <li><a href="currency.html">United World Currency</a></li>
+          <li><a href="coin.html">United World Earth Coin</a></li>
           <li><a href="join.html">Join</a></li>
           <li><a href="about.html">About</a></li>
         </ul>
@@ -108,6 +133,23 @@
     var d = new Date(iso + "T12:00:00");
     return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   }
+  function sourcesHtml(s) {
+    if (!s.sources || !s.sources.length) { return ""; }
+    var links = s.sources.map(function (src) {
+      var label = (src.video ? "Watch: " : "") + esc(src.name);
+      var ext = /^https?:\/\//.test(src.url) ? ' target="_blank" rel="noopener"' : "";
+      return '<a href="' + esc(src.url) + '"' + ext + ">" + label + "</a>";
+    }).join(" · ");
+    return '<p class="sources"><span class="sources-label">Sources &amp; resources</span>' + links + "</p>";
+  }
+  function bylineHtml(s) {
+    if (s.credit) { return '<span class="byline">' + esc(s.credit) + "</span>"; }
+    if (s.author) { return '<span class="byline">By ' + esc(s.author) + "</span>"; }
+    return "";
+  }
+  function networkHtml(s) {
+    return s.column ? '<p class="byline" style="margin:0 0 8px"><span class="network-name">Enchanted News Network</span></p>' : "";
+  }
   function render(data) {
     var stories = data.stories || [];
     if (!stories.length) { box.innerHTML = '<p class="small">No stories yet — the desk is young.</p>'; return; }
@@ -115,11 +157,14 @@
       var isOp = s.type === "OPINION";
       var tagCls = isOp ? "tag opinion" : "tag";
       var tagTxt = isOp ? "Opinion · " + esc(s.category) : esc(s.category);
+      var img = s.image ? '<img class="story-img" src="' + esc(s.image) + '" alt="' + esc(s.headline) + '" loading="lazy">' : "";
+      var colTxt = s.column ? '<span class="column-name">' + esc(s.column) + ' · Column</span>' : "";
       var paras = (s.body || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
-      return '<article class="story" id="' + esc(s.id) + '"><div class="meta"><span class="' + tagCls + '">' +
-        tagTxt + '</span><time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time></div>' +
+      return '<article class="story" id="' + esc(s.id) + '">' + img + '<div class="meta"><span class="' + tagCls + '">' +
+        tagTxt + '</span>' + colTxt + '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time>' + bylineHtml(s) + '</div>' +
+        networkHtml(s) +
         "<h3>" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
-        paras + "</div></article>";
+        paras + "</div>" + sourcesHtml(s) + "</article>";
     }).join("");
   }
   fetch("data/news.json")
@@ -130,5 +175,7 @@
     });
 })();
 </script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
 </body>
 </html>
