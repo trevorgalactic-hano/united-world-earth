@@ -79,6 +79,7 @@
           <option value="advanced">Advanced</option>
         </select>
         <button class="btn ghost" id="print-all" type="button">Print all six workbooks (this level)</button>
+        <a class="btn ghost" id="zip-download" href="downloads/UWE-Learn-Workbooks-Week-2026-12-06.zip" download>Download this week&rsquo;s workbooks (ZIP, by level)</a>
       </div>
       <p class="small">New workbooks are produced every week and checked before they post — made for you to fill out, with your own name on your work. English sits at the heart of it: read English, write English, and carry both into every other subject.</p>
     </section>
@@ -117,7 +118,7 @@
       return '<div class="ws-sec"><h4>' + esc(s.h) + "</h4>" + items + '<textarea class="fill-in no-print" data-fill="' + subject + "-" + si + '" rows="3" placeholder="Write your work here — it stays on your device." aria-label="Your work"></textarea></div>';
     }).join("");
     return '<section class="worksheet" id="ws-' + subject + '">' +
-      '<div class="ws-meta"><span class="print-only">Name: ______________________</span><span class="no-print">Name: <input class="fill-name" data-name="' + subject + '" type="text" autocomplete="name" placeholder="Your name"></span><span class="print-only">Date: ____________</span><span>Level: ' + cap(level) + '</span><span data-stamp="' + subject + '">Stamped: week of ' + weekId + "</span></div>" +
+      '<div class="ws-meta"><span class="print-only">Name: ______________________</span><span class="no-print">Name: <input class="fill-name" data-name="' + subject + '" type="text" autocomplete="name" placeholder="Your name"></span><span class="print-only">Date: ____________</span><span>Level: ' + cap(level) + '</span><span data-stamp="' + subject + '"></span></div>' +
       "<h3>" + esc(cap(subject)) + " — " + esc(b.title) + "</h3>" +
       "<p>" + esc(b.intro) + "</p>" + secs +
       '<div class="fill-line"></div><div class="fill-line"></div>' +
