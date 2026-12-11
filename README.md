@@ -4,24 +4,33 @@ The static website for **unitedworldearth.com**: News · Media · Information
 for the United World Agenda and One World United. A project of
 **GALA♾️ Galactic Media Company**.
 
-Plain HTML/CSS/JS. No build step, no framework, no external assets
-(no webfonts, no CDN). Fonts are system stacks. It runs anywhere static
-files can be served.
+Plain HTML/CSS/JS. No build step, no framework. Fonts are system stacks.
+It runs anywhere static files can be served. Two deliberate exceptions to
+the founding edition's no-external-assets rule, both added Dec 11, 2026:
+the Weather page loads the Leaflet map library from CDN and reads the
+free Open-Meteo / RainViewer services client-side, and every page loads
+the fleet's vendored Supabase client (a local file) for membership.
 
 ## Pages
 
 | File | Page |
 |---|---|
-| `index.html` | Home — mission, four pillars, latest headlines, supporter roll |
-| `news.html` | News desk — renders `data/news.json` |
+| `index.html` | Home — logo entrance, join ask, mission, four pillars, storyboard, latest headlines |
+| `news.html` | The Enchanted News Network — renders `data/news.json` |
+| `weather.html` | Weather desk — Meteorologist Trevor Nelson, live radar, week forecast |
 | `agenda.html` | The United World Agenda |
 | `constitution.html` | The Constitution drafting project |
 | `bill-of-rights.html` | The Planetary Bill of Rights (draft) |
-| `currency.html` | The United World Currency concept |
-| `join.html` | Supporter sign-up (front-end only — see below) |
+| `currency.html` | The United World Currency concept (the dream; door to the coin) |
+| `coin.html` | The United World Earth Coin — the coin's canonical home |
+| `join.html` | Membership — join / sign in (Supabase Auth), member area, removal |
 | `about.html` | About the project and GALA♾️ Galactic Media Company |
 
-Shared assets: `assets/style.css`, `assets/site.js`.
+Shared assets: `assets/style.css`, `assets/site.js`, `assets/member.js`
+(membership, wallet, mining, sends), `assets/vendor/supabase/2.120.0/`
+(the fleet's vendored Supabase client + LICENSE).
+The wallet also lives at its own address — see `../coin-site/` (the
+sibling site for coin.unitedworldearth.com, same member.js, same tables).
 Draft documents live under `drafts/` — see `drafts/README.md` for the
 versioning convention.
 
@@ -46,16 +55,29 @@ House rule: news reports only what the project has actually done.
 No page edits are needed; both the News page and the home page's
 "Latest from the news desk" read this file.
 
-## The Join form (backend wiring — parent step)
+Stories may also carry: `author` (the byline), `column` (a standing
+column name — renders the column kicker + the Enchanted News Network
+line), `credit` (an essay credit line that replaces the byline where
+present — Hano's essays carry `Trevor Nelson, written by Hano T. AI
+Superintelligence Project`), `image`, and `sources` — an array of
+`{name, url}` (add `"video": true` for a video source, rendered as
+"Watch: …"). Every story shows its sources as links; renderers handle
+stories with or without any of these fields.
 
-`join.html` is front-end only in the founding edition: it validates
-locally and honestly tells the visitor nothing was transmitted yet.
-To open the roll on this site, POST the `signup` object (marked
-`BACKEND WIRING POINT` in the page's script) as JSON to the supporter
-endpoint — the natural target is the same store behind the existing
-TrevorGalactic.com supporter sign-up (Supabase `owu_supporters`), so both
-rolls stay one roll. After wiring, update the form-done message on
-`join.html` and the supporter wording on `index.html`.
+## Membership, wallets and the coin (backend step — parent/Trevor)
+
+Membership is real Supabase Auth on the fleet project
+`ybfqhbbpntfsvzkixrmd`: email + password, the email is the login
+(verified Dec 11, 2026: the project has `mailer_autoconfirm` ON, so new
+members are signed in immediately; the code still handles the
+confirmation-required state truthfully). The member roll, wallets and
+the hash-chained coin ledger live in tables created by
+**`../uwe-members.sql`** — run it once in the Supabase SQL editor,
+signed in as Trevor. Until it runs, accounts still work, and the wallet
+surfaces honestly say the ledger isn't connected yet (no fake balances).
+Dashboard companion step: Authentication → URL Configuration — add
+`https://unitedworldearth.com/**`, `https://coin.unitedworldearth.com/**`
+and `http://localhost:8000/**` to the Redirect URLs.
 
 ## Deploying (parent, after the domain purchase confirms)
 
