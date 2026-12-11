@@ -634,23 +634,27 @@
     }
     if (!intro) { showAsk(); return; }
     var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced || sGet("uweIntroSeen")) { intro.hidden = true; showAsk(); return; }
+    function routeAfterIntro() {
+      /* Trevor, Dec 11, 2026: a member who has already logged in goes
+         straight to the sign-in page (join.html) after the entrance. */
+      if (session) { window.location.href = "join.html"; return true; }
+      return false;
+    }
+    if (reduced) { intro.hidden = true; if (!routeAfterIntro()) { showAsk(); } return; }
     intro.hidden = false;
     var finished = false;
     function finish() {
       if (finished) { return; }
       finished = true;
-      sSet("uweIntroSeen", "1");
       intro.classList.add("done");
       setTimeout(function () { intro.hidden = true; }, 650);
+      if (routeAfterIntro()) { return; }
       showAsk();
       setTimeout(openBubble, 850);
     }
+    /* Trevor, Dec 11, 2026: the entrance plays through — no skip button,
+       no click-to-dismiss, no Escape, and it plays on every visit. */
     setTimeout(finish, 3400);
-    intro.addEventListener("click", finish);
-    var skip = $("intro-skip");
-    if (skip) { skip.addEventListener("click", function (ev) { ev.stopPropagation(); finish(); }); }
-    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") { finish(); } });
   }
 
   /* ---------- wallet-to-wallet sends + the photographic seal ---------- */
