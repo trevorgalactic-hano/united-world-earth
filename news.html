@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Desk — United World Earth</title>
+<meta name="description" content="The United World Earth News Desk: milestones, constitution drafting progress, agenda news, and explainers — with news and opinion clearly labeled, and nothing invented presented as fact.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+      <span class="brand-sub" style="display:block">News · Media · Information — <b>One World United</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html" aria-current="page">News</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="bill-of-rights.html">Bill of Rights</a></li>
+        <li><a href="currency.html">Currency</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="kicker">The News Desk</p>
+  <h1>United World Earth News</h1>
+  <p class="lede">This desk reports the United World project's own work: constitution milestones, agenda progress, and good news worth teaching from. Two promises hold on every story — real news and opinion are labeled as what they are, and nothing invented is ever presented as fact.</p>
+
+  <div id="news-list">
+    <p class="small">Loading stories…</p>
+  </div>
+  <noscript>
+    <div class="panel">
+      <p>This desk loads its stories from a data file, which needs JavaScript. The project's record so far: the United World Agenda was published as a public draft on December 9, 2026; the domain unitedworldearth.com was secured on December 11, 2026; and Draft 1 of the planetary constitution and Bill of Rights is in preparation. Read the <a href="agenda.html">Agenda</a> for the full text.</p>
+    </div>
+  </noscript>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>How to read a news page:</strong> a <span class="tag">News</span> label means the story reports something that actually happened, drawn from the project's own record. An <span class="tag opinion">Opinion</span> label means the piece argues a view — it belongs to its author. A healthy press keeps the two apart; this desk does, on every story, forever.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Follow the drafting</h2>
+    <p>The biggest running story here is the writing of a constitution and a bill of rights for the whole planet, in public. Watch it happen — and add your name to the roll it will be presented to.</p>
+    <div class="btn-row">
+      <a class="btn" href="constitution.html">The Constitution Project</a>
+      <a class="btn ghost" href="join.html">Join the supporter roll</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for the United World Agenda and One World United. A project of <strong>GALA♾️ Galactic Media Company</strong>.</p>
+        <p>Founded by Trevor Hanold (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="agenda.html">The Agenda</a></li>
+          <li><a href="constitution.html">Constitution Project</a></li>
+          <li><a href="bill-of-rights.html">Planetary Bill of Rights</a></li>
+          <li><a href="currency.html">United World Currency</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>The United World Agenda is a policy vision and a set of proposals for public debate. It is not the position of any government or of the United Nations. Draft documents are proposals and are labeled as such. News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> GALA♾️ Galactic Media Company · United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  var box = document.getElementById("news-list");
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmt(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+  function render(data) {
+    var stories = data.stories || [];
+    if (!stories.length) { box.innerHTML = '<p class="small">No stories yet — the desk is young.</p>'; return; }
+    box.innerHTML = stories.map(function (s) {
+      var isOp = s.type === "OPINION";
+      var tagCls = isOp ? "tag opinion" : "tag";
+      var tagTxt = isOp ? "Opinion · " + esc(s.category) : esc(s.category);
+      var paras = (s.body || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+      return '<article class="story" id="' + esc(s.id) + '"><div class="meta"><span class="' + tagCls + '">' +
+        tagTxt + '</span><time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time></div>' +
+        "<h3>" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
+        paras + "</div></article>";
+    }).join("");
+  }
+  fetch("data/news.json")
+    .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
+    .then(render)
+    .catch(function () {
+      box.innerHTML = '<div class="panel"><p>The story file could not be loaded. The project record so far: the United World Agenda was published as a public draft on December 9, 2026; unitedworldearth.com was secured on December 11, 2026; Draft 1 of the constitution and Bill of Rights is in preparation.</p></div>';
+    });
+})();
+</script>
+</body>
+</html>

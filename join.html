@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the Supporter Roll — United World Earth</title>
+<meta name="description" content="Add your name to the United World Agenda supporter roll — counted publicly at 1,000, 10,000, and 100,000 supporters. No dues, nothing to buy.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+      <span class="brand-sub" style="display:block">News · Media · Information — <b>One World United</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="constitution.html">Constitution</a></li>
+        <li><a href="bill-of-rights.html">Bill of Rights</a></li>
+        <li><a href="currency.html">Currency</a></li>
+        <li><a href="join.html" aria-current="page">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="kicker gold">Join</p>
+  <h1>Add your name to the supporter roll</h1>
+  <p class="lede">A union by consent starts with names, freely given. The supporter roll is the count of people who stand with the United World Agenda — reported honestly at 1,000, 10,000, and 100,000 names, and never inflated.</p>
+  <p>There are no dues and nothing to buy. Your name joins the roll that began with the first sign-up at TrevorGalactic.com, and you may ask to be removed at any time.</p>
+
+  <form class="join-form" id="join-form" novalidate>
+    <div class="field">
+      <label for="f-name">Your name</label>
+      <input type="text" id="f-name" name="name" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="f-email">Email address</label>
+      <input type="email" id="f-email" name="email" autocomplete="email" required>
+    </div>
+    <div class="field">
+      <label for="f-country">Country</label>
+      <input type="text" id="f-country" name="country" autocomplete="country-name" required>
+    </div>
+    <div class="check-field">
+      <input type="checkbox" id="f-support" name="support" required>
+      <label for="f-support">I support the United World Agenda — a voluntary, constitutional One World United, with rights first and power limited — and I ask to be counted on the supporter roll.</label>
+    </div>
+    <p class="form-error" id="form-error" role="alert"></p>
+    <button class="btn" type="submit">Add my name</button>
+    <p class="form-note" style="margin-top:14px">Your details are used only for the supporter roll and occasional project updates. They are never sold or shared. Ask at any time to be removed, and your name comes off the roll.</p>
+  </form>
+
+  <div class="form-done" id="form-done" hidden>
+    <h3 style="margin-top:0">Thank you — your name is ready to join the roll.</h3>
+    <p style="margin-bottom:0">This founding edition of the site is being connected to the supporter database. Your sign-up was prepared on this device only and has <strong>not</strong> been transmitted yet — when the roll opens on this site, sign-up will complete here in one step. Until then, the live roll is the supporter sign-up at TrevorGalactic.com, and the milestones will be reported on the <a href="news.html">news desk</a> as they are honestly reached.</p>
+  </div>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>Consent of the governed, in miniature:</strong> a supporter roll is the smallest form of the principle the whole agenda rests on — authority that exists because people freely gave it, counted honestly, and removable on request. A roll that inflates its numbers would break the very principle it claims to serve, so this one never will.</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for the United World Agenda and One World United. A project of <strong>GALA♾️ Galactic Media Company</strong>.</p>
+        <p>Founded by Trevor Hanold (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="agenda.html">The Agenda</a></li>
+          <li><a href="constitution.html">Constitution Project</a></li>
+          <li><a href="bill-of-rights.html">Planetary Bill of Rights</a></li>
+          <li><a href="currency.html">United World Currency</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>The United World Agenda is a policy vision and a set of proposals for public debate. It is not the position of any government or of the United Nations. Draft documents are proposals and are labeled as such. News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> GALA♾️ Galactic Media Company · United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+/* Supporter sign-up — FRONT-END ONLY in this founding edition.
+   The form validates locally and shows the honest "not yet transmitted"
+   state. Wire the marked block to the supporter backend (the same store
+   behind the TrevorGalactic.com supporter sign-up) at deploy time. */
+(function () {
+  "use strict";
+  var form = document.getElementById("join-form");
+  var done = document.getElementById("form-done");
+  var err = document.getElementById("form-error");
+  if (!form) { return; }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var name = document.getElementById("f-name").value.trim();
+    var email = document.getElementById("f-email").value.trim();
+    var country = document.getElementById("f-country").value.trim();
+    var support = document.getElementById("f-support").checked;
+    err.textContent = "";
+    if (!name) { err.textContent = "Please add your name."; return; }
+    if (!email || email.indexOf("@") < 1 || email.indexOf(".") < 0) {
+      err.textContent = "Please add a valid email address."; return;
+    }
+    if (!country) { err.textContent = "Please add your country."; return; }
+    if (!support) { err.textContent = "Please tick the support box to join the roll."; return; }
+    var signup = { name: name, email: email, country: country, support: support, site: "unitedworldearth.com" };
+    /* === BACKEND WIRING POINT ===
+       POST `signup` as JSON to the supporter endpoint when it is connected.
+       Until then nothing is transmitted and nothing is stored. */
+    void signup;
+    form.hidden = true;
+    done.hidden = false;
+    done.setAttribute("tabindex", "-1");
+    done.focus();
+  });
+})();
+</script>
+</body>
+</html>
