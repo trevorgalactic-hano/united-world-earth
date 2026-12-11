@@ -293,7 +293,7 @@ form.join-form{max-width:560px}
 .intro.done{opacity:0;pointer-events:none}
 .intro-in{padding:24px;max-width:520px}
 .intro-emblem{
-  width:min(240px,55vw);height:auto;display:block;margin:0 auto;
+  width:min(300px,68vw);height:auto;display:block;margin:0 auto;
   animation:intro-emblem 2.6s ease both;
 }
 .intro-lockup{

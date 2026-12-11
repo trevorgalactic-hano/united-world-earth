@@ -383,6 +383,24 @@
       }, function (err) { busy = false; status.textContent = authErrorText(err, "signin"); });
     });
   }
+  function sendReset(email, status) {
+    if (!EMAIL_RE.test(email)) { status.textContent = "Please add the email address you joined with, then tap Forgot password again."; return; }
+    var c = client();
+    if (!c) { status.textContent = "The sign-in service could not be reached. Please try again in a moment."; return; }
+    status.textContent = "Sending your reset link\u2026";
+    c.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + "/reset.html" }).then(function (res) {
+      if (res.error) { status.textContent = authErrorText(res.error, "signin"); return; }
+      status.textContent = "If that email has an account here, a password reset link is on its way. Open it to set a new password.";
+    }, function (err) { status.textContent = authErrorText(err, "signin"); });
+  }
+  function wireForgot(linkId, emailId, statusId) {
+    var link = $(linkId); if (!link) { return; }
+    link.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var e = $(emailId), s = $(statusId);
+      if (s) { sendReset(normEmail(e ? e.value : ""), s); }
+    });
+  }
   function signOut() {
     var c = client();
     if (!c) { return; }
@@ -499,6 +517,7 @@
           '<div class="field"><label for="bub-s-email">Email address</label><input type="email" id="bub-s-email" autocomplete="email"></div>' +
           '<div class="field"><label for="bub-s-password">Password</label><input type="password" id="bub-s-password" autocomplete="current-password"></div>' +
           '<p class="form-error" id="bub-s-status" role="alert"></p>' +
+          '<p class="form-note"><a href="#" id="bub-forgot">Forgot password?</a></p>' +
           '<button class="btn" type="submit">Sign in</button>' +
         '</form>' +
         '<button class="btn ghost uwe-bubble-notnow" type="button">Not now</button>' +
@@ -579,6 +598,8 @@
         enterNews();
       }, function (err) { busy = false; sStatus.textContent = authErrorText(err, "signin"); });
     });
+    var bForgot = overlay.querySelector("#bub-forgot");
+    if (bForgot) { bForgot.addEventListener("click", function (ev) { ev.preventDefault(); sendReset(normEmail(overlay.querySelector("#bub-s-email").value), sStatus); }); }
     return overlay;
   }
   function openBubble() {
@@ -859,6 +880,7 @@
   wireJoin({ form: "ask-form", email: "ask-email", password: "ask-password", consent: "ask-consent", status: "ask-status" });
   wireJoin({ form: "join-form", email: "j-email", password: "j-password", name: "j-name", consent: "j-consent", status: "j-status" });
   wireSignIn({ form: "signin-form", email: "s-email", password: "s-password", status: "s-status" });
+  wireForgot("s-forgot", "s-email", "s-status");
   wireSend();
   wireRemoval();
   loadStats();
