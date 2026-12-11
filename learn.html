@@ -12,6 +12,8 @@
 .worksheet h3{margin-top:0}
 .ws-meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin-bottom:10px}
 .fill-line{border-bottom:1px solid var(--line-strong);height:28px;margin:6px 0}
+.print-only{display:none}
+.fill-name{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font:inherit;min-width:170px}
 .fill-in{width:100%;box-sizing:border-box;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 4px;font:inherit;line-height:1.5}
 .ws-sec h4{margin:16px 0 6px;letter-spacing:.04em}
 .ws-sec p,.ws-sec li{line-height:1.65}
@@ -23,6 +25,8 @@
   .worksheet{display:none!important}
   .worksheet.print-target{display:block!important;border:none;background:#fff;color:#000}
   .worksheet.print-target *{color:#000!important;border-color:#999!important}
+  .print-only{display:inline!important}
+  .fill-name{display:none!important}
 }
 </style>
 </head>
@@ -76,7 +80,7 @@
         </select>
         <button class="btn ghost" id="print-all" type="button">Print all six workbooks (this level)</button>
       </div>
-      <p class="small">Workbooks are written each week by the <strong>Super Intelligence Processor</strong> and checked before they post. <strong>Published every Sunday by Hano T. — Trevor Nelson, AI Superintelligence &middot; American Intelligence &middot; Infinite Intelligence Project.</strong> English sits at the heart of it: read English, write English, and carry both into every other subject.</p>
+      <p class="small">New workbooks are produced every week and checked before they post — made for you to fill out, with your own name on your work. English sits at the heart of it: read English, write English, and carry both into every other subject.</p>
     </section>
 
     <div id="shelf"><p class="small">Loading this week&rsquo;s workbooks&hellip;</p></div>
@@ -107,13 +111,13 @@
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function fmtWeek(id) { var d = new Date(id + "T12:00:00"); return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
   function latestWeek() { var w = DATA.weeks.slice(); w.sort(function (a, b) { return a.id < b.id ? 1 : -1; }); return w[0]; }
-  function sheetHtml(subject, level, b) {
+  function sheetHtml(subject, level, b, weekId) {
     var secs = (b.sections || []).map(function (s, si) {
       var items = (s.items || []).map(function (it) { return "<p>" + esc(it) + "</p>"; }).join("");
       return '<div class="ws-sec"><h4>' + esc(s.h) + "</h4>" + items + '<textarea class="fill-in no-print" data-fill="' + subject + "-" + si + '" rows="3" placeholder="Write your work here — it stays on your device." aria-label="Your work"></textarea></div>';
     }).join("");
     return '<section class="worksheet" id="ws-' + subject + '">' +
-      '<div class="ws-meta"><span>Name: ______________________</span><span>Date: ____________</span><span>Level: ' + cap(level) + "</span></div>" +
+      '<div class="ws-meta"><span class="print-only">Name: ______________________</span><span class="no-print">Name: <input class="fill-name" data-name="' + subject + '" type="text" autocomplete="name" placeholder="Your name"></span><span class="print-only">Date: ____________</span><span>Level: ' + cap(level) + '</span><span data-stamp="' + subject + '">Stamped: week of ' + weekId + "</span></div>" +
       "<h3>" + esc(cap(subject)) + " — " + esc(b.title) + "</h3>" +
       "<p>" + esc(b.intro) + "</p>" + secs +
       '<div class="fill-line"></div><div class="fill-line"></div>' +
@@ -128,7 +132,7 @@
     shelf.innerHTML = DATA.subjects.map(function (sub) {
       var b = (wk.books[sub] || {})[level];
       if (!b) { return '<section class="worksheet"><h3>' + esc(cap(sub)) + '</h3><p class="small">This level is being written — check back Sunday.</p></section>'; }
-      return sheetHtml(sub, level, b);
+      return sheetHtml(sub, level, b, wk.id);
     }).join("");
     var fills = shelf.querySelectorAll("[data-fill]");
     for (var j = 0; j < fills.length; j++) {
@@ -137,6 +141,23 @@
         try { var v = localStorage.getItem(key); if (v) { ta.value = v; } } catch (e) {}
         ta.addEventListener("input", function () { try { localStorage.setItem(key, ta.value); } catch (e) {} });
       })(fills[j]);
+    }
+    var names = shelf.querySelectorAll("[data-name]");
+    for (var k = 0; k < names.length; k++) {
+      (function (inp) {
+        var sub = inp.getAttribute("data-name");
+        var key = "uwe-learn-" + wk.id + "-" + level + "-" + sub + "-name";
+        var skey = key + "-stamp";
+        var stampEl = shelf.querySelector('[data-stamp="' + sub + '"]');
+        function showStamp(v) { if (stampEl && v) { stampEl.textContent = "Stamped: " + v; } }
+        try { var nv = localStorage.getItem(key); if (nv) { inp.value = nv; } showStamp(localStorage.getItem(skey)); } catch (e) {}
+        inp.addEventListener("input", function () {
+          var now = new Date();
+          var sv = now.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) + ", " + now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+          try { localStorage.setItem(key, inp.value); localStorage.setItem(skey, sv); } catch (e) {}
+          showStamp(sv);
+        });
+      })(names[k]);
     }
     var btns = shelf.querySelectorAll("[data-print]");
     for (var i = 0; i < btns.length; i++) { btns[i].addEventListener("click", function () { printOne(this.getAttribute("data-print")); }); }
@@ -149,7 +170,7 @@
   document.getElementById("print-all").addEventListener("click", printAll);
   fetch("data/workbooks.json").then(function (r) { if (!r.ok) { throw new Error("load"); } return r.json(); })
     .then(function (d) { DATA = d; render(); })
-    .catch(function () { shelf.innerHTML = '<div class="panel"><p>The workbook shelf could not be loaded. The first batch — five subjects, three levels — was generated on December 11, 2026, and new workbooks post every Sunday.</p></div>'; });
+    .catch(function () { shelf.innerHTML = '<div class="panel"><p>The workbook shelf could not be loaded. The first batch — six subjects, three levels — was generated on December 11, 2026, and new workbooks post every Sunday.</p></div>'; });
 })();
 </script>
 <script src="assets/site.js"></script>
