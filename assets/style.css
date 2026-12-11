@@ -422,3 +422,36 @@ form.join-form{max-width:560px}
   font-size:13px;color:var(--muted);
 }
 .footer-line .motto{color:var(--gold-deep);letter-spacing:.12em}
+
+/* ---------- logo accordion drop menu (Trevor, Dec 11, 2026) ----------
+   The corner logo (and the Menu button) opens the site's menu as an
+   animated accordion drop-down on every screen size. */
+.nav-toggle{display:inline-block}
+.main-nav{
+  display:block;max-height:0;opacity:0;visibility:hidden;overflow:hidden;
+  transition:max-height .55s cubic-bezier(.22,.8,.3,1),opacity .35s ease,visibility 0s linear .55s;
+}
+.main-nav.open{
+  max-height:85vh;opacity:1;visibility:visible;
+  border-top:1px solid var(--panel-line);
+  transition:max-height .55s cubic-bezier(.22,.8,.3,1),opacity .35s ease,visibility 0s;
+}
+.main-nav li{opacity:0;transform:translateY(-8px);transition:opacity .3s ease,transform .3s ease}
+.main-nav.open li{opacity:1;transform:none}
+.main-nav.open li:nth-child(1){transition-delay:.05s}
+.main-nav.open li:nth-child(2){transition-delay:.09s}
+.main-nav.open li:nth-child(3){transition-delay:.13s}
+.main-nav.open li:nth-child(4){transition-delay:.17s}
+.main-nav.open li:nth-child(5){transition-delay:.21s}
+.main-nav.open li:nth-child(6){transition-delay:.25s}
+.main-nav.open li:nth-child(7){transition-delay:.29s}
+.main-nav.open li:nth-child(8){transition-delay:.33s}
+.main-nav.open li:nth-child(9){transition-delay:.37s}
+.main-nav.open li:nth-child(10){transition-delay:.41s}
+.main-nav.open li:nth-child(11){transition-delay:.45s}
+.main-nav.open li:nth-child(12){transition-delay:.49s}
+.main-nav.open li:nth-child(13){transition-delay:.53s}
+.brand{cursor:pointer}
+@media (prefers-reduced-motion: reduce){
+  .main-nav,.main-nav li{transition:none}
+}
