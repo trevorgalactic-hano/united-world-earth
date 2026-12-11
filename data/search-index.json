@@ -146,7 +146,7 @@
     "Choose your level. Learn every week.",
     "How the levels work"
    ],
-   "text": "Learn — United World Earth Free weekly workbooks in the major subjects — English, reading, writing, math, and science — written for three levels of learning. Pick your level in the drop-down, work the week’s books on screen, and print any workbook for your school, your organization, or your class. New workbooks post every Sunday, for the beginning of each new week. Your level: Beginner Intermediate Advanced Print all five workbooks (this level) Workbooks are written each week by the Super Intelligence Processor and checked before they post — the same desk that reviews the writers’ articles. English sits at the heart of it: read English, write English, and carry both into every other subject. Loading this week’s workbooks… Beginner builds the ground floor: everyday words, first sentences, numbers to 100, and the water around us. Intermediate adds time and structure: tenses, fractions, par"
+   "text": "Learn — United World Earth Free weekly workbooks in the major subjects — English, reading, writing, math, science, and creativity — written for three levels of learning. Pick your level in the drop-down, fill any workbook out right here online, and print any workbook for your school, your organization, or your class. New workbooks post every Sunday, for the beginning of each new week. Your level: Beginner Intermediate Advanced Print all six workbooks (this level) Download this week’s workbooks (ZIP, by level) New workbooks are produced every week and checked before they post — made for you to fill out, with your own name on your work. English sits at the heart of it: read English, write English, and carry both into every other subject. Loading this week’s workbooks… Beginner builds the ground floor: everyday words, first sentences, numbers to 100, and the water around us. Intermediate ad"
   },
   {
    "kind": "page",
@@ -177,6 +177,20 @@
     "Abundance, shared"
    ],
    "text": "The Peace Page This is the peace home of United World Earth: the initiatives we stand on, the positive news of a planet progressing toward peace, and an open desk where anyone on Earth can submit a peace initiative — or a peace news story — for review. Our doctrine is strength through corresponding peace : strength and peace rise together, each guarding the other. Our pledge, in the founder's words: “We the people of the United World pledge our renew of support to peace — to protect, shield and unite our united world of Earth.” And our evening form of the purpose: “We the people of the United Earth stand together with strength through peace.” Change by correspondence, never by force. The United World grows by letters, articles, lessons and agreement — a union people consent to, built in the open, one corresponding mind at a time. Peace is not weakness and strength is not war. Each guards"
+  },
+  {
+   "kind": "page",
+   "title": "Join United World Earth — Membership",
+   "url": "reset.html",
+   "desc": "Set a new password for your United World Earth member account from a password reset email link.",
+   "headings": [
+    "Join United World Earth",
+    "Create your account",
+    "Already a member? Sign in",
+    "Welcome.",
+    "Remove me"
+   ],
+   "text": "Join · Membership A union by consent starts with names, freely given. Membership is two fields — an email and a password. Your email address is your login. Joining adds you to the member roll and the United World Earth mailing list, and opens your member wallet: United World Earth Coins, earned by presence at 100 coins per hour, live in the wallet your login creates. There are no dues and nothing to buy. You may be removed at any time — the removal form is at the bottom of this page. Your name (optional) Email address — your login Password Add me to the United World Earth member roll and the United World Earth mailing list. I understand my email address is my login, and I can be removed at any time — the removal form is on this page. Create my account Your password is handled only by the site's sign-in service (Supabase Auth), which stores it hashed — this page never stores it, logs it, "
   },
   {
    "kind": "page",
