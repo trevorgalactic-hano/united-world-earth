@@ -683,15 +683,14 @@
     if (memberClose) {
       memberClose.addEventListener("click", function () { if (askPanel) { askPanel.hidden = true; } });
     }
-    if (!intro) { showAsk(); return; }
+    if (!intro) { renderSession(); return; }
     var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function routeAfterIntro() {
-      /* Trevor, Dec 11, 2026: a member who has already logged in goes
-         straight to the sign-in page (join.html) after the entrance. */
-      if (session) { window.location.href = "join.html"; return true; }
-      return false;
-    }
-    if (reduced) { intro.hidden = true; if (!routeAfterIntro()) { showAsk(); } return; }
+    /* Trevor, Dec 11, 2026 (launch night): the door is OPEN — visitors enter
+       the site without logging in. No redirect to the join page, no entrance
+       ask, no login bubble at the door. Join / sign-in lives in the menu for
+       whoever wants it; membership is needed only at the Intelligence Desk. */
+    function routeAfterIntro() { return false; }
+    if (reduced) { intro.hidden = true; renderSession(); return; }
     intro.hidden = false;
     var finished = false;
     function finish() {
@@ -699,9 +698,7 @@
       finished = true;
       intro.classList.add("done");
       setTimeout(function () { intro.hidden = true; }, 650);
-      if (routeAfterIntro()) { return; }
-      showAsk();
-      setTimeout(openBubble, 850);
+      renderSession();
     }
     /* Trevor, Dec 11, 2026: the entrance plays through — no skip button,
        no click-to-dismiss, no Escape, and it plays on every visit. */
