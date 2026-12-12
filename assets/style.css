@@ -212,7 +212,8 @@ blockquote.creed footer{font-family:inherit;font-size:14px;color:var(--muted);ma
 .column-name{color:var(--gold-deep);text-transform:none;letter-spacing:.05em}
 
 /* ---------- storyboard (homepage headline crawl) ---------- */
-.storyboard{margin:34px 0 4px}
+.storyboard{margin:34px 0 4px;animation:sb-open-in .9s ease both}
+@keyframes sb-open-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .sb-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:12px}
 .sb-head .kicker{margin:0}
 .sb-head .small{margin:0}
@@ -257,6 +258,7 @@ body.uwe-light .lead-b{background:rgba(179,13,36,.13)}
 @keyframes sb-crawl{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){
   .storyboard .sb-track{animation:none!important}
+  .storyboard{animation:none}
 }
 
 /* ---------- forms ---------- */
