@@ -3,6 +3,39 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Hano T. Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-11-united-world-agenda",
+      "type": "OPINION",
+      "category": "Agenda",
+      "column": "The United World Agenda",
+      "date": "2026-12-11",
+      "headline": "Strength through peace is not a slogan — it is a way of building: law and order, people working together, and success that adds to the quality of life of everyone it touches.",
+      "dek": "What the United World Agenda actually proposes, and what strength through peace looks like when a planet decides to progress together.",
+      "body": [
+        "The United World Agenda begins with a simple offer: the American dream, not only for Americans, but for a planet of dreamers who wish to be protected by a constitution and a bill of rights. Freedom, liberty and justice for all. One World United. It proposes a voluntary union of free peoples and nations — no one forced to join, no one forced to stay — protected by a common constitution, governed by limited and balanced powers, and built step by step from institutions that already exist. Rights come first. Authority comes from the consent of the governed. Every decision is made at the most local level that can wisely make it. Change comes peacefully, through law, or it does not come at all.",
+        "That is what strength through peace looks like. It is not weakness, and it is not silence. It is the strength of a world that settles its disputes in courts instead of battlefields, that keeps peace by law instead of force, and that holds all power accountable to the people it governs. A divided planet spends its strength on itself. A united one spends it on building. Peace is not the pause between projects — peace is the foundation every other project stands on.",
+        "From that foundation comes prosperity through progress. Prosperity is not a pile of money with one name on it. It is families standing on solid ground, towns with work worth doing, and success that spreads. The agenda's road is law and order and working together: honest rules, fairly kept, so that a hardworking person anywhere on Earth can build a good life and know it will still be there tomorrow. Progress is what happens when people stop spending their strength surviving each other and start spending it helping each other.",
+        "And success, on this road, has a measure. It is not enough to succeed for yourself. The creed of this house has always been that it was never about the money — it is about doing something meaningful for others, to improve the quality of life. A successful life, a successful business, a successful nation adds to society; it does not deter from it. It leaves the people it touches with more than it found them with: more knowledge, more safety, more chance. That is the standard the United World Agenda sets for itself, and for everyone who joins it.",
+        "None of this arrives by wishing. It is built the way everything in this project was built — one honest step at a time, in the open, with the sources named and the work checked. A constitution drafted in plain words. A bill of rights that cannot be amended downward. A newsroom that reports the good news of the planet every hour. A school that teaches anyone to read, write, and reason. Small steps, taken together, by people who decided that the planet's story does not have to be division. Strength through peace. Prosperity through progress. One World United."
+      ],
+      "author": "Trevor Nelson",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "image": "assets/news/one-world-united.webp",
+      "sources": [
+        {
+          "name": "The United World Agenda — United World Earth",
+          "url": "https://unitedworldearth.com/agenda.html"
+        },
+        {
+          "name": "Planetary Bill of Rights (Draft) — United World Earth",
+          "url": "https://unitedworldearth.com/bill-of-rights.html"
+        },
+        {
+          "name": "About — United World Earth",
+          "url": "https://unitedworldearth.com/about.html"
+        }
+      ]
+    },
+    {
       "id": "uwe-2026-12-11-2335-fema-resilience-funding",
       "type": "OPINION",
       "category": "What I'm Seeing",
