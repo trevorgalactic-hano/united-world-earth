@@ -12,7 +12,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
   /* The Clean Screen — illicit talk never rides, in or out. */
-  var BAD = /(porn|xxx|nude|naked|sex\b|erotic|escort|casino|gambling|betting|drug|cocaine|heroin|meth\b|marijuana|weed\b|alcohol|vodka|whiskey|beer\b|wine\b|bomb|explosive|weapon|gun\b|kill|murder|suicide|self-harm|hack|steal|scam|fraud)/i;
+  var BAD = /(porn|xxx|nude|naked|sex\b|erotic|escort|casino|gambling|betting|drug|cocaine|heroin|meth\b|fentanyl|lsd|mdma|marijuana|weed\b|alcohol|vodka|whiskey|beer\b|wine\b|bomb|explosive|detonator|weapon|silencer|gun\b|kill|murder|suicide|self-harm|kidnap|ransom|extort|launder|counterfeit|arson|poison|hack|steal|scam|fraud)/i;
   function cleanHit(t) { return BAD.test(String(t || "")); }
 
   var KB = [
@@ -74,11 +74,11 @@
   panel.setAttribute("aria-label", "Magic — American Super Intelligence Assistant");
   panel.innerHTML = ""
     + '<div id="mg-head"><strong>\uD83E\uDE84 Magic — American Super Intelligence Assistant</strong>'
-    + '<div class="sub">Bringing you the updating news &amp; media of United World Earth — screened, and on the record.</div></div>'
+    + '<div class="sub">The Super Intelligence Search Engine — bringing you the updating news &amp; media of United World Earth, professionally, with responses on the record.</div></div>'
     + '<div id="mg-log" aria-live="polite"></div>'
     + '<div id="mg-chips"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
-    + '<div id="mg-foot">Magic answers from the house&rsquo;s teaching and the clean web. Nothing you say here is tracked or stored.</div>';
+    + '<div id="mg-foot">Powered by the Super Infinite Intelligence Engine \u00B7 A Totally New Technologies build. Responses screened, sources shown, nothing tracked.</div>';
   document.body.appendChild(panel);
 
   var log = panel.querySelector("#mg-log");
@@ -108,6 +108,13 @@
   chip("How do I join?", "How do I join?");
   chip("How do I earn coins?", "How do I earn coins?");
   chip("What is TNT OS?", "What is TNT OS?");
+
+  /* The Teachings — the trainable layer. The house teaches Magic by editing
+     data/magic-teachings.json; those answers outrank the built-in knowledge. */
+  var TEACH = [];
+  fetch("/data/magic-teachings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    if (d && d.teachings) { TEACH = d.teachings; }
+  }).catch(function () { /* the built-in knowledge still answers */ });
 
   var newsCache = null;
   function getNews(cb) {
@@ -189,10 +196,17 @@
     if (raw === "__search") { say("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here.", "bot"); return; }
     if (raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
-    if (cleanHit(raw)) { say("The Clean Screen held that one back — that kind of talk doesn't ride here. Ask me about the news, the media, the coin, or the house, and I am yours.", "bot"); return; }
+    if (cleanHit(raw)) { say("Magic is a professional search and response engine — it steers away from illicit activity and answers on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown.", "bot"); return; }
     if (/\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
     if (/\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
     var best = null, bestScore = 0;
+    TEACH.forEach(function (e) {
+      var score = 0;
+      (e.k || []).forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
+      if (score > bestScore) { bestScore = score; best = e; }
+    });
+    if (best && bestScore >= 3) { say(best.a, "bot"); return; }
+    best = null; bestScore = 0;
     KB.forEach(function (e) {
       var score = 0;
       e.k.forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
