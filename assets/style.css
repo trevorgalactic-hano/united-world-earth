@@ -216,7 +216,9 @@ blockquote.creed footer{font-family:inherit;font-size:14px;color:var(--muted);ma
 .sb-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:12px}
 .sb-head .kicker{margin:0}
 .sb-head .small{margin:0}
-.sb-viewport{overflow-x:auto;padding-bottom:8px}
+.sb-viewport{overflow-x:auto;padding-bottom:8px;cursor:grab}
+.sb-viewport.dragging{cursor:grabbing}
+.sb-img{-webkit-user-drag:none;user-select:none}
 .storyboard.is-crawling .sb-viewport{overflow:hidden;padding-bottom:0}
 .sb-track{display:flex;width:max-content}
 .sb-card{
