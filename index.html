@@ -162,7 +162,7 @@
   <section class="storyboard" id="storyboard" aria-label="Headline storyboard">
     <div class="sb-head">
       <p class="kicker gold">The Storyboard</p>
-      <p class="small">Headline stories from the Enchanted News Network — drag or swipe sideways to look through them.</p>
+      <p class="small">Headline stories from the Enchanted News Network — drifting past slowly; drag or swipe sideways to look through them.</p>
     </div>
     <div class="sb-viewport">
       <div class="sb-track" id="sb-track">
@@ -355,11 +355,34 @@
       '<h3 class="sb-headline ' + ["hl-r", "hl-w", "hl-b"][(i || 0) % 3] + '"><a href="news.html#' + esc(s.id) + '">' + esc(s.headline) + "</a></h3>" +
       by + net + srcs + "</article>";
   }
-  function enableDrag() {
+  function enableStoryboard() {
     var viewport = section.querySelector(".sb-viewport");
     if (!viewport) { return; }
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Duplicate the cards once so the strip can loop seamlessly.
+    var setWidth = track.scrollWidth;
+    var overflowing = setWidth > viewport.clientWidth;
+    if (overflowing) {
+      var cards = Array.prototype.slice.call(track.children);
+      cards.forEach(function (c) {
+        var clone = c.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        var links = clone.querySelectorAll("a");
+        for (var i = 0; i < links.length; i++) { links[i].setAttribute("tabindex", "-1"); }
+        track.appendChild(clone);
+      });
+    }
+    function wrap() {
+      if (overflowing && viewport.scrollLeft >= setWidth) {
+        viewport.scrollLeft = viewport.scrollLeft % setWidth;
+      }
+    }
+    // Drag sideways (mouse / pen). Touch keeps its native swipe.
     var down = false, moved = false, startX = 0, startScroll = 0;
+    var holdUntil = 0, hovering = false, focused = false;
+    function hold(ms) { holdUntil = performance.now() + ms; }
     viewport.addEventListener("pointerdown", function (e) {
+      hold(4000);
       if (e.pointerType === "touch") { return; }
       if (e.pointerType === "mouse" && e.button !== 0) { return; }
       down = true; moved = false;
@@ -372,13 +395,39 @@
       if (Math.abs(dx) > 6) { moved = true; }
       if (moved) { viewport.scrollLeft = startScroll - dx; }
     });
-    function endDrag() { down = false; viewport.classList.remove("dragging"); }
+    function endDrag() {
+      if (down) { wrap(); }
+      down = false; viewport.classList.remove("dragging");
+      hold(3000);
+    }
     viewport.addEventListener("pointerup", endDrag);
     viewport.addEventListener("pointercancel", endDrag);
     viewport.addEventListener("pointerleave", endDrag);
     viewport.addEventListener("click", function (e) {
       if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
     }, true);
+    viewport.addEventListener("wheel", function () { hold(3000); }, { passive: true });
+    section.addEventListener("mouseenter", function () { hovering = true; });
+    section.addEventListener("mouseleave", function () { hovering = false; });
+    section.addEventListener("focusin", function () { focused = true; });
+    section.addEventListener("focusout", function () { focused = false; });
+    // The slow drift: one full pass of the stories every 440 seconds —
+    // a quarter of the original crawl speed — easing in gently as the
+    // page opens, and pausing while the reader is holding, hovering,
+    // or tabbed into the strip.
+    if (!overflowing || reduceMotion) { return; }
+    var started = null, last = null;
+    function drift(now) {
+      if (started === null) { started = now; last = now; }
+      var dt = Math.min(now - last, 50); last = now;
+      var ramp = Math.min((now - started) / 3000, 1);
+      if (!down && !hovering && !focused && now >= holdUntil) {
+        viewport.scrollLeft += (setWidth / 440) * (dt / 1000) * ramp;
+        wrap();
+      }
+      window.requestAnimationFrame(drift);
+    }
+    window.requestAnimationFrame(drift);
   }
   fetch("data/news.json")
     .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
@@ -387,7 +436,7 @@
       if (stories.length) { track.innerHTML = stories.map(card).join(""); }
     })
     .catch(function () { /* the static storyboard cards stay in place */ })
-    .then(enableDrag);
+    .then(enableStoryboard);
 })();
 </script>
 <script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
