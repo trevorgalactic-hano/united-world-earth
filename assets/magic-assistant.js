@@ -158,27 +158,29 @@
     bringNews(3);
   }
 
-  function readHere(title, btn) {
+  function readHere(title, btn, out) {
+    out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     btn.textContent = "Reading…";
     fetch("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&origin=*&titles=" + encodeURIComponent(title)).then(function (r) { return r.json(); }).then(function (d) {
       var pages = (d && d.query && d.query.pages) || {}, txt = "", k;
       for (k in pages) { txt = pages[k].extract || ""; }
       btn.textContent = "Read \u2713";
       if (!txt) { say("That article would not open here — its link above reads it at Wikipedia.", "bot"); return; }
-      if (cleanHit(txt)) { say("That page did not pass the Clean Screen, so I will not show it here.", "bot"); return; }
+      if (cleanHit(txt)) { out("That page did not pass the Clean Screen, so I will not show it here."); return; }
       var parts = txt.split(/\n+/).filter(function (x) { return x.trim().length > 40; }).slice(0, 6);
-      say("<strong>" + esc(title) + "</strong>\n\n" + parts.map(function (x) { return esc(x); }).join("\n\n"), "bot", true);
-    }).catch(function () { btn.textContent = "Read here"; say("The clean web did not answer just now — try again in a moment.", "bot"); });
+      out("<strong>" + esc(title) + "</strong>\n\n" + parts.map(function (x) { return esc(x); }).join("\n\n"), true);
+    }).catch(function () { btn.textContent = "Read here"; out("The clean web did not answer just now — try again in a moment."); });
   }
-  function webSearch(q) {
-    say("Searching the clean web with the Super Intelligence Search Engine…", "bot");
+  function webSearch(q, out) {
+    out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
+    out("Searching the clean web with the Super Intelligence Search Engine…");
     var pending = 2, answered = false;
-    function miss() { pending -= 1; if (pending <= 0 && !answered) { say("I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media.", "bot"); } }
+    function miss() { pending -= 1; if (pending <= 0 && !answered) { out("I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media."); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
       var tx = d.AbstractText || "";
       if (tx && !cleanHit(tx)) {
         answered = true;
-        say("<strong>The answer:</strong>\n" + esc(tx) + (d.AbstractURL ? "\nSource: <a href=\"" + esc(d.AbstractURL) + "\" target=\"_blank\" rel=\"noopener\">" + esc(d.Heading || "DuckDuckGo") + "</a>" : ""), "bot", true);
+        out("<strong>The answer:</strong>\n" + esc(tx) + (d.AbstractURL ? "\nSource: <a href=\"" + esc(d.AbstractURL) + "\" target=\"_blank\" rel=\"noopener\">" + esc(d.Heading || "DuckDuckGo") + "</a>" : ""), true);
       } else { miss(); }
     }).catch(miss);
     fetch("https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=4&namespace=0&format=json&origin=*").then(function (r) { return r.json(); }).then(function (d) {
@@ -189,37 +191,38 @@
       }
       if (cards.length) {
         answered = true;
-        var el = say("<strong>From Wikipedia — tap “Read here” and I will bring the article to you:</strong>\n\n" + cards.join("\n\n"), "bot", true);
+        var el = out("<strong>From Wikipedia — tap “Read here” and I will bring the article to you:</strong>\n\n" + cards.join("\n\n"), true);
         var btns = el.querySelectorAll(".mg-readhere"), b;
-        for (b = 0; b < btns.length; b++) { (function (btn) { btn.addEventListener("click", function () { readHere(btn.getAttribute("data-title"), btn); }); })(btns[b]); }
+        for (b = 0; b < btns.length; b++) { (function (btn) { btn.addEventListener("click", function () { readHere(btn.getAttribute("data-title"), btn, out); }); })(btns[b]); }
       } else { miss(); }
     }).catch(miss);
   }
 
-  function answer(q) {
+  function answer(q, emit) {
+    var out = emit || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     var raw = String(q || "").trim();
     if (!raw) { return; }
-    if (raw === "__news") { bringNews(5); return; }
-    if (raw === "__search") { say("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here.", "bot"); return; }
-    if (raw === "__media") { bringMedia(); return; }
+    if (!emit && raw === "__news") { bringNews(5); return; }
+    if (!emit && raw === "__search") { out("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here."); return; }
+    if (!emit && raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
-    if (cleanHit(raw)) { say("Magic is a professional search and response engine — it steers away from illicit activity and answers on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown.", "bot"); return; }
-    if (/\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
-    if (/\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
+    if (cleanHit(raw)) { out("Magic is a professional search and response engine — it steers away from illicit activity and answers on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
+    if (!emit && /\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
+    if (!emit && /\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
     var best = null, bestScore = 0;
     TEACH.forEach(function (e) {
       var score = 0;
       (e.k || []).forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
       if (score > bestScore) { bestScore = score; best = e; }
     });
-    if (best && bestScore >= 3) { say(best.a, "bot"); return; }
+    if (best && bestScore >= 3) { out(best.a); return; }
     best = null; bestScore = 0;
     KB.forEach(function (e) {
       var score = 0;
       e.k.forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
       if (score > bestScore) { bestScore = score; best = e; }
     });
-    if (best && bestScore >= 3) { say(best.a, "bot"); return; }
+    if (best && bestScore >= 3) { out(best.a); return; }
     /* search the desk's own stories before the wide web */
     getNews(function (list) {
       var terms = raw.toLowerCase().split(/\s+/).filter(function (t) { return t.length > 3; }), hits = [];
@@ -229,11 +232,15 @@
         if (sc >= 2) { hits.push(s); }
       });
       if (hits.length) {
-        say("From the desk's own record:", "bot");
-        hits.slice(0, 3).forEach(function (s) { say(storyCard(s), "bot", true); });
-      } else { webSearch(raw); }
+        out("From the desk's own record:");
+        hits.slice(0, 3).forEach(function (s) { out(storyCard(s), true); });
+      } else { webSearch(raw, out); }
     });
   }
+  /* The house hook: the Search page's box runs through this same Super
+     American Intelligence processing — Teachings, knowledge, the desk and
+     the Positive Wire, then the clean web — with the Clean Screen throughout. */
+  window.UWE_MAGIC_ANSWER = function (q, emit) { answer(q, emit); };
   function ask(q) {
     if (q !== "__news" && q !== "__media" && q !== "__search") { say(q, "user"); }
     answer(q);
