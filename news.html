@@ -159,7 +159,7 @@
   function render(data) {
     var stories = data.stories || [];
     if (!stories.length) { box.innerHTML = '<p class="small">No stories yet — the desk is young.</p>'; return; }
-    box.innerHTML = stories.map(function (s) {
+    box.innerHTML = stories.map(function (s, i) {
       var isOp = s.type === "OPINION";
       var tagCls = isOp ? "tag opinion" : "tag";
       var tagTxt = isOp ? "Opinion · " + esc(s.category) : esc(s.category);
@@ -169,7 +169,7 @@
       return '<article class="story" id="' + esc(s.id) + '">' + img + '<div class="meta"><span class="' + tagCls + '">' +
         tagTxt + '</span>' + colTxt + '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time>' + bylineHtml(s) + '</div>' +
         networkHtml(s) +
-        "<h3>" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
+        "<h3 class=\"" + ["hl-r", "hl-w", "hl-b"][i % 3] + "\">" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
         paras + "</div>" + sourcesHtml(s) + "</article>";
     }).join("");
   }
