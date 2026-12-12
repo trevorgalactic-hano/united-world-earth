@@ -23,9 +23,9 @@
     { k: ["earthnet", "clean internet", "internet"], a: "EarthNET is this house's clean internet — a better internet. Come and see. Everything on it is on the record, everyone is protected, and viewpoints from every side are welcome that do not harm." },
     { k: ["write", "writer", "contribute", "submit", "article"], a: "The Writer's Door stands open on the News page: pass the three short tests — Word, Mind, and Law — then send the desk your piece with its sources and your agreement. Pieces the desk selects are published with your byline, and a selected piece earns 10 United World Earth Coins." },
     { k: ["school", "learn", "lesson", "study", "class"], a: "The School of United World Earth teaches in short lessons with a question at the end; answers the desk accepts earn 10 coins each. Start at the Learn page — everyone is welcome to learn here." },
-    { k: ["instruments of peace", "peace", "emblem", "artwork"], a: "The Instruments of Peace are this house's emblem artwork — six instruments of peace, drawn as art about a new currency, minted by learning. They screen in the Media Theater, hang in its gallery, and the Instruments of Peace shirts live in the Store." },
+    { k: ["instruments of peace", "peace", "emblem", "artwork"], a: "The Instruments of Peace are this house's emblem artwork — six instruments of peace, drawn as art about a new currency, minted by learning. They hang in the Media Theater's gallery, and the Instruments of Peace shirts live in the Store." },
     { k: ["radio", "listen", "newscast"], a: "The Radio carries the hourly newscast — read fresh every hour from the desk's verified record — and Hano T's ten-minute field updates, around the clock. Open the Radio page, or ask me to bring the latest cast right here." },
-    { k: ["media", "theater", "watch", "film", "video", "tv"], a: "The Media Theater at media.unitedworldearth.com screens the house's films — the Instruments of Peace animations in color, in black and white, and as one film — plus the Media Journal, free films shared with the world, and the reporters of this house in the studio and in the field. Ask me to bring the media and I will." },
+    { k: ["media", "theater", "watch", "film", "video", "tv"], a: "The Media Theater at media.unitedworldearth.com screens Planet Earth through its seasons from NASA, Big Buck Bunny shared freely under Creative Commons, and the Media Journal — with the gallery of the house's artwork and the reporters of this house in the studio and in the field. Ask me to bring the media and I will." },
     { k: ["intelligence", "advanced desk", "analysis"], a: "The Intelligence desk at intelligence.unitedworldearth.com carries The Advanced Desk — the house's long-form analysis — and one account opens it: sign up there with the same email and password you use here." },
     { k: ["constitution", "bill of rights", "agenda", "law"], a: "The house stands on its Agenda, its Constitution, and its Bill of Rights — all three live in the menu under Agenda, in plain words, for anyone to read." },
     { k: ["safe", "private", "privacy", "track"], a: "You are protected here. This site runs no trackers, no analytics, and no advertising pixels. Accounts are email and password only; passwords are kept by the sign-in service, never by the house's own code; and every member's records are locked so each person sees only their own." },
@@ -78,7 +78,7 @@
     + '<div id="mg-log" aria-live="polite"></div>'
     + '<div id="mg-chips"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
-    + '<div id="mg-foot">Powered by the Super Infinite Intelligence Engine \u00B7 A Totally New Technologies build. Responses screened, sources shown, nothing tracked.</div>';
+    + '<div id="mg-foot">Powered by the Super Infinite Intelligence Engine \u00B7 Trained by HANO T \u00B7 A Totally New Technologies build. Responses screened, sources shown, nothing tracked.</div>';
   document.body.appendChild(panel);
 
   var log = panel.querySelector("#mg-log");
@@ -173,7 +173,7 @@
   }
   function webSearch(q, out) {
     out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
-    out("Searching the clean web with the Super Intelligence Search Engine…");
+    out("The Infinite Processing Core is at work — HANO T coordinating the Council: the desks, the Positive Wire, and the clean web, each consulted and cross-checked…");
     var pending = 2, answered = false;
     function miss() { pending -= 1; if (pending <= 0 && !answered) { out("I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media."); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
