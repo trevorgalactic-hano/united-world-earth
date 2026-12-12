@@ -39,9 +39,11 @@
      over the landing page — a readable overlay, a graphical background. */
   .intro .intro-globe{transition:width .9s ease}
   .intro.backdrop{pointer-events:none;background-color:rgba(0,0,0,.45)}
+  .intro.done.backdrop{opacity:1}
+  .intro.backdrop{align-items:flex-start}
   body.uwe-light .intro.backdrop{background-color:rgba(255,255,255,.5)}
-  .intro.backdrop .intro-globe{width:min(180px,42vw)}
-  .intro.backdrop .intro-in{justify-content:flex-start;padding-top:4vh}
+  .intro.backdrop .intro-globe{width:min(150px,38vw)}
+  .intro.backdrop .intro-in{padding-top:9vh}
   .ask-panel.overlay{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
     width:min(520px,94vw);max-height:88vh;overflow:auto;z-index:80;
     background:var(--bg-2);color:var(--ink);border:1px solid var(--line);
