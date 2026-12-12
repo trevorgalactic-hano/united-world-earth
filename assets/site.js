@@ -12,17 +12,38 @@
     if (brand) { brand.setAttribute("aria-expanded", open ? "true" : "false"); }
   }
   function flip() { if (nav) { setOpen(!nav.classList.contains("open")); } }
-  if (toggle && nav) {
-    toggle.addEventListener("click", flip);
-  }
-  if (brand && nav) {
-    /* Trevor's rule (Dec 11, 2026): clicking the corner logo opens the
-       animated accordion drop menu of everything on the website.
+  var header = document.querySelector(".site-header");
+  if (header && nav) {
+    /* Trevor's rule (Dec 11, 2026): clicking the top of the website — the
+       whole header — opens the drop menu. Menu links still navigate;
        Home stays one tap away as the menu's first item. */
-    brand.setAttribute("role", "button");
-    brand.setAttribute("aria-expanded", "false");
-    brand.setAttribute("aria-controls", "main-nav");
-    brand.addEventListener("click", function (ev) { ev.preventDefault(); flip(); });
+    if (brand) {
+      brand.setAttribute("role", "button");
+      brand.setAttribute("aria-expanded", "false");
+      brand.setAttribute("aria-controls", "main-nav");
+    }
+    header.addEventListener("click", function (ev) {
+      var t = ev.target;
+      var inNavLink = t.closest ? t.closest(".main-nav a") : null;
+      if (inNavLink) { return; }
+      if (t.closest && t.closest("#menu-member")) { return; }
+      if (t.closest && t.closest("a.brand")) { ev.preventDefault(); }
+      flip();
+    });
+  }
+  /* Trevor, Dec 11, 2026: the time rides at the top of the screen. */
+  var headerIn = document.querySelector(".header-in");
+  if (headerIn && !headerIn.querySelector(".header-clock")) {
+    var clock = document.createElement("span");
+    clock.className = "header-clock";
+    clock.setAttribute("aria-label", "Current time");
+    var toggleBtn = headerIn.querySelector(".nav-toggle");
+    headerIn.insertBefore(clock, toggleBtn || null);
+    var tick = function () {
+      try { clock.textContent = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); } catch (e) {}
+    };
+    tick();
+    setInterval(tick, 20000);
   }
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape") { setOpen(false); }
