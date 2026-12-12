@@ -120,13 +120,20 @@
   function getNews(cb) {
     if (newsCache) { cb(newsCache); return; }
     fetch("/data/news.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-      newsCache = (d && d.stories) ? d.stories : d;
-      cb(newsCache || []);
+      var house = (d && d.stories) ? d.stories : d;
+      fetch("/data/wire.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (w) {
+        var wire = ((w && w.stories) || []).map(function (s) {
+          return { title: s.title, dek: s.summary, byline: s.source + " · The Positive Wire", category: s.category, _wire: s.url, _source: s.source };
+        });
+        newsCache = (house || []).concat(wire);
+        cb(newsCache);
+      }).catch(function () { newsCache = house || []; cb(newsCache); });
     }).catch(function () { cb([]); });
   }
   function storyCard(s) {
     var dek = s.dek || ((s.body || [])[0] || "");
-    return "<strong>" + esc(s.title) + "</strong>" + (dek ? "\n" + esc(dek) : "") + "\n<em>" + esc(s.byline || "") + (s.category ? " · " + esc(s.category) : "") + "</em> — <a href=\"/news.html\">Read at the News desk</a>";
+    var link = s._wire ? ' — <a href="' + esc(s._wire) + '" target="_blank" rel="noopener">Read at ' + esc(s._source || "the source") + "</a>" : ' — <a href="/news.html">Read at the News desk</a>';
+    return "<strong>" + esc(s.title) + "</strong>" + (dek ? "\n" + esc(dek) : "") + "\n<em>" + esc(s.byline || "") + (s.category ? " · " + esc(s.category) : "") + "</em>" + link;
   }
   function bringNews(n) {
     getNews(function (list) {
