@@ -33,6 +33,19 @@
     box-shadow:inset -42px -16px 64px rgba(0,0,0,.90),inset 12px 10px 34px rgba(255,255,255,.10)}
   @keyframes uwe-earth-spin{from{transform:translateX(0)}to{transform:translateX(-50%)}}
   @media (prefers-reduced-motion: reduce){.uwe-globe-strip{animation:none}}
+
+  /* The entrance, refined (Trevor, Dec 11, 2026): after the animation plays,
+     the globe shrinks into a starfield backdrop and the sign-in card stands
+     over the landing page — a readable overlay, a graphical background. */
+  .intro .intro-globe{transition:width .9s ease}
+  .intro.backdrop{pointer-events:none;background-color:rgba(0,0,0,.45)}
+  body.uwe-light .intro.backdrop{background-color:rgba(255,255,255,.5)}
+  .intro.backdrop .intro-globe{width:min(180px,42vw)}
+  .intro.backdrop .intro-in{justify-content:flex-start;padding-top:4vh}
+  .ask-panel.overlay{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:min(520px,94vw);max-height:88vh;overflow:auto;z-index:80;
+    background:var(--bg-2);color:var(--ink);border:1px solid var(--line);
+    box-shadow:0 24px 80px rgba(0,0,0,.55)}
 </style>
 </head>
 <body>
@@ -89,7 +102,25 @@
   </div>
 
   <section class="panel ask-panel" id="ask-panel" hidden aria-label="Join United World Earth" style="position:relative">
-    <button type="button" id="ask-x" aria-label="Close — enter the site without joining" style="position:absolute;top:8px;right:10px;background:none;border:none;color:inherit;font-size:22px;line-height:1;cursor:pointer;padding:6px 10px">✕</button>
+    <button type="button" id="ask-x" aria-label="Close — enter the site without joining" style="position:absolute;top:8px;right:10px;background:none;border:none;color:inherit;font-size:22px;line-height:1;cursor:pointer;padding:6px 10px;z-index:3">✕</button>
+    <div id="ask-signin-wrap">
+      <p class="kicker gold">Membership</p>
+      <h2 style="margin-top:0">Sign in</h2>
+      <p>Welcome back. Your email address is your login — sign in to open your wallet, keep mining by presence, and walk the member roads of the house.</p>
+      <form class="join-form" id="si-form" novalidate>
+        <div class="field">
+          <label for="si-email">Email address</label>
+          <input type="email" id="si-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="si-password">Password</label>
+          <input type="password" id="si-password" name="password" autocomplete="current-password" required>
+        </div>
+        <p class="form-error" id="si-status" role="alert"></p>
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+      <p class="form-note" style="margin-top:14px"><a href="#" id="si-forgot">Forgot password</a> · New here? <a href="#" id="ask-to-join">Create your account</a> — or tap the ✕ and read freely; the site is never gated.</p>
+    </div>
     <div id="ask-join-wrap">
       <p class="kicker gold">Membership</p>
       <h2 style="margin-top:0">Join United World Earth</h2>
@@ -111,7 +142,7 @@
         <button class="btn" type="submit">Join — it's free</button>
         <button class="btn ghost" type="button" id="ask-notnow">Not now</button>
       </form>
-      <p class="form-note" style="margin-top:14px">Already a member? <a href="join.html">Sign in on the Join page</a>. Your password is handled only by the site's sign-in service — this page never stores it. The site is never gated: “Not now” is always a complete answer.</p>
+      <p class="form-note" style="margin-top:14px">Already a member? <a href="#" id="ask-to-signin">Sign in right here</a>. Your password is handled only by the site's sign-in service — this page never stores it. The site is never gated: the ✕ is always a complete answer.</p>
     </div>
     <div id="ask-member-wrap" hidden>
       <p class="kicker gold">Membership</p>
