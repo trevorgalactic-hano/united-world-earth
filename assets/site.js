@@ -27,6 +27,7 @@
       var inNavLink = t.closest ? t.closest(".main-nav a") : null;
       if (inNavLink) { return; }
       if (t.closest && t.closest("#menu-member")) { return; }
+      if (t.closest && t.closest(".nav-acc-btn")) { return; }
       if (t.closest && t.closest("a.brand")) { ev.preventDefault(); }
       flip();
     });
@@ -95,5 +96,21 @@
       save(theme); apply(); label();
     });
     row.appendChild(b);
+  });
+})();
+
+/* Menu accordion groups (Trevor, Dec 12, 2026): tapping a group header
+   folds its doors away or brings them back; the menu itself stays open. */
+(function () {
+  "use strict";
+  var nav = document.querySelector(".main-nav");
+  if (!nav) { return; }
+  var btns = nav.querySelectorAll(".nav-acc-btn");
+  Array.prototype.forEach.call(btns, function (btn) {
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      var closed = nav.classList.toggle("closed-" + btn.getAttribute("data-acc"));
+      btn.setAttribute("aria-expanded", closed ? "false" : "true");
+    });
   });
 })();
