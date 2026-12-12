@@ -679,18 +679,27 @@
         if (askPanel) { askPanel.hidden = true; }
       });
     }
+    var askX = $("ask-x");
+    if (askX) {
+      askX.addEventListener("click", function () {
+        sSet("uweAskDismissed", "1");
+        if (askPanel) { askPanel.hidden = true; }
+      });
+    }
     var memberClose = $("ask-member-close");
     if (memberClose) {
       memberClose.addEventListener("click", function () { if (askPanel) { askPanel.hidden = true; } });
     }
     if (!intro) { renderSession(); return; }
     var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    /* Trevor, Dec 11, 2026 (launch night): the door is OPEN — visitors enter
-       the site without logging in. No redirect to the join page, no entrance
-       ask, no login bubble at the door. Join / sign-in lives in the menu for
-       whoever wants it; membership is needed only at the Intelligence Desk. */
+    /* Trevor, Dec 11, 2026 (launch night, refined): the entrance animation
+       plays, and THEN the main page loads with the log-in / sign-up panel on
+       it — an invitation with an X on it. X-ing out (or "Not now") closes the
+       panel and the main page stands open; nobody is ever gated. The panel
+       asks once per session. Join / sign-in also lives in the menu, and
+       membership is needed only at the Intelligence Desk. */
     function routeAfterIntro() { return false; }
-    if (reduced) { intro.hidden = true; renderSession(); return; }
+    if (reduced) { intro.hidden = true; renderSession(); showAsk(); return; }
     intro.hidden = false;
     var finished = false;
     function finish() {
@@ -699,6 +708,7 @@
       intro.classList.add("done");
       setTimeout(function () { intro.hidden = true; }, 650);
       renderSession();
+      showAsk();
     }
     /* Trevor, Dec 11, 2026: the entrance plays through — no skip button,
        no click-to-dismiss, no Escape, and it plays on every visit. */
