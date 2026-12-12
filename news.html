@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enchanted News Network — United World Earth</title>
 <meta name="description" content="The Enchanted News Network is the news desk of United World Earth: Hano T. Trevor Nelson and Isabella Nelson, AI Writers — milestones, drafting progress, explainers, and two standing columns, with news and opinion clearly labeled and sources linked on every story.">
+<link rel="canonical" href="https://unitedworldearth.com/news.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="United World Earth">
+<meta property="og:title" content="Enchanted News Network — United World Earth">
+<meta property="og:description" content="Positive news, checked twice — the news desk of United World Earth, with sources linked on every story.">
+<meta property="og:url" content="https://unitedworldearth.com/news.html">
+<meta property="og:image" content="https://unitedworldearth.com/assets/logo-emblem.webp">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -165,12 +172,21 @@
       var tagTxt = isOp ? "Opinion · " + esc(s.category) : esc(s.category);
       var img = s.image ? '<img class="story-img" src="' + esc(s.image) + '" alt="' + esc(s.headline) + '" loading="lazy">' : "";
       var colTxt = s.column ? '<span class="column-name">' + esc(s.column) + ' · Column</span>' : "";
-      var paras = (s.body || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+      var paras = leadParas(s, i);
       return '<article class="story" id="' + esc(s.id) + '">' + img + '<div class="meta"><span class="' + tagCls + '">' +
         tagTxt + '</span>' + colTxt + '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time>' + bylineHtml(s) + '</div>' +
         networkHtml(s) +
         "<h3 class=\"" + ["hl-r", "hl-w", "hl-b"][i % 3] + "\">" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
         paras + "</div>" + sourcesHtml(s) + "</article>";
+    }).join("");
+  }
+  function leadParas(s, i) {
+    var cls = ["lead-r", "lead-w", "lead-b"][i % 3];
+    return (s.body || []).map(function (p, j) {
+      if (j > 0) { return "<p>" + esc(p) + "</p>"; }
+      var m = String(p).match(/^(.{20,}?[.!?])\s+([\s\S]*)$/);
+      if (!m) { return "<p><span class=\"lead-hl " + cls + "\">" + esc(p) + "</span></p>"; }
+      return "<p><span class=\"lead-hl " + cls + "\">" + esc(m[1]) + "</span> " + esc(m[2]) + "</p>";
     }).join("");
   }
   fetch("data/news.json")
