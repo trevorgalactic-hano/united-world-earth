@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Search Engine | United World Earth</title>
-<meta name="description" content="The United World Earth Search Engine — a small search screen in front of the starfield. Powered by the Super Infinite Intelligence Engine, a Totally New Technologies build.">
+<title>Search | United World Earth</title>
+<meta name="description" content="Search United World Earth.">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
 </head>
@@ -51,14 +51,11 @@
   .site-header,.site-footer{position:relative;z-index:1;background:transparent}
   main.search-wrap{position:relative;z-index:1;min-height:72vh}
   .search-screen{width:min(480px,92vw);margin:25vh auto 0;text-align:center;padding:0 16px}
-  .search-kicker{letter-spacing:.4em;text-indent:.4em;font-size:12px;color:#fff;opacity:.85;margin:0 0 20px}
   .search-form{display:flex;gap:10px;justify-content:center}
   .search-form input{flex:1;min-width:0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#fff;padding:13px 20px;font:17px Georgia,serif;outline:none}
   .search-form input::placeholder{color:rgba(255,255,255,.55)}
   .search-form input:focus{border-color:#fff;background:rgba(255,255,255,.1)}
   .search-go{background:#fff;color:#000;border:1px solid #fff;border-radius:999px;padding:14px 26px;font:600 15px Georgia,serif;cursor:pointer}
-  .search-sub{margin-top:16px;font-size:12px;letter-spacing:.14em;color:rgba(255,255,255,.6)}
-  #search-status{color:rgba(255,255,255,.65);font-size:13px;margin-top:10px}
   #search-results,#engine-results{max-width:760px;margin:26px auto 0;padding:0 16px}
   #search-results .panel,#engine-results .panel{background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.25);color:#fff}
   #search-results a,#engine-results a{color:#fff}
@@ -66,16 +63,14 @@
 <canvas id="search-stars" aria-hidden="true"></canvas>
 <main class="wrap search-wrap">
   <div class="search-screen">
-    <p class="search-kicker">UNITED WORLD EARTH · SEARCH</p>
     <form class="search-form" id="search-form" role="search">
-      <input type="search" id="search-q" name="q" autocomplete="off" placeholder="Ask Magic anything…" aria-label="Search United World Earth">
+      <input type="search" id="search-q" name="q" autocomplete="off" placeholder="Search" aria-label="Search United World Earth">
       <button class="search-go" type="submit">Search</button>
     </form>
-    <p class="search-sub">The Super Intelligence Search Engine · Totally New Technologies</p>
-    <p class="form-note" id="search-status" role="status">The crawler is loading its index…</p>
+    <p class="form-note" id="search-status" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"></p>
   </div>
+  <section id="engine-results" aria-label="Answers"></section>
   <section id="search-results" aria-label="Search results"></section>
-  <section id="engine-results" aria-label="Search Engine responses"></section>
 </main>
 
 <footer class="site-footer">
@@ -125,50 +120,23 @@
 <script>
 (function () {
   "use strict";
-  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  var BAD = /(porn|xxx|nude|naked|sex\b|erotic|escort|casino|gambling|betting|drug|cocaine|heroin|meth\b|fentanyl|lsd|mdma|marijuana|weed\b|alcohol|vodka|whiskey|beer\b|wine\b|bomb|explosive|detonator|weapon|silencer|gun\b|kill|murder|suicide|self-harm|kidnap|ransom|extort|launder|counterfeit|arson|poison|hack|steal|scam|fraud)/i;
-  function cleanHit(t) { return BAD.test(String(t || "")); }
+  /* The box is hooked straight into the house's Super American Intelligence
+     processing (Magic): Teachings -> knowledge -> the desk and the Positive
+     Wire -> the clean web, Clean Screen throughout. */
   var box = document.getElementById("engine-results");
-  function card(html) { var d = document.createElement("div"); d.className = "panel"; d.style.marginTop = "14px"; d.innerHTML = html; box.appendChild(d); return d; }
-  function readHere(title, btn) {
-    btn.textContent = "Reading…";
-    fetch("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&origin=*&titles=" + encodeURIComponent(title)).then(function (r) { return r.json(); }).then(function (d) {
-      var pages = (d && d.query && d.query.pages) || {}, txt = "", k;
-      for (k in pages) { txt = pages[k].extract || ""; }
-      btn.textContent = "Read ✓";
-      if (!txt) { card("<p>That article would not open here — its link above reads it at Wikipedia.</p>"); return; }
-      if (cleanHit(txt)) { card("<p>That page did not pass the Clean Screen, so it is not shown here.</p>"); return; }
-      var parts = txt.split(/\n+/).filter(function (x) { return x.trim().length > 40; }).slice(0, 8);
-      card("<h3>" + esc(title) + "</h3>" + parts.map(function (x) { return "<p>" + esc(x) + "</p>"; }).join(""));
-    }).catch(function () { btn.textContent = "Read here"; });
-  }
-  function runEngine(q) {
-    box.innerHTML = "";
-    if (cleanHit(q)) {
-      card("<h3>The Clean Screen</h3><p>This is a professional search and response engine — it steers away from illicit activity and answers on the clean side of the internet. Ask about the news, the coin, the school, the house — or search a clean question — and it will respond with the sources shown.</p>");
-      return;
-    }
-    card("<p><em>Searching the clean web with the Super Intelligence Search Engine…</em></p>");
-    fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
-      var tx = d.AbstractText || "";
-      if (tx && !cleanHit(tx)) { card("<h3>The answer</h3><p>" + esc(tx) + "</p>" + (d.AbstractURL ? '<p><a href="' + esc(d.AbstractURL) + '" target="_blank" rel="noopener">Source: ' + esc(d.Heading || "DuckDuckGo") + "</a></p>" : "")); }
-    }).catch(function () {});
-    fetch("https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=4&namespace=0&format=json&origin=*").then(function (r) { return r.json(); }).then(function (d) {
-      var titles = d[1] || [], descs = d[2] || [], urls = d[3] || [], rows = [], i;
-      for (i = 0; i < titles.length; i++) {
-        if (descs[i] && cleanHit(descs[i])) { continue; }
-        rows.push('<p><strong>' + esc(titles[i]) + "</strong>" + (descs[i] ? "<br>" + esc(descs[i]) : "") + '<br><a href="' + esc(urls[i]) + '" target="_blank" rel="noopener">At Wikipedia</a> · <button type="button" class="btn ghost" data-title="' + esc(titles[i]) + '">Read here</button></p>');
-      }
-      if (rows.length) {
-        var el = card("<h3>From Wikipedia — read it right here</h3>" + rows.join(""));
-        var btns = el.querySelectorAll("button[data-title]"), b;
-        for (b = 0; b < btns.length; b++) { (function (btn) { btn.addEventListener("click", function () { readHere(btn.getAttribute("data-title"), btn); }); })(btns[b]); }
-      }
-    }).catch(function () {});
+  function emit(content, isHTML) {
+    var d = document.createElement("div");
+    d.className = "panel"; d.style.marginTop = "14px";
+    if (isHTML) { d.innerHTML = String(content).replace(/\n/g, "<br>"); }
+    else { d.textContent = String(content); }
+    box.appendChild(d);
+    return d;
   }
   document.getElementById("search-form").addEventListener("submit", function () {
     var q = document.getElementById("search-q").value;
-    if (q && q.trim()) { runEngine(q.trim()); }
+    box.innerHTML = "";
+    if (!q || !q.trim()) { return; }
+    if (window.UWE_MAGIC_ANSWER) { window.UWE_MAGIC_ANSWER(q.trim(), emit); }
   });
 })();
 </script>
