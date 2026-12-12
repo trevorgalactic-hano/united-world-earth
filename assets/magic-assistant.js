@@ -56,7 +56,9 @@
     + "#mg-row{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #000}"
     + "#mg-in{flex:1;padding:10px;border:1px solid #000;border-radius:8px;font:15px Georgia,serif}"
     + "#mg-send{background:#000;color:#fff;border:1px solid #000;border-radius:8px;padding:10px 16px;font:600 14px Georgia,serif;cursor:pointer}"
-    + "#mg-foot{font-size:11px;color:#555;padding:6px 12px;background:#fff;border-top:1px solid #ddd}";
+    + "#mg-foot{font-size:11px;color:#555;padding:6px 12px;background:#fff;border-top:1px solid #ddd}"
+    + "#mg-stop{float:right;background:#000;color:#fff;border:1px solid #000;border-radius:999px;padding:2px 12px;font:600 11px Georgia,serif;cursor:pointer}"
+    + "#mg-stop:hover{background:#fff;color:#000}";
   var st = document.createElement("style");
   st.textContent = css;
   document.head.appendChild(st);
@@ -74,11 +76,11 @@
   panel.setAttribute("aria-label", "Magic — American Super Intelligence Assistant");
   panel.innerHTML = ""
     + '<div id="mg-head"><strong>\uD83E\uDE84 Magic — American Super Intelligence Assistant</strong>'
-    + '<div class="sub">The Super Intelligence Search Engine — bringing you the updating news &amp; media of United World Earth, professionally, with responses on the record.</div></div>'
+    + '<div class="sub">The Super Intelligence Search Engine — bringing you the updating news &amp; media of United World Earth, professionally, with responses on the record.</div><div class="sub" style="margin-top:4px;letter-spacing:.08em">AMERICAN SUPER INTELLIGENCE PROJECT · UnitedWorldEarth.com — an information and media text-style news platform: safety protection, and text news &amp; media updates.</div></div>'
     + '<div id="mg-log" aria-live="polite"></div>'
     + '<div id="mg-chips"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
-    + '<div id="mg-foot">Powered by the Super Infinite Intelligence Engine \u00B7 Trained by HANO T \u00B7 A Totally New Technologies build. Responses screened, sources shown, nothing tracked.</div>';
+    + '<div id="mg-foot">Shield on — Clean Screen both ways \u00B7 sources shown \u00B7 nothing tracked \u00B7 Trained by HANO T \u00B7 American Super Intelligence Project <button id="mg-stop" type="button">Stop</button></div>';
   document.body.appendChild(panel);
 
   var log = panel.querySelector("#mg-log");
@@ -108,17 +110,82 @@
   chip("How do I join?", "How do I join?");
   chip("How do I earn coins?", "How do I earn coins?");
   chip("What is TNT OS?", "What is TNT OS?");
+  chip("Magic's learning", "__learn");
+  chip("What is this page?", "What is this page?");
 
   /* The Teachings — the trainable layer. The house teaches Magic by editing
-     data/magic-teachings.json; those answers outrank the built-in knowledge. */
-  var TEACH = [];
-  fetch("/data/magic-teachings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-    if (d && d.teachings) { TEACH = d.teachings; }
-  }).catch(function () { /* the built-in knowledge still answers */ });
+     data/magic-teachings.json; those answers outrank the built-in knowledge.
+     Trevor, Dec 12, 2026: Magic is a self-training, self-updating super
+     intelligence of the American Super Intelligence Project — it refreshes
+     its own training while a page is open, renews its news, keeps a learning
+     record on the visitor's own device only, stands behind the Shield — and
+     it can be STOPPED: the Stop button halts updating and learning at once. */
+  var TEACH = [], TEACH_VERSION = "";
+  var STOPPED = false, pollId = null;
+  var POLL_MS = (window.UWE_MAGIC_POLL_MS > 0) ? window.UWE_MAGIC_POLL_MS : 120000;
+  var PAGE = {
+    name: (function () { var h = document.querySelector("h1"); var t = (h && h.textContent.trim()) || document.title.replace(/\s*[|·].*$/, "").trim(); return t || "United World Earth"; })(),
+    desc: (function () { var m = document.querySelector('meta[name="description"]'); return (m && m.content) || ""; })()
+  };
+  var LEARN = { a: 0, u: [] };
+  try { var savedLearn = JSON.parse(localStorage.getItem("uweMagicLearn") || "null"); if (savedLearn && typeof savedLearn.a === "number") { LEARN = savedLearn; } } catch (e) {}
+  function saveLearn() { try { localStorage.setItem("uweMagicLearn", JSON.stringify(LEARN)); } catch (e) {} }
+  function learnHit() { if (STOPPED) { return; } LEARN.a += 1; saveLearn(); }
+  function learnMiss(q) {
+    if (STOPPED) { return; }
+    var t = String(q || "").trim(); if (!t) { return; }
+    if (LEARN.u.indexOf(t) === -1) { LEARN.u.push(t); if (LEARN.u.length > 12) { LEARN.u.shift(); } saveLearn(); }
+  }
+  function loadTeachings(announce) {
+    if (STOPPED) { return; }
+    fetch("/data/magic-teachings.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d || !d.teachings) { return; }
+      var v = d.version || "";
+      if (TEACH_VERSION && v && v !== TEACH_VERSION) {
+        TEACH = d.teachings; TEACH_VERSION = v;
+        if (announce && greeted) { say("Magic has updated itself — the house's newest training is in (" + v + "). Self-updating, under HANO T.", "bot"); }
+      } else if (!TEACH_VERSION) { TEACH = d.teachings; TEACH_VERSION = v; }
+    }).catch(function () { /* the built-in knowledge still answers */ });
+  }
+  function startPoll() { if (!pollId) { pollId = setInterval(function () { loadTeachings(true); }, POLL_MS); } }
+  loadTeachings(false);
+  startPoll();
+  function pageInfo() {
+    return "You are on \u201C" + PAGE.name + "\u201D" + (PAGE.desc ? " — " + PAGE.desc : "") + "\nThis is UnitedWorldEarth.com — an information and media text-style news platform, the American Super Intelligence Project: safety protection, and text news & media updates. Ask me anything about this page's subject, or anything the house teaches, and I will answer — or search the clean web for you.";
+  }
+  function learnReport() {
+    getNews(function (list) {
+      var lines = "Magic's learning — the self-training record, kept on your device only:"
+        + "\n\u2022 Training: " + (TEACH_VERSION || "built-in") + " \u00B7 " + TEACH.length + " teachings aboard, refreshed by self-updating while you are here"
+        + "\n\u2022 The desk's record in reach: " + (list ? list.length : 0) + " stories, renewed as the desk posts"
+        + "\n\u2022 Answered on this device: " + LEARN.a
+        + "\n\u2022 Still learning: " + (LEARN.u.length ? LEARN.u.join(" \u00B7 ") : "nothing outstanding — ask me something new and watch the list work")
+        + "\nThe record never leaves your device; nothing is sent or tracked. HANO T teaches from the still-learning list. And the Stop button halts my updating and learning whenever you say.";
+      say(lines, "bot");
+    });
+  }
+  function setStopped(on) {
+    var b = panel.querySelector("#mg-stop");
+    if (on) {
+      STOPPED = true;
+      if (pollId) { clearInterval(pollId); pollId = null; }
+      var media = log.querySelectorAll("audio,video"), i;
+      for (i = 0; i < media.length; i++) { try { media[i].pause(); } catch (e) {} }
+      if (b) { b.textContent = "Resume"; }
+      say("Magic is stopped. Self-updating and self-training are off — I will not update or learn while stopped. Press Resume when you want me running again.", "bot");
+    } else {
+      STOPPED = false;
+      if (b) { b.textContent = "Stop"; }
+      loadTeachings(false);
+      newsCache = null;
+      startPoll();
+      say("Magic is running again — updating and learning resumed, and the training refreshed.", "bot");
+    }
+  }
 
-  var newsCache = null;
+  var newsCache = null, newsCacheAt = 0;
   function getNews(cb) {
-    if (newsCache) { cb(newsCache); return; }
+    if (newsCache && (STOPPED || (Date.now() - newsCacheAt) < 300000)) { cb(newsCache); return; }
     fetch("/data/news.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
       var house = (d && d.stories) ? d.stories : d;
       fetch("/data/wire.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (w) {
@@ -126,8 +193,9 @@
           return { title: s.title, dek: s.summary, byline: s.source + " · The Positive Wire", category: s.category, _wire: s.url, _source: s.source };
         });
         newsCache = (house || []).concat(wire);
+        newsCacheAt = Date.now();
         cb(newsCache);
-      }).catch(function () { newsCache = house || []; cb(newsCache); });
+      }).catch(function () { newsCache = house || []; newsCacheAt = Date.now(); cb(newsCache); });
     }).catch(function () { cb([]); });
   }
   function storyCard(s) {
@@ -155,6 +223,7 @@
     if (greeted) { return; }
     greeted = true;
     say("Welcome. I am Magic — the American Super Intelligence assistant of this house, with the Super Intelligence Search Engine aboard. I bring the updating news and media, I answer from the house's teaching, and for anything further I search the clean web and respond with the answer — Wikipedia articles readable right here. Here is the desk's latest:", "bot");
+    say("You are on \u201C" + PAGE.name + "\u201D" + (PAGE.desc ? " — " + PAGE.desc : ""), "bot");
     bringNews(3);
   }
 
@@ -166,7 +235,7 @@
       for (k in pages) { txt = pages[k].extract || ""; }
       btn.textContent = "Read \u2713";
       if (!txt) { say("That article would not open here — its link above reads it at Wikipedia.", "bot"); return; }
-      if (cleanHit(txt)) { out("That page did not pass the Clean Screen, so I will not show it here."); return; }
+      if (cleanHit(txt)) { out("The Shield stopped that page — it did not pass the Clean Screen, so I will not show it here."); return; }
       var parts = txt.split(/\n+/).filter(function (x) { return x.trim().length > 40; }).slice(0, 6);
       out("<strong>" + esc(title) + "</strong>\n\n" + parts.map(function (x) { return esc(x); }).join("\n\n"), true);
     }).catch(function () { btn.textContent = "Read here"; out("The clean web did not answer just now — try again in a moment."); });
@@ -175,12 +244,12 @@
     out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     out("The Infinite Processing Core is at work — HANO T coordinating the Council: the desks, the Positive Wire, and the clean web, each consulted and cross-checked…");
     var pending = 2, answered = false;
-    function miss() { pending -= 1; if (pending <= 0 && !answered) { out("I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media."); } }
+    function miss() { pending -= 1; if (pending <= 0 && !answered) { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media."); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
       var tx = d.AbstractText || "";
       if (tx && !cleanHit(tx)) {
-        answered = true;
-        out("<strong>The answer:</strong>\n" + esc(tx) + (d.AbstractURL ? "\nSource: <a href=\"" + esc(d.AbstractURL) + "\" target=\"_blank\" rel=\"noopener\">" + esc(d.Heading || "DuckDuckGo") + "</a>" : ""), true);
+        answered = true; learnHit();
+        out("<strong>The answer:</strong>\n" + esc(tx) + ((d.AbstractURL && /^https:\/\//.test(d.AbstractURL)) ? "\nSource: <a href=\"" + esc(d.AbstractURL) + "\" target=\"_blank\" rel=\"noopener\">" + esc(d.Heading || "DuckDuckGo") + "</a>" : ""), true);
       } else { miss(); }
     }).catch(miss);
     fetch("https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=4&namespace=0&format=json&origin=*").then(function (r) { return r.json(); }).then(function (d) {
@@ -190,7 +259,7 @@
         cards.push("<strong>" + esc(titles[i]) + "</strong>" + (descs[i] ? "\n" + esc(descs[i]) : "") + "\n<a href=\"" + esc(urls[i]) + "\" target=\"_blank\" rel=\"noopener\">At Wikipedia</a> · <button type=\"button\" class=\"mg-readhere\" data-title=\"" + esc(titles[i]) + "\">Read here</button>");
       }
       if (cards.length) {
-        answered = true;
+        answered = true; learnHit();
         var el = out("<strong>From Wikipedia — tap “Read here” and I will bring the article to you:</strong>\n\n" + cards.join("\n\n"), true);
         var btns = el.querySelectorAll(".mg-readhere"), b;
         for (b = 0; b < btns.length; b++) { (function (btn) { btn.addEventListener("click", function () { readHere(btn.getAttribute("data-title"), btn, out); }); })(btns[b]); }
@@ -202,11 +271,14 @@
     var out = emit || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     var raw = String(q || "").trim();
     if (!raw) { return; }
+    if (STOPPED) { out("Magic is stopped — self-updating and self-training are off. Press Resume in the panel to start me again."); return; }
+    if (!emit && raw === "__learn") { learnReport(); return; }
     if (!emit && raw === "__news") { bringNews(5); return; }
     if (!emit && raw === "__search") { out("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here."); return; }
     if (!emit && raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
-    if (cleanHit(raw)) { out("Magic is a professional search and response engine — it steers away from illicit activity and answers on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
+    if (/\b(what is this page|where am i|what page is this|about this page|tell me about this page|what am i looking at)\b/.test(low)) { learnHit(); out(pageInfo()); return; }
+    if (cleanHit(raw)) { out("The Shield stopped that one — safety protection is a pillar of this platform, and Magic steers away from illicit activity, answering on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
     if (!emit && /\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
     if (!emit && /\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
     var best = null, bestScore = 0;
@@ -215,14 +287,14 @@
       (e.k || []).forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
       if (score > bestScore) { bestScore = score; best = e; }
     });
-    if (best && bestScore >= 3) { out(best.a); return; }
+    if (best && bestScore >= 3) { learnHit(); out(best.a); return; }
     best = null; bestScore = 0;
     KB.forEach(function (e) {
       var score = 0;
       e.k.forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
       if (score > bestScore) { bestScore = score; best = e; }
     });
-    if (best && bestScore >= 3) { out(best.a); return; }
+    if (best && bestScore >= 3) { learnHit(); out(best.a); return; }
     /* search the desk's own stories before the wide web */
     getNews(function (list) {
       var terms = raw.toLowerCase().split(/\s+/).filter(function (t) { return t.length > 3; }), hits = [];
@@ -232,6 +304,7 @@
         if (sc >= 2) { hits.push(s); }
       });
       if (hits.length) {
+        learnHit();
         out("From the desk's own record:");
         hits.slice(0, 3).forEach(function (s) { out(storyCard(s), true); });
       } else { webSearch(raw, out); }
@@ -250,6 +323,7 @@
     panel.classList.toggle("open");
     if (panel.classList.contains("open")) { greet(); input.focus(); }
   });
+  panel.querySelector("#mg-stop").addEventListener("click", function () { setStopped(!STOPPED); });
   panel.querySelector("#mg-send").addEventListener("click", function () {
     var v = input.value; input.value = ""; ask(v);
   });
