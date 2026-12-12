@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TNT OS on EarthNET — United World Earth</title>
+<title>EarthNET — United World Earth</title>
 <meta name="description" content="EarthNET: a simple operating system for a clean internet, by Totally New Technologies — a dashboard with professional programs to browse, read, write, draw, and program, where everything is on the record and everyone is protected.">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -45,128 +45,15 @@
 
 <main class="wrap">
 
-  <p class="kicker gold">TNT OS · EarthNET · Totally New Technologies</p>
-  <h1>TNT OS</h1>
-  <p class="lede"><strong>TNT OS</strong> — the Totally New Technologies operating system, running on <strong>EarthNET</strong>, a clean internet. Open to everyone, built for United World Earth. One dashboard and five professional programs: <strong>Browser</strong> for the internet, <strong>Read</strong> for the news, <strong>Write</strong> for your words, <strong>Draw</strong> for pictures, and <strong>Program</strong> for code. Everything on EarthNET is on the record, and everyone here is protected.</p>
+  <p class="kicker gold">EarthNET · Totally New Technologies</p>
+  <h1>EarthNET</h1>
+  <p class="lede"><strong>EarthNET</strong> is a clean internet — open to everyone, protected by design, with everything on the record. Its operating system is <strong>TNT OS</strong> by Totally New Technologies: one simple dashboard of professional programs to browse, read, write, draw, and program — with the Magic assistant riding inside, and your works saved on your own device.</p>
 
-  <style>
-    .os-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
-    .os-tile{background:var(--panel);color:var(--ink);border:1px solid var(--panel-line);border-radius:12px;padding:18px 14px;text-align:left;cursor:pointer;font:inherit}
-    .os-tile:hover{border-color:var(--gold)}
-    .os-tile strong{display:block;font-size:19px;letter-spacing:.04em;margin-bottom:4px}
-    .os-tile span{font-size:13px;color:var(--muted)}
-    .os-win{border-top:1px solid var(--panel-line);margin-top:14px;padding-top:14px}
-    .os-win-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
-    .os-frame{width:100%;height:540px;border:1px solid var(--panel-line);background:#fff}
-    .os-input{width:100%;padding:10px;border:1px solid var(--panel-line);background:var(--bg-2);color:var(--ink);border-radius:8px;font:inherit}
-    .os-area{width:100%;min-height:260px;padding:12px;border:1px solid var(--panel-line);background:var(--bg-2);color:var(--ink);border-radius:8px;font:inherit}
-    .os-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
-    .swatch{width:34px;height:34px;border-radius:50%;border:2px solid var(--panel-line);cursor:pointer;padding:0}
-    .swatch.is-on{border-color:var(--gold)}
-    #dw-canvas{width:100%;background:#ffffff;border:1px solid var(--panel-line);border-radius:8px;touch-action:none}
-    .story-link{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--panel-line);color:var(--ink);padding:10px 4px;cursor:pointer;font:inherit}
-    .story-link:hover{color:var(--gold-deep)}
-  </style>
-
-  <div class="panel" id="os-shell">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-      <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0">TNT OS · Dashboard</p>
-      <p class="small" id="os-clock" style="margin:0"></p>
-    </div>
-
-    <div id="os-home">
-      <div class="os-grid">
-        <button class="os-tile" type="button" data-prog="browser"><strong>Browser</strong><span>The internet, through EarthNET — the house&rsquo;s doors and the open web.</span></button>
-        <button class="os-tile" type="button" data-prog="read"><strong>Read</strong><span>The Enchanted News Network, in a clean reader.</span></button>
-        <button class="os-tile" type="button" data-prog="write"><strong>Write</strong><span>A writing desk. Save on this device, or download your work.</span></button>
-        <button class="os-tile" type="button" data-prog="draw"><strong>Draw</strong><span>A drawing board with a real palette. Save your picture.</span></button>
-        <button class="os-tile" type="button" data-prog="program"><strong>Program</strong><span>Write code and run it, sealed inside this page.</span></button>
-      </div>
-      <p class="small" style="margin:6px 0 4px">The doors of the house:</p>
-      <div class="btn-row">
-        <a class="btn ghost" href="news.html">News</a>
-        <a class="btn ghost" href="https://media.unitedworldearth.com/">Media TV</a>
-        <a class="btn ghost" href="radio.html">Radio</a>
-        <a class="btn ghost" href="https://coin.unitedworldearth.com/">Coin Wallet</a>
-        <a class="btn ghost" href="https://intelligence.unitedworldearth.com/">Intelligence</a>
-        <a class="btn ghost" href="https://america.unitedworldearth.com/">America</a>
-        <a class="btn ghost" href="https://global.unitedworldearth.com/">Global</a>
-      </div>
-    </div>
-
-    <div class="os-win" id="win-browser" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Browser</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <div class="btn-row" style="margin:12px 0">
-        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/">United World Earth</button>
-        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/news.html">News</button>
-        <button class="btn ghost" type="button" data-browse="https://media.unitedworldearth.com/">Media Theater</button>
-        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/radio.html">Radio</button>
-        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/coin.html">Coin</button>
-      </div>
-      <div style="display:flex;gap:8px;margin-bottom:10px">
-        <input class="os-input" id="br-url" type="text" value="https://unitedworldearth.com/news.html" aria-label="Address">
-        <button class="btn" type="button" id="br-go">Go</button>
-        <a class="btn ghost" id="br-open" href="https://unitedworldearth.com/news.html" target="_blank" rel="noopener">Open in a new tab</a>
-      </div>
-      <iframe class="os-frame" id="br-frame" title="EarthNET browser" src="https://unitedworldearth.com/news.html"></iframe>
-      <p class="small">EarthNET opens the house&rsquo;s own doors inside the browser. Some outside sites refuse to be shown inside another page — EarthNET respects that; use &ldquo;Open in a new tab&rdquo; for those.</p>
-    </div>
-
-    <div class="os-win" id="win-read" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Read — the Enchanted News Network</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <div id="rd-list"><p class="small">Loading the desk&hellip;</p></div>
-      <div id="rd-view" hidden>
-        <button class="btn ghost" type="button" id="rd-back">&larr; All stories</button>
-        <h3 id="rd-title" style="margin:14px 0 4px"></h3>
-        <p class="small" id="rd-meta" style="margin:0 0 12px"></p>
-        <div id="rd-body"></div>
-      </div>
-    </div>
-
-    <div class="os-win" id="win-write" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Write</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <div class="field" style="margin-top:12px"><label for="wr-title">Title</label><input class="os-input" id="wr-title" type="text" placeholder="The title of your piece"></div>
-      <div class="field"><label for="wr-body">Your writing</label><textarea class="os-area" id="wr-body" placeholder="Write here&hellip;"></textarea></div>
-      <p class="small"><span id="wr-count">0 words</span> · Saved writings stay on this device only.</p>
-      <div class="btn-row">
-        <button class="btn" type="button" id="wr-save">Save on this device</button>
-        <button class="btn ghost" type="button" id="wr-download">Download .txt</button>
-        <button class="btn ghost" type="button" id="wr-clear">New page</button>
-      </div>
-      <p class="small" id="wr-status" role="alert"></p>
-      <div id="wr-saved"></div>
-    </div>
-
-    <div class="os-win" id="win-draw" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Draw</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0">
-        <button class="swatch is-on" type="button" data-color="#111111" style="background:#111111" aria-label="Black"></button>
-        <button class="swatch" type="button" data-color="#ffffff" style="background:#ffffff" aria-label="White"></button>
-        <button class="swatch" type="button" data-color="#8a8a8a" style="background:#8a8a8a" aria-label="Gray"></button>
-        <button class="swatch" type="button" data-color="#b30d24" style="background:#b30d24" aria-label="Red"></button>
-        <button class="swatch" type="button" data-color="#1d4fa1" style="background:#1d4fa1" aria-label="Blue"></button>
-        <button class="swatch" type="button" data-color="#c9a227" style="background:#c9a227" aria-label="Gold"></button>
-        <button class="swatch" type="button" data-color="#39d5e8" style="background:#39d5e8" aria-label="Cyan"></button>
-        <button class="swatch" type="button" data-color="#2e7d32" style="background:#2e7d32" aria-label="Green"></button>
-        <label class="small">Brush <input type="range" id="dw-size" min="1" max="40" value="5"></label>
-        <button class="btn ghost" type="button" id="dw-erase">Eraser</button>
-        <button class="btn ghost" type="button" id="dw-clear">Clear</button>
-        <a class="btn" id="dw-save" download="earthnet-drawing.png">Save picture</a>
-      </div>
-      <canvas id="dw-canvas" width="1000" height="560"></canvas>
-      <p class="small">Draw with a mouse or a finger. The eraser paints the paper back; Save picture downloads a PNG of your work.</p>
-    </div>
-
-    <div class="os-win" id="win-program" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Program</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <p class="small">Write HTML and JavaScript, then run it. Programs run in a sealed box inside this page — they can touch nothing outside it.</p>
-      <textarea class="os-area os-code" id="pg-code" spellcheck="false"></textarea>
-      <div class="btn-row" style="margin:10px 0">
-        <button class="btn" type="button" id="pg-run">Run the program</button>
-        <button class="btn ghost" type="button" id="pg-example">Reload the example</button>
-      </div>
-      <iframe class="os-frame" id="pg-frame" title="Program output" sandbox="allow-scripts" style="height:320px"></iframe>
-    </div>
+  <div class="panel">
+    <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 6px">The Operating System</p>
+    <h2 style="margin-top:0">TNT OS — the dashboard</h2>
+    <p>EarthNET&rsquo;s operating system is <strong>TNT OS</strong> (Totally New Technologies, V 1.0.0): a simple dashboard of professional programs — Browser, Read, Write, Draw, Program, the Magic assistant, and the Radio&ndash;TV Tuner — themed in black, white, red, and blue, and saving your works on your own device.</p>
+    <div class="btn-row"><a class="btn" href="tntos.html">Open TNT OS</a><a class="btn ghost" href="https://media.unitedworldearth.com/tntos.html">TNT OS at the Media door</a></div>
   </div>
 
   <div class="panel">
@@ -189,6 +76,8 @@
     <p><strong>An operating system is a desk, and a network is a street:</strong> both serve everyone best when they are simple, well-kept, and under law. EarthNET keeps its desk to five good tools and its street clean — everything recorded, everyone protected, and every viewpoint welcome that does not harm.</p>
   </div>
 
+
+</main>
 
 <footer class="site-footer">
   <div class="wrap">
@@ -227,158 +116,5 @@
 <script src="assets/site.js"></script>
 <script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
 <script src="assets/member.js"></script>
-<script>
-(function () {
-  "use strict";
-  function $(id) { return document.getElementById(id); }
-  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-
-  /* clock */
-  var clock = $("os-clock");
-  function tickClock() { if (clock) { clock.textContent = new Date().toLocaleString(); } }
-  tickClock(); setInterval(tickClock, 1000);
-
-  /* program windows */
-  var home = $("os-home");
-  var wins = {};
-  ["browser", "read", "write", "draw", "program"].forEach(function (n) { wins[n] = $("win-" + n); });
-  function openProg(n) {
-    home.hidden = true;
-    for (var k in wins) { wins[k].hidden = k !== n; }
-    if (n === "read") { loadStories(); }
-    if (n === "write") { renderSaved(); }
-  }
-  function closeProg() { for (var k in wins) { wins[k].hidden = true; } home.hidden = false; }
-  document.querySelectorAll("[data-prog]").forEach(function (b) {
-    b.addEventListener("click", function () { openProg(b.getAttribute("data-prog")); });
-  });
-  document.querySelectorAll("[data-close]").forEach(function (b) {
-    b.addEventListener("click", closeProg);
-  });
-
-  /* ---------- Browser ---------- */
-  var brUrl = $("br-url"), brFrame = $("br-frame"), brOpen = $("br-open");
-  function browse(u) {
-    u = String(u || "").trim();
-    if (!u) { return; }
-    if (!/^https?:\/\//i.test(u)) { u = "https://" + u; }
-    brUrl.value = u; brFrame.src = u; brOpen.href = u;
-  }
-  $("br-go").addEventListener("click", function () { browse(brUrl.value); });
-  brUrl.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { browse(brUrl.value); } });
-  document.querySelectorAll("[data-browse]").forEach(function (b) {
-    b.addEventListener("click", function () { browse(b.getAttribute("data-browse")); });
-  });
-
-  /* ---------- Read ---------- */
-  var storiesCache = null;
-  function loadStories() {
-    if (storiesCache) { renderStoryList(); return; }
-    fetch("data/news.json", { cache: "no-cache" })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        storiesCache = (d && d.stories) ? d.stories : d;
-        renderStoryList();
-      })
-      .catch(function () { $("rd-list").innerHTML = "<p class='small'>The desk could not be read just now — the News page itself is one tap away in the menu.</p>"; });
-  }
-  function renderStoryList() {
-    $("rd-view").hidden = true;
-    var list = $("rd-list");
-    list.hidden = false;
-    list.innerHTML = storiesCache.slice(0, 20).map(function (s, i) {
-      return '<button class="story-link" type="button" data-story="' + i + '"><strong>' + esc(s.type || "News") + '</strong> · ' + esc(s.headline) + '</button>';
-    }).join("");
-    list.querySelectorAll("[data-story]").forEach(function (b) {
-      b.addEventListener("click", function () { showStory(storiesCache[parseInt(b.getAttribute("data-story"), 10)]); });
-    });
-  }
-  function showStory(s) {
-    if (!s) { return; }
-    $("rd-list").hidden = true;
-    $("rd-view").hidden = false;
-    $("rd-title").textContent = s.headline || "";
-    $("rd-meta").textContent = (s.type || "News") + (s.date ? " · " + s.date : "") + (s.credit ? " · " + s.credit : (s.author ? " · " + s.author : ""));
-    var body = Array.isArray(s.body) ? s.body : [s.body || s.dek || ""];
-    $("rd-body").innerHTML = body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
-  }
-  $("rd-back").addEventListener("click", renderStoryList);
-
-  /* ---------- Write ---------- */
-  var wrTitle = $("wr-title"), wrBody = $("wr-body"), wrCount = $("wr-count"), wrStatus = $("wr-status");
-  function countWords() { var t = wrBody.value.trim(); wrCount.textContent = (t ? t.split(/\s+/).length : 0) + " words"; }
-  wrBody.addEventListener("input", countWords);
-  function writings() { try { return JSON.parse(localStorage.getItem("earthnet-writings") || "{}"); } catch (e) { return {}; } }
-  function renderSaved() {
-    var all = writings(), keys = Object.keys(all);
-    var box = $("wr-saved");
-    if (!keys.length) { box.innerHTML = ""; return; }
-    box.innerHTML = "<p class='small' style='margin-top:14px'>Saved on this device:</p>" + keys.map(function (k) {
-      return '<button class="story-link" type="button" data-open="' + esc(k) + '">' + esc(k) + '</button>';
-    }).join("");
-    box.querySelectorAll("[data-open]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var w = writings()[b.getAttribute("data-open")];
-        if (w) { wrTitle.value = b.getAttribute("data-open"); wrBody.value = w.body || ""; countWords(); wrStatus.textContent = ""; }
-      });
-    });
-  }
-  $("wr-save").addEventListener("click", function () {
-    var t = wrTitle.value.trim();
-    if (!t) { wrStatus.textContent = "Give the piece a title first, so it can be filed."; return; }
-    var all = writings();
-    all[t] = { body: wrBody.value, saved: new Date().toISOString() };
-    try { localStorage.setItem("earthnet-writings", JSON.stringify(all)); } catch (e) {}
-    wrStatus.textContent = "Saved — '" + t + "' is filed on this device.";
-    renderSaved();
-  });
-  $("wr-download").addEventListener("click", function () {
-    var blob = new Blob([(wrTitle.value.trim() ? wrTitle.value.trim() + "\n\n" : "") + wrBody.value], { type: "text/plain" });
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = (wrTitle.value.trim() || "earthnet-writing") + ".txt";
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
-  });
-  $("wr-clear").addEventListener("click", function () { wrTitle.value = ""; wrBody.value = ""; countWords(); wrStatus.textContent = ""; });
-
-  /* ---------- Draw ---------- */
-  var canvas = $("dw-canvas"), ctx = canvas.getContext("2d");
-  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, canvas.width, canvas.height);
-  ctx.lineCap = "round"; ctx.lineJoin = "round";
-  var drawing = false, color = "#111111", lastX = 0, lastY = 0;
-  function pos(ev) {
-    var r = canvas.getBoundingClientRect();
-    return { x: (ev.clientX - r.left) * canvas.width / r.width, y: (ev.clientY - r.top) * canvas.height / r.height };
-  }
-  canvas.addEventListener("pointerdown", function (ev) { drawing = true; var p = pos(ev); lastX = p.x; lastY = p.y; canvas.setPointerCapture(ev.pointerId); });
-  canvas.addEventListener("pointermove", function (ev) {
-    if (!drawing) { return; }
-    var p = pos(ev);
-    ctx.strokeStyle = color; ctx.lineWidth = parseInt($("dw-size").value, 10) || 5;
-    ctx.beginPath(); ctx.moveTo(lastX, lastY); ctx.lineTo(p.x, p.y); ctx.stroke();
-    lastX = p.x; lastY = p.y;
-  });
-  ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { canvas.addEventListener(t, function () { drawing = false; }); });
-  document.querySelectorAll("[data-color]").forEach(function (b) {
-    b.addEventListener("click", function () {
-      color = b.getAttribute("data-color");
-      document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); });
-      b.classList.add("is-on");
-    });
-  });
-  $("dw-erase").addEventListener("click", function () { color = "#ffffff"; document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); }); });
-  $("dw-clear").addEventListener("click", function () { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, canvas.width, canvas.height); });
-  $("dw-save").addEventListener("click", function () { this.href = canvas.toDataURL("image/png"); });
-
-  /* ---------- Program ---------- */
-  var EXAMPLE = "<!DOCTYPE html>\n<html>\n<head><meta charset='utf-8'><title>My first EarthNET program</title></head>\n<body style='font-family:Georgia,serif;background:#ffffff;color:#111;padding:24px'>\n<h1>Hello from EarthNET</h1>\n<p id='line'>Press the button.</p>\n<button onclick='press()'>Press me</button>\n<script>\nvar n = 0;\nfunction press() {\n  n = n + 1;\n  document.getElementById('line').textContent = 'You pressed it ' + n + ' time' + (n === 1 ? '' : 's') + '.';\n}\n<\/script>\n</body>\n</html>";
-  var pgCode = $("pg-code");
-  pgCode.value = EXAMPLE;
-  $("pg-example").addEventListener("click", function () { pgCode.value = EXAMPLE; });
-  $("pg-run").addEventListener("click", function () { $("pg-frame").srcdoc = pgCode.value; });
-})();
-
-</script>
 </body>
 </html>
