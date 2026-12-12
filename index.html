@@ -7,12 +7,28 @@
 <meta name="description" content="United World Earth is the online home of the United World Agenda: a voluntary, constitutional path to One World United — the agenda, the planetary constitution and bill of rights drafting project, the United World Currency concept, and a news desk. A GALA♾️ Galactic Media Company project.">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
+<style>
+  .intro{background-image:radial-gradient(1px 1px at 12% 22%,rgba(255,255,255,.85) 50%,transparent 51%),radial-gradient(1px 1px at 84% 14%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 68% 36%,rgba(255,255,255,.9) 50%,transparent 51%),radial-gradient(1px 1px at 28% 68%,rgba(255,255,255,.6) 50%,transparent 51%),radial-gradient(1px 1px at 52% 86%,rgba(255,255,255,.75) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 62%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1px 1px at 6% 48%,rgba(255,255,255,.65) 50%,transparent 51%),radial-gradient(1px 1px at 40% 8%,rgba(255,255,255,.7) 50%,transparent 51%);}
+  .intro-globe{width:min(300px,68vw);aspect-ratio:1;animation:intro-emblem 2.6s ease both}
+
+  /* The one spinning Earth — a circular 3D globe in starlight (Trevor, Dec 11, 2026). */
+  .uwe-globe{position:relative;border-radius:50%;overflow:hidden;margin:0 auto;background:#000;
+    box-shadow:0 0 55px rgba(255,255,255,.16),0 0 130px rgba(255,255,255,.07),inset 0 0 0 1px rgba(255,255,255,.10)}
+  .uwe-globe-strip{position:absolute;top:0;left:0;width:200%;height:100%;
+    background:url('assets/earth-texture.webp') repeat-x;background-size:50% 100%;
+    animation:uwe-earth-spin 46s linear infinite}
+  .uwe-globe-shade{position:absolute;inset:0;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.13),rgba(255,255,255,0) 55%);
+    box-shadow:inset -42px -16px 64px rgba(0,0,0,.90),inset 12px 10px 34px rgba(255,255,255,.10)}
+  @keyframes uwe-earth-spin{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.uwe-globe-strip{animation:none}}
+</style>
 </head>
 <body>
 
 <div class="intro" id="intro" hidden role="dialog" aria-label="United World Earth — welcome">
   <div class="intro-in">
-    <img class="intro-emblem" src="assets/logo-emblem.webp" alt="The United World Earth emblem">
+    <div class="uwe-globe intro-globe" role="img" aria-label="Planet Earth turning slowly in starlight"><div class="uwe-globe-strip"></div><div class="uwe-globe-shade"></div></div>
   </div>
 </div>
 
