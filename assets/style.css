@@ -229,14 +229,25 @@ blockquote.creed footer{font-family:inherit;font-size:14px;color:var(--muted);ma
 .sb-headline{font-family:Georgia,serif;font-size:18.5px;line-height:1.35;margin:0 0 8px}
 .sb-headline a{color:var(--ink);text-decoration:none}
 .sb-headline a:hover{color:var(--cyan-deep)}
-/* Article headlines in red, white and blue (Trevor, Dec 11, 2026) — rotating by story.
-   Dark side: red · white · blue. Light side: red · black · blue (black carries white's place on white paper). */
+/* Article headlines in the national ink (Trevor, Dec 11, 2026) — rotating by story.
+   DARK format: Red · White · Blue. LIGHT format: Blue · Black · Red — black
+   carries white's place on white paper, and the order mirrors. */
 .hl-r,.hl-r a{color:#e0484f!important}
-.hl-w,.hl-w a{color:#ffffff!important}
+.hl-w,.hl-w a{color:#ffffff!important;-webkit-text-stroke:.45px rgba(0,0,0,.9);text-shadow:-1px 0 0 rgba(0,0,0,.55),1px 0 0 rgba(0,0,0,.55),0 -1px 0 rgba(0,0,0,.55),0 1px 0 rgba(0,0,0,.55)}
 .hl-b,.hl-b a{color:#6ea8ff!important}
-body.uwe-light .hl-r,body.uwe-light .hl-r a{color:#b30d24!important}
-body.uwe-light .hl-w,body.uwe-light .hl-w a{color:#111111!important}
-body.uwe-light .hl-b,body.uwe-light .hl-b a{color:#1d4fa1!important}
+body.uwe-light .hl-r,body.uwe-light .hl-r a{color:#1d4fa1!important}
+body.uwe-light .hl-w,body.uwe-light .hl-w a{color:#111111!important;-webkit-text-stroke:0;text-shadow:none}
+body.uwe-light .hl-b,body.uwe-light .hl-b a{color:#b30d24!important}
+/* The reading experiment (Trevor, Dec 11, 2026): the lead sentence of each
+   article is highlighted in the story's rotating color — red, white, blue —
+   a soft wash behind the words, readable in both reading modes. */
+.lead-hl{padding:.08em .28em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead-r{background:rgba(224,72,79,.18)}
+.lead-w{background:rgba(255,255,255,.14)}
+.lead-b{background:rgba(110,168,255,.18)}
+body.uwe-light .lead-r{background:rgba(29,79,161,.13)}
+body.uwe-light .lead-w{background:rgba(0,0,0,.07)}
+body.uwe-light .lead-b{background:rgba(179,13,36,.13)}
 .sb-card .byline{margin:0}
 .storyboard.is-crawling .sb-track{animation:sb-crawl 110s linear infinite}
 .storyboard.is-crawling:hover .sb-track,
