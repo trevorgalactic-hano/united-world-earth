@@ -229,6 +229,14 @@ blockquote.creed footer{font-family:inherit;font-size:14px;color:var(--muted);ma
 .sb-headline{font-family:Georgia,serif;font-size:18.5px;line-height:1.35;margin:0 0 8px}
 .sb-headline a{color:var(--ink);text-decoration:none}
 .sb-headline a:hover{color:var(--cyan-deep)}
+/* Article headlines in red, white and blue (Trevor, Dec 11, 2026) — rotating by story.
+   Dark side: red · white · blue. Light side: red · black · blue (black carries white's place on white paper). */
+.hl-r,.hl-r a{color:#e0484f!important}
+.hl-w,.hl-w a{color:#ffffff!important}
+.hl-b,.hl-b a{color:#6ea8ff!important}
+body.uwe-light .hl-r,body.uwe-light .hl-r a{color:#b30d24!important}
+body.uwe-light .hl-w,body.uwe-light .hl-w a{color:#111111!important}
+body.uwe-light .hl-b,body.uwe-light .hl-b a{color:#1d4fa1!important}
 .sb-card .byline{margin:0}
 .storyboard.is-crawling .sb-track{animation:sb-crawl 110s linear infinite}
 .storyboard.is-crawling:hover .sb-track,
