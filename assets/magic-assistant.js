@@ -49,6 +49,7 @@
     + ".mg-user{background:#000;color:#fff;margin-left:auto}"
     + ".mg-msg a{color:inherit;text-decoration:underline}"
     + ".mg-msg audio{width:100%;margin-top:6px}"
+    + ".mg-readhere{display:inline-block;margin-top:6px;background:#fff;color:#000;border:1px solid #000;border-radius:999px;padding:4px 12px;font:600 12px Georgia,serif;cursor:pointer}"
     + "#mg-chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#fff;border-top:1px solid #ddd}"
     + "#mg-chips button{background:#fff;border:1px solid #000;border-radius:999px;padding:5px 11px;font:13px Georgia,serif;cursor:pointer}"
     + "#mg-chips button:hover{background:#000;color:#fff}"
@@ -101,6 +102,7 @@
     chipsEl.appendChild(b);
   }
   chip("Latest news", "__news");
+  chip("Search the clean web", "__search");
   chip("Bring the media", "__media");
   chip("What is the Coin?", "What is United World Earth Coin?");
   chip("How do I join?", "How do I join?");
@@ -138,28 +140,45 @@
   function greet() {
     if (greeted) { return; }
     greeted = true;
-    say("Welcome. I am Magic — the American Super Intelligence assistant of this house. I bring the updating news and media, and I answer from the house's teaching and the clean web. Here is the desk's latest:", "bot");
+    say("Welcome. I am Magic — the American Super Intelligence assistant of this house, with the Super Intelligence Search Engine aboard. I bring the updating news and media, I answer from the house's teaching, and for anything further I search the clean web and respond with the answer — Wikipedia articles readable right here. Here is the desk's latest:", "bot");
     bringNews(3);
   }
 
+  function readHere(title, btn) {
+    btn.textContent = "Reading…";
+    fetch("https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&origin=*&titles=" + encodeURIComponent(title)).then(function (r) { return r.json(); }).then(function (d) {
+      var pages = (d && d.query && d.query.pages) || {}, txt = "", k;
+      for (k in pages) { txt = pages[k].extract || ""; }
+      btn.textContent = "Read \u2713";
+      if (!txt) { say("That article would not open here — its link above reads it at Wikipedia.", "bot"); return; }
+      if (cleanHit(txt)) { say("That page did not pass the Clean Screen, so I will not show it here.", "bot"); return; }
+      var parts = txt.split(/\n+/).filter(function (x) { return x.trim().length > 40; }).slice(0, 6);
+      say("<strong>" + esc(title) + "</strong>\n\n" + parts.map(function (x) { return esc(x); }).join("\n\n"), "bot", true);
+    }).catch(function () { btn.textContent = "Read here"; say("The clean web did not answer just now — try again in a moment.", "bot"); });
+  }
   function webSearch(q) {
+    say("Searching the clean web with the Super Intelligence Search Engine…", "bot");
     var pending = 2, answered = false;
     function miss() { pending -= 1; if (pending <= 0 && !answered) { say("I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media.", "bot"); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
       var tx = d.AbstractText || "";
       if (tx && !cleanHit(tx)) {
         answered = true;
-        say("From the clean web: " + tx + (d.AbstractURL ? "\nRead more: " + d.AbstractURL : ""), "bot");
+        say("<strong>The answer:</strong>\n" + esc(tx) + (d.AbstractURL ? "\nSource: <a href=\"" + esc(d.AbstractURL) + "\" target=\"_blank\" rel=\"noopener\">" + esc(d.Heading || "DuckDuckGo") + "</a>" : ""), "bot", true);
       } else { miss(); }
     }).catch(miss);
-    fetch("https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=3&namespace=0&format=json&origin=*").then(function (r) { return r.json(); }).then(function (d) {
-      var titles = d[1] || [], descs = d[2] || [], urls = d[3] || [], out = [], i;
+    fetch("https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=4&namespace=0&format=json&origin=*").then(function (r) { return r.json(); }).then(function (d) {
+      var titles = d[1] || [], descs = d[2] || [], urls = d[3] || [], cards = [], i;
       for (i = 0; i < titles.length; i++) {
         if (descs[i] && cleanHit(descs[i])) { continue; }
-        out.push("• " + titles[i] + (descs[i] ? " — " + descs[i] : "") + "\n" + urls[i]);
+        cards.push("<strong>" + esc(titles[i]) + "</strong>" + (descs[i] ? "\n" + esc(descs[i]) : "") + "\n<a href=\"" + esc(urls[i]) + "\" target=\"_blank\" rel=\"noopener\">At Wikipedia</a> · <button type=\"button\" class=\"mg-readhere\" data-title=\"" + esc(titles[i]) + "\">Read here</button>");
       }
-      if (out.length) { answered = true; say("From Wikipedia — knowledge that never refuses:\n" + out.join("\n\n"), "bot"); }
-      else { miss(); }
+      if (cards.length) {
+        answered = true;
+        var el = say("<strong>From Wikipedia — tap “Read here” and I will bring the article to you:</strong>\n\n" + cards.join("\n\n"), "bot", true);
+        var btns = el.querySelectorAll(".mg-readhere"), b;
+        for (b = 0; b < btns.length; b++) { (function (btn) { btn.addEventListener("click", function () { readHere(btn.getAttribute("data-title"), btn); }); })(btns[b]); }
+      } else { miss(); }
     }).catch(miss);
   }
 
@@ -167,6 +186,7 @@
     var raw = String(q || "").trim();
     if (!raw) { return; }
     if (raw === "__news") { bringNews(5); return; }
+    if (raw === "__search") { say("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here.", "bot"); return; }
     if (raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
     if (cleanHit(raw)) { say("The Clean Screen held that one back — that kind of talk doesn't ride here. Ask me about the news, the media, the coin, or the house, and I am yours.", "bot"); return; }
@@ -194,7 +214,7 @@
     });
   }
   function ask(q) {
-    if (q !== "__news" && q !== "__media") { say(q, "user"); }
+    if (q !== "__news" && q !== "__media" && q !== "__search") { say(q, "user"); }
     answer(q);
   }
 
