@@ -20,7 +20,10 @@
 <link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
 <style>
   .intro{background-image:radial-gradient(1px 1px at 12% 22%,rgba(255,255,255,.85) 50%,transparent 51%),radial-gradient(1px 1px at 84% 14%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 68% 36%,rgba(255,255,255,.9) 50%,transparent 51%),radial-gradient(1px 1px at 28% 68%,rgba(255,255,255,.6) 50%,transparent 51%),radial-gradient(1px 1px at 52% 86%,rgba(255,255,255,.75) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 62%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1px 1px at 6% 48%,rgba(255,255,255,.65) 50%,transparent 51%),radial-gradient(1px 1px at 40% 8%,rgba(255,255,255,.7) 50%,transparent 51%);}
-  .intro-globe{width:min(300px,68vw);aspect-ratio:1;animation:intro-emblem 2.6s ease both}
+  /* The entrance, retried (Trevor, Dec 12, 2026): no globe — the page opens
+     from the middle, one point of light blooming outward into a starfield. */
+  #intro{background:#000}
+  #intro-stars{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .8s ease}
 
   /* The one spinning Earth — a circular 3D globe in starlight (Trevor, Dec 11, 2026). */
   .uwe-globe{position:relative;border-radius:50%;overflow:hidden;margin:0 auto;background:#000;
@@ -37,14 +40,12 @@
   /* The entrance, refined (Trevor, Dec 11, 2026): after the animation plays,
      the globe shrinks into a starfield backdrop and the sign-in card stands
      over the landing page — a readable overlay, a graphical background. */
-  .intro .intro-globe{transition:width .9s ease}
-  .intro.backdrop{pointer-events:none;background-color:rgba(0,0,0,.45)}
+  .intro.backdrop{pointer-events:none;background-color:transparent}
+  #intro.backdrop{background:transparent}
   .intro.done.backdrop{opacity:1}
-  body.uwe-light .intro.backdrop{background-color:rgba(255,255,255,.5)}
-  /* Trevor, Dec 11, 2026: the globe keeps turning mid-screen, on the bottom
-     layer — the Earth behind the card, its rim turning around it. */
-  .intro.backdrop .intro-in{max-width:none}
-  .intro.backdrop .intro-globe{width:min(860px,120vw);animation:none;transition:none}
+  /* Settled: the starfield stays as the webpage's own sky behind the door,
+     dimmed so the card and the page read clean over it. */
+  .intro.backdrop #intro-stars{opacity:.38}
   .ask-panel.overlay{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
     width:min(520px,94vw);max-height:88vh;overflow:auto;z-index:80;
     background:var(--bg-2);color:var(--ink);border:1px solid var(--line);
@@ -54,9 +55,7 @@
 <body>
 
 <div class="intro" id="intro" hidden role="dialog" aria-label="United World Earth — welcome">
-  <div class="intro-in">
-    <div class="uwe-globe intro-globe" role="img" aria-label="Planet Earth turning slowly in starlight"><div class="uwe-globe-strip"></div><div class="uwe-globe-shade"></div></div>
-  </div>
+  <canvas id="intro-stars" aria-hidden="true"></canvas>
 </div>
 
 <header class="site-header">
