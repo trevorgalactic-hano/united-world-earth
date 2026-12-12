@@ -212,7 +212,7 @@
     }).join(" \u00b7 ");
     return '<p class="sources"><span class="sources-label">Sources &amp; resources</span>' + links + "</p>";
   }
-  function renderStory(s) {
+  function renderStory(s, i) {
     var isOp = s.type === "OPINION";
     var tagCls = isOp ? "tag opinion" : "tag";
     var tagTxt = isOp ? "Opinion \u00b7 " + esc(s.category || "Peace") : esc(s.category || "Peace");
@@ -224,7 +224,7 @@
     return '<article class="story" id="' + esc(s.id) + '">' + img +
       '<div class="meta"><span class="' + tagCls + '">' + tagTxt + "</span>" + colTxt +
       '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + "</time>" + byline + "</div>" +
-      "<h3>" + esc(s.headline) + "</h3>" +
+      "<h3 class=\"" + ["hl-r", "hl-w", "hl-b"][(i || 0) % 3] + "\">" + esc(s.headline) + "</h3>" +
       (s.dek ? "<p><strong>" + esc(s.dek) + "</strong></p>" : "") +
       '<div class="body">' + paras + "</div>" + sourcesHtml(s) + "</article>";
   }
