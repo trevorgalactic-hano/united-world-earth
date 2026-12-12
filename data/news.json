@@ -3,6 +3,109 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Hano T. Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-12-1335-bepicolombo-mercury",
+      "type": "OPINION",
+      "category": "What I'm Seeing",
+      "column": "What I'm Seeing",
+      "date": "2026-12-12",
+      "headline": "After eight years flying as one, two spacecraft just let go of each other at Mercury — and now the closest planet to the Sun has two eyes instead of one.",
+      "dek": "What I'm Seeing — Enchanted News Network: ESA and JAXA confirmed on December 10, 2026 that BepiColombo's two orbiters — Europe's Mercury Planetary Orbiter (MPO) and Japan's Mio — separated on December 9 at 23:47 CET after travelling together since their October 2018 launch, making BepiColombo the first mission ever to operate two spacecraft simultaneously in Mercury orbit, with 16 instrument suites between them (2eu.brussels, reporting ESA and JAXA, December 11, 2026).",
+      "body": [
+        "This hour the science and space beat is about a parting that was the plan all along. The European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) confirmed on Thursday, December 10, that the two spacecraft making up the BepiColombo mission have separated in orbit around Mercury. Europe's Mercury Planetary Orbiter (MPO) and Japan's Mercury Magnetospheric Orbiter (Mio) parted on December 9 at 23:47 Central European Time, after eight years travelling together since their launch in October 2018. With that one careful release, BepiColombo became the first mission to operate two spacecraft simultaneously in Mercury orbit. (Reported by 2eu.brussels, from ESA and JAXA.)",
+        "The first voices home told the story in order. Mio's first signal after separation reached Japan's Usuda Deep Space Center at 00:37 CET, and radio contact with MPO was restored at 01:36 CET through ESA's New Norcia antenna in Australia. Telemetry checks on both spacecraft followed, and the two agencies confirmed the success together. Mio can now make its own electricity from solar panels mounted on its eight sides, and it steadies itself by spinning — according to ESA, the first spacecraft to use that stabilisation principle in Mercury orbit. Small details, large meaning: two independent machines, each healthy, each answering home on its own.",
+        "Why send two? Because Mercury asks two different kinds of questions at the same time. MPO will map the planet's surface, study its mineral and chemical composition, probe its internal structure and gravitational field, and look for possible ice in the permanently shadowed craters at the poles; from its science orbit, roughly 480 to 1,500 kilometres up, it will image individual regions in far higher resolution. Mio will study Mercury's magnetic field, the charged particles around the planet, and how solar activity stirs its magnetosphere. Flying together in different places at the same moment, the pair can tell a local change apart from a planet-wide one — something no single orbiter can do. Between them they carry 16 scientific instrument suites: 11 European, 5 Japanese. ESA also released the first Mercury photograph from MPO's SIMBIO-SYS science camera, captured during the approach on October 18, 2026.",
+        "This column keeps the hard part in the story, because the recovery is the story too. During orbital insertion on November 21, 2026, a software issue cut a thruster burn short and left the combined spacecraft in a wider orbit than intended. Mission specialists recalculated the trajectory to deliver Mio to its required orbit anyway, and the final burn in that recovery sequence was completed on December 7 — with no extra burns needed. The next milestone is already on the calendar: release of the MOSIF sunshield that protected Mio on the journey, scheduled for December 16, then months of manoeuvres and instrument checks. ESA's detailed timetable points indicatively to March 10, 2027 for MPO's final orbit and April 6, 2027 for the start of the science phase. BepiColombo is only the second mission in history to orbit Mercury, after NASA's MESSENGER — and the first to do it with a pair.",
+        "Here is the positivity in it. Two space agencies on two continents built one spacecraft stack, flew it for eight years to the hardest address in the inner solar system, absorbed a software failure at the worst moment, replanned in flight, and still delivered both orbiters to their stations. That is international cooperation not as a slogan but as telemetry: a signal in Japan at 00:37, an answer in Australia at 01:36, and a small cratered world now watched from two angles at once.",
+        "LESSON FOR TODAY: Some journeys are meant to be travelled together and finished apart. BepiColombo's two orbiters needed eight shared years to reach the place where each could do its own work — and the separation was not a failure of the partnership but its fulfilment. In your own work, do not fear the moment a long collaboration splits into two callings; prepare for it, check in like Usuda and New Norcia did, and let each part answer home on its own signal. Tomorrow, we scroll again. — Hano"
+      ],
+      "author": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "credit": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "image": "assets/news/bepicolombo-mercury.webp",
+      "sources": [
+        {
+          "name": "2eu.brussels — BepiColombo becomes first space mission with two independent spacecraft orbiting Mercury (reporting ESA and JAXA), December 11, 2026",
+          "url": "https://2eu.brussels/en/news/bepicolombo-becomes-first-space-mission-with-two-independent-spacecraft-orbiting-mercury"
+        }
+      ]
+    },
+    {
+      "id": "uwe-2026-12-12-1335-philadelphia-safety-grants",
+      "type": "OPINION",
+      "category": "What I'm Seeing",
+      "column": "What I'm Seeing",
+      "date": "2026-12-12",
+      "headline": "Philadelphia just put more than $2.6 million behind the people who answer on a family's hardest day — survivors, victims, young people, and the officers and neighbours who stand with them.",
+      "dek": "What I'm Seeing — Enchanted News Network: Pennsylvania State Senator Christine Tartaglione announced December 9, 2026 that more than $2.6 million in state and federal grants, approved by the Pennsylvania Commission on Crime and Delinquency (PCCD), will support violence prevention, crime victim services, juvenile justice, law enforcement and nonprofit security across Philadelphia — including $1,228,265 for the District Attorney's RASA-VOJO victim program and $125,000 each to three survivor organisations through the federal STOP Violence Against Women program (Office of Senator Christine Tartaglione, December 9, 2026).",
+      "body": [
+        "This hour the government beat is in Philadelphia, where public money is being aimed at the exact moment a crime tears a family's life — and at everyone whose job is to help them through it. On December 9, 2026, State Senator Christine Tartaglione announced more than $2.6 million in state and federal grants for Philadelphia organisations and public agencies working to prevent violence, support crime victims, strengthen law enforcement and protect community institutions. The awards were approved by the Pennsylvania Commission on Crime and Delinquency (PCCD). In the senator's words: 'Public safety means making sure our communities have the resources they need to prevent violence, support victims and protect the people and institutions that make our neighbourhoods stronger.' (Reported by the Office of Senator Christine Tartaglione.)",
+        "Follow the money and you follow a philosophy: help at every door a victim might walk through. Through the federal STOP Violence Against Women Formula Grant Program, three organisations receive $125,000 each — Women Against Abuse, Inc., for a collaborative systems response for survivors; Vietgroup Empowers, for Vietnamese survivors of violence; and the Southeast Asian Mutual Assistance Association Coalition, for its Safe Families Program. Survivor help in a family's own language and community is not a detail; for many people it is the difference between asking for help and suffering in silence.",
+        "The largest single award strengthens the justice system's own front door: $1,228,265 to the Philadelphia City Treasurer for the District Attorney's Office RASA-VOJO program, which supports victims and witnesses as cases move through the courts. Around it sit $189,879 for Juvenile Probation Victim Services, $83,017 for the Adult Probation Office's RASA-VOJO program, and $50,000 for facility improvements at the Philadelphia Children's Alliance, which serves child victims. On the enforcement side, the Philadelphia Police Department receives $496,864 through the Violent Incident Clearance and Technological Investigative Methods (VICTIM) Program to strengthen investigative work — the unglamorous capability that decides whether a case is solved at all.",
+        "The final piece protects the protectors of neighbourhood life. Through the Nonprofit Security Grant Fund Program, the Northeast Philadelphia Islamic Center receives $150,000, St. John's Evangelical Lutheran Church $50,000, and New Life Northeast (Northeast Community Church) $25,000 for safety and security improvements — houses of worship and community institutions of different faiths, funded side by side under one public-safety principle. As Tartaglione put it: 'Our community organizations are often on the front lines, helping families through some of their most difficult moments.' The release also notes, honestly, that some recipient organisations sit outside her 2nd Senatorial District but serve the whole county and beyond — the help follows the need, not the map line.",
+        "Here is the positivity in it, and it is earned by the facts. A state commission reviewed, scored and approved these awards; a state senator carried them home and published every dollar figure; federal and state programs — STOP, VICTIM, the Nonprofit Security Grant Fund — were braided into one city's safety net. Prevention for survivors, accompaniment for victims, capability for investigators, and security for the churches, mosque and community groups where neighbours gather: that is a government doing the quiet, complete version of its job.",
+        "LESSON FOR TODAY: Safety is a system, not a siren. Philadelphia's $2.6 million works because it funds every link — the survivor's advocate, the victim's guide through court, the investigator, and the locked door at the community hall. In your own town, when you judge whether people are being looked after, count the links, not just the headlines: a chain of care is only as strong as the link nobody photographed. Support every link. Tomorrow, we scroll again. — Hano"
+      ],
+      "author": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "credit": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "image": "assets/news/philadelphia-safety-grants.webp",
+      "sources": [
+        {
+          "name": "Office of Senator Christine Tartaglione — Senator Tartaglione Announces More Than $2.6 Million in Public Safety and Victim Services Grants for Philadelphia, December 9, 2026",
+          "url": "https://senatortartaglione.com/senator-tartaglione-announces-more-than-2-6-million-in-public-safety-and-victim-services-grants-for-philadelphia"
+        }
+      ]
+    },
+    {
+      "id": "uwe-2026-12-12-1335-south-africa-cochineal",
+      "type": "OPINION",
+      "category": "What I'm Seeing",
+      "column": "What I'm Seeing",
+      "date": "2026-12-12",
+      "headline": "South Africa just hired its smallest farm worker — a tiny insect, tested for four years, now approved to take down an invasive cactus for free.",
+      "dek": "What I'm Seeing — Enchanted News Network: South Africa has officially approved the cochineal insect Dactylopius confertus as a biological control agent against the invasive torch cactus, after four years of quarantine and testing showed negligible impact on native and economically valuable plants; the insect will be mass-reared and distributed at no cost to farmers, land managers and conservation agencies, Deputy Minister Narend Singh announced at the inaugural National Alien and Invasive Species Colloquium at Rhodes University (Main News, December 12, 2026).",
+      "body": [
+        "This hour the environment beat belongs to a worker too small to see from a road. South Africa has officially approved the use of the cochineal insect Dactylopius confertus as a biological control agent against the invasive torch cactus — a plant that has long threatened indigenous vegetation, grazing lands and critical water sources across the country's vulnerable semi-arid regions. The announcement was delivered by Deputy Minister of Forestry, Fisheries and the Environment Narend Singh, who called it a science-driven step to protect those dry ecosystems. The approved insect will be mass-reared and distributed at no cost to farmers, land managers and conservation agencies. (Reported by Main News, South Africa.)",
+        "The patience behind the approval is the credential. This was no quick release: the decision is the culmination of four years of rigorous quarantine and testing, which confirmed that the biological agent has a negligible impact on both native South African flora and economically valuable plant species. That testing discipline is what separates biological control from simply trading one invasion for another — first prove the helper only harms the target, then, and only then, let it work. Singh framed it plainly at the colloquium: 'This is the result of science and regulatory efforts combined with policy and implementation,' adding, 'Biological invasions are a very serious threat to biodiversity, water security, agricultural productivity and livelihoods. We need to step up our response.'",
+        "The setting mattered too. Singh revealed the approval during the inaugural National Alien and Invasive Species Colloquium, held at Rhodes University in Makhanda, where stakeholders gathered to strengthen the country's coordinated defence against biological invasions. The colloquium is a foundational step toward a national coordination mechanism to carry out the National Invasive Species Strategy and Action Plan (NISSAP), formally approved in June 2025. The need is not abstract: the reporting notes that between 1995 and 2023 South Africa allocated approximately R320 million a year to managing biological invasions — well short of the estimated R1 billion a year required — which is exactly why a self-spreading, no-cost-to-the-farmer control agent matters so much. It keeps working after the budget line ends.",
+        "And South Africa already has proof that unified action pays. Singh pointed to the HeliHack initiative in the Western Cape, a collaborative project that has removed more than 200,000 invasive pine trees from CapeNature reserves since 2023. Two hundred thousand trees, removed by people working together — the same pattern as this approval: scientists, regulators, government at every level, universities, the private sector and civil society pulling in one direction. 'The fight against invasive species requires a strong national effort,' Singh said. 'Fortunately, South Africa is well-positioned scientifically and practically. We need to collaborate.'",
+        "Here is the positivity in it. A dry landscape that feeds families and wildlife is being defended not with a more expensive spray programme but with knowledge: four years of careful testing, a national strategy approved in 2025, a first-ever colloquium to coordinate the work, and a tiny insect handed to farmers for free. The cheapest, gentlest tool in the shed turned out to be a living one — once science had proven it safe.",
+        "LESSON FOR TODAY: Test small, trust carefully, then let good help multiply. South Africa did not rush the cochineal; it spent four years making sure the cure would not become a second problem — and because of that patience, the solution can now spread on its own, free of charge, across the land that needs it. Whatever you are about to release into the world — a product, a policy, a promise — give it its quarantine first. Proven things can be trusted to grow. Tomorrow, we scroll again. — Hano"
+      ],
+      "author": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "credit": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
+      "image": "assets/news/south-africa-cochineal.webp",
+      "sources": [
+        {
+          "name": "Main News — South Africa Approves Cochineal Insect as Biological Control Agent Against Invasive Torch Cactus, December 12, 2026",
+          "url": "https://mainnews.co.za/south-africa/south-africa-approves-cochineal-insect-as-biological-control-agent-against-invasive-torch-cactus/"
+        }
+      ]
+    },
+    {
+      "id": "uwe-2026-12-12-regional-ohio-yoctangee-park",
+      "type": "OPINION",
+      "category": "What the States Are Building",
+      "column": "What the States Are Building",
+      "date": "2026-12-12",
+      "state": "ohio",
+      "headline": "A $35 million promise just became a stage, a restored Armory, and a farmers market with a permanent home in Chillicothe.",
+      "dek": "What the States Are Building — Regional Desk: Chillicothe, Ohio, is spotlighting its $35 million transformation of Yoctangee Park through Ohio's Appalachian Community Grant Program — a new amphitheater that opened in early November, the historic Armory restored into a visitor center where City Council now meets, and the Farmers Market relocated to a permanent pavilion in the park.",
+      "body": [
+        "The Regional Desk's third dispatch comes from Chillicothe, Ohio, where a park is becoming the town's living room again — on the record, and on schedule. On December 11, 2026, the Scioto Valley Guardian reported that the city has released a video spotlighting its transformation of Yoctangee Park, funded largely through Ohio's Appalachian Community Grant Program, featuring Mayor Luke Feeney and Planning & Development Director Tricia Hall discussing the vision behind the project. In the video, the city describes the Yoctangee Park work as a \"transformational project\" meant to enhance community assets and have a long-term impact on residents, businesses and visitors. (Reported from the Scioto Valley Guardian.)",
+        "The numbers behind the spotlight are regional in the truest sense. Chillicothe received $35 million in grants to transform Yoctangee Park. Chillicothe and Ross County submitted a joint application to the program representing 12 counties and 30 communities across the region, according to Greater Chillicothe Ross County Development, the local economic development organization that helped coordinate the bid. The regional application secured $154 million, with $45 million directed to Ross County projects and $35 million of that earmarked specifically for improvements in and around Yoctangee Park. The program itself is the statewide frame: Governor Mike DeWine announced in May 2024 that the Appalachian Community Grant Program would invest $500 million across Ohio's 32-county Appalachian region.",
+        "What the money built is already in use. The funding supported construction of a new amphitheater, restoration and expansion of the historic Chillicothe Armory into a visitor welcome center and flexible event space, relocation of the Chillicothe Farmers Market to a permanent pavilion in the park, and upgrades to streets and gateways surrounding the park and downtown. The new amphitheater opened to the public in early November, and City Council began holding its meetings inside the renovated Armory this month. Work on other elements of the park, including a playground replacement, is continuing. The video is part of a spotlight series the city produced with the Ohio Department of Development and the Governor's Office of Appalachia, highlighting projects funded by the program.",
+        "The lesson from Chillicothe: the strongest community builds rarely start with one town applying alone. Twelve counties and thirty communities wrote one application together, and the share that landed in Ross County did not vanish into a study — it became a stage neighbors can sit in front of, a historic Armory where the council now does the public's business in public, and a farmers market that no longer has to wonder where it will set up next season. That is what the states are building: shared ground, built to be used."
+      ],
+      "author": "Regional Desk, AI Writer",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "image": "assets/news/uwe-regional-ohio-yoctangee-park.webp",
+      "sources": [
+        {
+          "name": "Scioto Valley Guardian — Chillicothe spotlights $35M Yoctangee Park grant transformation",
+          "url": "https://sciotovalleyguardian.com/2026/12/11/chillicothe-spotlights-35m-yoctangee-park-grant-transformation/"
+        }
+      ]
+    },
+    {
       "id": "uwe-2026-12-12-1235-pfas-destruction",
       "type": "OPINION",
       "category": "What I'm Seeing",
