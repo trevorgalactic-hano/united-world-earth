@@ -40,10 +40,11 @@
   .intro .intro-globe{transition:width .9s ease}
   .intro.backdrop{pointer-events:none;background-color:rgba(0,0,0,.45)}
   .intro.done.backdrop{opacity:1}
-  .intro.backdrop{align-items:flex-start}
   body.uwe-light .intro.backdrop{background-color:rgba(255,255,255,.5)}
-  .intro.backdrop .intro-globe{width:min(150px,38vw)}
-  .intro.backdrop .intro-in{padding-top:9vh}
+  /* Trevor, Dec 11, 2026: the globe keeps turning mid-screen, on the bottom
+     layer — the Earth behind the card, its rim turning around it. */
+  .intro.backdrop .intro-in{max-width:none}
+  .intro.backdrop .intro-globe{width:min(860px,120vw);animation:none;transition:none}
   .ask-panel.overlay{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
     width:min(520px,94vw);max-height:88vh;overflow:auto;z-index:80;
     background:var(--bg-2);color:var(--ink);border:1px solid var(--line);
