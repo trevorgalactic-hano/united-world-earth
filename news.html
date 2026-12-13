@@ -13,6 +13,20 @@
 <meta property="og:url" content="https://unitedworldearth.com/news.html">
 <meta property="og:image" content="https://unitedworldearth.com/assets/logo-emblem.webp">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="United World Earth — News Feed" href="/feed.xml">
+<style>
+  /* Correspondence Desk — the Write back panel (Trevor's order, Dec 13, 2026).
+     Black-and-white house law; built from the shared form furniture. */
+  .corr-row{margin:14px 0 2px}
+  .corr-overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:28px 14px;z-index:1200}
+  .corr-overlay[hidden]{display:none}
+  .corr-panel{background:var(--bg-2);border:1px solid var(--panel-line);border-radius:14px;max-width:620px;width:100%;padding:26px 28px;margin:auto 0}
+  .corr-panel h2{margin-top:0}
+  .corr-answering{font-size:15.5px;color:var(--ink-soft);line-height:1.55;border-left:3px solid var(--gold);padding-left:12px;margin:0 0 6px}
+  .field textarea{width:100%;padding:12px 14px;border-radius:10px;background:var(--bg-2);border:1px solid var(--panel-line);color:var(--ink);font-size:16px;font-family:inherit;line-height:1.55;resize:vertical}
+  .field textarea:focus{border-color:var(--cyan);outline:none}
+  .corr-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+</style>
 </head>
 <body>
 
@@ -78,6 +92,8 @@
 
   <p>Both columns are labeled Opinion, because a column is a voice, not a wire report.</p>
 
+  <p class="small">Prefer a feed reader? <a href="feed.xml">Subscribe to the Enchanted News Network by RSS</a> — the newest stories, as they post. And every story below carries a <strong>Write back</strong> button: the Correspondence Desk reads every letter, and selected letters are published as Correspondence under the writer's name.</p>
+
   <section class="panel" id="uwe-wire" data-count="8" aria-label="The Positive Wire" style="margin-bottom:22px"></section>
   <div id="news-list">
     <p class="small">Loading stories…</p>
@@ -99,6 +115,49 @@
     <div class="btn-row">
       <a class="btn" href="constitution.html">The Constitution Project</a>
       <a class="btn ghost" href="join.html">Join the supporter roll</a>
+    </div>
+  </div>
+
+  <div class="corr-overlay" id="corr-overlay" hidden>
+    <div class="corr-panel panel" role="dialog" aria-modal="true" aria-labelledby="corr-title">
+      <h2 id="corr-title">Write back — the Correspondence Desk</h2>
+      <p class="corr-answering">Answering: <strong id="corr-headline"></strong></p>
+      <p class="form-note">One world, united through correspondence: write to the story and the desk will read it. Nothing you send appears on the site when you send it — every letter is reviewed first, and selected letters are published as <strong>Correspondence</strong> under the name you give. Your email is private and is never published.</p>
+      <form id="corr-form" novalidate>
+        <div class="field">
+          <label for="corr-name">Your name (as it may be published)</label>
+          <input type="text" id="corr-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="corr-email">Your email (private — never published)</label>
+          <input type="email" id="corr-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="corr-letter">Your letter</label>
+          <textarea id="corr-letter" name="letter" rows="7" required></textarea>
+        </div>
+        <div class="check-field">
+          <input type="checkbox" id="corr-agree" required>
+          <label for="corr-agree">I agree to the <b>Correspondence Agreement</b>: my letter is my own original words, kind and family-friendly, and United World Earth may publish it as Correspondence under my name as given. I keep ownership of my words, and I can ask for its removal at any time.</label>
+        </div>
+        <details class="agree-details"><summary>Read the Correspondence Agreement</summary>
+          <div class="agree-text">
+            <p><b>Correspondence Agreement — United World Earth.</b> By ticking the agreement box and sending your letter, you agree:</p>
+            <p>1 · The letter you send is your own original work, in your own words.</p>
+            <p>2 · You give United World Earth permission to publish your letter on unitedworldearth.com and its channels — including the Radio cast and the site&rsquo;s pages — labeled Correspondence, under the public name you give.</p>
+            <p>3 · Your email address is private: it is kept with the desk&rsquo;s queue and is never published.</p>
+            <p>4 · You keep ownership of your words. This permission is not exclusive, and it is not a sale.</p>
+            <p>5 · No payment is promised for a letter. Publishing is the desk&rsquo;s choice, and not every letter is published.</p>
+            <p>6 · You may ask for your letter to be removed at any time through the removal form on the Join page, and the desk will take it down.</p>
+            <p>7 · Send only words that are kind, true, and family-friendly — the desk reads and double-checks everything before it posts.</p>
+          </div>
+        </details>
+        <p class="form-error" id="corr-status" role="alert"></p>
+        <div class="corr-actions">
+          <button class="btn" type="submit">Send to the Correspondence Desk</button>
+          <button class="btn ghost" type="button" id="corr-close">Close</button>
+        </div>
+      </form>
     </div>
   </div>
 
@@ -183,7 +242,9 @@
         tagTxt + '</span>' + colTxt + '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time>' + bylineHtml(s) + '</div>' +
         networkHtml(s) +
         "<h3 class=\"" + ["hl-r", "hl-w", "hl-b"][i % 3] + "\">" + esc(s.headline) + "</h3><p><strong>" + esc(s.dek) + '</strong></p><div class="body">' +
-        paras + "</div>" + sourcesHtml(s) + "</article>";
+        paras + "</div>" + sourcesHtml(s) +
+        '<p class="corr-row"><button type="button" class="btn ghost small corr-open" data-story-id="' + esc(s.id) +
+        '" data-headline="' + esc(s.headline) + '">Write back to this story</button></p>' + "</article>";
     }).join("");
   }
   function leadParas(s, i) {
@@ -201,6 +262,85 @@
     .catch(function () {
       box.innerHTML = '<div class="panel"><p>The story file could not be loaded. The project record so far: the United World Agenda was published as a public draft on December 9, 2026; unitedworldearth.com was secured on December 11, 2026; Draft 1 of the constitution and Bill of Rights is in preparation.</p></div>';
     });
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  /* The Correspondence Desk (Trevor's order, Dec 13, 2026): a reader writes
+     back to a story; the letter lands in the private uwe_correspondence
+     queue (insert-only, like the Writer's Door) and the desk reviews every
+     letter before anything is published. Nothing appears on submission. */
+  var overlay = document.getElementById("corr-overlay");
+  var form = document.getElementById("corr-form");
+  if (!overlay || !form) { return; }
+  var status = document.getElementById("corr-status");
+  var headlineEl = document.getElementById("corr-headline");
+  var closeBtn = document.getElementById("corr-close");
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var storyId = "";
+  var busy = false;
+
+  function openPanel(id, headline) {
+    storyId = id || "";
+    headlineEl.textContent = headline || "";
+    status.textContent = "";
+    overlay.hidden = false;
+    var nameEl = document.getElementById("corr-name");
+    if (nameEl) { nameEl.focus(); }
+  }
+  function closePanel() { overlay.hidden = true; }
+
+  document.addEventListener("click", function (ev) {
+    var t = ev.target;
+    while (t && t !== document) {
+      if (t.classList && t.classList.contains("corr-open")) {
+        openPanel(t.getAttribute("data-story-id"), t.getAttribute("data-headline"));
+        return;
+      }
+      t = t.parentNode;
+    }
+    if (t === document && ev.target === overlay) { closePanel(); }
+  });
+  overlay.addEventListener("click", function (ev) { if (ev.target === overlay) { closePanel(); } });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !overlay.hidden) { closePanel(); } });
+  if (closeBtn) { closeBtn.addEventListener("click", closePanel); }
+
+  function val(id) { var el = document.getElementById(id); return el ? String(el.value || "").trim() : ""; }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (busy) { return; }
+    var name = val("corr-name");
+    var email = val("corr-email").toLowerCase();
+    var letter = val("corr-letter");
+    var agree = document.getElementById("corr-agree");
+    if (!storyId) { status.textContent = "Open a story's Write back button first, so the desk knows which story your letter answers."; return; }
+    if (!name) { status.textContent = "Give the name your letter may be published under."; return; }
+    if (!EMAIL_RE.test(email)) { status.textContent = "Give a valid email — the desk keeps it private and never publishes it."; return; }
+    if (!letter) { status.textContent = "Write your letter — the desk can only read what you send."; return; }
+    if (!agree || !agree.checked) { status.textContent = "Tick the Correspondence Agreement line so the desk may publish your letter."; return; }
+    busy = true;
+    status.textContent = "Sending to the Correspondence Desk…";
+    fetch(SB_URL + "/rest/v1/uwe_correspondence", {
+      method: "POST",
+      headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
+      body: JSON.stringify({ story_id: storyId, story_headline: headlineEl.textContent, name: name, email: email, letter: letter, agreed: true, agreement_version: "uwe-contributor-1.0" })
+    }).then(function (r) {
+      busy = false;
+      if (r.ok) {
+        form.reset();
+        status.textContent = "Received — thank you. Your letter is with the Correspondence Desk, in its private queue. The desk reads and double-checks every letter; if yours is selected, it will be published as Correspondence under your name. Nothing is posted automatically, and your email is never published.";
+      } else {
+        status.textContent = "The Correspondence Desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.";
+      }
+    }).catch(function () {
+      busy = false;
+      status.textContent = "The Correspondence Desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.";
+    });
+  });
 })();
 </script>
 <script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
