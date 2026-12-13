@@ -42,16 +42,17 @@
     + "#mg-panel.open{display:flex}"
     + "#mg-head{background:#000;color:#fff;padding:12px 14px}"
     + "#mg-head .mg-wand{font-size:26px;line-height:1;display:block}"
-    + "#mg-log{flex:1;overflow-y:auto;padding:12px;background:#f7f7f7}"
+    + "#mg-log{flex:1;overflow-y:auto;padding:12px;background:#f7f7f7;display:none}"
+    + "#mg-log.mg-show{display:block;animation:mgReveal .5s ease-out,mgShimmer 1.2s ease-out}"
+    + "@keyframes mgReveal{from{opacity:0;transform:scale(.96) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}"
+    + "@keyframes mgShimmer{0%{box-shadow:inset 0 0 0 rgba(0,0,0,0)}35%{box-shadow:inset 0 0 28px rgba(0,0,0,.16)}100%{box-shadow:inset 0 0 0 rgba(0,0,0,0)}}"
+    + "@media (prefers-reduced-motion: reduce){#mg-log.mg-show{animation:none}}"
     + ".mg-msg{max-width:88%;padding:9px 12px;border-radius:10px;margin:0 0 10px;font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-wrap:break-word}"
     + ".mg-bot{background:#fff;border:1px solid #bbb}"
     + ".mg-user{background:#000;color:#fff;margin-left:auto}"
     + ".mg-msg a{color:inherit;text-decoration:underline}"
     + ".mg-msg audio{width:100%;margin-top:6px}"
     + ".mg-readhere{display:inline-block;margin-top:6px;background:#fff;color:#000;border:1px solid #000;border-radius:999px;padding:4px 12px;font:600 12px Georgia,serif;cursor:pointer}"
-    + "#mg-chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px;background:#fff;border-top:1px solid #ddd}"
-    + "#mg-chips button{background:#fff;border:1px solid #000;border-radius:999px;padding:5px 11px;font:13px Georgia,serif;cursor:pointer}"
-    + "#mg-chips button:hover{background:#000;color:#fff}"
     + "#mg-row{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #000}"
     + "#mg-in{flex:1;padding:10px;border:1px solid #000;border-radius:8px;font:15px Georgia,serif}"
     + "#mg-send{background:#000;color:#fff;border:1px solid #000;border-radius:8px;padding:10px 16px;font:600 14px Georgia,serif;cursor:pointer}"
@@ -76,15 +77,22 @@
   panel.innerHTML = ""
     + '<div id="mg-head"><span class="mg-wand">\uD83E\uDE84</span></div>'
     + '<div id="mg-log" aria-live="polite"></div>'
-    + '<div id="mg-chips"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
     + '<div id="mg-foot">Shield on — Clean Screen both ways \u00B7 sources shown \u00B7 nothing tracked \u00B7 Trained by HANO T \u00B7 American Super Intelligence Project <button id="mg-stop" type="button">Stop</button></div>';
   document.body.appendChild(panel);
 
   var log = panel.querySelector("#mg-log");
   var input = panel.querySelector("#mg-in");
-  var chipsEl = panel.querySelector("#mg-chips");
   var greeted = false;
+  /* The response box stays hidden until the first question is asked in
+     this panel session; then it magically opens with the exchange — the
+     question and its answer together (Trevor's order, Dec 13, 2026). */
+  var logShown = false;
+  function revealLog() {
+    if (logShown) { return; }
+    logShown = true;
+    log.classList.add("mg-show");
+  }
 
   function say(text, who, html) {
     var d = document.createElement("div");
@@ -94,23 +102,6 @@
     log.scrollTop = log.scrollHeight;
     return d;
   }
-  function chip(label, q) {
-    var b = document.createElement("button");
-    b.type = "button";
-    b.textContent = label;
-    b.addEventListener("click", function () { ask(q); });
-    chipsEl.appendChild(b);
-  }
-  chip("Latest news", "__news");
-  chip("Search the clean web", "__search");
-  chip("Bring the media", "__media");
-  chip("What is the Coin?", "What is United World Earth Coin?");
-  chip("How do I join?", "How do I join?");
-  chip("How do I earn coins?", "How do I earn coins?");
-  chip("What is TNT OS?", "What is TNT OS?");
-  chip("Magic's learning", "__learn");
-  chip("What is this page?", "What is this page?");
-
   /* The Teachings — the trainable layer. The house teaches Magic by editing
      data/magic-teachings.json; those answers outrank the built-in knowledge.
      Trevor, Dec 12, 2026: Magic is a self-training, self-updating super
@@ -179,7 +170,7 @@
         + "\n\u2022 The desk's record in reach: " + (list ? list.length : 0) + " stories, renewed as the desk posts"
         + "\n\u2022 Answered on this device: " + LEARN.a
         + "\n\u2022 Still learning: " + (LEARN.u.length ? LEARN.u.join(" \u00B7 ") : "nothing outstanding — ask me something new and watch the list work")
-        + "\nThe record never leaves your device; nothing is sent or tracked. HANO T teaches from the still-learning list. And the Stop button halts my updating and learning whenever you say.";
+        + "\nThe record itself never leaves your device — the counts and the still-learning list stay with you. But when a question defeats me, the question — its words only, with the page's name, never anything about you — is noted to the house desk, and HANO T teaches me its answer from the still-learning list; then I update myself with it. And the Stop button halts my updating and learning whenever you say.";
       say(lines, "bot");
     });
   }
@@ -548,6 +539,7 @@
      the Positive Wire, then the clean web — with the Clean Screen throughout. */
   window.UWE_MAGIC_ANSWER = function (q, emit) { answer(q, emit); };
   function ask(q) {
+    revealLog();
     if (q !== "__news" && q !== "__media" && q !== "__search") { say(q, "user"); }
     answer(q);
   }
