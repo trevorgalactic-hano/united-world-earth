@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quantum Search Engine | United World Earth</title>
-<meta name="description" content="The Quantum Search Engine — search the filtered, clean, positive internet. Every result verified and sourced by the house.">
+<meta name="description" content="The Quantum Search Engine — search the filtered, clean, positive internet: the house's verified record and admitted public sources, every result carrying its source.">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
 </head>
@@ -44,6 +44,7 @@
     </nav>
   </div>
 </header>
+<p class="paper-dateline"><span class="pd-sec">QUANTUM SEARCH</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
 
 <style>
   body{background:#000}
@@ -64,21 +65,28 @@
   #quantum-results{max-width:760px;margin:14px auto 0;padding:0 16px}
   #quantum-results .panel{background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.25);color:#fff}
   #quantum-results a{color:#fff}
+  #quantum-web{max-width:760px;margin:18px auto 0;padding:0 16px}
+  #quantum-web .panel{background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.25);color:#fff}
+  #quantum-web a{color:#fff}
+  .quantum-web-head{font-family:Georgia,serif;font-weight:600;font-size:17px;letter-spacing:.18em;text-align:center;color:#fff;margin:26px 0 6px}
+  .quantum-web-note{text-align:center;color:rgba(255,255,255,.6);font:13.5px Georgia,serif;line-height:1.6;margin:0 0 14px}
+  .quantum-web-wait{text-align:center;color:rgba(255,255,255,.65);font:14px Georgia,serif}
 </style>
 <canvas id="search-stars" aria-hidden="true"></canvas>
 <main class="wrap search-wrap">
   <div class="search-screen">
     <h1>Quantum Search Engine</h1>
-    <p class="quantum-line">Search the filtered, clean, positive internet — every result verified and sourced by the house.</p>
+    <p class="quantum-line">Search the filtered, clean, positive internet — the house’s own verified record, and admitted public sources beyond it. Every result carries its source.</p>
     <p class="quantum-marks">0I.I0.I0 · .Search. · 0..0</p>
     <form class="search-form" id="quantum-form" role="search">
       <input type="search" id="quantum-q" name="q" autocomplete="off" placeholder="Search" aria-label="Search the filtered, clean, positive internet">
       <button class="search-go" type="submit">Search</button>
     </form>
-    <p class="quantum-laws">CLEAN SCREEN ON · POSITIVE, VERIFIED SOURCES ONLY<br>EVERY RESULT CARRIES ITS SOURCE · NOTHING TRACKED</p>
+    <p class="quantum-laws">CLEAN SCREEN ON · POSITIVE, VERIFIED SOURCES ONLY<br>EVERY RESULT CARRIES ITS SOURCE · NOTHING TRACKED<br>THE WIDER INTERNET IS SEARCHED THROUGH ADMITTED PUBLIC SOURCES ONLY —<br>WIKIPEDIA · OPEN LIBRARY · NASA · CROSSREF · OPENSTREETMAP —<br>ILLICIT WEBSITES ARE NEVER ADMITTED · THE SHIELD SCREENS EVERY RESULT</p>
   </div>
   <p id="quantum-status" role="status" aria-live="polite"></p>
   <section id="quantum-results" aria-label="Quantum search results"></section>
+  <section id="quantum-web" aria-label="Wider internet results — filtered clean"></section>
 </main>
 
 <footer class="site-footer">
