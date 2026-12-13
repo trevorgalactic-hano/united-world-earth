@@ -65,11 +65,36 @@
   function words(q) {
     return String(q || "").toLowerCase().split(/[^a-z0-9]+/).filter(function (w) { return w.length >= 2; });
   }
+  /* WHOLE-WORD MATCHING (Trevor's order, Dec 13, 2026, 13:50 CT): a
+     query term matches only where it stands as a whole word — not
+     preceded or followed by a letter — never as a substring inside a
+     longer word ("mars" must not catch "marshes" or "Marshall"). No
+     stemming, no plural expansion: whole words only. This governs
+     every relevance decision in the house search — scoring and
+     snippet selection alike. (The Clean Screen above is a safety
+     screen, not relevance matching, and is untouched.) */
+  function isWordAt(h, i, w) {
+    var before = i === 0 ? "" : h.charAt(i - 1);
+    var after = h.charAt(i + w.length);
+    return !/[a-z]/.test(before) && !/[a-z]/.test(after);
+  }
   function count(hay, w) {
     if (!hay) { return 0; }
     var h = String(hay).toLowerCase(), n = 0, i = 0;
-    while ((i = h.indexOf(w, i)) !== -1) { n++; i += w.length; }
+    while ((i = h.indexOf(w, i)) !== -1) {
+      if (isWordAt(h, i, w)) { n++; }
+      i += 1;
+    }
     return n;
+  }
+  function wordIndex(hay, w) {
+    if (!hay) { return -1; }
+    var h = String(hay).toLowerCase(), i = 0;
+    while ((i = h.indexOf(w, i)) !== -1) {
+      if (isWordAt(h, i, w)) { return i; }
+      i += 1;
+    }
+    return -1;
   }
 
   /* Importance — the philosophy of wire/crawl.py's scorer, mirrored (not
@@ -299,8 +324,8 @@
 
   function snippet(item, ws) {
     var lead = item.lead || "";
-    var low = lead.toLowerCase(), at = -1;
-    ws.forEach(function (w) { var i = low.indexOf(w); if (i !== -1 && (at === -1 || i < at)) { at = i; } });
+    var at = -1;
+    ws.forEach(function (w) { var i = wordIndex(lead, w); if (i !== -1 && (at === -1 || i < at)) { at = i; } });
     if (at !== -1) {
       var s = lead;
       if (at > 60) { s = "…" + lead.slice(at - 50); }
@@ -308,8 +333,8 @@
     }
     /* No lead hit — take a window of the full text around the first hit,
        and only if the window itself passes the Clean Screen. */
-    var text = item.text || "", tlow = text.toLowerCase(), tat = -1;
-    ws.forEach(function (w) { var i = tlow.indexOf(w); if (i !== -1 && (tat === -1 || i < tat)) { tat = i; } });
+    var text = item.text || "", tat = -1;
+    ws.forEach(function (w) { var i = wordIndex(text, w); if (i !== -1 && (tat === -1 || i < tat)) { tat = i; } });
     if (tat !== -1) {
       var start = Math.max(0, tat - 50);
       var win = (start > 0 ? "…" : "") + text.slice(start, start + 200) + (text.length > start + 200 ? "…" : "");
