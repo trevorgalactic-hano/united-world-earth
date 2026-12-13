@@ -46,6 +46,7 @@
     <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
   </div>
 </header>
+<p class="paper-dateline"><span class="pd-sec">SYSTEMS</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
 
 <main class="wrap">
 
@@ -458,8 +459,7 @@
   $("dw-save").addEventListener("click", function () { this.href = canvas.toDataURL("image/png"); });
 
   /* ---------- Program ---------- */
-  var EXAMPLE = "<!DOCTYPE html>\n<html>\n<head><meta charset='utf-8'><title>My first EarthNET program</title></head>\n<body style='font-family:Georgia,serif;background:#ffffff;color:#111;padding:24px'>\n<h1>Hello from EarthNET</h1>\n<p id='line'>Press the button.</p>\n<button onclick='press()'>Press me</button>\n<script>\nvar n = 0;\nfunction press() {\n  n = n + 1;\n  document.getElementById('line').textContent = 'You pressed it ' + n + ' time' + (n === 1 ? '' : 's') + '.';\n}\n<\/script>\n<script src="assets/magic-assistant.js" defer></script>
-</body>\n</html>";
+  var EXAMPLE = "<!DOCTYPE html>\n<html>\n<head><meta charset='utf-8'><title>My first EarthNET program</title></head>\n<body style='font-family:Georgia,serif;background:#ffffff;color:#111;padding:24px'>\n<h1>Hello from EarthNET</h1>\n<p id='line'>Press the button.</p>\n<button onclick='press()'>Press me</button>\n<script>\nvar n = 0;\nfunction press() {\n  n = n + 1;\n  document.getElementById('line').textContent = 'You pressed it ' + n + ' time' + (n === 1 ? '' : 's') + '.';\n}\n<\/script>\n<script src='assets/magic-assistant.js' defer><\/script>\n</body>\n</html>";
   var pgCode = $("pg-code");
   pgCode.value = EXAMPLE;
   $("pg-example").addEventListener("click", function () { pgCode.value = EXAMPLE; });
