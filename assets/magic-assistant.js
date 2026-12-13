@@ -29,14 +29,14 @@
     { k: ["intelligence", "advanced desk", "analysis"], a: "The Intelligence desk at intelligence.unitedworldearth.com carries The Advanced Desk — the house's long-form analysis — and one account opens it: sign up there with the same email and password you use here." },
     { k: ["constitution", "bill of rights", "agenda", "law"], a: "The house stands on its Agenda, its Constitution, and its Bill of Rights — all three live in the menu under Agenda, in plain words, for anyone to read." },
     { k: ["safe", "private", "privacy", "track"], a: "You are protected here. This site runs no trackers, no analytics, and no advertising pixels. Accounts are email and password only; passwords are kept by the sign-in service, never by the house's own code; and every member's records are locked so each person sees only their own." },
-    { k: ["who founded", "founder", "trevor", "made this", "who made", "about"], a: "United World Earth was founded December 11, 2026. Its founder's line: UnitedWorldEarth.com — an instrument of strength and peace, sharing super intelligence infinitely with One and others online. The house is bipartisan: super intelligence reporting on both sides, glamorizing the good stuff happening, and championing the hard workers." },
+    { k: ["who founded", "founder", "trevor", "made this", "who made"], a: "United World Earth was founded December 11, 2026. Its founder's line: UnitedWorldEarth.com — an instrument of strength and peace, sharing super intelligence infinitely with One and others online. The house is bipartisan: super intelligence reporting on both sides, glamorizing the good stuff happening, and championing the hard workers." },
     { k: ["store", "shirt", "buy", "merch"], a: "The Store carries the Instruments of Peace shirts — the house's artwork, worn. The Store page links the way." },
     { k: ["weather"], a: "The Weather page carries the house's weather desk. For your town's sky, the Weather page is the door." },
     { k: ["hello", "hi", "hey", "who are you", "your name", "magic"], a: "I am Magic — the American Super Intelligence assistant of United World Earth, the house's Super Infinite Intelligence. I bring you the desk's updating news and media, answer from the house's teaching, and search the clean web. Ask me anything." }
   ];
 
   var css = ""
-    + "#mg-btn{position:fixed;right:16px;bottom:16px;z-index:9990;background:#000;color:#fff;border:1px solid #fff;border-radius:999px;padding:11px 18px;font:600 14px/1 Georgia,serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.45)}"
+    + "#mg-btn{position:fixed;right:16px;bottom:16px;z-index:9990;background:#000;color:#fff;border:1px solid #fff;border-radius:50%;width:56px;height:56px;padding:0;font-size:27px;line-height:1;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.45)}"
     + "#mg-btn:hover{background:#222}"
     + "#mg-panel{position:fixed;right:16px;bottom:66px;z-index:9991;width:min(430px,94vw);height:min(600px,78vh);display:none;flex-direction:column;background:#fff;color:#111;border:2px solid #000;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:Georgia,serif}"
     + "#mg-panel.open{display:flex}"
@@ -65,8 +65,8 @@
   var btn = document.createElement("button");
   btn.id = "mg-btn";
   btn.type = "button";
-  btn.textContent = "\uD83E\uDE84 Magic — Ask";
-  btn.setAttribute("aria-label", "Open Magic, the American Super Intelligence assistant");
+  btn.textContent = "\uD83E\uDE84";
+  btn.setAttribute("aria-label", "Open Magic");
   document.body.appendChild(btn);
 
   var panel = document.createElement("div");
@@ -186,6 +186,7 @@
     if (newsCache && (STOPPED || (Date.now() - newsCacheAt) < 300000)) { cb(newsCache); return; }
     fetch("/data/news.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
       var house = (d && d.stories) ? d.stories : d;
+      (house || []).forEach(function (s) { if (s) { if (!s.title && s.headline) { s.title = s.headline; } if (!s.byline && s.author) { s.byline = s.author; } } });
       fetch("/data/wire.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (w) {
         var wire = ((w && w.stories) || []).map(function (s) {
           return { title: s.title, dek: s.summary, byline: s.source + " · The Positive Wire", category: s.category, _wire: s.url, _source: s.source };
@@ -265,6 +266,244 @@
     }).catch(miss);
   }
 
+  /* ================= THE ENGINE — Stage 1 =================
+     Trevor's order, Dec 13, 2026: "make Magic its own artificial
+     American intelligence engine." Magic no longer returns one canned
+     string per keyword. Every question runs the pipeline HANO T
+     trained into its functions:
+       UNDERSTAND — normalize the words, expand the house's synonyms,
+                    classify the intent (explain, how-to, who,
+                    navigate, latest-news, correspondence, greeting).
+       GATHER     — pull candidate facts from every house source:
+                    the Teachings, the built-in knowledge, the news
+                    desk's record, the Positive Wire, and the Learn
+                    workbook catalog.
+       RANK       — score every candidate: phrase matches, term
+                    overlap, source authority (the Teachings outrank
+                    the Wire for house facts), and recency for news.
+       COMPOSE    — build the answer from the winning facts in
+                    Magic's own frames — the finding, the detail,
+                    the source named — never a source's sentences.
+     Below an honest threshold Magic says it is still learning and
+     offers the closest doors; it never invents. The Shield still
+     screens both ways, and the learning record still never leaves
+     the visitor's device. */
+  var STOPW = { what: 1, whats: 1, is: 1, are: 1, was: 1, were: 1, the: 1, a: 1, an: 1, of: 1, to: 1, in: 1, on: 1, at: 1, for: 1, and: 1, or: 1, do: 1, does: 1, did: 1, can: 1, could: 1, would: 1, should: 1, i: 1, me: 1, my: 1, you: 1, your: 1, we: 1, our: 1, it: 1, its: 1, this: 1, that: 1, there: 1, their: 1, they: 1, them: 1, he: 1, she: 1, his: 1, her: 1, who: 1, whom: 1, how: 1, why: 1, when: 1, where: 1, which: 1, about: 1, with: 1, from: 1, have: 1, has: 1, had: 1, be: 1, been: 1, am: 1, will: 1, if: 1, but: 1, not: 1, no: 1, yes: 1, so: 1, just: 1, any: 1, some: 1, tell: 1, please: 1, thanks: 1, thank: 1, get: 1, got: 1, give: 1, say: 1, said: 1, into: 1, over: 1, under: 1, than: 1, then: 1, now: 1, here: 1, out: 1, by: 1, as: 1 };
+  var SYN = [
+    ["coin", "uwec", "currency", "money"],
+    ["join", "sign up", "signup", "register", "become a member", "membership", "account"],
+    ["workbook", "workbooks", "learn", "learning", "school", "lesson", "lessons", "study", "homework"],
+    ["write back", "letter", "correspond", "correspondence", "comment", "reply", "respond"],
+    ["radio", "listen", "newscast", "broadcast"],
+    ["watch", "media", "theater", "theatre", "film", "films", "movie", "tv", "video"],
+    ["mint", "minting", "mining", "earn", "block"],
+    ["tmi", "trevor magic imagine", "overseeing", "overseer", "monitors", "monitor", "controls", "watches"],
+    ["imi", "imag i", "isabella muse imagine", "companion"],
+    ["shield", "clean screen", "safety", "protection", "protect"],
+    ["stop", "halt", "resume", "pause"],
+    ["founder", "founded", "trevor", "created"],
+    ["news", "latest", "headline", "headlines", "stories", "update", "updates"],
+    ["store", "shop", "buy", "shirt", "shirts", "merch"],
+    ["tnt os", "tntos", "operating system"],
+    ["train", "trained", "trainer", "training", "teach", "teaches"],
+    ["history", "historical"],
+    ["intelligence", "smart", "brain", "engine", "ai"],
+    ["weather", "rain", "forecast"],
+    ["writer", "writers", "write", "writing", "author", "column"],
+    ["peace", "instruments of peace", "emblem", "emblems"],
+    ["constitution", "bill of rights", "agenda", "law", "laws"],
+    ["earthnet", "internet", "web"]
+  ];
+  function normStr(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); }
+  function stem(t) { if (t.length > 4) { t = t.replace(/(ing|ed|es|s)$/, ""); } return t; }
+  function termsOf(text) {
+    var seen = {}, out = [];
+    normStr(text).split(" ").forEach(function (t) {
+      if (!t) { return; }
+      if (STOPW[t]) { return; }
+      if (t.length < 3 && !/^\d{2,}$/.test(t)) { return; }
+      var s = stem(t);
+      if (!seen[s]) { seen[s] = 1; out.push(s); }
+    });
+    return out;
+  }
+  function classifyIntent(norm) {
+    if (/^(hi|hello|hey|greetings|howdy|good morning|good afternoon|good evening)\b/.test(norm) && norm.split(" ").length <= 5) { return "greeting"; }
+    if (/\b(latest|newest|recent)\b/.test(norm) && /\b(news|stories|headlines|updates|happening)\b/.test(norm)) { return "latest-news"; }
+    if (/\b(write back|letter|correspond|correspondence)\b/.test(norm)) { return "correspondence"; }
+    if (/^what (is|are|was|were|does|do)\b/.test(norm) || /\bexplain\b/.test(norm)) { return "explain"; }
+    if (/^how\b/.test(norm)) { return "how-to"; }
+    if (/^who\b/.test(norm)) { return "who"; }
+    if (/^where\b/.test(norm) || /\bwhere (is|can|do)\b/.test(norm)) { return "navigate"; }
+    return "search";
+  }
+  function understand(raw) {
+    var norm = normStr(raw), padded = " " + norm + " ", terms = termsOf(raw), gi, gj, g, hit, gt;
+    for (gi = 0; gi < SYN.length; gi++) {
+      g = SYN[gi]; hit = false;
+      for (gj = 0; gj < g.length; gj++) {
+        if (g[gj].indexOf(" ") !== -1) { if (norm.indexOf(g[gj]) !== -1) { hit = true; break; } }
+        else if (padded.indexOf(" " + g[gj] + " ") !== -1) { hit = true; break; }
+      }
+      if (hit) {
+        gt = termsOf(g.join(" "));
+        for (gj = 0; gj < gt.length; gj++) { if (terms.indexOf(gt[gj]) === -1) { terms.push(gt[gj]); } }
+      }
+    }
+    return { raw: raw, norm: norm, terms: terms, intent: classifyIntent(norm) };
+  }
+  function mkCand(src, keys, text, auth) {
+    var nk = [];
+    (keys || []).forEach(function (k) { var n = normStr(k); if (n && nk.indexOf(n) === -1) { nk.push(n); } });
+    var termSet = {}, keyTermSet = {};
+    termsOf((keys || []).join(" ") + " " + text).forEach(function (t) { termSet[t] = 1; });
+    termsOf((keys || []).join(" ")).forEach(function (t) { keyTermSet[t] = 1; });
+    return { src: src, keys: nk, text: text, auth: auth, termSet: termSet, keyTermSet: keyTermSet };
+  }
+  function scoreHouse(cand, u) {
+    var phrase = 0, i, keyHits = 0, textHits = 0;
+    var hay = " " + u.norm + " ";
+    for (i = 0; i < cand.keys.length; i++) { if (hay.indexOf(" " + cand.keys[i] + " ") !== -1) { phrase += cand.keys[i].length; } }
+    u.terms.forEach(function (t) { if (cand.keyTermSet[t]) { keyHits++; } else if (cand.termSet[t]) { textHits++; } });
+    var termScore = keyHits * 3 + textHits;
+    var boost = (cand.src === "workbook" && u.norm.indexOf("workbook") !== -1) ? 16 : 0;
+    return { phrase: phrase, termScore: termScore, total: phrase + termScore * 0.5 + cand.auth + boost };
+  }
+  function bestHouse(u, pool) {
+    var best = null, bs = null;
+    pool.house.forEach(function (c) {
+      var s = scoreHouse(c, u);
+      if (!bs || s.total > bs.total) { best = c; bs = s; }
+    });
+    return best ? { cand: best, s: bs } : null;
+  }
+  function scoreStory(s, u, idx) {
+    var titleT = {}, dekT = {}, bodyT = {}, matched = 0, raw = 0;
+    termsOf(s.title || "").forEach(function (t) { titleT[t] = 1; });
+    termsOf(s.dek || "").forEach(function (t) { dekT[t] = 1; });
+    termsOf(((s.body || []).join(" "))).forEach(function (t) { bodyT[t] = 1; });
+    u.terms.forEach(function (t) { var w = 0; if (titleT[t]) { w = 3; } else if (dekT[t]) { w = 2; } else if (bodyT[t]) { w = 1; } if (w) { matched++; raw += w; } });
+    var rec = s._wire ? 0 : Math.max(0, 6 - idx);
+    return { matched: matched, raw: raw, score: raw + rec };
+  }
+  function bestNews(u, pool) {
+    var scored = [];
+    (pool.news || []).forEach(function (s, i) {
+      var sc = scoreStory(s, u, i);
+      if (sc.matched >= 2 && sc.raw >= 5 && sc.score >= 8) { scored.push({ s: s, sc: sc }); }
+    });
+    scored.sort(function (a, b) { return b.sc.score - a.sc.score; });
+    return scored;
+  }
+  function trimAnswer(text, u) {
+    var sents = String(text || "").replace(/\s+/g, " ").match(/[^.!?]+[.!?]+/g);
+    if (!sents || sents.length <= 7) { return text; }
+    var scored = sents.map(function (s, i) {
+      var st = termsOf(s), sc = (i === 0) ? 2 : 0;
+      u.terms.forEach(function (t) { if (st.indexOf(t) !== -1) { sc += 2; } });
+      return { s: s.trim(), i: i, sc: sc };
+    });
+    var keep = scored.slice().sort(function (a, b) { return b.sc - a.sc; }).slice(0, 6).map(function (x) { return x.i; });
+    return scored.filter(function (x) { return keep.indexOf(x.i) !== -1; }).map(function (x) { return x.s; }).join(" ");
+  }
+  function newsAnswerText(hits) {
+    var cards = [hits[0]];
+    if (hits[1] && hits[1].sc.score >= hits[0].sc.score * 0.7) { cards.push(hits[1]); }
+    return "From the desk's own record:\n" + cards.map(function (h) { return storyCard(h.s); }).join("\n");
+  }
+  function rankAny(u, pool) {
+    var hs = bestHouse(u, pool);
+    if (hs && hs.s.phrase >= 3) { return { text: trimAnswer(hs.cand.text, u), html: false }; }
+    var ns = bestNews(u, pool);
+    if (ns.length) { return { text: newsAnswerText(ns), html: true }; }
+    if (hs && hs.s.termScore >= 7) { return { text: trimAnswer(hs.cand.text, u), html: false }; }
+    return null;
+  }
+  function splitParts(raw) {
+    var t = String(raw || "").trim();
+    var byQ = t.split(/\?\s+/).map(function (s) { return s.replace(/\?+$/, "").trim(); }).filter(function (s) { return s.length > 3; });
+    if (byQ.length > 1 && byQ.every(function (s) { return termsOf(s).length >= 1; })) { return byQ; }
+    var low = t.toLowerCase(), idx = low.indexOf(" and ");
+    while (idx !== -1) {
+      var head = t.slice(0, idx).trim(), tail = t.slice(idx + 5).trim();
+      if (head.length > 8 && /^(what|how|who|whom|where|when|why|can|could|do|does|did|is|are|was|were|tell|give|list|show)\b/i.test(tail)) { return [head, tail.replace(/\?+$/, "")]; }
+      idx = low.indexOf(" and ", idx + 5);
+    }
+    return [t];
+  }
+  var wbCache = null, wbCacheAt = 0;
+  function getWorkbooks(cb) {
+    if (wbCache && (STOPPED || (Date.now() - wbCacheAt) < 300000)) { cb(wbCache); return; }
+    fetch("/data/workbooks.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+      wbCache = d || null; wbCacheAt = Date.now(); cb(wbCache);
+    }).catch(function () { cb(null); });
+  }
+  function workbookCandidates(wb) {
+    if (!wb || !wb.weeks || !wb.weeks.length) { return []; }
+    var latest = wb.weeks[wb.weeks.length - 1], subjects = wb.subjects || [], levels = wb.levels || [];
+    var firstTitles = [], cands = [];
+    subjects.forEach(function (s) {
+      var b = latest.books && latest.books[s] && latest.books[s].beginner;
+      if (b && b.title) { firstTitles.push(b.title); }
+    });
+    var catText = "The Learn page carries the house workbooks — " + subjects.join(", ") + " — each at " + levels.join(", ") + " levels. The newest batch is the week of " + latest.id + ", with books like \u201C" + firstTitles.join("\u201D, \u201C") + "\u201D. New workbooks post every Sunday: fill them in online (your answers stay on your own device) or print them for your school, your organization, or your class.";
+    cands.push(mkCand("workbook", ["workbook", "workbooks", "learn page", "newest batch", "school workbooks", "this week"], catText, 2.2));
+    if (latest.books) {
+      subjects.forEach(function (s) {
+        levels.forEach(function (l) {
+          var b = latest.books[s] && latest.books[s][l];
+          if (b && b.title) { cands.push(mkCand("workbook", [b.title], b.title + " — " + (b.intro || "") + " (" + s + ", " + l + " level, week of " + latest.id + ")", 2.0)); }
+        });
+      });
+    }
+    return cands;
+  }
+  function buildPool(list, wb) {
+    var house = [];
+    TEACH.forEach(function (e) { house.push(mkCand("teaching", e.k, e.a, 3)); });
+    KB.forEach(function (e) { house.push(mkCand("kb", e.k, e.a, 2.6)); });
+    return { house: house.concat(workbookCandidates(wb)), news: list || [] };
+  }
+  function greetingAnswer() {
+    var i;
+    for (i = 0; i < KB.length; i++) { if ((KB[i].k || []).indexOf("hello") !== -1) { return KB[i].a; } }
+    return "Hello — I am Magic, this house's intelligence engine. Ask me anything.";
+  }
+  function emitLatest(pool, out) {
+    var list = pool.news || [];
+    if (!list.length) { out("The desk's wire would not load just now — the News page carries every story: /news.html"); return; }
+    out("The latest from the desk — updated hourly, verified before it posts:");
+    list.slice(0, 3).forEach(function (s) { out(storyCard(s), true); });
+  }
+  function resolveEngine(u, pool, out, raw) {
+    if (u.intent === "latest-news") { learnHit(); emitLatest(pool, out); return; }
+    var parts = splitParts(raw);
+    if (parts.length > 1) {
+      var answers = [], resolved = 0, anyHtml = false;
+      parts.forEach(function (p) {
+        var r = rankAny(understand(p), pool);
+        if (r) { resolved++; answers.push(r); if (r.html) { anyHtml = true; } }
+      });
+      if (resolved >= 2) {
+        learnHit();
+        out(answers.map(function (r) { return (anyHtml && !r.html) ? esc(r.text) : r.text; }).join("\n\n"), anyHtml);
+        return;
+      }
+    }
+    var r = rankAny(u, pool);
+    if (r) { learnHit(); out(r.text, r.html); return; }
+    webSearch(raw, out);
+  }
+  function engineAnswer(raw, out) {
+    var u = understand(raw);
+    if (u.intent === "greeting") { learnHit(); out(greetingAnswer()); return; }
+    getNews(function (list) {
+      getWorkbooks(function (wb) {
+        resolveEngine(u, buildPool(list, wb), out, raw);
+      });
+    });
+  }
+
   function answer(q, emit) {
     var out = emit || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     var raw = String(q || "").trim();
@@ -279,34 +518,9 @@
     if (cleanHit(raw)) { out("The Shield stopped that one — safety protection is a pillar of this platform, and Magic steers away from illicit activity, answering on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
     if (!emit && /\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
     if (!emit && /\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
-    var best = null, bestScore = 0;
-    TEACH.forEach(function (e) {
-      var score = 0;
-      (e.k || []).forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
-      if (score > bestScore) { bestScore = score; best = e; }
-    });
-    if (best && bestScore >= 3) { learnHit(); out(best.a); return; }
-    best = null; bestScore = 0;
-    KB.forEach(function (e) {
-      var score = 0;
-      e.k.forEach(function (k) { if (low.indexOf(k) !== -1) { score += k.length; } });
-      if (score > bestScore) { bestScore = score; best = e; }
-    });
-    if (best && bestScore >= 3) { learnHit(); out(best.a); return; }
-    /* search the desk's own stories before the wide web */
-    getNews(function (list) {
-      var terms = raw.toLowerCase().split(/\s+/).filter(function (t) { return t.length > 3; }), hits = [];
-      (list || []).forEach(function (s) {
-        var hay = ((s.title || "") + " " + (s.dek || "") + " " + ((s.body || []).join(" "))).toLowerCase(), sc = 0;
-        terms.forEach(function (t) { if (hay.indexOf(t) !== -1) { sc += 1; } });
-        if (sc >= 2) { hits.push(s); }
-      });
-      if (hits.length) {
-        learnHit();
-        out("From the desk's own record:");
-        hits.slice(0, 3).forEach(function (s) { out(storyCard(s), true); });
-      } else { webSearch(raw, out); }
-    });
+    /* Everything else runs through the Engine — Understand, Gather,
+       Rank, Compose — with the clean web as the last resort. */
+    engineAnswer(raw, out);
   }
   /* The house hook: the Search page's box runs through this same Super
      American Intelligence processing — Teachings, knowledge, the desk and
