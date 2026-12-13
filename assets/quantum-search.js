@@ -517,6 +517,14 @@
       }
     });
     (webResults || []).forEach(function (r) {
+      /* Prose only (WISE): the book, scholarly, and place layers
+         answer with index records — an address or a citation is not
+         a sentence about the subject, and never enters the answer.
+         Those results still stand as cards below; the answer speaks
+         only from prose: the house's own pages, Wikipedia, and
+         NASA's descriptions. (First live day: a street named
+         Malaria in Caloocan was offered as a supporting sentence.) */
+      if (!/wikipedia/i.test(r.source || "") && !/nasa/i.test(r.source || "")) { return; }
       pool.push({ text: r.excerpt || "", source: r.source, url: r.url, title: r.title, web: true });
     });
     /* The subject tier (WISE, Trevor's ruling after the first live
