@@ -1,1 +1,244 @@
-{"board":"TMI — Animator Inventor Engine · Production Board","remainingRuns":[{"count":5,"finishesShort":3,"id":"3-5","note":"Mapped, awaiting Trevor's word. Closes Section 3 at 27 of 27; one generation of headroom under the six-generation cap.","order":1,"units":["R3.15a","R3.15b","R3.15c","R3.16a","R3.16b"]},{"count":6,"finishesShort":null,"id":"4-1","note":"Short 4 through the Kind Rules.","order":2,"units":["R4.02a","R4.02b","R4.03a","R4.03b","R4.05a","R4.05b"]},{"count":6,"finishesShort":null,"id":"4-2","note":"Short 4 through the Promise's second movement.","order":3,"units":["R4.06a","R4.06b","R4.07a","R4.07b","R4.09a","R4.09b"]},{"count":6,"finishesShort":null,"id":"4-3","note":"Short 4 through the closing lines' first unit.","order":4,"units":["R4.09c","R4.10a","R4.10b","R4.11a","R4.11b","R4.13a"]},{"count":6,"finishesShort":null,"id":"4-4","note":"Short 4 through the swell's first units.","order":5,"units":["R4.13b","R4.14a","R4.14b","R4.15a","R4.15b","R4.16a"]},{"count":2,"finishesShort":4,"id":"4-5","note":"Completes Short 4 — and the series.","order":6,"units":["R4.15c","R4.16b"]}],"series":{"gateLaw":"Premieres are Trevor's viewing gate. Each short gates on its own; nothing ships, posts or uploads without his ruling.","runsDone":14,"runsTotal":20,"runtimeSecondsWhenComplete":1106.6,"runtimeWhenComplete":"18:27","sourceWork":"Episode 1 \"The End of Earth\", re-cut as a series of 3–5 minute shorts (Trevor's Shorts Ruling, Dec 13, 2026)","studio":"Galactic Animation Studios · GALA♾️ Galactic Media Company","title":"Time Traveler & Invisigirl — The Shorts","unitsLanded":76,"unitsTotal":107},"shorts":[{"assembly":"in-assembly","chapters":"Ch. One \"The Quiet Earth\" · Ch. Two \"Only Two Left\" · Ch. Three \"The Last Bonfire\"","gateFlags":[],"missingUnits":[],"number":1,"production":"landed","runtime":"4:34","runtimeSeconds":274.2,"section":1,"source":"SHORTS-MAP.md — Short 1 (Section 1, 28 of 28, FULLY LANDED)","stateNote":"Fully landed, no gate flags. Assembly ordered by Trevor on Dec 13, 2026 — in assembly for his viewing gate.","title":"The Last Bonfire","unitsLanded":28,"unitsTotal":28},{"assembly":"in-assembly","chapters":"Ch. Four \"The Choice\" · Ch. Five \"The Chrono-Seed\"","gateFlags":[],"missingUnits":[],"number":2,"production":"landed","runtime":"4:30","runtimeSeconds":270.4,"section":2,"source":"SHORTS-MAP.md — Short 2 (Section 2, 26 of 26, FULLY LANDED)","stateNote":"Fully landed, no gate flags. Assembly ordered by Trevor on Dec 13, 2026 — in assembly for his viewing gate.","title":"The Chrono-Seed","unitsLanded":26,"unitsTotal":26},{"assembly":"awaiting-production","chapters":"Ch. Six \"The Jump Back\" · Ch. Seven \"The First Morning\"","gateFlags":[{"note":"The R3.03b → CLIP-jump join and/or its 5 s gear housing.","run":"Run 11","unit":"R3.03b"},{"note":"5 s crown gear-filigree.","run":"Run 12, note 4","unit":"R3.06a"},{"note":"Tail fade, in the unused span only.","run":"Run 12, note 5","unit":"R3.06b"},{"note":"A literal notation device reads on screen.","run":"Run 12, note 6","unit":"R3.07a"},{"note":"The ending draws in past the boarded wide scale.","run":"Run 13, note 3","unit":"R3.09b"},{"dependency":"R3.15a opens from R3.14b's out-state — if Trevor's gate sends R3.14b back, its one-generation regen (growth forbidden outright) and R3.15a are sequenced together inside Run 3-5, the new out-frame leading R3.15a.","note":"The sprout grows visibly inside the unit and ends as a small five-leaf seedling cradled in Maya's cupped light, where the narration names a tiny two-leaf sprout standing in the soil.","regenCandidate":true,"run":"Run 14, note 4","unit":"R3.14b"}],"missingUnits":[{"run":"3-5","slot":"3:40–3:50","unit":"R3.15a"},{"run":"3-5","slot":"3:50–4:00","unit":"R3.15b"},{"run":"3-5","slot":"4:00–4:04","unit":"R3.15c"},{"run":"3-5","slot":"4:04–4:13","unit":"R3.16a"},{"run":"3-5","slot":"4:13–4:22","unit":"R3.16b"}],"number":3,"production":"partial","runtime":"4:40","runtimeSeconds":280.0,"section":3,"source":"SHORTS-MAP.md — Short 3 (Section 3, 22 of 27, PARTIAL) and its gate-flag ledger; RE-CUT-RUN-14-QC.md — Run 3-5 map and Section 3 landed count","stateNote":"Partial — Run 3-5's five units close the section at 27 of 27. Assembles the day Run 3-5 lands.","title":"The First Morning","unitsLanded":22,"unitsTotal":27},{"assembly":"awaiting-production","chapters":"Ch. Eight \"Rebuild, Together\" + closing lines (finale)","gateFlags":[],"missingUnits":[],"number":4,"production":"planned","runtime":"4:42","runtimeSeconds":282.0,"section":4,"source":"SHORTS-MAP.md — Short 4 (Section 4, 0 of 26, PLANNED — 5 runs)","stateNote":"Planned — five runs (4-1 through 4-5). No gate flags landed; plan flags F-1, F-2 and F-3 are production treatments already written into the shot boards.","title":"Rebuild, Together","unitsLanded":0,"unitsTotal":26}],"studio":{"alsoStanding":[{"state":"Complete — paused at Trevor's viewing gate.","title":"Princess Robo — Episode 1"},{"state":"Complete — paused at Trevor's viewing gate.","title":"Space Cadet — Episode 1"}],"discipline":"Standing production discipline: at most 6 generations per run, per-clip QC on 1 s / 5 s / 9 s stills, forward motion only, failed takes preserved, one worker per board task.","familyFriendly":"All studio animation is child and family friendly.","standard":"The Fully Animated Standard (Charter, Dec 11, 2026) — fully animated cartoons going forward."},"updated":"2026-12-13","updatedNote":"Mirrored from the Galactic Animation Studios production record on Dec 13, 2026. The record governs; this board reports it."}
+{
+ "board": "TMI — Animator Inventor Engine · Production Board",
+ "remainingRuns": [
+  {
+   "count": 5,
+   "finishesShort": 3,
+   "id": "3-5",
+   "note": "Mapped, awaiting Trevor's word. Closes Section 3 at 27 of 27; one generation of headroom under the six-generation cap.",
+   "order": 1,
+   "units": [
+    "R3.15a",
+    "R3.15b",
+    "R3.15c",
+    "R3.16a",
+    "R3.16b"
+   ]
+  },
+  {
+   "count": 6,
+   "finishesShort": null,
+   "id": "4-1",
+   "note": "Short 4 through the Kind Rules.",
+   "order": 2,
+   "units": [
+    "R4.02a",
+    "R4.02b",
+    "R4.03a",
+    "R4.03b",
+    "R4.05a",
+    "R4.05b"
+   ]
+  },
+  {
+   "count": 6,
+   "finishesShort": null,
+   "id": "4-2",
+   "note": "Short 4 through the Promise's second movement.",
+   "order": 3,
+   "units": [
+    "R4.06a",
+    "R4.06b",
+    "R4.07a",
+    "R4.07b",
+    "R4.09a",
+    "R4.09b"
+   ]
+  },
+  {
+   "count": 6,
+   "finishesShort": null,
+   "id": "4-3",
+   "note": "Short 4 through the closing lines' first unit.",
+   "order": 4,
+   "units": [
+    "R4.09c",
+    "R4.10a",
+    "R4.10b",
+    "R4.11a",
+    "R4.11b",
+    "R4.13a"
+   ]
+  },
+  {
+   "count": 6,
+   "finishesShort": null,
+   "id": "4-4",
+   "note": "Short 4 through the swell's first units.",
+   "order": 5,
+   "units": [
+    "R4.13b",
+    "R4.14a",
+    "R4.14b",
+    "R4.15a",
+    "R4.15b",
+    "R4.16a"
+   ]
+  },
+  {
+   "count": 2,
+   "finishesShort": 4,
+   "id": "4-5",
+   "note": "Completes Short 4 — and the series.",
+   "order": 6,
+   "units": [
+    "R4.15c",
+    "R4.16b"
+   ]
+  }
+ ],
+ "series": {
+  "gateLaw": "Premieres are Trevor's viewing gate. Each short gates on its own; nothing ships, posts or uploads without his ruling.",
+  "runsDone": 14,
+  "runsTotal": 20,
+  "runtimeSecondsWhenComplete": 1106.6,
+  "runtimeWhenComplete": "18:27",
+  "sourceWork": "Episode 1 \"The End of Earth\", re-cut as a series of 3–5 minute shorts (Trevor's Shorts Ruling, Dec 13, 2026)",
+  "studio": "Galactic Animation Studios · GALA♾️ Galactic Media Company",
+  "title": "Time Traveler & Invisigirl — The Shorts",
+  "unitsLanded": 76,
+  "unitsTotal": 107
+ },
+ "shorts": [
+  {
+   "assembly": "assembled",
+   "chapters": "Ch. One \"The Quiet Earth\" · Ch. Two \"Only Two Left\" · Ch. Three \"The Last Bonfire\"",
+   "gateFlags": [],
+   "missingUnits": [],
+   "number": 1,
+   "production": "landed",
+   "runtime": "4:34",
+   "runtimeSeconds": 274.2,
+   "section": 1,
+   "source": "SHORTS-MAP.md — Short 1 (Section 1, 28 of 28, FULLY LANDED)",
+   "stateNote": "Fully landed, no gate flags. Assembled on Dec 13, 2026 against the section's untouched audio master (Untouched Check passed) — now at Trevor's viewing gate, awaiting his ruling.",
+   "title": "The Last Bonfire",
+   "unitsLanded": 28,
+   "unitsTotal": 28
+  },
+  {
+   "assembly": "assembled",
+   "chapters": "Ch. Four \"The Choice\" · Ch. Five \"The Chrono-Seed\"",
+   "gateFlags": [],
+   "missingUnits": [],
+   "number": 2,
+   "production": "landed",
+   "runtime": "4:30",
+   "runtimeSeconds": 270.4,
+   "section": 2,
+   "source": "SHORTS-MAP.md — Short 2 (Section 2, 26 of 26, FULLY LANDED)",
+   "stateNote": "Fully landed, no gate flags. Assembled on Dec 13, 2026 against the section's untouched audio master (Untouched Check passed) — now at Trevor's viewing gate, awaiting his ruling.",
+   "title": "The Chrono-Seed",
+   "unitsLanded": 26,
+   "unitsTotal": 26
+  },
+  {
+   "assembly": "awaiting-production",
+   "chapters": "Ch. Six \"The Jump Back\" · Ch. Seven \"The First Morning\"",
+   "gateFlags": [
+    {
+     "note": "The R3.03b → CLIP-jump join and/or its 5 s gear housing.",
+     "run": "Run 11",
+     "unit": "R3.03b"
+    },
+    {
+     "note": "5 s crown gear-filigree.",
+     "run": "Run 12, note 4",
+     "unit": "R3.06a"
+    },
+    {
+     "note": "Tail fade, in the unused span only.",
+     "run": "Run 12, note 5",
+     "unit": "R3.06b"
+    },
+    {
+     "note": "A literal notation device reads on screen.",
+     "run": "Run 12, note 6",
+     "unit": "R3.07a"
+    },
+    {
+     "note": "The ending draws in past the boarded wide scale.",
+     "run": "Run 13, note 3",
+     "unit": "R3.09b"
+    },
+    {
+     "dependency": "R3.15a opens from R3.14b's out-state — if Trevor's gate sends R3.14b back, its one-generation regen (growth forbidden outright) and R3.15a are sequenced together inside Run 3-5, the new out-frame leading R3.15a.",
+     "note": "The sprout grows visibly inside the unit and ends as a small five-leaf seedling cradled in Maya's cupped light, where the narration names a tiny two-leaf sprout standing in the soil.",
+     "regenCandidate": true,
+     "run": "Run 14, note 4",
+     "unit": "R3.14b"
+    }
+   ],
+   "missingUnits": [
+    {
+     "run": "3-5",
+     "slot": "3:40–3:50",
+     "unit": "R3.15a"
+    },
+    {
+     "run": "3-5",
+     "slot": "3:50–4:00",
+     "unit": "R3.15b"
+    },
+    {
+     "run": "3-5",
+     "slot": "4:00–4:04",
+     "unit": "R3.15c"
+    },
+    {
+     "run": "3-5",
+     "slot": "4:04–4:13",
+     "unit": "R3.16a"
+    },
+    {
+     "run": "3-5",
+     "slot": "4:13–4:22",
+     "unit": "R3.16b"
+    }
+   ],
+   "number": 3,
+   "production": "partial",
+   "runtime": "4:40",
+   "runtimeSeconds": 280.0,
+   "section": 3,
+   "source": "SHORTS-MAP.md — Short 3 (Section 3, 22 of 27, PARTIAL) and its gate-flag ledger; RE-CUT-RUN-14-QC.md — Run 3-5 map and Section 3 landed count",
+   "stateNote": "Partial — Run 3-5's five units close the section at 27 of 27. Assembles the day Run 3-5 lands.",
+   "title": "The First Morning",
+   "unitsLanded": 22,
+   "unitsTotal": 27
+  },
+  {
+   "assembly": "awaiting-production",
+   "chapters": "Ch. Eight \"Rebuild, Together\" + closing lines (finale)",
+   "gateFlags": [],
+   "missingUnits": [],
+   "number": 4,
+   "production": "planned",
+   "runtime": "4:42",
+   "runtimeSeconds": 282.0,
+   "section": 4,
+   "source": "SHORTS-MAP.md — Short 4 (Section 4, 0 of 26, PLANNED — 5 runs)",
+   "stateNote": "Planned — five runs (4-1 through 4-5). No gate flags landed; plan flags F-1, F-2 and F-3 are production treatments already written into the shot boards.",
+   "title": "Rebuild, Together",
+   "unitsLanded": 0,
+   "unitsTotal": 26
+  }
+ ],
+ "studio": {
+  "alsoStanding": [
+   {
+    "state": "Complete — paused at Trevor's viewing gate.",
+    "title": "Princess Robo — Episode 1"
+   },
+   {
+    "state": "Complete — paused at Trevor's viewing gate.",
+    "title": "Space Cadet — Episode 1"
+   }
+  ],
+  "discipline": "Standing production discipline: at most 6 generations per run, per-clip QC on 1 s / 5 s / 9 s stills, forward motion only, failed takes preserved, one worker per board task.",
+  "familyFriendly": "All studio animation is child and family friendly.",
+  "standard": "The Fully Animated Standard (Charter, Dec 11, 2026) — fully animated cartoons going forward."
+ },
+ "updated": "2026-12-13",
+ "updatedNote": "Mirrored from the Galactic Animation Studios production record on Dec 13, 2026. The record governs; this board reports it."
+}
