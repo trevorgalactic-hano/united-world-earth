@@ -372,6 +372,7 @@
     var results = hits.slice(0, 20).map(function (h) {
       return {
         title: h.item.title,
+        lead: h.item.lead || "",
         excerpt: snippet(h.item, ws),
         source: h.item.source,
         sourceUrl: h.item.sourceUrl,
@@ -383,6 +384,213 @@
       };
     });
     return { shield: false, results: results };
+  }
+
+  /* ================= ANSWER IN WORDS, WITH SOURCES =================
+     (Trevor's confirmed choice, Dec 13, 2026, 14:19 CT.) After a search
+     gathers its results — the house's first, then the wider internet's —
+     the page may open with a short written answer above the cards. The
+     answer is EXTRACTIVE, never invented: every sentence in it is a
+     result's own sentence, taken verbatim from that result's lead or
+     excerpt. The core is the strongest result's own words (1–3
+     sentences), framed as what its source says; where a second,
+     distinct source adds a real fact, one supporting sentence of its
+     own rides along under the same framing. No connective claims of
+     the engine's own. Directly under the answer, a sources line names
+     each source the answer drew from, linked to its result.
+
+     THE STANDARD for this block (Trevor, Dec 13, 2026, 14:20 CT):
+     "Keep it legal and safe and respond wisely to questions and text."
+     - LEGAL: the answer draws ONLY on the brief leads and excerpts
+       the results already carry — never full article text — at most
+       ~420 characters from any one source plus one supporting
+       sentence of at most 240, and every source drawn from is named
+       and linked in the sources line (the house Sources law).
+     - SAFE: the composed answer passes the Clean Screen before it
+       can show, and no advice is ever composed — sentences that
+       advise the reader (medical, legal, financial, or otherwise:
+       "you should…", "consult your doctor…", dosage imperatives and
+       their kin) are excluded from composition. The answer REPORTS
+       what the sources say, attributed — it never advises.
+     - WISE: the answer answers the question actually asked — its
+       core must speak to the question itself (a whole-word hit in
+       the sentences used), in plain words, from the verified record
+       only. When the record is thin, there is NO answer block
+       rather than a stretched one, and the cards stand alone. */
+
+  /* Split a text into whole sentences. A sentence boundary is end
+     punctuation followed by whitespace and a capital (or the end of
+     the text), so decimals ("2.5 billion"), domains ("Phys.org") and
+     abbreviations never split a sentence in two. Fragments shorter
+     than 25 characters are merged forward into the sentence that
+     follows them, so the answer never opens on a shard. */
+  function splitSentences(t) {
+    t = flat(t).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+    /* A text ending in an ellipsis was clipped by its card — its tail
+       fragment is cut mid-thought and is never used as a sentence. */
+    var clipped = /…\s*$/.test(t);
+    var headCut = /^…/.test(t);
+    t = t.replace(/^[….\s]+/, "").replace(/…+\s*$/, "");
+    var raw = [], start = 0, m;
+    var re = /[.!?]+["'”’)]*(?=\s+["'“‘(]?[A-Z0-9]|$)/g;
+    while ((m = re.exec(t)) !== null) {
+      var end = m.index + m[0].length;
+      var s = t.slice(start, end).trim();
+      if (s) { raw.push(s); }
+      start = end;
+    }
+    var tail = t.slice(start).trim();
+    if (tail) { raw.push(tail); }
+    /* A head-clipped text (it opened with "…") may open mid-word —
+       "llowing protection…" is a shard, never a sentence. Drop the
+       opening fragment when it starts lowercase on a word that cannot
+       begin a statement; a verb- or subject-led continuation ("could
+       be the key…") is the source's own clipped words and may stand. */
+    if (headCut && raw.length) {
+      var head = raw[0], tok = (head.match(/^[a-z]+/) || [""])[0];
+      var starters = { could: 1, would: 1, it: 1, they: 1, he: 1, she: 1, we: 1,
+                       this: 1, that: 1, there: 1, here: 1, its: 1, their: 1, one: 1 };
+      if (/^[a-z]/.test(head) && !starters[tok]) { raw.shift(); }
+    }
+    var out = [], carry = "";
+    raw.forEach(function (s) {
+      if (carry) { s = carry + " " + s; carry = ""; }
+      if (s.length < 25 && !/[.!?]["'”’)]*$/.test(s)) { carry = s; return; }
+      out.push(s);
+    });
+    if (carry && carry.length >= 40) { out.push(carry); }
+    return out.map(function (s) { return s.replace(/^[…\s]+/, ""); }).filter(function (s) {
+      if (!s || /^[,\;:]/.test(s)) { return false; }
+      if (/[.!?]["'”’)]*$/.test(s)) { return true; }
+      return !clipped && s.length >= 60;
+    });
+  }
+
+  /* The advice screen (SAFE): sentences that speak TO the reader as
+     advice — second-person directives, "we recommend", professional-
+     consult directions, dosage imperatives — never enter the answer.
+     Reported speech ("the WHO recommends that countries…") is news
+     and is not touched; only reader-directed advice is excluded. */
+  var ADVICE = [
+    /\byou\s+(should|must|ought\s+to|need\s+to|have\s+to)\b/i,
+    /\byou\s+shouldn'?t\b/i,
+    /\b(we|i)\s+(recommend|suggest|advise)\b/i,
+    /\bit\s+is\s+recommended\s+that\s+you\b/i,
+    /\b(consult|see|ask|talk\s+to)\s+(your|a|an)\s+(doctor|physician|lawyer|attorney|pharmacist|provider|adviser|advisor)\b/i,
+    /\bdo\s+not\s+(take|stop|start|use|drink)\b/i,
+    /\b(take|swallow|apply|drink)\s+(\d|one|two|three)\s+(tablet|pill|dose|mg|ml|times)\b/i,
+    /\byou\s+(can|could|will)\s+(make|earn|lose)\s+(\$|\d)/i
+  ];
+  function adviceHit(s) {
+    return ADVICE.some(function (rx) { return rx.test(s); });
+  }
+
+  /* A short name for attribution framing: the part of a source name
+     before its " — " detail, parenthesis lifted, capped — "UN News",
+     "Phys.org", "Mount Wilson Observatory". The sources line below
+     the answer always carries the full name, linked. */
+  function shortSource(name) {
+    var s = String(name == null ? "" : name);
+    var cut = s.split(/\s+—\s+/)[0].replace(/\s*\([^)]*\)\s*$/, "").trim();
+    if (cut.length > 48) { cut = cut.slice(0, 48).replace(/\s+\S*$/, "") + "…"; }
+    return cut || s;
+  }
+  function lowerFirst(s) {
+    return /^([A-Z])([a-z])/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s;
+  }
+  function speaksTo(s, ws) {
+    var hit = false;
+    ws.forEach(function (w) { if (count(s, w) > 0) { hit = true; } });
+    return hit;
+  }
+
+  function composeAnswer(houseResults, webResults, q) {
+    var ws = words(q);
+    if (!ws.length) { return null; }
+    /* The pool, strongest first: the house's ranked results, then the
+       federation's in the order the admitted sources answered. */
+    var pool = [];
+    (houseResults || []).forEach(function (r) {
+      /* Both brief texts a result carries are eligible — its lead, and
+         its excerpt (the snippet window the card itself shows, which
+         may carry the question's word where the lead does not). */
+      pool.push({ text: r.lead || "", source: r.source, url: r.url, title: r.title });
+      if (r.excerpt && r.excerpt !== r.lead) {
+        pool.push({ text: r.excerpt, source: r.source, url: r.url, title: r.title });
+      }
+    });
+    (webResults || []).forEach(function (r) {
+      pool.push({ text: r.excerpt || "", source: r.source, url: r.url, title: r.title });
+    });
+    /* The core (WISE): the first candidate whose own sentences both
+       speak to the question and carry no advice — picking starts at
+       its first question-bearing sentence, up to three sentences and
+       ~420 characters (LEGAL). That first sentence must be a whole
+       sentence: it opens on a capital, never a headless shard clipped
+       mid-thought ("could be the key…"). A candidate whose first
+       question-bearing sentence fails that test is passed over for
+       the next candidate; if no candidate yields a complete
+       capital-opened sentence, there is no answer block. A lone
+       sentence longer than the cap is clipped at a word boundary,
+       marked with an ellipsis, exactly as the result cards clip
+       their own snippets. */
+    var core = null, picked = null;
+    for (var i = 0; i < pool.length && i < 10; i++) {
+      var ss = splitSentences(pool[i].text).filter(function (s) { return !adviceHit(s); });
+      var qi = -1;
+      for (var a = 0; a < ss.length; a++) { if (speaksTo(ss[a], ws)) { qi = a; break; } }
+      if (qi === -1) { continue; }
+      /* The core sentence opens whole, or this candidate does not
+         carry the answer — the same capital-open test a supporting
+         sentence must pass. */
+      if (!/^[A-Z0-9"“‘(]/.test(ss[qi])) { continue; }
+      var pk = [], len = 0;
+      for (var b = qi; b < ss.length && pk.length < 3; b++) {
+        if (len + ss[b].length > 420) {
+          if (!pk.length && ss[b].length >= 120) {
+            pk.push(ss[b].slice(0, 420).replace(/\s+\S*$/, "") + "…");
+          }
+          break;
+        }
+        pk.push(ss[b]); len += ss[b].length + 1;
+      }
+      if (pk.length && (pk[0].length >= 40)) { core = pool[i]; picked = pk; break; }
+    }
+    if (!core) { return null; }
+    var used = [{ source: core.source, url: core.url, title: core.title }];
+    var answer = "According to " + shortSource(core.source) + ", " +
+      lowerFirst(picked[0]) +
+      (picked.length > 1 ? " " + picked.slice(1).join(" ") : "");
+    /* One supporting sentence from a second, DISTINCT source — only
+       when it truly adds: it must speak to the question (a whole-word
+       hit), carry no advice, be a full sentence of its own, and not
+       repeat the core. */
+    for (var j = 0; j < pool.length; j++) {
+      var cand = pool[j];
+      if (!cand || cand === core || cand.source === core.source) { continue; }
+      var cs = splitSentences(cand.text), sup = null;
+      for (var k = 0; k < cs.length; k++) {
+        var s2 = cs[k];
+        if (s2.length < 40 || s2.length > 240) { continue; }
+        /* A supporting sentence must be a whole sentence: it opens
+           on a capital (never a window shard or a conjunction). */
+        if (!/^[A-Z0-9"“‘(]/.test(s2) || /^(And|But|Or|So)\s/.test(s2)) { continue; }
+        if (adviceHit(s2)) { continue; }
+        if (answer.indexOf(s2.slice(0, 40)) !== -1) { continue; }
+        if (speaksTo(s2, ws)) { sup = s2; break; }
+      }
+      if (sup) {
+        var framed = " According to " + shortSource(cand.source) + ", " + lowerFirst(sup);
+        if (answer.length + framed.length <= 680) {
+          answer += framed;
+          used.push({ source: cand.source, url: cand.url, title: cand.title });
+        }
+        break;
+      }
+    }
+    /* The Clean Screen stands on the composed answer itself. */
+    if (cleanHit(answer)) { return null; }
+    return { text: answer, sources: used };
   }
 
   /* ================= THE WIDER INTERNET — the federation =================
@@ -560,6 +768,8 @@
   var api = {
     search: search,
     webSearch: webSearch,
+    composeAnswer: composeAnswer,
+    sentences: splitSentences,
     indexSize: 0,
     indexBySource: BY_SOURCE,
     screenedOut: 0,
@@ -580,12 +790,42 @@
   var resultsBox = document.getElementById("quantum-results");
   var webBox = document.getElementById("quantum-web");
   if (form && input && resultsBox) {
+    /* The answer block lives in a box the engine itself sets directly
+       above the result cards — no heading, no name on it, set apart
+       only by the newspaper double rule, as a lead block. */
+    var answerBox = document.createElement("div");
+    answerBox.id = "quantum-answer";
+    resultsBox.parentNode.insertBefore(answerBox, resultsBox);
+    function clearAnswer() { answerBox.innerHTML = ""; }
+    function renderAnswer(houseResults, webOut, q) {
+      clearAnswer();
+      var a = composeAnswer(houseResults, webOut ? webOut.results : [], q);
+      if (!a) { return; }
+      var srcLine = a.sources.map(function (s) {
+        var label = s.source;
+        if (s.title && s.source.length + s.title.length <= 50) { label = s.source + " — " + s.title; }
+        if (label.length > 76) { label = label.slice(0, 76).replace(/\s+\S*$/, "") + "…"; }
+        return s.url
+          ? '<a href="' + esc(s.url) + '">' + esc(label) + "</a>"
+          : esc(label);
+      }).join(" · ");
+      answerBox.innerHTML =
+        '<div style="border-top:3px double currentColor;margin-top:16px;padding:12px 2px 2px">' +
+        '<p style="font-family:Georgia,\'Times New Roman\',serif;font-size:1.12em;line-height:1.55;margin:0">' +
+        esc(a.text) + '</p>' +
+        '<p class="byline" style="margin:8px 0 0">Sources: ' + srcLine + "</p></div>";
+    }
     /* The wider internet renders under its own heading, beneath the
-       house's results. A stopped (Shield) question never reaches it. */
-    function runWeb(q) {
-      if (!webBox) { return; }
+       house's results. A stopped (Shield) question never reaches it.
+       One federation call feeds both the web cards and the answer. */
+    function fetchWeb(q) {
+      if (!webBox) { return Promise.resolve(null); }
       webBox.innerHTML = '<p class="quantum-web-wait">Searching the wider internet — filtered clean…</p>';
-      api.webSearch(q).then(function (out) {
+      return api.webSearch(q);
+    }
+    function renderWeb(out, q) {
+      if (!webBox || !out) { return; }
+      (function () {
         if (out.shield) { webBox.innerHTML = ""; return; }
         if (out.sourcesUp === 0) {
           webBox.innerHTML = '<div class="panel" style="margin-top:14px"><p style="margin:0">The wider internet could not be reached from this device just now — the house results above stand.</p></div>';
@@ -603,7 +843,7 @@
               "</a></h3><p>" + esc(r.excerpt) + '</p><p class="byline">Source: <a href="' + esc(r.url) + '" target="_blank" rel="noopener">' +
               esc(r.source) + "</a> · " + esc(r.domain) + "</p></article>";
           }).join("");
-      });
+      })();
     }
     var setStatus = function (t) { if (status) { status.textContent = t; } };
     setStatus("Building the search index — reading the desk, the teachings, the wire, the school, the radio, and the pages, all at once…");
@@ -617,6 +857,7 @@
       if (!q) {
         setStatus("Type a word or two and the search engine will search the whole record at once.");
         resultsBox.innerHTML = "";
+        clearAnswer();
         if (webBox) { webBox.innerHTML = ""; }
         return;
       }
@@ -624,13 +865,18 @@
       if (out.shield) {
         setStatus("The Clean Screen stopped that search — this engine searches only the clean side of the internet.");
         resultsBox.innerHTML = '<div class="panel" style="margin-top:14px"><p style="margin:0">The Clean Screen stopped that search. This page searches only the filtered, clean, positive internet — try a clean question.</p></div>';
+        clearAnswer();
         if (webBox) { webBox.innerHTML = ""; }
         return;
       }
       if (!out.results.length) {
         setStatus("Nothing in the house’s verified record matches “" + q + "” yet — searching the wider internet, filtered clean…");
         resultsBox.innerHTML = "";
-        runWeb(q);
+        clearAnswer();
+        fetchWeb(q).then(function (webOut) {
+          renderWeb(webOut, q);
+          renderAnswer([], webOut, q);
+        });
         return;
       }
       setStatus(out.results.length + (out.results.length === 1 ? " result" : " results") + " from the filtered, clean, positive internet:");
@@ -642,7 +888,11 @@
           esc(r.tag) + '</span></p><h3 class="sb-headline"><a href="' + esc(r.url) + '">' + esc(r.title) +
           "</a></h3><p>" + esc(r.excerpt) + '</p><p class="byline">' + src + "</p></article>";
       }).join("");
-      runWeb(q);
+      clearAnswer();
+      fetchWeb(q).then(function (webOut) {
+        renderWeb(webOut, q);
+        renderAnswer(out.results, webOut, q);
+      });
     }
     form.addEventListener("submit", function (ev) { ev.preventDefault(); run(input.value); });
   }
