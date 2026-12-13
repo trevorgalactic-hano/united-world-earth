@@ -517,6 +517,514 @@
      }
     }
    }
+  },
+  {
+   "id": "2026-12-13",
+   "books": {
+    "english": {
+     "beginner": {
+      "title": "Kind Words and Question Sentences",
+      "intro": "This week we learn describing words and how to ask a clear question — two small tools that make English friendly and useful.",
+      "sections": [
+       {
+        "h": "Describing words",
+        "items": [
+         "An adjective describes a person, place, or thing: a warm sun, a kind friend, a tall tree.",
+         "Circle the describing word: The happy child reads. / A small bird sings.",
+         "Write a describing word for: a ___ dog, a ___ book, a ___ garden."
+        ]
+       },
+       {
+        "h": "Asking questions",
+        "items": [
+         "A question starts with a capital letter and ends with a question mark. Example: What is your name?",
+         "Helpful question words: What? Where? When? Who? How?",
+         "Turn this into a question: You like apples. → Do you like apples?",
+         "Write a question you could ask a new friend."
+        ]
+       },
+       {
+        "h": "Fill in the word",
+        "items": [
+         "___ is your teacher? (Who / What)",
+         "___ do you live? (Where / When)",
+         "I have a ___ kite. (bright / brightly)",
+         "She is a ___ singer. (good / well)"
+        ]
+       },
+       {
+        "h": "Your turn",
+        "items": [
+         "Write two sentences describing your home, and two questions you would ask a visitor. Read them out loud with a smile."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Adjectives, Adverbs, and Stronger Sentences",
+      "intro": "Good sentences tell how, when, and how much. This week we add adverbs and choose adjectives with care.",
+      "sections": [
+       {
+        "h": "Adverbs at work",
+        "items": [
+         "An adverb describes a verb: She sings softly. He ran quickly. They worked carefully.",
+         "Add an adverb: The team played ___. The rain fell ___.",
+         "Change the adverb to make the meaning opposite: He spoke quietly. → He spoke ___."
+        ]
+       },
+       {
+        "h": "Choosing the stronger word",
+        "items": [
+         "Weak: The dog was big. Stronger: The dog was enormous.",
+         "Rewrite with a stronger adjective: The meal was good. / The road was long.",
+         "Write a sentence with both an adjective and an adverb. Underline each one."
+        ]
+       },
+       {
+        "h": "Comparisons",
+        "items": [
+         "Use -er for two things and -est for three or more: taller, tallest; brighter, brightest.",
+         "Complete: This book is ___ than that one. (longer / longest)",
+         "Write a sentence comparing three seasons. Use a superlative."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Voice, Tone, and Precise Word Choice",
+      "intro": "Advanced writers control voice and tone on purpose. This week we hear the difference and choose words that mean exactly what we intend.",
+      "sections": [
+       {
+        "h": "Active and passive voice",
+        "items": [
+         "Active: The crew built the bridge. Passive: The bridge was built by the crew. Active is usually clearer and shorter.",
+         "Rewrite in active voice: The prize was won by the young singer.",
+         "Rewrite in passive voice, then decide which version is better: The editor corrected the report."
+        ]
+       },
+       {
+        "h": "Tone",
+        "items": [
+         "Tone is the feeling behind the words: formal, warm, urgent, or calm. The same news can be told in different tones.",
+         "Write the same announcement — a library opens Saturday — in a formal tone and in a warm, welcoming tone.",
+         "Which tone fits a safety warning? Explain your choice in two sentences."
+        ]
+       },
+       {
+        "h": "Precise words",
+        "items": [
+         "Replace the vague word with a precise one: thing → tool, bridge, recipe; said → whispered, announced, asked.",
+         "Edit this sentence for precision: A nice person did a good thing at the place.",
+         "Write a 100-word passage where every verb does real work. Circle your three strongest verbs."
+        ]
+       }
+      ]
+     }
+    },
+    "reading": {
+     "beginner": {
+      "title": "The Garden Helpers",
+      "intro": "Read the story slowly. Then answer in full sentences.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "In spring, the families on Maple Street planted a garden together. They put tomatoes, beans, and sunflowers in neat rows.",
+         "Every morning, bees moved from flower to flower. As they gathered nectar, they carried pollen on their bodies. That pollen helped the plants make seeds and fruit.",
+         "By August, the garden was full. The families picked tomatoes together and shared them at a long table. “The bees helped us,” said Maya, “so we planted extra flowers for them.”"
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What did the families plant?",
+         "How do bees help plants when they gather nectar?",
+         "What did the families do with the tomatoes?",
+         "Why did Maya say they planted extra flowers for the bees?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Lighthouse Keeper's Log",
+      "intro": "A story about lighthouses on the Great Lakes — and the keepers who kept ships safe. Read, then answer.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "Before radio and satellite navigation, ships on the Great Lakes found their way by lighthouse beams. Each lighthouse flashed its own pattern, so a captain could tell which shore he was near.",
+         "Keepers trimmed wicks, cleaned lenses, and wrote the weather in a log every night — even in winter storms, when waves froze on the tower stairs.",
+         "One November night in 1912, keeper Anna Williams kept her light burning through a gale. Three ships reached the harbour safely. In her log she wrote only: “Wind strong. Light kept. All vessels in.”"
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "navigation — finding the way from one place to another",
+         "lens — curved glass that focuses light",
+         "gale — a very strong wind"
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "How did a captain know which shore he was near?",
+         "Name two jobs a keeper did every day.",
+         "Why was Anna Williams's short log entry powerful?",
+         "What modern tools help ships navigate today? Name one and explain it."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "How Maps Changed the World",
+      "intro": "An essay about maps — not just pictures of places, but tools that changed what people could do. Read, then argue back.",
+      "sections": [
+       {
+        "h": "The essay",
+        "items": [
+         "A map is an argument made with lines. It says: this river matters, this road connects, this distance can be crossed. When mapmakers in the 1500s drew coastlines more accurately, sailors could plan voyages with less guessing, and trade routes stretched across oceans.",
+         "Maps also helped ordinary life. A good street map lets a new family find the school, the clinic, and the market on their first day in town. A weather map lets a farmer decide when to plant. A map of underground pipes lets a repair crew fix a leak without digging up a whole street.",
+         "Every map leaves something out — no sheet can show everything. The wise reader asks: Who made this map? What did they choose to show? What did they choose to leave in the margin?"
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What is the author's main claim about maps? State it in your own words.",
+         "Give two examples from the essay of maps helping ordinary life.",
+         "Why does it matter who made a map? Explain in three sentences.",
+         "Choose a place you know well. Describe what a helpful map of it would show — and what it could leave out."
+        ]
+       }
+      ]
+     }
+    },
+    "writing": {
+     "beginner": {
+      "title": "Lists, Labels, and Thank-You Notes",
+      "intro": "Useful writing is a gift. This week we make clear lists, neat labels, and a thank-you note that makes someone's day.",
+      "sections": [
+       {
+        "h": "Make a list",
+        "items": [
+         "A list puts one item on each line, in a sensible order. Make a list of everything you need for a picnic.",
+         "Now put your picnic list in the order you would pack it. Number each item."
+        ]
+       },
+       {
+        "h": "Labels",
+        "items": [
+         "A label names a thing clearly so others can find it: Books, Seeds, Winter Coats.",
+         "Write labels for five boxes or shelves in your home or classroom."
+        ]
+       },
+       {
+        "h": "The thank-you note",
+        "items": [
+         "Shape: Dear ___, Thank you for ___. It helped me because ___. Your friend, ___.",
+         "Write a thank-you note to someone who helped you this month. Use the shape above and mean every word."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Tell It in Order: Sequencing and the News Report",
+      "intro": "Clear writing follows time in order. This week we sequence events and write a short, honest news report.",
+      "sections": [
+       {
+        "h": "Sequence words",
+        "items": [
+         "First, next, then, meanwhile, finally — these words carry a reader through time.",
+         "Put in order: The cake cooled. / She mixed the batter. / They ate a slice. / The oven heated up.",
+         "Write a paragraph about your morning using at least four sequence words."
+        ]
+       },
+       {
+        "h": "The news report shape",
+        "items": [
+         "Headline · First line: who, what, where, when · Next: how and why · Last: a quote or a kind closing fact.",
+         "Write a short news report about a real event at your school, team, or town. Stick to facts you know are true.",
+         "Read your report aloud. Cut any sentence a listener would not need."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "The Persuasive Letter: Claim, Evidence, Courtesy",
+      "intro": "A persuasive letter wins by being clear, well-evidenced, and courteous. This week we write one that could actually be sent.",
+      "sections": [
+       {
+        "h": "The claim",
+        "items": [
+         "Open with a single clear claim: what you want, and why it matters. One sentence a busy reader cannot miss.",
+         "Write three opening claims for changes you would like in your town. Star the strongest."
+        ]
+       },
+       {
+        "h": "Evidence and courtesy",
+        "items": [
+         "Support your claim with two facts or examples. Answer the strongest objection fairly, in one sentence.",
+         "Courtesy is strength: thank the reader, keep the tone respectful, and end with a clear, small next step.",
+         "Write the full letter (250–350 words) using claim, evidence, objection answered, and courteous close."
+        ]
+       },
+       {
+        "h": "Revision",
+        "items": [
+         "Read your letter as its reader would. Underline anything that sounds angry or vague. Rewrite those lines calmer and sharper."
+        ]
+       }
+      ]
+     }
+    },
+    "math": {
+     "beginner": {
+      "title": "Numbers to 200 and Making Tens",
+      "intro": "Bigger numbers, same friendly tools. Making a ten first makes adding easier. Show your work.",
+      "sections": [
+       {
+        "h": "Warm-up",
+        "items": [
+         "Count by fives to 100: 5, 10, 15, …",
+         "Write the number that comes after 128. After 199. Before 150."
+        ]
+       },
+       {
+        "h": "Practice",
+        "items": [
+         "47 + 38 = ?",
+         "126 + 43 = ?",
+         "95 − 27 = ?",
+         "150 − 64 = ?",
+         "68 + 57 = ?",
+         "112 − 49 = ?"
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "Lena has 58 stickers and buys 37 more. How many stickers does she have in all?",
+         "A book has 140 pages. Tomas has read 52 pages. How many pages are left?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Fractions, Decimals, and Money",
+      "intro": "Fractions and decimals are two ways to name the same amounts — and money helps you practice both.",
+      "sections": [
+       {
+        "h": "Practice",
+        "items": [
+         "2/3 of 18 = ?",
+         "3/5 of 25 = ?",
+         "0.5 + 0.75 = ?",
+         "1.2 + 2.35 = ?",
+         "$3.50 + $2.75 = ?",
+         "You pay for a $6.40 snack with $10. How much change do you get?"
+        ]
+       },
+       {
+        "h": "Fractions and decimals",
+        "items": [
+         "Write 1/2 as a decimal. Write 3/4 as a decimal.",
+         "Which is larger, 0.6 or 0.55? Explain in one sentence.",
+         "Shade 3/4 of a 24-square grid: how many squares is that?"
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "Four friends each buy a notebook for $2.50. How much do they spend in all?",
+         "A ribbon is 3/4 of a metre long. A second ribbon is 1/2 of a metre. Which is longer, and by how much of a metre?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Ratios, Proportions, and Geometry Basics",
+      "intro": "Ratios compare, proportions solve, and geometry measures the shapes around us. Practice all three.",
+      "sections": [
+       {
+        "h": "Ratios and proportions",
+        "items": [
+         "Simplify the ratio 12:18 to its lowest terms.",
+         "On a map, 1 cm stands for 5 km. How many kilometres do 7 cm stand for?",
+         "Solve the proportion: x/12 = 3/4.",
+         "A recipe uses 2 cups of flour for 3 cups of milk. How much milk is needed for 10 cups of flour?"
+        ]
+       },
+       {
+        "h": "Geometry basics",
+        "items": [
+         "A rectangle is 9 cm long and 6 cm wide. What is its area? What is its perimeter?",
+         "A triangle has a base of 10 cm and a height of 6 cm. What is its area? (Area = 1/2 × base × height.)",
+         "Name a shape with four equal sides and four right angles."
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "A bus travels 240 kilometres in 4 hours at a steady speed. How many kilometres does it travel in one hour?",
+         "A garden is divided in the ratio 2 parts flowers to 5 parts vegetables. The garden has 14 equal beds in total. How many beds are vegetables? (Hint: 2 + 5 = 7 parts, and 14 beds is two sets of 7.)"
+        ]
+       }
+      ]
+     }
+    },
+    "science": {
+     "beginner": {
+      "title": "Plants Grow: Seeds, Sun, and Soil",
+      "intro": "A tiny seed holds a whole plant in waiting. Learn what helps it wake up and grow.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "Inside every seed is a tiny young plant and a store of food. With water, warmth, and air, the seed sprouts: a root reaches down, and a green shoot reaches up toward the light.",
+         "Plants make their own food using sunlight, water, and air — a process called photosynthesis. That is why most plants grow best where sunlight can reach their leaves."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What three things help a seed sprout?",
+         "Which part grows down, and which part grows up?",
+         "What is photosynthesis, in your own words?",
+         "Plant a bean in a cup of soil. Draw it every three days and write what changed."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Weather Watch: Clouds, Wind, and Rain",
+      "intro": "Weather is the sky in motion. This week we learn to read clouds and measure the wind.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "Clouds form when moist air rises and cools, and its water vapour condenses into tiny droplets. Puffy cumulus clouds often mean fair weather. A flat grey sheet of stratus can bring steady rain. High, wispy cirrus clouds are made of ice crystals.",
+         "Wind is air moving from high pressure to low pressure. A simple weather station measures wind speed, rainfall, and temperature — and a week of honest records teaches more than a guess."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "How does a cloud form?",
+         "Match the cloud to the weather: cumulus, stratus, cirrus.",
+         "What is wind, in one sentence?",
+         "Keep a weather log for three days: cloud type, temperature if you can, and one sentence about the wind."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Ecosystems and Food Webs",
+      "intro": "No living thing lives alone. This week we trace who eats whom — and what happens when one thread of the web is cut.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "An ecosystem is a community of living things and the place they share. Producers — green plants — capture sunlight. Consumers eat plants or other animals. Decomposers, like fungi and bacteria, break down what remains and return nutrients to the soil.",
+         "A food web shows many feeding paths at once. Remove one species and the effects ripple: when wolves returned to Yellowstone in 1995, elk behaviour changed, young trees grew back along streams, and beavers and songbirds found more habitat. One thread, retied, repaired many others."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Define producer, consumer, and decomposer, with one example each.",
+         "Why is a food web a better picture than a single food chain?",
+         "Explain the Yellowstone example: name two changes that followed the wolves' return.",
+         "Draw a food web for a pond, a garden, or a forest you know. Mark one species whose loss would change the most, and say why."
+        ]
+       }
+      ]
+     }
+    },
+    "creativity": {
+     "beginner": {
+      "title": "Colors, Shapes, and Patterns",
+      "intro": "Artists play with color, shape, and pattern. This week we notice them everywhere and make our own.",
+      "sections": [
+       {
+        "h": "Notice",
+        "items": [
+         "Find three circles, three squares, and three triangles in your home or street. Write where each one was.",
+         "Name a color that feels warm and a color that feels cool. Say why."
+        ]
+       },
+       {
+        "h": "Make a pattern",
+        "items": [
+         "A pattern repeats: clap, clap, stomp — clap, clap, stomp. Make a pattern with three shapes and draw it twice.",
+         "Make a sound pattern for a friend to copy. Then copy theirs."
+        ]
+       },
+       {
+        "h": "Story sparks",
+        "items": [
+         "Invent a character who collects patterns. What is their favourite pattern, and where did they find it?",
+         "Draw a house made only of triangles and circles. Give it a name."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Invent a Helpful Machine",
+      "intro": "Inventors start with a problem someone actually has. This week we design a machine that helps.",
+      "sections": [
+       {
+        "h": "Find the problem",
+        "items": [
+         "List three small problems in a day at home or school: lost socks, cold tea, a heavy bag.",
+         "Choose one problem. Write who has it, when it happens, and why it matters."
+        ]
+       },
+       {
+        "h": "Design the machine",
+        "items": [
+         "Name your machine. Describe what it does in three steps: it takes in…, it changes…, it gives out…",
+         "Draw or describe your machine. Label its three most important parts."
+        ]
+       },
+       {
+        "h": "Test the idea",
+        "items": [
+         "Ask: What could go wrong? How would you make it safer, cheaper, or kinder?",
+         "Write a short advertisement for your machine: one headline, two honest promises, no exaggeration."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Story Structure: Beginning, Middle, Turning Point",
+      "intro": "Strong stories turn. This week we map the turn — the moment after which nothing can go back to how it was.",
+      "sections": [
+       {
+        "h": "The three movements",
+        "items": [
+         "Beginning: a person, a place, a want. Middle: effort, trouble, and a choice that costs something. Turning point: the moment the story's direction changes for good.",
+         "Map a story you love into those three movements. Name its turning point in one sentence."
+        ]
+       },
+       {
+        "h": "Build your own",
+        "items": [
+         "Invent a character and a want. Write the turning point first — the costly choice — then outline the beginning and middle that lead to it.",
+         "Write the turning-point scene in full (300–400 words). Make the choice cost something real."
+        ]
+       },
+       {
+        "h": "Judge and revise",
+        "items": [
+         "Read your scene aloud. Mark the exact sentence where the turn happens. If you cannot find it, the turn is not yet on the page — revise until it is.",
+         "Write two sentences on what your character learned from the turn. That learning is your story's meaning."
+        ]
+       }
+      ]
+     }
+    }
+   }
   }
  ]
 }
