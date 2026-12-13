@@ -495,9 +495,6 @@
     if (cut.length > 48) { cut = cut.slice(0, 48).replace(/\s+\S*$/, "") + "…"; }
     return cut || s;
   }
-  function lowerFirst(s) {
-    return /^([A-Z])([a-z])/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s;
-  }
   function speaksTo(s, ws) {
     var hit = false;
     ws.forEach(function (w) { if (count(s, w) > 0) { hit = true; } });
@@ -514,14 +511,40 @@
       /* Both brief texts a result carries are eligible — its lead, and
          its excerpt (the snippet window the card itself shows, which
          may carry the question's word where the lead does not). */
-      pool.push({ text: r.lead || "", source: r.source, url: r.url, title: r.title });
+      pool.push({ text: r.lead || "", source: r.source, url: r.url, title: r.title, web: false });
       if (r.excerpt && r.excerpt !== r.lead) {
-        pool.push({ text: r.excerpt, source: r.source, url: r.url, title: r.title });
+        pool.push({ text: r.excerpt, source: r.source, url: r.url, title: r.title, web: false });
       }
     });
     (webResults || []).forEach(function (r) {
-      pool.push({ text: r.excerpt || "", source: r.source, url: r.url, title: r.title });
+      pool.push({ text: r.excerpt || "", source: r.source, url: r.url, title: r.title, web: true });
     });
+    /* The subject tier (WISE, Trevor's ruling after the first live
+       day): a result whose TITLE is the question's subject itself —
+       every word of the title is a word of the question or a small
+       joining word — outranks every namesake. "Mars" the planet's
+       article is the subject of "mars"; "Bruno Mars" is a namesake
+       and never carries the answer while a subject result stands.
+       House results keep their own ranking inside each tier. */
+    var TITLE_STOP = { the: 1, a: 1, an: 1, of: 1, and: 1, in: 1, on: 1, for: 1, to: 1, at: 1, by: 1 };
+    function subjectMatch(title) {
+      var tw = words(title || "");
+      if (!tw.length) { return false; }
+      var hit = false;
+      for (var t = 0; t < tw.length; t++) {
+        if (ws.indexOf(tw[t]) !== -1) { hit = true; continue; }
+        if (TITLE_STOP[tw[t]]) { continue; }
+        return false;
+      }
+      return hit;
+    }
+    var matched = [], rest = [];
+    pool.forEach(function (c) {
+      c.subject = subjectMatch(c.title);
+      if (c.subject) { matched.push(c); } else { rest.push(c); }
+    });
+    var anySubject = matched.length > 0;
+    pool = matched.concat(rest);
     /* The core (WISE): the first candidate whose own sentences both
        speak to the question and carry no advice — picking starts at
        its first question-bearing sentence, up to three sentences and
@@ -536,6 +559,10 @@
        their own snippets. */
     var core = null, picked = null;
     for (var i = 0; i < pool.length && i < 10; i++) {
+      /* While a subject result stands, a namesake from the wider
+         internet never carries the answer — the house's own results
+         remain eligible, ranked as the house ranked them. */
+      if (anySubject && pool[i].web && !pool[i].subject) { continue; }
       var ss = splitSentences(pool[i].text).filter(function (s) { return !adviceHit(s); });
       var qi = -1;
       for (var a = 0; a < ss.length; a++) { if (speaksTo(ss[a], ws)) { qi = a; break; } }
@@ -554,12 +581,17 @@
         }
         pk.push(ss[b]); len += ss[b].length + 1;
       }
-      if (pk.length && (pk[0].length >= 40)) { core = pool[i]; picked = pk; break; }
+      /* A short but COMPLETE first sentence ("Mars is the fourth
+         planet from the Sun." — 39 letters) may carry the answer
+         when the picked block as a whole is substantial. */
+      if (pk.length && (pk[0].length >= 40 || pk.join(" ").length >= 60)) { core = pool[i]; picked = pk; break; }
     }
     if (!core) { return null; }
     var used = [{ source: core.source, url: core.url, title: core.title }];
+    /* The sentence keeps its own capital — lowering it mangled
+       proper names ("Peter" → "peter", "Mars" → "mars"). */
     var answer = "According to " + shortSource(core.source) + ", " +
-      lowerFirst(picked[0]) +
+      picked[0] +
       (picked.length > 1 ? " " + picked.slice(1).join(" ") : "");
     /* One supporting sentence from a second, DISTINCT source — only
        when it truly adds: it must speak to the question (a whole-word
@@ -568,6 +600,10 @@
     for (var j = 0; j < pool.length; j++) {
       var cand = pool[j];
       if (!cand || cand === core || cand.source === core.source) { continue; }
+      /* The supporting sentence follows the core's law: while a
+         subject result stands, no namesake from the wider internet
+         supports the answer either. */
+      if (anySubject && cand.web && !cand.subject) { continue; }
       var cs = splitSentences(cand.text), sup = null;
       for (var k = 0; k < cs.length; k++) {
         var s2 = cs[k];
@@ -580,7 +616,7 @@
         if (speaksTo(s2, ws)) { sup = s2; break; }
       }
       if (sup) {
-        var framed = " According to " + shortSource(cand.source) + ", " + lowerFirst(sup);
+        var framed = " According to " + shortSource(cand.source) + ", " + sup;
         if (answer.length + framed.length <= 680) {
           answer += framed;
           used.push({ source: cand.source, url: cand.url, title: cand.title });
