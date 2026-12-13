@@ -129,10 +129,31 @@
   try { var savedLearn = JSON.parse(localStorage.getItem("uweMagicLearn") || "null"); if (savedLearn && typeof savedLearn.a === "number") { LEARN = savedLearn; } } catch (e) {}
   function saveLearn() { try { localStorage.setItem("uweMagicLearn", JSON.stringify(LEARN)); } catch (e) {} }
   function learnHit() { if (STOPPED) { return; } LEARN.a += 1; saveLearn(); }
+  /* Stage 2 — the Learning Loop (Trevor's order, Dec 13, 2026): a question
+     Magic cannot yet answer is also noted for the desk, in the house's own
+     learning queue (the Supabase table uwe_magic_learning) — the question's
+     words only: no name, no email, nothing about the visitor, per the
+     Shield. The note is fire-and-forget: it is never awaited, never blocks,
+     and never changes the answer the visitor sees; if the desk's table is
+     not open yet, the note fails silently and the on-device record still
+     holds the question. The desk teaches the answers; the Teachings then
+     hot-swap in on the normal self-update — that is how Magic learns. */
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  function noteForDesk(q) {
+    try {
+      var p = fetch(SB_URL + "/rest/v1/uwe_magic_learning", {
+        method: "POST",
+        headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
+        body: JSON.stringify({ question: q, context: PAGE.name || "" })
+      });
+      if (p && typeof p.catch === "function") { p.catch(function () { /* the desk's table may not be open yet — stay silent */ }); }
+    } catch (e) { /* fire-and-forget: a failed note never reaches the visitor */ }
+  }
   function learnMiss(q) {
     if (STOPPED) { return; }
     var t = String(q || "").trim(); if (!t) { return; }
-    if (LEARN.u.indexOf(t) === -1) { LEARN.u.push(t); if (LEARN.u.length > 12) { LEARN.u.shift(); } saveLearn(); }
+    if (LEARN.u.indexOf(t) === -1) { LEARN.u.push(t); if (LEARN.u.length > 12) { LEARN.u.shift(); } saveLearn(); noteForDesk(t); }
   }
   function loadTeachings(announce) {
     if (STOPPED) { return; }
@@ -243,7 +264,7 @@
     out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     out("The Infinite Processing Core is at work — HANO T coordinating the Council: the desks, the Positive Wire, and the clean web, each consulted and cross-checked…");
     var pending = 2, answered = false;
-    function miss() { pending -= 1; if (pending <= 0 && !answered) { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media."); } }
+    function miss() { pending -= 1; if (pending <= 0 && !answered) { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media.\nYour question has been noted for the desk — the question only, nothing about you — and when the desk teaches me its answer, I will update myself with it: asking is how Magic learns."); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
       var tx = d.AbstractText || "";
       if (tx && !cleanHit(tx)) {
