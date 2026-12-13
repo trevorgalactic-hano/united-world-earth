@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quantum Search Engine | United World Earth</title>
-<meta name="description" content="The Quantum Search Engine — search the filtered, clean, positive internet: the house's verified record and admitted public sources, every result carrying its source.">
+<title>United World Earth</title>
+<meta name="description" content="A filtered clean version of the internet — the house's verified record and admitted public sources, every result carrying its source.">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
 </head>
@@ -44,7 +44,7 @@
     </nav>
   </div>
 </header>
-<p class="paper-dateline"><span class="pd-sec">QUANTUM SEARCH</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+<p class="paper-dateline">United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
 
 <style>
   body{background:#000}
@@ -53,14 +53,12 @@
   main.search-wrap{position:relative;z-index:1;min-height:72vh}
   .search-screen{width:min(480px,92vw);margin:16vh auto 0;text-align:center;padding:0 16px}
   .search-screen h1{font-family:Georgia,serif;font-weight:600;font-size:30px;letter-spacing:.04em;color:#fff;margin:0 0 10px}
-  .quantum-line{color:rgba(255,255,255,.85);font:16px Georgia,serif;line-height:1.55;margin:0 0 14px}
-  .quantum-marks{color:rgba(255,255,255,.6);font:14px Georgia,serif;letter-spacing:.35em;margin:0 0 22px}
+  .quantum-note{color:rgba(255,255,255,.6);font:13px Georgia,serif;letter-spacing:.18em;line-height:1.7;margin:16px 0 0}
   .search-form{display:flex;gap:10px;justify-content:center}
   .search-form input{flex:1;min-width:0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#fff;padding:13px 20px;font:17px Georgia,serif;outline:none}
   .search-form input::placeholder{color:rgba(255,255,255,.55)}
   .search-form input:focus{border-color:#fff;background:rgba(255,255,255,.1)}
   .search-go{background:#fff;color:#000;border:1px solid #fff;border-radius:999px;padding:14px 26px;font:600 15px Georgia,serif;cursor:pointer}
-  .quantum-laws{color:rgba(255,255,255,.55);font:12.5px Georgia,serif;letter-spacing:.12em;line-height:1.9;margin:22px 0 0}
   #quantum-status{max-width:760px;margin:22px auto 0;padding:0 16px;text-align:center;color:rgba(255,255,255,.75);font:14.5px Georgia,serif}
   #quantum-results{max-width:760px;margin:14px auto 0;padding:0 16px}
   #quantum-results .panel{background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.25);color:#fff}
@@ -75,17 +73,14 @@
 <canvas id="search-stars" aria-hidden="true"></canvas>
 <main class="wrap search-wrap">
   <div class="search-screen">
-    <h1>Quantum Search Engine</h1>
-    <p class="quantum-line">Search the filtered, clean, positive internet — the house’s own verified record, and admitted public sources beyond it. Every result carries its source.</p>
-    <p class="quantum-marks">0I.I0.I0 · .Search. · 0..0</p>
     <form class="search-form" id="quantum-form" role="search">
       <input type="search" id="quantum-q" name="q" autocomplete="off" placeholder="Search" aria-label="Search the filtered, clean, positive internet">
       <button class="search-go" type="submit">Search</button>
     </form>
-    <p class="quantum-laws">CLEAN SCREEN ON · POSITIVE, VERIFIED SOURCES ONLY<br>EVERY RESULT CARRIES ITS SOURCE · NOTHING TRACKED<br>THE WIDER INTERNET IS SEARCHED THROUGH ADMITTED PUBLIC SOURCES ONLY —<br>WIKIPEDIA · OPEN LIBRARY · NASA · CROSSREF · OPENSTREETMAP —<br>ILLICIT WEBSITES ARE NEVER ADMITTED · THE SHIELD SCREENS EVERY RESULT</p>
+    <p class="quantum-note">0I.I0.I0 · .Search. · 0..0 — a filtered clean version of the internet; every result carrying its source.</p>
   </div>
   <p id="quantum-status" role="status" aria-live="polite"></p>
-  <section id="quantum-results" aria-label="Quantum search results"></section>
+  <section id="quantum-results" aria-label="Search results"></section>
   <section id="quantum-web" aria-label="Wider internet results — filtered clean"></section>
 </main>
 
