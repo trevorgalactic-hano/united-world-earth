@@ -16,13 +16,12 @@
   function cleanHit(t) { return BAD.test(String(t || "")); }
 
   var KB = [
-    { k: ["coin", "uwec", "currency", "money", "mint"], a: "United World Earth Coin (UWEC) is this house's coin — a concept cryptocurrency, given for time spent on unitedworldearth.com: time spent reading, learning, and taking part. Every coin given is recorded in the house ledger. It is a concept-stage platform coin: no cash value, and not an investment. See the Coin page and the Currency page for the full story." },
-    { k: ["earn", "get coins", "welcome", "100"], a: "Members earn United World Earth Coins by presence and by learning: a 100-coin welcome when your wallet is made, 10 coins per mined block while you are here (up to 100 an hour), 10 for each school answer the desk accepts, and 10 when a piece you write is selected. Only what can be tracked and recorded is ever minted — that is the house's minting law." },
-    { k: ["join", "sign up", "member", "account", "register"], a: "Joining is free and takes one original account: an email and a password on the Join page. One account opens every door of this house — the news, the coin wallet, the school, the media theater, the intelligence desk, and TNT OS. Your information stays private: this site carries no trackers, and your rows are locked to you alone." },
+    { k: ["coin", "uwec", "currency", "wallet", "mint", "mining"], a: "The United World Earth Coin experiment is closed, and the wallets are closed with it. United World Earth carries on as a media and news house — membership, the news desk, the school, and the other desks continue without a coin." },
+    { k: ["join", "sign up", "member", "account", "register"], a: "Joining is free and takes one original account: an email and a password on the Join page. One account opens every door of this house — the news, the school, the media theater, the intelligence desk, and TNT OS. Your information stays private: this site carries no trackers, and your rows are locked to you alone." },
     { k: ["tnt os", "tntos", "operating system", "computer"], a: "TNT OS is the house's own operating system, by Totally New Technologies — a dashboard with professional programs: a Browser with my search engine inside, Read, Write, Draw, Program, the Tuner for radio and TV, and me, Magic. It runs on EarthNET at the Systems page and through the Media door. Your works save on your own device or your TNT OS Drive." },
     { k: ["earthnet", "clean internet", "internet"], a: "EarthNET is this house's clean internet — a better internet. Come and see. Everything on it is on the record, everyone is protected, and viewpoints from every side are welcome that do not harm." },
-    { k: ["write", "writer", "contribute", "submit", "article"], a: "The Writer's Door stands open on the News page: pass the three short tests — Word, Mind, and Law — then send the desk your piece with its sources and your agreement. Pieces the desk selects are published with your byline, and a selected piece earns 10 United World Earth Coins." },
-    { k: ["school", "learn", "lesson", "study", "class"], a: "The School of United World Earth teaches in short lessons with a question at the end; answers the desk accepts earn 10 coins each. Start at the Learn page — everyone is welcome to learn here." },
+    { k: ["write", "writer", "contribute", "submit", "article"], a: "The Writer's Door stands open on the News page: pass the three short tests — Word, Mind, and Law — then send the desk your piece with its sources and your agreement. Pieces the desk selects are published with your byline." },
+    { k: ["school", "learn", "lesson", "study", "class"], a: "The School of United World Earth teaches in short lessons with a question at the end. Start at the Learn page — everyone is welcome to learn here." },
     { k: ["instruments of peace", "peace", "emblem", "artwork"], a: "The Instruments of Peace are this house's emblem artwork — six instruments of peace, drawn as art about a new currency, minted by learning. They hang in the Media Theater's gallery, and the Instruments of Peace shirts live in the Store." },
     { k: ["radio", "listen", "newscast"], a: "The Radio carries the hourly newscast — read fresh every hour from the desk's verified record — and Hano T's ten-minute field updates, around the clock. Open the Radio page, or ask me to bring the latest cast right here." },
     { k: ["media", "theater", "watch", "film", "video", "tv"], a: "The Media Theater at media.unitedworldearth.com screens Planet Earth through its seasons from NASA, Big Buck Bunny shared freely under Creative Commons, and the Media Journal — with the gallery of the house's artwork and the reporters of this house in the studio and in the field. Ask me to bring the media and I will." },
@@ -146,6 +145,66 @@
     var t = String(q || "").trim(); if (!t) { return; }
     if (LEARN.u.indexOf(t) === -1) { LEARN.u.push(t); if (LEARN.u.length > 12) { LEARN.u.shift(); } saveLearn(); noteForDesk(t); }
   }
+  /* Stage 3 — the Hosted Brain (Trevor's choice, Dec 13, 2026): when the
+     house record and the clean web together reach the honest fallback,
+     Magic may ask its hosted brain — the house's own endpoint, the
+     Supabase Edge Function "magic-brain", where the model key lives as a
+     secret in Trevor's hands only. BRAIN_URL stays EMPTY until the
+     endpoint is deployed and verified; with it empty, Magic's behavior
+     is exactly today's. When it is set: the brain is asked with the
+     question and a compact house context (the Teachings' version and
+     topics, and the page's name — question and context only, nothing
+     personal, the Shield standard as Stage 2). A good answer is shown
+     with one honest line naming where it came from, and the desk note
+     does NOT fire for it. Any brain failure, timeout, or refusal falls
+     back to today's fallback and desk note, unchanged. The Shield
+     screens the brain's answer here too, and the Stop button cancels a
+     pending brain call. */
+  var BRAIN_URL = "";
+  var BRAIN_TIMEOUT_MS = 12000;
+  var brainCtl = null;
+  function brainContext() {
+    var topics = [];
+    TEACH.forEach(function (e) { if (e && e.k && e.k.length) { topics.push(e.k[0]); } });
+    var s = "Magic's house record: Teachings version " + (TEACH_VERSION || "built-in") + ", " + TEACH.length + " teachings aboard. House topics: " + topics.join("; ") + ". The visitor is on the page \u201C" + (PAGE.name || "") + "\u201D.";
+    return s.slice(0, 1800);
+  }
+  function askBrain(q, out, fallback) {
+    var ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+    brainCtl = ctl;
+    var done = false;
+    var timer = (typeof setTimeout === "function") ? setTimeout(function () { if (ctl) { try { ctl.abort(); } catch (e) {} } }, BRAIN_TIMEOUT_MS) : null;
+    function settle() {
+      if (timer !== null && typeof clearTimeout === "function") { clearTimeout(timer); }
+      if (brainCtl === ctl) { brainCtl = null; }
+    }
+    function fail() {
+      if (done) { return; }
+      done = true;
+      settle();
+      if (STOPPED) { return; } /* Stop cancelled the call — stay silent */
+      fallback();
+    }
+    var opts = {
+      method: "POST",
+      headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ question: q, context: brainContext() })
+    };
+    if (ctl) { opts.signal = ctl.signal; }
+    fetch(BRAIN_URL, opts).then(function (r) {
+      if (!r || !r.ok) { throw new Error("brain unavailable"); }
+      return r.json();
+    }).then(function (d) {
+      if (done) { return; }
+      var a = (d && !d.refused && typeof d.answer === "string") ? d.answer.trim() : "";
+      if (!a || cleanHit(a)) { fail(); return; }
+      done = true;
+      settle();
+      if (STOPPED) { return; }
+      learnHit();
+      out(a + "\n\n\u2014 That answer comes from Magic's hosted brain, working from the house's record, under the Shield.");
+    }).catch(function () { fail(); });
+  }
   function loadTeachings(announce) {
     if (STOPPED) { return; }
     fetch("/data/magic-teachings.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
@@ -179,6 +238,7 @@
     if (on) {
       STOPPED = true;
       if (pollId) { clearInterval(pollId); pollId = null; }
+      if (brainCtl) { try { brainCtl.abort(); } catch (e) {} brainCtl = null; }
       var media = log.querySelectorAll("audio,video"), i;
       for (i = 0; i < media.length; i++) { try { media[i].pause(); } catch (e) {} }
       if (b) { b.textContent = "Resume"; }
@@ -255,7 +315,16 @@
     out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     out("The Infinite Processing Core is at work — HANO T coordinating the Council: the desks, the Positive Wire, and the clean web, each consulted and cross-checked…");
     var pending = 2, answered = false;
-    function miss() { pending -= 1; if (pending <= 0 && !answered) { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about the coin, joining, earning, TNT OS, EarthNET, the news, or the media.\nYour question has been noted for the desk — the question only, nothing about you — and when the desk teaches me its answer, I will update myself with it: asking is how Magic learns."); } }
+    function fallbackNow() { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about joining, TNT OS, EarthNET, the news, or the media.\nYour question has been noted for the desk — the question only, nothing about you — and when the desk teaches me its answer, I will update myself with it: asking is how Magic learns."); }
+    /* Stage 3: before the honest fallback lands, the hosted brain gets
+       its turn — only when BRAIN_URL is set. With it empty, or on any
+       brain failure, timeout, or refusal, today's fallback lands
+       exactly as it always has. */
+    function honestFallback() {
+      if (BRAIN_URL && !STOPPED) { askBrain(q, out, fallbackNow); return; }
+      fallbackNow();
+    }
+    function miss() { pending -= 1; if (pending <= 0 && !answered) { honestFallback(); } }
     fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1").then(function (r) { return r.json(); }).then(function (d) {
       var tx = d.AbstractText || "";
       if (tx && !cleanHit(tx)) {
@@ -308,7 +377,6 @@
     ["write back", "letter", "correspond", "correspondence", "comment", "reply", "respond"],
     ["radio", "listen", "newscast", "broadcast"],
     ["watch", "media", "theater", "theatre", "film", "films", "movie", "tv", "video"],
-    ["mint", "minting", "mining", "earn", "block"],
     ["tmi", "trevor magic imagine", "overseeing", "overseer", "monitors", "monitor", "controls", "watches"],
     ["imi", "imag i", "isabella muse imagine", "companion"],
     ["shield", "clean screen", "safety", "protection", "protect"],
@@ -527,7 +595,7 @@
     if (!emit && raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
     if (/\b(what is this page|where am i|what page is this|about this page|tell me about this page|what am i looking at)\b/.test(low)) { learnHit(); out(pageInfo()); return; }
-    if (cleanHit(raw)) { out("The Shield stopped that one — safety protection is a pillar of this platform, and Magic steers away from illicit activity, answering on the clean side of the internet. Ask me about the news, the coin, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
+    if (cleanHit(raw)) { out("The Shield stopped that one — safety protection is a pillar of this platform, and Magic steers away from illicit activity, answering on the clean side of the internet. Ask me about the news, the school, the house, or give me a clean question to search, and I will respond with the sources shown."); return; }
     if (!emit && /\b(news|headline|latest|update|happening)\b/.test(low)) { bringNews(5); return; }
     if (!emit && /\b(media|watch|listen|radio|film|movie|theater|theatre|tv|newscast)\b/.test(low)) { bringMedia(); return; }
     /* Everything else runs through the Engine — Understand, Gather,
