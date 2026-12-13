@@ -389,7 +389,23 @@
     "presence earning"
    ],
    "a": "By presence: while you are here and signed in, a block lands every six minutes of presence, worth 10 coins — up to 100 an hour — minted for time spent reading and learning, and every one recorded in the ledger. Learning pays too: a 100-coin welcome when your wallet is made, 10 coins for each school answer the desk accepts, and 10 when a piece you write is selected."
+  },
+  {
+   "k": [
+    "write back",
+    "write to a story",
+    "send a letter",
+    "letter to the news desk",
+    "correspond",
+    "correspondence",
+    "comment on a story",
+    "reply to a story",
+    "respond to a story",
+    "how do i write to a story",
+    "write a letter to the desk"
+   ],
+   "a": "You can write back to any story on the News page at unitedworldearth.com/news.html: every story carries a “Write back to this story” button, which opens the Correspondence Desk form for that story. Give your name as it may be published, your email (private — never published), and your letter in your own words, and tick the Correspondence Agreement. The desk reads and double-checks every letter in its private queue; selected letters are published as Correspondence under the writer's name. Nothing you send appears on the site automatically."
   }
  ],
- "version": "2026.12.13.2"
+ "version": "2026.12.13.3"
 }
