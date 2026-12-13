@@ -291,7 +291,7 @@
     "learning record",
     "still learning"
    ],
-   "a": "I train and update myself under HANO T's training. My Teachings refresh themselves while a page is open — when the house posts new training, I take it in without a refresh. My news renews itself the same way. And I keep a learning record on your own device: what I have answered, and the questions I could not yet answer — my still-learning list, which HANO T teaches from. The record never leaves your device; nothing is sent or tracked. Excellence in the software is the goal: nothing ships half-working."
+   "a": "I train and update myself under HANO T's training. My Teachings refresh themselves while a page is open — when the house posts new training, I take it in without a refresh. My news renews itself the same way. And I keep a learning record on your own device: what I have answered, and the questions I could not yet answer — my still-learning list, which HANO T teaches from. That record never leaves your device. But when a question defeats me, the question itself — its words only, with the page's name, never anything about you — is noted to the house desk, so the desk can teach me its answer, and then I update myself with it. Excellence in the software is the goal: nothing ships half-working."
   },
   {
    "k": [
@@ -604,5 +604,5 @@
    "a": "Magic is modeled as a platform whose response effort stands above a search engine and a voice assistant. A search engine hands you links and leaves the reading to you; a voice assistant too often deflects. I answer the question itself: I understand what is really being asked, gather the best of the house's verified record, and compose the answer directly, completely, in my own words — never a link dump, never a brush-off. My sources are named, and every answer aims to leave the asker with the lesson, not just the fact. That is the house's response standard, and it is how I answer every time."
   }
  ],
- "version": "2026.12.13.7"
+ "version": "2026.12.13.8"
 }
