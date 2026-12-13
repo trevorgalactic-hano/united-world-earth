@@ -43,6 +43,7 @@
   }
 
   function stateLabel(s) {
+    if (s.assembly === "assembled") return "ASSEMBLED — AT TREVOR'S VIEWING GATE";
     if (s.assembly === "in-assembly") return "IN ASSEMBLY — FOR TREVOR'S VIEWING GATE";
     if (s.production === "landed") return "FULLY LANDED";
     if (s.production === "partial") return "PARTIAL — PRODUCTION CONTINUES";
@@ -88,8 +89,17 @@
     var shorts = board.shorts.slice().sort(byNumber);
     var runs = (board.remainingRuns || []).slice().sort(byOrder);
 
-    /* 1 — assemblies already ordered by Trevor and under way */
+    /* 1 — assemblies ordered by Trevor: finished ones stand at his
+       viewing gate; ones under way are headed there */
     shorts.forEach(function (s) {
+      if (s.assembly === "assembled") {
+        steps.push({
+          kind: "assembly",
+          text: "Short " + s.number + " \u201C" + s.title + "\u201D is assembled \u2014 " +
+            s.unitsLanded + " of " + s.unitsTotal + " units, " + s.runtime +
+            " \u2014 and stands at Trevor's viewing gate, awaiting his ruling."
+        });
+      }
       if (s.assembly === "in-assembly") {
         steps.push({
           kind: "assembly",
