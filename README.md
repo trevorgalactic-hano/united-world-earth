@@ -21,16 +21,12 @@ the fleet's vendored Supabase client (a local file) for membership.
 | `agenda.html` | The United World Agenda |
 | `constitution.html` | The Constitution drafting project |
 | `bill-of-rights.html` | The Planetary Bill of Rights (draft) |
-| `currency.html` | The United World Currency concept (the dream; door to the coin) |
-| `coin.html` | The United World Earth Coin — the coin's canonical home |
 | `join.html` | Membership — join / sign in (Supabase Auth), member area, removal |
 | `about.html` | About the project and GALA♾️ Galactic Media Company |
 
 Shared assets: `assets/style.css`, `assets/site.js`, `assets/member.js`
-(membership, wallet, mining, sends), `assets/vendor/supabase/2.120.0/`
+(membership only), `assets/vendor/supabase/2.120.0/`
 (the fleet's vendored Supabase client + LICENSE).
-The wallet also lives at its own address — see `../coin-site/` (the
-sibling site for coin.unitedworldearth.com, same member.js, same tables).
 Draft documents live under `drafts/` — see `drafts/README.md` for the
 versioning convention.
 
@@ -64,20 +60,23 @@ Superintelligence Project`), `image`, and `sources` — an array of
 "Watch: …"). Every story shows its sources as links; renderers handle
 stories with or without any of these fields.
 
-## Membership, wallets and the coin (backend step — parent/Trevor)
+## Membership (backend step — parent/Trevor)
 
 Membership is real Supabase Auth on the fleet project
 `ybfqhbbpntfsvzkixrmd`: email + password, the email is the login
 (verified Dec 11, 2026: the project has `mailer_autoconfirm` ON, so new
 members are signed in immediately; the code still handles the
-confirmation-required state truthfully). The member roll, wallets and
-the hash-chained coin ledger live in tables created by
+confirmation-required state truthfully). The member roll lives in a table created by
 **`../uwe-members.sql`** — run it once in the Supabase SQL editor,
-signed in as Trevor. Until it runs, accounts still work, and the wallet
-surfaces honestly say the ledger isn't connected yet (no fake balances).
-Dashboard companion step: Authentication → URL Configuration — add
-`https://unitedworldearth.com/**`, `https://coin.unitedworldearth.com/**`
+signed in as Trevor. Dashboard companion step: Authentication → URL
+Configuration — add `https://unitedworldearth.com/**`
 and `http://localhost:8000/**` to the Redirect URLs.
+
+**Coin closure (Dec 13, 2026):** the United World Earth Coin experiment
+is closed and the wallets are closed with it — see
+`../COIN-CLOSURE-2026-12-13.md`. No page reads or writes the
+`uwe_wallets` / `uwe_ledger` tables; they still exist in the database
+until Trevor closes them from the dashboard.
 
 ## Deploying (parent, after the domain purchase confirms)
 
@@ -114,6 +113,6 @@ and `http://localhost:8000/**` to the Redirect URLs.
   colors without the founder's word.
 - Every page simple, uncluttered, informative — and every page teaches
   something (each page carries a "What this page teaches" box).
-- News and opinion are labeled; drafts are labeled drafts; the currency
-  page keeps its honest status line (concept stage, not legal tender,
-  not an investment).
+- News and opinion are labeled; drafts are labeled drafts.
+- The coin experiment is closed (Dec 13, 2026): no page carries a
+  wallet, a balance, a mining surface, or a coin reward.

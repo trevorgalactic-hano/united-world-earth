@@ -109,7 +109,7 @@
         <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
         <li class="acc-item acc-systems"><a href="systems.html">TNT OS</a></li>
         <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
-        <li><a href="coin.html">Coin</a></li>
+        
         <li><a href="school.html">School</a></li>
         <li><a href="learn.html" aria-current="page">Learn</a></li>
         <li><a href="store.html">Store</a></li>
@@ -130,7 +130,7 @@
       <p class="kicker">Learn — United World Earth</p>
       <h1>Choose your level. Learn every week.</h1>
       <p class="lede">Free weekly workbooks in the major subjects — <strong>English, reading, writing, math, science, and creativity</strong> — written for three levels of learning. Pick your level in the drop-down, fill any workbook out right here online, and print any workbook for your school, your organization, or your class.</p>
-      <p class="small">Signed-in members earn <strong>10 United World Earth Coins</strong> for every workbook they finish — fill in every section, then tap &ldquo;Finish &amp; earn 10 coins&rdquo; on the workbook.</p>
+      <p class="small">Finish every section of a workbook, then tap &ldquo;Finish workbook&rdquo; on it — your finished work stays saved on this device.</p>
       <p class="small" id="week-line">New workbooks post every Sunday, for the beginning of each new week.</p>
       <div class="level-row no-print">
         <label for="level-select"><strong>Your level:</strong></label>
@@ -781,7 +781,7 @@
       reviewHtml(subject, level, b) +
       certHtml(subject, level, b) +
       '<p class="ws-foot">' + esc(b.title) + " &middot; United World Earth</p>" +
-      '<p class="no-print"><button class="btn" type="button" data-print="ws-' + subject + '">Print this workbook</button> <button class="btn ghost" type="button" data-earn="' + subject + '" data-label="Workbook · ' + weekId + ' · ' + cap(subject) + ' · ' + cap(level) + '">Finish &amp; earn 10 coins</button> <span class="small" data-earn-note="' + subject + '"></span></p></section>';
+      '<p class="no-print"><button class="btn" type="button" data-print="ws-' + subject + '">Print this workbook</button> <button class="btn ghost" type="button" data-finish="' + subject + '">Finish workbook</button> <span class="small" data-finish-note="' + subject + '"></span></p></section>';
   }
   function render() {
     if (!DATA) { return; }
@@ -852,26 +852,18 @@
         }
       })(starBoxes[sk]);
     }
-    var ebtns = shelf.querySelectorAll("[data-earn]");
+    var ebtns = shelf.querySelectorAll("[data-finish]");
     for (var m = 0; m < ebtns.length; m++) {
       ebtns[m].addEventListener("click", function () {
         var btn = this;
-        var sec = document.getElementById("ws-" + btn.getAttribute("data-earn"));
-        var note = shelf.querySelector('[data-earn-note="' + btn.getAttribute("data-earn") + '"]');
+        var sec = document.getElementById("ws-" + btn.getAttribute("data-finish"));
+        var note = shelf.querySelector('[data-finish-note="' + btn.getAttribute("data-finish") + '"]');
         if (!sec || !note) { return; }
         var tas = sec.querySelectorAll("[data-fill]"); var open = 0;
         for (var q = 0; q < tas.length; q++) { if (!tas[q].value.trim()) { open++; } }
         if (open > 0) { note.textContent = "Finish every section first — " + open + " to go."; return; }
-        if (!window.UWEarn) { note.textContent = "Sign in to earn coins for your work."; return; }
-        btn.disabled = true; note.textContent = "Sealing your reward…";
-        window.UWEarn(btn.getAttribute("data-label")).then(function (r) {
-          btn.disabled = false;
-          if (r.status === "earned") { note.textContent = "+10 coins earned — they are in your wallet."; }
-          else if (r.status === "already") { note.textContent = "Already earned for this workbook — good work."; }
-          else if (r.status === "signed-out") { note.textContent = "Sign in (menu at the top) to earn coins for your work."; }
-          else if (r.status === "not-connected") { note.textContent = "The coin ledger is not switched on yet — your finished work stays saved on this device."; }
-          else { note.textContent = "The reward could not be sealed just now — your work is saved; try again in a moment."; }
-        });
+        btn.disabled = true; btn.textContent = "Finished";
+        note.textContent = "Finished — your work is saved on this device.";
       });
     }
     var btns = shelf.querySelectorAll("[data-print]");

@@ -43,7 +43,7 @@
         <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
         <li class="acc-item acc-systems"><a href="systems.html">TNT OS</a></li>
         <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
-        <li><a href="coin.html">Coin</a></li>
+        
         <li><a href="store.html">Store</a></li>
         <li><a href="board.html">Board</a></li>
         <li><a href="school.html" aria-current="page">School</a></li>
@@ -174,7 +174,7 @@
         <label for="sc-consent">Send this to the United World Earth school desk. I understand it is read by the project team and is not published automatically.</label>
       </div>
       <p class="form-error" id="school-status" role="alert"></p>
-      <p class="small">Signed-in members earn <strong>10 United World Earth Coins</strong> for each day&rsquo;s submitted assignments — they land in your wallet when your work reaches the desk.</p>
+      <p class="small">Your submitted assignments go to the school desk for review.</p>
       <button class="btn" type="submit">Submit today's assignments</button>
     </form>
     <p class="form-note" style="margin-top:14px">The desk reads every submission. If the desk is not connected yet, this form will tell you honestly and keep nothing — write your answers down and send them when it opens.</p>
@@ -195,7 +195,7 @@
         <ul>
           <li><a href="news.html">News Desk</a></li>
           <li><a href="weather.html">Weather Desk</a></li>
-          <li><a href="coin.html">United World Earth Coin</a></li>
+          
           <li><a href="school.html">School</a></li>
         <li><a href="learn.html">Learn</a></li>
           <li><a href="join.html">Join</a></li>
@@ -311,14 +311,6 @@
         if (res.ok) {
           form.reset();
           status.textContent = "Received — thank you. The school desk has today's assignments. See you tomorrow for the next set.";
-          if (window.UWEarn) {
-            var dt = new Date();
-            var iso = dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
-            window.UWEarn("School assignment · " + iso).then(function (r) {
-              if (r && r.status === "earned") { status.textContent += " And +10 United World Earth Coins landed in your wallet — good work."; }
-              else if (r && r.status === "already") { status.textContent += " Today's coin reward is already in your wallet."; }
-            });
-          }
         } else { notConnected(); }
       }).catch(function () {
         status.textContent = "The school desk couldn't be reached, so nothing was sent and nothing was kept. Please try again later.";
