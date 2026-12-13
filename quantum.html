@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Search Engine | United World Earth</title>
+<meta name="description" content="The Quantum Search Engine — search the filtered, clean, positive internet. Every result verified and sourced by the house.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="agenda" aria-expanded="true">Agenda</button></li>
+        <li class="acc-item acc-agenda"><a href="agenda.html">Agenda</a></li>
+        <li class="acc-item acc-agenda"><a href="constitution.html">Constitution</a></li>
+        <li class="acc-item acc-agenda"><a href="bill-of-rights.html">Bill of Rights</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">TNT OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        <li><a href="currency.html">Currency</a></li>
+        <li><a href="coin.html">Coin</a></li>
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  body{background:#000}
+  #search-stars{position:fixed;inset:0;z-index:0;width:100%;height:100%}
+  .site-header,.site-footer{position:relative;z-index:1;background:transparent}
+  main.search-wrap{position:relative;z-index:1;min-height:72vh}
+  .search-screen{width:min(480px,92vw);margin:16vh auto 0;text-align:center;padding:0 16px}
+  .search-screen h1{font-family:Georgia,serif;font-weight:600;font-size:30px;letter-spacing:.04em;color:#fff;margin:0 0 10px}
+  .quantum-line{color:rgba(255,255,255,.85);font:16px Georgia,serif;line-height:1.55;margin:0 0 14px}
+  .quantum-marks{color:rgba(255,255,255,.6);font:14px Georgia,serif;letter-spacing:.35em;margin:0 0 22px}
+  .search-form{display:flex;gap:10px;justify-content:center}
+  .search-form input{flex:1;min-width:0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#fff;padding:13px 20px;font:17px Georgia,serif;outline:none}
+  .search-form input::placeholder{color:rgba(255,255,255,.55)}
+  .search-form input:focus{border-color:#fff;background:rgba(255,255,255,.1)}
+  .search-go{background:#fff;color:#000;border:1px solid #fff;border-radius:999px;padding:14px 26px;font:600 15px Georgia,serif;cursor:pointer}
+  .quantum-laws{color:rgba(255,255,255,.55);font:12.5px Georgia,serif;letter-spacing:.12em;line-height:1.9;margin:22px 0 0}
+  #quantum-status{max-width:760px;margin:22px auto 0;padding:0 16px;text-align:center;color:rgba(255,255,255,.75);font:14.5px Georgia,serif}
+  #quantum-results{max-width:760px;margin:14px auto 0;padding:0 16px}
+  #quantum-results .panel{background:rgba(12,12,14,.82);border:1px solid rgba(255,255,255,.25);color:#fff}
+  #quantum-results a{color:#fff}
+</style>
+<canvas id="search-stars" aria-hidden="true"></canvas>
+<main class="wrap search-wrap">
+  <div class="search-screen">
+    <h1>Quantum Search Engine</h1>
+    <p class="quantum-line">Search the filtered, clean, positive internet — every result verified and sourced by the house.</p>
+    <p class="quantum-marks">0I.I0.I0 · .Search. · 0..0</p>
+    <form class="search-form" id="quantum-form" role="search">
+      <input type="search" id="quantum-q" name="q" autocomplete="off" placeholder="Search" aria-label="Search the filtered, clean, positive internet">
+      <button class="search-go" type="submit">Search</button>
+    </form>
+    <p class="quantum-laws">CLEAN SCREEN ON · POSITIVE, VERIFIED SOURCES ONLY<br>EVERY RESULT CARRIES ITS SOURCE · NOTHING TRACKED</p>
+  </div>
+  <p id="quantum-status" role="status" aria-live="polite"></p>
+  <section id="quantum-results" aria-label="Quantum search results"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>UNITED WORLD EARTH</strong> · News · Media · Information</p>
+    <p>One World United — united by correspondence, never by conquest.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/member.js"></script>
+<script src="assets/quantum-search.js"></script>
+
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("search-stars");
+  if (!cv || !cv.getContext) { return; }
+  var ctx = cv.getContext("2d"), W = 0, H = 0, stars = [], i;
+  var DPR = Math.min(window.devicePixelRatio || 1, 2);
+  function size() {
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = W * DPR; cv.height = H * DPR;
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  size();
+  window.addEventListener("resize", size);
+  var N = W < 640 ? 150 : 260;
+  for (i = 0; i < N; i++) {
+    stars.push({ x: Math.random(), y: Math.random(), r: 0.4 + Math.random() * 1.3, p: Math.random() * Math.PI * 2, s: 0.4 + Math.random() * 1.2, warm: Math.random() < 0.14 });
+  }
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function draw(t) {
+    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+    for (var j = 0; j < stars.length; j++) {
+      var s = stars[j], a = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(s.p + t * 0.001 * s.s));
+      ctx.beginPath();
+      ctx.arc(s.x * W, s.y * H, s.r, 0, Math.PI * 2);
+      ctx.fillStyle = s.warm ? "rgba(255,214,150," + a.toFixed(3) + ")" : "rgba(255,255,255," + a.toFixed(3) + ")";
+      ctx.fill();
+    }
+    if (!reduce) { requestAnimationFrame(draw); }
+  }
+  requestAnimationFrame(draw);
+})();
+</script>
+<script src="assets/magic-assistant.js" defer></script>
+</body>
+</html>
