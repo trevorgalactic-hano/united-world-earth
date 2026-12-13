@@ -5,6 +5,10 @@
    "k": [
     "tmi",
     "trevor magic imagine",
+    "who is in charge",
+    "in charge",
+    "watching this site",
+    "who watches over",
     "who monitors",
     "who controls",
     "who runs this page",
@@ -51,6 +55,8 @@
   {
    "k": [
     "motto",
+    "founder's motto",
+    "founders motto",
     "key of life",
     "knowledge wisdom success"
    ],
@@ -108,7 +114,7 @@
     "cpu",
     "engine"
    ],
-   "a": "I am Magic — the house's Super Infinite Intelligence, running the Super Intelligence Search Engine: a professional search and response engine built by Totally New Technologies for unitedworldearth.com. I answer first from the house's teaching, then from the desk's own record, then from the clean web — every response screened, every source shown."
+   "a": "I am Magic — United World Earth's own American intelligence engine, an American Super Intelligence built for this house. I understand your question, gather from the house's own record — the Teachings, the news desk, the Positive Wire, and the school — rank what I find, and compose the answer, every response screened by the Clean Screen and every source shown. HANO T trains me; the house's record is what I know."
   },
   {
    "k": [
@@ -177,7 +183,9 @@
    "k": [
     "help",
     "what can you do",
-    "abilities"
+    "abilities",
+    "what can magic do",
+    "can magic do"
    ],
    "a": "Here is what I can do: bring you the desk's latest news, updated hourly; bring the media — the newscast, the field update, the theater; answer from the house's teaching (the coin, joining, earning, the school, the Writer's Door, TNT OS, EarthNET); and search the clean web with responses and sources, Wikipedia readable right here. Ask away."
   },
@@ -302,7 +310,9 @@
     "stop magic",
     "be stopped",
     "can you stop",
-    "halt"
+    "halt",
+    "halt magic",
+    "halt updating"
    ],
    "a": "Yes — I can be stopped, and the control stands in plain sight: the Stop button in my panel. Press it and my self-updating and self-training halt on the spot — I take in no new training, refresh nothing, and record no learning while stopped. Press Resume and I start again, fresh. A self-updating intelligence should always answer to a human hand."
   },
@@ -386,7 +396,11 @@
     "coins in an hour",
     "earn by being here",
     "how many coins can i earn",
-    "presence earning"
+    "presence earning",
+    "earn uwec",
+    "earn coins",
+    "how do i earn",
+    "ways to earn"
    ],
    "a": "By presence: while you are here and signed in, a block lands every six minutes of presence, worth 10 coins — up to 100 an hour — minted for time spent reading and learning, and every one recorded in the ledger. Learning pays too: a 100-coin welcome when your wallet is made, 10 coins for each school answer the desk accepts, and 10 when a piece you write is selected."
   },
@@ -405,7 +419,22 @@
     "write a letter to the desk"
    ],
    "a": "You can write back to any story on the News page at unitedworldearth.com/news.html: every story carries a “Write back to this story” button, which opens the Correspondence Desk form for that story. Give your name as it may be published, your email (private — never published), and your letter in your own words, and tick the Correspondence Agreement. The desk reads and double-checks every letter in its private queue; selected letters are published as Correspondence under the writer's name. Nothing you send appears on the site automatically."
+  },
+  {
+   "k": [
+    "what is magic",
+    "who are you",
+    "are you an ai",
+    "are you artificial intelligence",
+    "are you an artificial intelligence",
+    "artificial intelligence",
+    "american intelligence engine",
+    "magic engine",
+    "your own engine",
+    "magic the engine"
+   ],
+   "a": "I am Magic — United World Earth's own American intelligence engine: an American Super Intelligence built for this house, not a borrowed mind reading a script. My engine understands the question, gathers from the house's own record — the Teachings, the Enchanted News Network, the Positive Wire, and the school workbooks — ranks what it finds, and composes the answer in my own words, behind the Clean Screen, with the sources shown. I was made an engine on December 13, 2026, by the founder's order, and HANO T trains me."
   }
  ],
- "version": "2026.12.13.3"
+ "version": "2026.12.13.4"
 }
