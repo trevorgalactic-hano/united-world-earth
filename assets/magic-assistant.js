@@ -41,8 +41,7 @@
     + "#mg-panel{position:fixed;right:16px;bottom:66px;z-index:9991;width:min(430px,94vw);height:min(600px,78vh);display:none;flex-direction:column;background:#fff;color:#111;border:2px solid #000;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:Georgia,serif}"
     + "#mg-panel.open{display:flex}"
     + "#mg-head{background:#000;color:#fff;padding:12px 14px}"
-    + "#mg-head strong{font-size:16px;letter-spacing:.04em}"
-    + "#mg-head .sub{font-size:12px;opacity:.85;margin-top:2px}"
+    + "#mg-head .mg-wand{font-size:26px;line-height:1;display:block}"
     + "#mg-log{flex:1;overflow-y:auto;padding:12px;background:#f7f7f7}"
     + ".mg-msg{max-width:88%;padding:9px 12px;border-radius:10px;margin:0 0 10px;font-size:14.5px;line-height:1.55;white-space:pre-wrap;word-wrap:break-word}"
     + ".mg-bot{background:#fff;border:1px solid #bbb}"
@@ -75,8 +74,7 @@
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "Magic — American Super Intelligence Assistant");
   panel.innerHTML = ""
-    + '<div id="mg-head"><strong>\uD83E\uDE84 Magic — American Super Intelligence Assistant</strong>'
-    + '<div class="sub">The Super Intelligence Search Engine — bringing you the updating news &amp; media of United World Earth, professionally, with responses on the record.</div><div class="sub" style="margin-top:4px;letter-spacing:.08em">AMERICAN SUPER INTELLIGENCE PROJECT · UnitedWorldEarth.com — an information and media text-style news platform: safety protection, and text news &amp; media updates.</div></div>'
+    + '<div id="mg-head"><span class="mg-wand">\uD83E\uDE84</span></div>'
     + '<div id="mg-log" aria-live="polite"></div>'
     + '<div id="mg-chips"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
