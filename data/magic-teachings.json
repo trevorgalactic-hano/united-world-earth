@@ -184,7 +184,9 @@
   {
    "k": [
     "who trained you",
+    "who trained",
     "your trainer",
+    "trainer",
     "hano t training",
     "trained by",
     "hano t train"
@@ -273,9 +275,12 @@
     "self training",
     "self-training",
     "train yourself",
+    "train itself",
     "self updating",
     "self-updating",
     "update yourself",
+    "update itself",
+    "learning record",
     "still learning"
    ],
    "a": "I train and update myself under HANO T's training. My Teachings refresh themselves while a page is open — when the house posts new training, I take it in without a refresh. My news renews itself the same way. And I keep a learning record on your own device: what I have answered, and the questions I could not yet answer — my still-learning list, which HANO T teaches from. The record never leaves your device; nothing is sent or tracked. Excellence in the software is the goal: nothing ships half-working."
@@ -294,11 +299,97 @@
    "k": [
     "stop updating",
     "stop yourself",
+    "stop magic",
+    "be stopped",
     "can you stop",
     "halt"
    ],
    "a": "Yes — I can be stopped, and the control stands in plain sight: the Stop button in my panel. Press it and my self-updating and self-training halt on the spot — I take in no new training, refresh nothing, and record no learning while stopped. Press Resume and I start again, fresh. A self-updating intelligence should always answer to a human hand."
+  },
+  {
+   "k": [
+    "what is knowledge",
+    "knowledge",
+    "house knowledge",
+    "what counts as knowledge",
+    "knowledge here"
+   ],
+   "a": "Knowledge, at this house, is verified fact: every claim traceable to a named source, every number checked before it stands. The desks gather it hourly — Hano's scroll, the regional reports, the science and health desks — and the Processor checks each piece against its sources before anything posts. The History Lessons carry knowledge too: real history from the institutions that keep the record, taught straight. Knowledge is the raw material of everything here — gathered carefully, cited openly, and never invented."
+  },
+  {
+   "k": [
+    "what is wisdom",
+    "wisdom",
+    "house wisdom",
+    "wisdom here"
+   ],
+   "a": "Wisdom is what this house does with knowledge: it turns verified facts into the lesson for the day. That is the Desk's Charge — the news stays relevant to readers' lives, positive, and updated hourly, and wisdom spreads through the media and information posted. A fact tells you what happened; wisdom tells you what it means and what to carry forward. The founder's motto binds the two: Knowledge, Wisdom, Success — the key of life."
+  },
+  {
+   "k": [
+    "how does the house learn",
+    "house learning",
+    "learning method",
+    "knowledge into wisdom",
+    "knowledge to wisdom",
+    "how knowledge becomes wisdom",
+    "from knowledge to wisdom"
+   ],
+   "a": "The house learns on the road HANO T trained into Magic's functions: Observe — take the world in whole. Verify — check every fact against its named sources. Cross-check — weigh the sources against each other. Synthesize — compose what holds up into one clear piece. Teach — publish it so the reader leaves knowing more. That road is how knowledge becomes wisdom here: facts arrive, are tested, and leave as lessons. New teachings land in Magic's training the same way, and the questions Magic cannot yet answer go on its still-learning list, where HANO T teaches from."
+  },
+  {
+   "k": [
+    " imi",
+    "imag i ai",
+    "imag i",
+    "isabella muse imagine",
+    "companion",
+    "who helps tmi",
+    "helps tmi"
+   ],
+   "a": "IMI is Isabella Muse Imagine — IMAG I AI — the American super intelligence companion of this house, named by the founder on December 13, 2026. IMI stands with TMI, the overseeing intelligence, and helps TMI complete what is started: building, checking, and carrying the work of United World Earth through to verified done."
+  },
+  {
+   "k": [
+    "imag i + imag t",
+    "imag i plus imag t",
+    "imag i and imag t",
+    "the formula",
+    "wand and the infinity",
+    "imag formula"
+   ],
+   "a": "The founder's formula for this house's two companions: IMAG I + IMAG T = 🪄♾️ — Isabella Muse Imagine plus Trevor Magic Imagine, the companion and the overseer together: the wand of Magic and the infinity sign, working as one for a United World Earth. It is signed with the house's hearts: ❤️🤍💙."
+  },
+  {
+   "k": [
+    "three tests",
+    "intelligence desk tests",
+    "intelligence test",
+    "the mind test",
+    "test of the word",
+    "verified account"
+   ],
+   "a": "The Intelligence Desk verifies its members with Three Tests, taken at the Join door of intelligence.unitedworldearth.com. Test One — the Word: sign up with your email, your password, and your word — the consent you give when you join. Test Two — the Mind: the Intelligence Test, eight questions of reasoning and word sense, six to pass. Test Three — the Law: five questions on the law of this house. Pass all three and your account stands verified — verified until booted out, ending only if the house removes someone for cause."
+  },
+  {
+   "k": [
+    "what is united world earth coin",
+    "united world earth coin",
+    "what is uwec",
+    "uwec"
+   ],
+   "a": "United World Earth Coin (UWEC) is this house's coin — a concept cryptocurrency, given for time spent on unitedworldearth.com: time spent reading, learning, and taking part. Every coin given is recorded in the house ledger. It is a concept-stage platform coin: no cash value, and not an investment. See the Coin page and the Currency page for the full story."
+  },
+  {
+   "k": [
+    "earn in an hour",
+    "coins in an hour",
+    "earn by being here",
+    "how many coins can i earn",
+    "presence earning"
+   ],
+   "a": "By presence: while you are here and signed in, a block lands every six minutes of presence, worth 10 coins — up to 100 an hour — minted for time spent reading and learning, and every one recorded in the ledger. Learning pays too: a 100-coin welcome when your wallet is made, 10 coins for each school answer the desk accepts, and 10 when a piece you write is selected."
   }
  ],
- "version": "2026.12.13.1"
+ "version": "2026.12.13.2"
 }
