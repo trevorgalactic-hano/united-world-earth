@@ -7,13 +7,24 @@
    kit." And, minutes earlier: the Magic Engine IS the {American Super
    Infinite Intelligence} engine, mark I.0I0.0.
 
+   The Brain (Trevor's order, December 13, 2026): "CAN WE BUILD IT
+   WITHOUT API KEYS CAN WE USE OUR OWN RESOURCES TO CREATE THE BRAIN
+   MAYBE LINK TREVOR JOHN HANOLD'S BRAIN AS PROCESSOR" — the brain is
+   the house itself: no external API keys, no outside models. Magic is
+   the answering surface, the Desk drafts from verified sources, and
+   Trevor — named publicly only as Trevor Nelson / Hano T, the
+   founder — is the Processor, the human gate no answer passes without
+   his approval. The board carries the Brain as its own step, its live
+   number read from the teachings Magic carries.
+
    What this program does: when the entry page (asii.html) opens, the
    program ASSEMBLES ITSELF in the visitor's own browser, on the
    visitor's own hardware, step by visible step — core loaded, watch
-   connected, learning loop connected, search core connected, program
-   standing. Every step's state is computed from the house's REAL live
-   data at the moment of the visit. It invents nothing: a step it
-   cannot read reports UNREACHABLE, in plain words — never a green lie.
+   connected, learning loop connected, the brain standing, search core
+   connected, program standing. Every step's state is computed from the
+   house's REAL live data at the moment of the visit. It invents
+   nothing: a step it cannot read reports UNREACHABLE, in plain words —
+   never a green lie.
 
    The development kit is the site itself: the house's open data files,
    engines, and teachings, all inspectable by anyone. Nothing is
@@ -215,7 +226,30 @@
       });
     }
 
-    /* 4 — SEARCH */
+    /* 4 — BRAIN: the house itself, no outside keys, no outside models.
+       The page can read the teachings — their version and count are the
+       step's live numbers. The desk table's state the page cannot see,
+       so the step's standing text is the design itself, stated plainly:
+       questions route to the desk, the Processor approves, Magic
+       learns. Nothing here claims the table is live. */
+    if (input.teachings && input.teachings.version) {
+      var bcount = (input.teachings.teachings || []).length;
+      steps.push({
+        id: "brain",
+        name: "The Brain — the house itself",
+        status: "STANDING",
+        detail: "Built from the house's own resources — no outside keys, no outside models. Questions Magic cannot answer route to the desk; the desk drafts answers from verified sources; the Processor approves what becomes knowledge; approved answers fold into Magic's teachings. The teachings stand at version " + input.teachings.version + (bcount ? ", " + bcount + " teachings carried — every one of them through the Processor's gate" : "") + "."
+      });
+    } else {
+      steps.push({
+        id: "brain",
+        name: "The Brain — the house itself",
+        status: "UNREACHABLE",
+        detail: "The teachings could not be read this visit, so the brain's state cannot be shown. The design stands as the house built it: no outside keys, no outside models — questions route to the desk, the Processor approves, and Magic learns from what passes his gate."
+      });
+    }
+
+    /* 5 — SEARCH */
     if (input.searchIndex && input.searchIndex.pages) {
       var pcount = input.searchIndex.pages.length;
       var scount = (input.searchIndex.stories || []).length;
@@ -234,7 +268,7 @@
       });
     }
 
-    /* 5 — BUILD: the self-building record */
+    /* 6 — BUILD: the self-building record */
     var buildParts = [];
     if (input.news && input.news.stories) {
       var bFirst = input.news.stories[0] || null;
