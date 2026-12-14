@@ -415,9 +415,9 @@
     featEl.id = "intro-feature";
     featEl.style.cssText = "position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9998;width:min(520px,92vw);background:rgba(10,10,12,.88);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:22px 22px 18px;text-align:center;color:#fff;opacity:0;pointer-events:none;font-family:Georgia,'Times New Roman',serif;box-shadow:0 18px 50px rgba(0,0,0,.6)";
     featEl.innerHTML = '<div style="font-size:11px;letter-spacing:.35em;text-indent:.35em;opacity:.8">UNITED WORLD EARTH SEARCH</div>'
-      + '<div style="font-size:clamp(21px,4.5vw,28px);font-weight:700;margin:10px 0 6px">The Super Intelligence Search Engine</div>'
+      + '<div style="font-size:clamp(21px,4.5vw,28px);font-weight:700;margin:10px 0 6px">Search</div>'
       + '<div style="font-size:14px;line-height:1.55;opacity:.92">Ask anything. Magic searches the house desk and the clean web — and responds, professionally, with the sources shown.</div>'
-      + '<button type="button" id="intro-feature-go" style="margin-top:14px;background:#fff;color:#000;border:0;border-radius:999px;padding:11px 22px;font:600 14px Georgia,serif;cursor:pointer">\uD83E\uDE84 Ask Magic \u2014 try the Search Engine</button>'
+      + '<button type="button" id="intro-feature-go" style="margin-top:14px;background:#fff;color:#000;border:0;border-radius:999px;padding:11px 22px;font:600 14px Georgia,serif;cursor:pointer">\uD83E\uDE84 Ask Magic \u2014 try Search</button>'
       + '<div style="font-size:11px;opacity:.65;margin-top:12px">A professional search &amp; response engine \u00B7 Totally New Technologies</div>'
       + '<button type="button" id="intro-feature-x" aria-label="Dismiss" style="position:absolute;top:6px;right:12px;background:none;border:0;color:#fff;font-size:18px;cursor:pointer;opacity:.75">\u00D7</button>';
     document.body.appendChild(featEl);

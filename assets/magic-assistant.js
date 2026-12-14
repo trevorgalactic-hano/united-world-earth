@@ -293,7 +293,7 @@
   function greet() {
     if (greeted) { return; }
     greeted = true;
-    say("Welcome. I am Magic — the American Super Intelligence assistant of this house, with the Super Intelligence Search Engine aboard. I bring the updating news and media, I answer from the house's teaching, and for anything further I search the clean web and respond with the answer — Wikipedia articles readable right here. Here is the desk's latest:", "bot");
+    say("Welcome. I am Magic — the American Super Intelligence assistant of this house, with Search aboard. I bring the updating news and media, I answer from the house's teaching, and for anything further I search the clean web and respond with the answer — Wikipedia articles readable right here. Here is the desk's latest:", "bot");
     say("You are on \u201C" + PAGE.name + "\u201D" + (PAGE.desc ? " — " + PAGE.desc : ""), "bot");
     bringNews(3);
   }
@@ -591,7 +591,7 @@
     if (STOPPED) { out("Magic is stopped — self-updating and self-training are off. Press Resume in the panel to start me again."); return; }
     if (!emit && raw === "__learn") { learnReport(); return; }
     if (!emit && raw === "__news") { bringNews(5); return; }
-    if (!emit && raw === "__search") { out("Ask me anything — a person, a place, a question — and the Super Intelligence Search Engine will answer from the clean web, with the sources shown and the articles readable right here."); return; }
+    if (!emit && raw === "__search") { out("Ask me anything — a person, a place, a question — and Search will answer from the clean web, with the sources shown and the articles readable right here."); return; }
     if (!emit && raw === "__media") { bringMedia(); return; }
     var low = " " + raw.toLowerCase() + " ";
     if (/\b(what is this page|where am i|what page is this|about this page|tell me about this page|what am i looking at)\b/.test(low)) { learnHit(); out(pageInfo()); return; }
