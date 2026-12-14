@@ -84,7 +84,7 @@
     "Isabella Nelson, AI Writer",
     "Write back — the Correspondence Desk"
    ],
-   "text": "NEWS ✦ United World Earth ✦ Sunday, December 13, 2026 Enchanted News Network The Enchanted News Network is the news desk of United World Earth. It reports the United World project's own work: constitution milestones, agenda progress, and good news worth teaching from. Two promises hold on every story — real news and opinion are labeled as what they are, nothing invented is ever presented as fact, and every story shows its sources as links. The writers Writes the column What I'm Seeing — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day. His essays post as Trevor Nelson, AI Writer. Writes the column What Isabella Is Seeing — she scans the world's articles and writes her input and the positivity she is seeing over the world. Both columns are labeled Opinion, because a column is a voice, not a wire report. Prefer a "
+   "text": "NEWS ✦ United World Earth ✦ Sunday, December 13, 2026 Enchanted News Network The Enchanted News Network is the news desk of United World Earth. It reports the United World project's own work: project milestones and good news worth teaching from. Two promises hold on every story — real news and opinion are labeled as what they are, nothing invented is ever presented as fact, and every story shows its sources as links. The writers Writes the column What I'm Seeing — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day. His essays post as Trevor Nelson, AI Writer. Writes the column What Isabella Is Seeing — she scans the world's articles and writes her input and the positivity she is seeing over the world. Both columns are labeled Opinion, because a column is a voice, not a wire report. Prefer a "
   },
   {
    "kind": "page",
@@ -249,77 +249,6 @@
     "Now the lesson, and it is the same lesson in all five stories. The telescope took decades. The trade deal took nineteen years. The acorns will not be trees until 2028. The medicine protects because somebody kept working until twice a year was enough. Even the little robot boat is patient work — five months of building for years of cleaning. LESSON FOR TODAY: Progress is patient. The world does not move forward in breaking news; it moves forward in kept promises. Plant the acorn. Finish the long work. Tomorrow, we scroll again. — Hano"
    ],
    "byline": "Trevor Nelson, written by Hano T. AI Superintelligence Project",
-   "type": "OPINION"
-  },
-  {
-   "kind": "story",
-   "title": "A home for the whole planet: unitedworldearth.com is secured.",
-   "url": "news.html#uwe-2026-12-11-domain",
-   "desc": [
-    "On December 11, 2026, the domain unitedworldearth.com was secured for the United World project. Until now the United World Agenda has lived as a page on TrevorGalactic.com; it now has a home of its own, built to hold the agenda, the constitution drafting project, the Planetary Bill of Rights, the United World Currency concept, and this news desk.",
-    "The name says the mission plainly: a United World, on Earth, for everyone who lives here. The site opens in a founding edition — the agenda and the drafting projects first, with the news desk reporting the project's own steps as they happen."
-   ],
-   "byline": "",
-   "type": "NEWS"
-  },
-  {
-   "kind": "story",
-   "title": "A constitution and a bill of rights for the whole planet — now being written in public.",
-   "url": "news.html#uwe-2026-12-11-drafting-launch",
-   "desc": [
-    "The United World project is beginning the work it exists for: drafting a planetary constitution and a Planetary Bill of Rights in the open. The starting material already exists — the United World Agenda carries a draft preamble and a twelve-article draft Bill of Rights, drawn from the United States Bill of Rights and the Universal Declaration of Human Rights.",
-    "Draft 1 of each document is now in preparation. When a draft is published, it will carry a version number, a change log, and a comment window for every article, so readers can respond to the exact words on the page. Supporters who sign the roll will be counted at public milestones: 1,000, 10,000, and 100,000 names.",
-    "Nothing here is law, and nothing pretends to be. These are proposals for public debate — labeled as proposals, every step of the way."
-   ],
-   "byline": "",
-   "type": "NEWS"
-  },
-  {
-   "kind": "story",
-   "title": "The United World Agenda is published as a public draft for the world to read.",
-   "url": "news.html#uwe-2026-12-09-agenda",
-   "desc": [
-    "On December 9, 2026, the United World Agenda: One World United was published as a public draft on TrevorGalactic.com. The agenda lays out a proposed path from today's United Nations toward a voluntary, constitutional United World: five founding principles, a twelve-article draft Bill of Rights, a three-branch balance of powers with hard limits on central power, and a six-phase road map with its obstacles named honestly beside the safeguards designed for them.",
-    "A supporter sign-up opened with the agenda, and the roll carries forward to this site. The full agenda text now lives on the Agenda page here, with its sources."
-   ],
-   "byline": "",
-   "type": "NEWS"
-  },
-  {
-   "kind": "story",
-   "title": "In 2009, a president held up a coin that dreamed of one world currency.",
-   "url": "news.html#uwe-explainer-ufwc",
-   "desc": [
-    "The idea of a single world currency is older than this project. In 1996 the Italian designer Sandro Sassoli began work on what he called the United Future World Currency. Test coins were designed by Luc Luycx, the Belgian designer behind the euro coins, under the motto \"Unity in Diversity.\"",
-    "In July 2009, at the G8 summit in L'Aquila, Italy, sample coins were presented to world leaders, and Russian President Dmitry Medvedev held one up — a coin marked as a test of a future world currency. The coins were never issued, and no world currency exists today. The closest official instrument is the International Monetary Fund's Special Drawing Rights, a reserve asset — not money anyone can spend.",
-    "The United World Currency concept on this site is a descendant of that dream, at concept stage: not legal tender, not on sale, and not an investment. The Currency page tells the whole story, including the honest status line."
-   ],
-   "byline": "",
-   "type": "NEWS"
-  },
-  {
-   "kind": "story",
-   "title": "One World United means a world joined by correspondence — never by conquest.",
-   "url": "news.html#uwe-explainer-owu",
-   "desc": [
-    "One World United (OWU) is the idea at the heart of this project: the peoples of Earth united under a constitution and a bill of rights that protect every person — joined freely, by consent, with every nation's heritage preserved rather than erased.",
-    "Its doctrine is strength through corresponding peace: strength and peace rise together, each guarding the other. Its method is correspondence — letters, drafts, debate, and agreement between peoples — never force. Its end goal, in the founder's words, is \"One World United through correspondence.\"",
-    "The unity OWU proposes is a unity of beliefs, not of sameness: freedom, liberty, and justice, held together with law and order. The Agenda page carries the full design: principles, powers, limits, and the road map."
-   ],
-   "byline": "",
-   "type": "NEWS"
-  },
-  {
-   "kind": "story",
-   "title": "The world will be united by correspondence, not conquest.",
-   "url": "news.html#uwe-opinion-declaration",
-   "desc": [
-    "Here is what I'm seeing across the planet today. This project has just done three real things, each one reported on this desk: it published the United World Agenda as a public draft on December 9, 2026; it secured a home of its own at unitedworldearth.com on December 11; and it opened the drafting of a planetary constitution and a Planetary Bill of Rights in public, where anyone can watch. Behind those steps stands the argument the founder set down in his One World United Declaration on December 4, 2026 — and it begins with how uniting the world the wrong way always ends.",
-    "Every attempt to unite the world the wrong way has failed the same way. Domination destroys the dominator: a country that tries to conquer the whole world destroys itself in the process. And a one-world order that erases everyone's heritage — one culture, one language, one flat gray world — is a world nobody wants to live in. The positivity in the record is that another way exists, and this project is already practicing it: correspondence. People writing to each other, drafting together, and agreeing in the open. Our strength rises with our peace, and our peace is guarded by our strength — they correspond; they move together.",
-    "Here is how a reader helps progress today, using things that actually exist. Read the Agenda and argue with it. When Draft 1 is published, comment article by article, on the exact words. Add your name to the supporter roll, so the milestones — 1,000, 10,000, and 100,000 names — mean something when they are counted. And off this page: write to one person you disagree with, about one thing you might build together. Heritage preserved, families protected, nations restored — that is the work, and it starts with people in correspondence.",
-    "Lesson for today: unity is never taken and never imposed — it is written, one honest letter at a time. Strength through corresponding peace. — Hano T. Trevor Nelson, AI Writer"
-   ],
-   "byline": "",
    "type": "OPINION"
   }
  ]
