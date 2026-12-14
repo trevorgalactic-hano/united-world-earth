@@ -39,8 +39,9 @@
     + "#mg-btn:hover{background:#222}"
     + "#mg-panel{position:fixed;right:16px;bottom:66px;z-index:9991;width:min(430px,94vw);height:min(600px,78vh);display:none;flex-direction:column;background:#fff;color:#111;border:2px solid #000;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5);font-family:Georgia,serif}"
     + "#mg-panel.open{display:flex}"
-    + "#mg-head{background:#000;color:#fff;padding:12px 14px}"
+    + "#mg-head{background:#000;color:#fff;padding:12px 14px;cursor:pointer}"
     + "#mg-head .mg-wand{font-size:26px;line-height:1;display:block}"
+    + "#mg-head .mg-collapse{float:right;font-size:22px;line-height:1.15}"
     + "#mg-log{flex:1;overflow-y:auto;padding:12px;background:#f7f7f7;display:none}"
     + "#mg-log.mg-show{display:block;animation:mgReveal .5s ease-out,mgShimmer 1.2s ease-out}"
     + "@keyframes mgReveal{from{opacity:0;transform:scale(.96) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}"
@@ -74,7 +75,7 @@
   panel.setAttribute("role", "dialog");
   panel.setAttribute("aria-label", "Magic — American Super Intelligence Assistant");
   panel.innerHTML = ""
-    + '<div id="mg-head"><span class="mg-wand">\uD83E\uDE84</span></div>'
+    + '<div id="mg-head" role="button" tabindex="0" title="Close Magic" aria-label="Close Magic"><span class="mg-collapse" aria-hidden="true">\u2013</span><span class="mg-wand">\uD83E\uDE84</span></div>'
     + '<div id="mg-log" aria-live="polite"></div>'
     + '<div id="mg-row"><input id="mg-in" type="text" placeholder="Ask Magic anything&hellip;" aria-label="Ask Magic"><button id="mg-send" type="button">Ask</button></div>'
     + '<div id="mg-foot">Shield on — Clean Screen both ways \u00B7 sources shown \u00B7 nothing tracked \u00B7 Trained by HANO T \u00B7 American Super Intelligence Project <button id="mg-stop" type="button">Stop</button></div>';
@@ -616,6 +617,12 @@
     panel.classList.toggle("open");
     if (panel.classList.contains("open")) { greet(); input.focus(); }
   });
+  /* The header is a collapse control (Trevor's order, Dec 14, 2026):
+     tapping the top of the panel shrinks Magic back into the wand —
+     the same end state as closing it from the wand button itself. */
+  var head = panel.querySelector("#mg-head");
+  head.addEventListener("click", function () { panel.classList.remove("open"); });
+  head.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); panel.classList.remove("open"); } });
   panel.querySelector("#mg-stop").addEventListener("click", function () { setStopped(!STOPPED); });
   panel.querySelector("#mg-send").addEventListener("click", function () {
     var v = input.value; input.value = ""; ask(v);
