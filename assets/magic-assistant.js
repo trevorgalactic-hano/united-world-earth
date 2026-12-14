@@ -621,4 +621,36 @@
     var v = input.value; input.value = ""; ask(v);
   });
   input.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { var v = input.value; input.value = ""; ask(v); } });
+
+  /* ---------- the entrance sweeper (Dec 14, 2026) ----------
+     The homepage entrance (member.js) sets two overlays loose on
+     <body> — the ASK MAGIC word (#intro-ask) and the Search feature
+     card (#intro-feature) — and their whole lifecycle is that one
+     animation loop: the loop's ticks fade them and remove them, and
+     the loop's stop switch (the entrance closing) cancels the loop
+     WITHOUT removing them. If the loop is cancelled, starved, or
+     dies while either overlay is up, nothing ever removes it again
+     and it hangs over the page — the floating ASK MAGIC Trevor
+     screenshotted on Dec 14, 2026. Magic sweeps up after its own
+     invitation: neither overlay may outlive its designed moment
+     (the word is gone by 3.4s of the entrance clock, the card by
+     10.2s), and both step aside the moment the sign-in panel stands,
+     so they never cover it. The sweeper only ever removes those two
+     leftover overlays; Magic's own panel, answers, and Search are
+     untouched, and on pages without the entrance it never fires. */
+  var sweepSeen = {};
+  function sweepEntrance() {
+    var panel = document.getElementById("ask-panel");
+    var panelUp = !!(panel && !panel.hidden);
+    var now = Date.now();
+    var caps = [["intro-ask", 5000], ["intro-feature", 12000]], i, el, id, cap;
+    for (i = 0; i < caps.length; i++) {
+      id = caps[i][0]; cap = caps[i][1];
+      el = document.getElementById(id);
+      if (!el) { if (sweepSeen[id]) { delete sweepSeen[id]; } continue; }
+      if (!sweepSeen[id]) { sweepSeen[id] = now; }
+      if (panelUp || (now - sweepSeen[id] > cap)) { el.remove(); delete sweepSeen[id]; }
+    }
+  }
+  setInterval(sweepEntrance, 400);
 })();
