@@ -9,7 +9,7 @@
 
    The Brain (Trevor's order, December 13, 2026): "CAN WE BUILD IT
    WITHOUT API KEYS CAN WE USE OUR OWN RESOURCES TO CREATE THE BRAIN
-   MAYBE LINK TREVOR JOHN HANOLD'S BRAIN AS PROCESSOR" — the brain is
+   MAYBE LINK THE FOUNDER'S BRAIN AS PROCESSOR" — the brain is
    the house itself: no external API keys, no outside models. Magic is
    the answering surface, the Desk drafts from verified sources, and
    Trevor — named publicly only as Trevor Nelson / Hano T, the

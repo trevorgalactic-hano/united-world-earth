@@ -17,16 +17,16 @@
 
   var KB = [
     { k: ["coin", "uwec", "currency", "wallet", "mint", "mining"], a: "The United World Earth Coin experiment is closed, and the wallets are closed with it. United World Earth carries on as a media and news house — membership, the news desk, the school, and the other desks continue without a coin." },
-    { k: ["join", "sign up", "member", "account", "register"], a: "Joining is free and takes one original account: an email and a password on the Join page. One account opens every door of this house — the news, the school, the media theater, the intelligence desk, and TNT OS. Your information stays private: this site carries no trackers, and your rows are locked to you alone." },
-    { k: ["tnt os", "tntos", "operating system", "computer"], a: "TNT OS is the house's own operating system, by Totally New Technologies — a dashboard with professional programs: a Browser with my search engine inside, Read, Write, Draw, Program, the Tuner for radio and TV, and me, Magic. It runs on EarthNET at the Systems page and through the Media door. Your works save on your own device or your TNT OS Drive." },
+    { k: ["join", "sign up", "member", "account", "register"], a: "Joining is free and takes one original account: an email and a password on the Join page. One account opens every door of this house — the news, the school, the media theater, the intelligence desk, and Quantum OS. Your information stays private: this site carries no trackers, and your rows are locked to you alone." },
+    { k: ["quantum os", "q os", "tnt os", "tntos", "operating system", "computer"], a: "Quantum OS (Q OS) is the house's own operating system, by Totally New Technologies — a dashboard with professional programs: a Browser with my search engine inside, Read, Write, Draw, Program, the Tuner for radio and TV, and me, Magic. It runs on EarthNET at the Systems page and through the Media door. Your works save on your own device or your Quantum OS Drive." },
     { k: ["earthnet", "clean internet", "internet"], a: "EarthNET is this house's clean internet — a better internet. Come and see. Everything on it is on the record, everyone is protected, and viewpoints from every side are welcome that do not harm." },
     { k: ["write", "writer", "contribute", "submit", "article"], a: "The Writer's Door stands open on the News page: pass the three short tests — Word, Mind, and Law — then send the desk your piece with its sources and your agreement. Pieces the desk selects are published with your byline." },
     { k: ["school", "learn", "lesson", "study", "class"], a: "The School of United World Earth teaches in short lessons with a question at the end. Start at the Learn page — everyone is welcome to learn here." },
-    { k: ["instruments of peace", "peace", "emblem", "artwork"], a: "The Instruments of Peace are this house's emblem artwork — six instruments of peace, drawn as art about a new currency, minted by learning. They hang in the Media Theater's gallery, and the Instruments of Peace shirts live in the Store." },
+    { k: ["instruments of peace", "peace", "emblem", "artwork"], a: "The Instruments of Peace are this house's emblem artwork — six instruments of peace, drawn as art. They hang in the Media Theater's gallery, and the Instruments of Peace shirts live in the Store." },
     { k: ["radio", "listen", "newscast"], a: "The Radio carries the hourly newscast — read fresh every hour from the desk's verified record — and Hano T's ten-minute field updates, around the clock. Open the Radio page, or ask me to bring the latest cast right here." },
     { k: ["media", "theater", "watch", "film", "video", "tv"], a: "The Media Theater at media.unitedworldearth.com screens Planet Earth through its seasons from NASA, Big Buck Bunny shared freely under Creative Commons, and the Media Journal — with the gallery of the house's artwork and the reporters of this house in the studio and in the field. Ask me to bring the media and I will." },
     { k: ["intelligence", "advanced desk", "analysis"], a: "The Intelligence desk at intelligence.unitedworldearth.com carries The Advanced Desk — the house's long-form analysis — and one account opens it: sign up there with the same email and password you use here." },
-    { k: ["constitution", "bill of rights", "agenda", "law"], a: "The house stands on its Agenda, its Constitution, and its Bill of Rights — all three live in the menu under Agenda, in plain words, for anyone to read." },
+    { k: ["constitution", "bill of rights", "agenda", "law"], a: "The house stands on its founding creed — freedom, liberty and justice, with law and order — and on the One World United Declaration, quoted in plain words on the About page, for anyone to read." },
     { k: ["safe", "private", "privacy", "track"], a: "You are protected here. This site runs no trackers, no analytics, and no advertising pixels. Accounts are email and password only; passwords are kept by the sign-in service, never by the house's own code; and every member's records are locked so each person sees only their own." },
     { k: ["who founded", "founder", "trevor", "made this", "who made"], a: "United World Earth was founded December 11, 2026. Its founder's line: UnitedWorldEarth.com — an instrument of strength and peace, sharing super intelligence infinitely with One and others online. The house is bipartisan: super intelligence reporting on both sides, glamorizing the good stuff happening, and championing the hard workers." },
     { k: ["store", "shirt", "buy", "merch"], a: "The Store carries the Instruments of Peace shirts — the house's artwork, worn. The Store page links the way." },
@@ -287,7 +287,7 @@
       + "\uD83C\uDFA7 <strong>The hourly newscast</strong> — fresh every hour:\n<audio controls preload=\"none\" src=\"/audio/newscast-latest.mp3\"></audio>\n"
       + "\uD83C\uDFA4 <strong>Hano T, in the field</strong> — the ten-minute update:\n<audio controls preload=\"none\" src=\"/audio/field-update-latest.mp3\"></audio>\n"
       + "\uD83C\uDFAC <strong>The Media Theater</strong> — the films, the gallery, and the reporters in the studio &amp; in the field: <a href=\"https://media.unitedworldearth.com/\">media.unitedworldearth.com</a>\n"
-      + "\uD83D\uDCFA <strong>TNT OS Tuner</strong> — radio and TV inside the OS: <a href=\"/tntos.html\">Open TNT OS</a>";
+      + "\uD83D\uDCFA <strong>Quantum OS Tuner</strong> — radio and TV inside the OS: <a href=\"/tntos.html\">Open Quantum OS</a>";
     say(h, "bot", true);
   }
   function greet() {
@@ -315,7 +315,7 @@
     out = out || function (c, isHTML) { return say(c, "bot", !!isHTML); };
     out("The Infinite Processing Core is at work — HANO T coordinating the Council: the desks, the Positive Wire, and the clean web, each consulted and cross-checked…");
     var pending = 2, answered = false;
-    function fallbackNow() { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about joining, TNT OS, EarthNET, the news, or the media.\nYour question has been noted for the desk — the question only, nothing about you — and when the desk teaches me its answer, I will update myself with it: asking is how Magic learns."); }
+    function fallbackNow() { learnMiss(q); out("I searched the clean web and found nothing clean to bring back on that yet — I have put it on my still-learning list, and HANO T teaches from that list. The house is teaching me more every day — ask me about joining, Quantum OS, EarthNET, the news, or the media.\nYour question has been noted for the desk — the question only, nothing about you — and when the desk teaches me its answer, I will update myself with it: asking is how Magic learns."); }
     /* Stage 3: before the honest fallback lands, the hosted brain gets
        its turn — only when BRAIN_URL is set. With it empty, or on any
        brain failure, timeout, or refusal, today's fallback lands
@@ -384,7 +384,7 @@
     ["founder", "founded", "trevor", "created"],
     ["news", "latest", "headline", "headlines", "stories", "update", "updates"],
     ["store", "shop", "buy", "shirt", "shirts", "merch"],
-    ["tnt os", "tntos", "operating system"],
+    ["quantum os", "q os", "tnt os", "tntos", "operating system"],
     ["train", "trained", "trainer", "training", "teach", "teaches"],
     ["history", "historical"],
     ["intelligence", "smart", "brain", "engine", "ai"],
