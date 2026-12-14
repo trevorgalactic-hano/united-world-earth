@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Systems · Quantum OS (Q OS) — United World Earth</title>
+<meta name="description" content="EarthNET: a simple operating system for a clean internet, by Totally New Technologies — a dashboard with professional programs to browse, read, write, draw, and program, where everything is on the record and everyone is protected.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html" aria-current="page">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">SYSTEMS</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+
+<main class="wrap">
+
+  <p class="kicker gold">Quantum OS · V 1.3.4 · EarthNET · Totally New Technologies</p>
+  <h1>Quantum OS</h1>
+  <p class="lede"><strong>Quantum OS</strong> — the Totally New Technologies operating system, running on <strong>EarthNET</strong>, a clean internet. Open to everyone, built for United World Earth. One dashboard and seven professional programs: <strong>Browser</strong> for the internet, <strong>Read</strong> for the news, <strong>Write</strong> for your words, <strong>Draw</strong> for pictures, <strong>Program</strong> for code, <strong>Magic</strong> the Super Infinite Intelligence, and the <strong>Tuner</strong> for radio and TV. Your works are saved on your own device. Everything on EarthNET is on the record, and everyone here is protected.</p>
+
+  <style>
+    .os-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+    .os-tile{background:var(--panel);color:var(--ink);border:1px solid var(--panel-line);border-radius:12px;padding:18px 14px;text-align:left;cursor:pointer;font:inherit}
+    .os-tile:hover{border-color:var(--gold)}
+    .os-tile strong{display:block;font-size:19px;letter-spacing:.04em;margin-bottom:4px}
+    .os-tile span{font-size:13px;color:var(--muted)}
+    .os-win{border-top:1px solid var(--panel-line);margin-top:14px;padding-top:14px}
+    .os-win-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .os-frame{width:100%;height:540px;border:1px solid var(--panel-line);background:#fff}
+    .os-input{width:100%;padding:10px;border:1px solid var(--panel-line);background:var(--bg-2);color:var(--ink);border-radius:8px;font:inherit}
+    .os-area{width:100%;min-height:260px;padding:12px;border:1px solid var(--panel-line);background:var(--bg-2);color:var(--ink);border-radius:8px;font:inherit}
+    .os-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+    .swatch{width:34px;height:34px;border-radius:50%;border:2px solid var(--panel-line);cursor:pointer;padding:0}
+    .swatch.is-on{border-color:var(--gold)}
+    #dw-canvas{width:100%;background:#ffffff;border:1px solid var(--panel-line);border-radius:8px;touch-action:none}
+    .story-link{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--panel-line);color:var(--ink);padding:10px 4px;cursor:pointer;font:inherit}
+    .story-link:hover{color:var(--gold-deep)}
+    #os-shell{background:transparent;color:#f5f5f5;border-color:#2b2b2b}
+  #os-shell::before{content:"";position:fixed;inset:0;z-index:-1;background:#000 url("assets/starfield.webp") center/cover no-repeat}
+    #os-shell .os-tile{background:rgba(16,16,16,.25);color:#f5f5f5;border-color:#333}
+    #os-shell .os-tile span{color:#bdbdbd}
+    #os-shell .os-tile:hover{border-color:#e0484f}
+    #os-shell .small{color:#bdbdbd}
+    #os-shell .btn{background:#1d4fa1;color:#fff;border-color:#1d4fa1}
+    #os-shell .btn.ghost{color:#f5f5f5;border-color:#555;background:transparent}
+    #os-shell .os-input,#os-shell .os-area{background:#111;color:#f5f5f5;border-color:#333}
+  #wr-body{font-size:19px;line-height:1.65}
+  #wr-title{font-size:17px}
+    #os-shell .story-link{color:#f5f5f5;border-color:#333}
+    #os-shell .os-win{border-color:#333}
+    #os-shell a{color:#6ea8ff}
+    .os-dots{display:inline-flex;gap:6px;vertical-align:middle;margin-left:8px}
+    .os-dots i{width:11px;height:11px;border-radius:50%;display:block}
+    .dot-r{background:#e0484f}
+    .dot-w{background:#ffffff;border:1px solid #444}
+    .dot-b{background:#6ea8ff}
+    #os-shell{position:fixed;inset:0;z-index:55;overflow-y:auto;border:none;border-radius:0;margin:0;max-width:none}
+  .os-tile-logo{width:46px;height:46px;display:block;margin-bottom:8px}
+  #os-boot{background:#000 url("assets/starfield.webp") center/cover no-repeat;position:absolute;inset:0;z-index:9;display:flex;align-items:center;justify-content:center;transition:opacity .6s ease}
+  #os-boot.boot-done{opacity:0;pointer-events:none}
+  #boot-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000;z-index:2}
+  .boot-stage{text-align:center;position:relative;z-index:1}
+  .boot-wand{animation:boot-wand .9s ease both;transform-origin:30% 80%}
+  .boot-inf{font-size:64px;line-height:1.1;color:#C9A227;text-shadow:0 0 26px rgba(201,162,39,.75);animation:boot-inf .8s ease .45s both}
+  .boot-word{margin-top:10px;font-size:13px;letter-spacing:.42em;color:#fff;animation:boot-inf .8s ease .6s both}
+  .boot-sp{opacity:0;animation:boot-sp .7s ease .35s both}
+  .boot-sp.s2{animation-delay:.5s}
+  .boot-sp.s3{animation-delay:.65s}
+  @keyframes boot-wand{0%{transform:rotate(-16deg) translateY(10px);opacity:0}55%{opacity:1}100%{transform:rotate(6deg) translateY(0)}}
+  @keyframes boot-inf{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}
+  @keyframes boot-sp{0%{opacity:0}40%{opacity:1}100%{opacity:.9}}
+  @keyframes boot-out{to{opacity:0;visibility:hidden}}
+  @media (prefers-reduced-motion: reduce){#os-boot{animation-duration:.01s;animation-delay:.05s}}
+</style>
+
+  <div class="panel" id="os-shell">
+      <div id="os-boot" aria-hidden="true">
+        <video id="boot-vid" autoplay muted playsinline preload="auto" poster="assets/tntos-opening-poster.webp" src="assets/tntos-opening.mp4"></video>
+        <div class="boot-stage">
+          <div class="boot-inf">&#x267E;&#xFE0E;</div>
+          <div class="boot-word">Quantum OS</div>
+        </div>
+      </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px">
+      <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0">Quantum OS · V 1.3.4 · Dashboard <span class="os-dots" aria-hidden="true"><i class="dot-r"></i><i class="dot-w"></i><i class="dot-b"></i></span></p>
+      <p class="small" style="margin:0"><a id="os-exit" href="index.html" style="color:#fff;text-decoration:none;border:1px solid #6ea8ff;border-radius:999px;padding:2px 12px">Leave the OS</a></p>
+      <p class="small" id="os-clock" style="margin:0"></p>
+    </div>
+
+    <p class="small" style="margin:10px 0 0">Totally New Technologies — to inspire the future, today and tomorrow, for a United World Earth.</p>
+
+    <div id="os-home">
+      <div class="os-grid">
+        <button class="os-tile" type="button" data-prog="browser"><img class="os-tile-logo" src="assets/tntos/browser.png" alt=""><strong>Browser</strong><span>The internet, through EarthNET — the house&rsquo;s doors and the open web.</span></button>
+        <button class="os-tile" type="button" data-prog="read"><img class="os-tile-logo" src="assets/tntos/read.png" alt=""><strong>Read</strong><span>The Enchanted News Network, in a clean reader.</span></button>
+        <button class="os-tile" type="button" data-prog="write"><img class="os-tile-logo" src="assets/tntos/write.png" alt=""><strong>Write</strong><span>A writing desk. Save on this device, or download your work.</span></button>
+        <button class="os-tile" type="button" data-prog="draw"><img class="os-tile-logo" src="assets/tntos/draw.png" alt=""><strong>Draw</strong><span>A drawing board with a real palette. Save your picture.</span></button>
+        <button class="os-tile" type="button" data-prog="program"><img class="os-tile-logo" src="assets/tntos/program.png" alt=""><strong>Program</strong><span>Write code and run it, sealed inside this page.</span></button>
+        <button class="os-tile" type="button" data-prog="magic"><img class="os-tile-logo" src="assets/tntos/magic.png" alt=""><strong>Magic</strong><span>Magic — a Super Infinite Intelligence program. Ask it about the house.</span></button>
+        <button class="os-tile" type="button" data-prog="tuner"><img class="os-tile-logo" src="assets/tntos/tuner.png" alt=""><strong>Tuner</strong><span>Radio &amp; TV — the newscast, the field, and the films.</span></button>
+      </div>
+      <p class="small" style="margin:6px 0 4px">The doors of the house:</p>
+      <div class="btn-row">
+        <a class="btn ghost" href="news.html">News</a>
+        <a class="btn ghost" href="https://media.unitedworldearth.com/">Media TV</a>
+        <a class="btn ghost" href="radio.html">Radio</a>
+        <a class="btn ghost" href="https://intelligence.unitedworldearth.com/">Intelligence</a>
+        <a class="btn ghost" href="https://america.unitedworldearth.com/">America</a>
+        <a class="btn ghost" href="https://global.unitedworldearth.com/">Global</a>
+      </div>
+      <p class="small" id="os-works" style="margin:12px 0 0;border-top:1px solid #333;padding-top:10px"></p>
+      <div id="os-drive-list"></div>
+      <div class="btn-row" style="margin-top:8px"><button class="btn ghost" type="button" id="os-export">Export all device works (.txt)</button></div>
+    </div>
+
+    <div class="os-win" id="win-browser" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Browser</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <div class="btn-row" style="margin:12px 0">
+        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/">United World Earth</button>
+        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/news.html">News</button>
+        <button class="btn ghost" type="button" data-browse="https://media.unitedworldearth.com/">Media Theater</button>
+        <button class="btn ghost" type="button" data-browse="https://unitedworldearth.com/radio.html">Radio</button>
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:10px">
+        <input class="os-input" id="br-url" type="text" value="https://unitedworldearth.com/news.html" aria-label="Address">
+        <button class="btn" type="button" id="br-go">Go</button>
+        <a class="btn ghost" id="br-open" href="https://unitedworldearth.com/news.html" target="_blank" rel="noopener">Open in a new tab</a>
+      </div>
+      <iframe class="os-frame" id="br-frame" title="EarthNET browser" src="https://unitedworldearth.com/news.html"></iframe>
+      <p class="small">EarthNET opens the house&rsquo;s own doors inside the browser. Some outside sites refuse to be shown inside another page — EarthNET respects that; use &ldquo;Open in a new tab&rdquo; for those.</p>
+    </div>
+
+    <div class="os-win" id="win-read" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Read — the Enchanted News Network</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <div id="rd-list"><p class="small">Loading the desk&hellip;</p></div>
+      <div id="rd-view" hidden>
+        <button class="btn ghost" type="button" id="rd-back">&larr; All stories</button>
+        <h3 id="rd-title" style="margin:14px 0 4px"></h3>
+        <p class="small" id="rd-meta" style="margin:0 0 12px"></p>
+        <div id="rd-body"></div>
+      </div>
+    </div>
+
+    <div class="os-win" id="win-write" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Write</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <div class="field" style="margin-top:12px"><label for="wr-title">Title</label><input class="os-input" id="wr-title" type="text" placeholder="The title of your piece"></div>
+      <div class="field"><label for="wr-body">Your writing</label><textarea class="os-area" id="wr-body" placeholder="Write here&hellip;"></textarea></div>
+      <p class="small"><span id="wr-count">0 words</span> · Saved writings stay on this device only.</p>
+      <div class="btn-row">
+        <button class="btn" type="button" id="wr-save">Save on this device</button>
+        <button class="btn ghost" type="button" id="wr-download">Download .txt</button>
+        <button class="btn ghost" type="button" id="wr-drive">Save to Quantum OS Drive</button>
+        <button class="btn ghost" type="button" id="wr-clear">New page</button>
+      </div>
+      <p class="small" id="wr-status" role="alert"></p>
+      <div id="wr-saved"></div>
+    </div>
+
+    <div class="os-win" id="win-draw" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Draw</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0">
+        <button class="swatch is-on" type="button" data-color="#111111" style="background:#111111" aria-label="Black"></button>
+        <button class="swatch" type="button" data-color="#ffffff" style="background:#ffffff" aria-label="White"></button>
+        <button class="swatch" type="button" data-color="#8a8a8a" style="background:#8a8a8a" aria-label="Gray"></button>
+        <button class="swatch" type="button" data-color="#b30d24" style="background:#b30d24" aria-label="Red"></button>
+        <button class="swatch" type="button" data-color="#1d4fa1" style="background:#1d4fa1" aria-label="Blue"></button>
+        <button class="swatch" type="button" data-color="#c9a227" style="background:#c9a227" aria-label="Gold"></button>
+        <button class="swatch" type="button" data-color="#39d5e8" style="background:#39d5e8" aria-label="Cyan"></button>
+        <button class="swatch" type="button" data-color="#2e7d32" style="background:#2e7d32" aria-label="Green"></button>
+        <label class="small">Brush <input type="range" id="dw-size" min="1" max="40" value="5"></label>
+        <button class="btn ghost" type="button" id="dw-erase">Eraser</button>
+        <button class="btn ghost" type="button" id="dw-clear">Clear</button>
+        <a class="btn" id="dw-save" download="earthnet-drawing.png">Save picture</a>
+      </div>
+      <canvas id="dw-canvas" width="1000" height="560"></canvas>
+      <p class="small">Draw with a mouse or a finger. The eraser paints the paper back; Save picture downloads a PNG of your work.</p>
+    </div>
+
+    <div class="os-win" id="win-program" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Program</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <p class="small">Write HTML and JavaScript, then run it. Programs run in a sealed box inside this page — they can touch nothing outside it.</p>
+      <textarea class="os-area os-code" id="pg-code" spellcheck="false"></textarea>
+      <div class="btn-row" style="margin:10px 0">
+        <button class="btn" type="button" id="pg-run">Run the program</button>
+        <button class="btn ghost" type="button" id="pg-example">Reload the example</button>
+        <button class="btn ghost" type="button" id="pg-save">Save code as file</button>
+        <button class="btn ghost" type="button" id="pg-drive">Save to Drive</button>
+      </div>
+      <p class="small" id="pg-status" role="alert"></p>
+      <iframe class="os-frame" id="pg-frame" title="Program output" sandbox="allow-scripts" style="height:320px"></iframe>
+    </div>
+    <div class="os-win" id="win-magic" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Magic — the Super Infinite Intelligence</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <p class="small">Magic is this house&rsquo;s new Super Infinite Intelligence program — built for Quantum OS and United World Earth. It answers from what it has been taught, it learns from the work of this house, and it searches the clean web for the rest. Ask about the news, the radio and TV, the school, how to join — or anything you want to know.</p>
+      <div id="mg-log" style="border:1px solid var(--panel-line);border-radius:8px;padding:12px;min-height:110px;margin:10px 0"></div>
+      <div style="display:flex;gap:8px">
+        <input class="os-input" id="mg-q" type="text" placeholder="Ask Magic&hellip;" aria-label="Ask Magic">
+        <button class="btn" type="button" id="mg-ask">Ask</button>
+      </div>
+      <div class="btn-row" style="margin-top:10px">
+        <button class="btn ghost" type="button" data-mg="What is EarthNET?">What is EarthNET?</button>
+        <button class="btn ghost" type="button" data-mg="How do I become a writer?">How do I become a writer?</button>
+        <button class="btn ghost" type="button" data-mg="What is on TV?">What is on TV?</button>
+        <button class="btn ghost" type="button" data-mg="How do I join?">How do I join?</button>
+      </div>
+    </div>
+
+    <div class="os-win" id="win-tuner" hidden>
+      <div class="os-win-head"><h3 style="margin:0">Tuner — Radio &amp; TV</h3><button class="btn ghost" type="button" data-close>Close</button></div>
+      <p class="small">The house&rsquo;s stations on one dial — plus films shared freely with the world, credited as their licenses ask. The full TV network, with its bottom remote, lives at the <a href="https://media.unitedworldearth.com/">Media Theater</a>.</p>
+      <h4 style="margin:14px 0 4px">Radio</h4>
+      <p class="small" id="tn-cast-label" style="margin:0 0 4px">The hourly newscast — Trevor &amp; Isabella Nelson AI</p>
+      <audio id="tn-cast" controls preload="none" style="width:100%" src="audio/newscast-latest.mp3"></audio>
+      <p class="small" id="tn-field-label" style="margin:12px 0 4px">Hano T, in the field — the ten-minute update</p>
+      <audio id="tn-field" controls preload="none" style="width:100%" src="audio/field-update-latest.mp3"></audio>
+      <h4 style="margin:16px 0 4px">TV</h4>
+      <div class="btn-row" style="margin-bottom:10px">
+        <button class="btn ghost" type="button" data-tv="0">Earth — NASA</button>
+        <button class="btn ghost" type="button" data-tv="1">Instruments — Emblems</button>
+        <button class="btn ghost" type="button" data-tv="2">Big Buck Bunny</button>
+      </div>
+      <video id="tn-video" controls playsinline preload="none" poster="assets/logo-emblem.webp" style="width:100%;border:1px solid var(--panel-line);background:#000" src="https://archive.org/download/SVS-3272/Landcover_noDate_29.97_720p.mp4"></video>
+      <p class="small" id="tn-tv-label">Now tuned: Planet Earth through its seasons — NASA, public domain, free for the world.</p>
+    </div>
+    <p class="small" style="border-top:1px solid #333;margin-top:14px;padding-top:10px"><strong>Quantum OS is an open source operating system</strong> — its code lives in the open, in the United World Earth repositories, for anyone to read and learn from.</p>
+  </div>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>An operating system is a desk, and a network is a street:</strong> both serve everyone best when they are simple, well-kept, and under law. EarthNET keeps its desk to five good tools and its street clean — everything recorded, everyone protected, and every viewpoint welcome that does not harm.</p>
+  </div>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+          
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  /* clock */
+  var clock = $("os-clock");
+  function tickClock() { if (clock) { clock.textContent = new Date().toLocaleString(); } }
+  tickClock(); setInterval(tickClock, 1000);
+
+  /* program windows */
+  var home = $("os-home");
+  var wins = {};
+  ["browser", "read", "write", "draw", "program", "magic", "tuner"].forEach(function (n) { wins[n] = $("win-" + n); });
+  function openProg(n) {
+    home.hidden = true;
+    for (var k in wins) { wins[k].hidden = k !== n; }
+    if (n === "read") { loadStories(); }
+    if (n === "write") { renderSaved(); }
+  }
+  function closeProg() { for (var k in wins) { wins[k].hidden = true; } home.hidden = false; }
+  document.querySelectorAll("[data-prog]").forEach(function (b) {
+    b.addEventListener("click", function () { openProg(b.getAttribute("data-prog")); });
+  });
+  document.querySelectorAll("[data-close]").forEach(function (b) {
+    b.addEventListener("click", closeProg);
+  });
+
+  /* ---------- Browser ---------- */
+  var brUrl = $("br-url"), brFrame = $("br-frame"), brOpen = $("br-open");
+  function browse(u) {
+    u = String(u || "").trim();
+    if (!u) { return; }
+    if (!/^https?:\/\//i.test(u)) { u = "https://" + u; }
+    brUrl.value = u; brFrame.src = u; brOpen.href = u;
+  }
+  $("br-go").addEventListener("click", function () { browse(brUrl.value); });
+  brUrl.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { browse(brUrl.value); } });
+  document.querySelectorAll("[data-browse]").forEach(function (b) {
+    b.addEventListener("click", function () { browse(b.getAttribute("data-browse")); });
+  });
+
+  /* ---------- Read ---------- */
+  var storiesCache = null;
+  function loadStories() {
+    if (storiesCache) { renderStoryList(); return; }
+    fetch("data/news.json", { cache: "no-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        storiesCache = (d && d.stories) ? d.stories : d;
+        renderStoryList();
+      })
+      .catch(function () { $("rd-list").innerHTML = "<p class='small'>The desk could not be read just now — the News page itself is one tap away in the menu.</p>"; });
+  }
+  function renderStoryList() {
+    $("rd-view").hidden = true;
+    var list = $("rd-list");
+    list.hidden = false;
+    list.innerHTML = storiesCache.slice(0, 20).map(function (s, i) {
+      return '<button class="story-link" type="button" data-story="' + i + '"><strong>' + esc(s.type || "News") + '</strong> · ' + esc(s.headline) + '</button>';
+    }).join("");
+    list.querySelectorAll("[data-story]").forEach(function (b) {
+      b.addEventListener("click", function () { showStory(storiesCache[parseInt(b.getAttribute("data-story"), 10)]); });
+    });
+  }
+  function showStory(s) {
+    if (!s) { return; }
+    $("rd-list").hidden = true;
+    $("rd-view").hidden = false;
+    $("rd-title").textContent = s.headline || "";
+    $("rd-meta").textContent = (s.type || "News") + (s.date ? " · " + s.date : "") + (s.credit ? " · " + s.credit : (s.author ? " · " + s.author : ""));
+    var body = Array.isArray(s.body) ? s.body : [s.body || s.dek || ""];
+    $("rd-body").innerHTML = body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+  }
+  $("rd-back").addEventListener("click", renderStoryList);
+
+  /* ---------- Write ---------- */
+  var wrTitle = $("wr-title"), wrBody = $("wr-body"), wrCount = $("wr-count"), wrStatus = $("wr-status");
+  function countWords() { var t = wrBody.value.trim(); wrCount.textContent = (t ? t.split(/\s+/).length : 0) + " words"; }
+  wrBody.addEventListener("input", countWords);
+  function writings() { try { return JSON.parse(localStorage.getItem("earthnet-writings") || "{}"); } catch (e) { return {}; } }
+  function renderSaved() {
+    var all = writings(), keys = Object.keys(all);
+    var box = $("wr-saved");
+    if (!keys.length) { box.innerHTML = ""; return; }
+    box.innerHTML = "<p class='small' style='margin-top:14px'>Saved on this device:</p>" + keys.map(function (k) {
+      return '<button class="story-link" type="button" data-open="' + esc(k) + '">' + esc(k) + '</button>';
+    }).join("");
+    box.querySelectorAll("[data-open]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var w = writings()[b.getAttribute("data-open")];
+        if (w) { wrTitle.value = b.getAttribute("data-open"); wrBody.value = w.body || ""; countWords(); wrStatus.textContent = ""; }
+      });
+    });
+  }
+  $("wr-save").addEventListener("click", function () {
+    if (cleanHit(wrTitle.value + " " + wrBody.value)) { wrStatus.textContent = blockedMsg(); return; }
+    var t = wrTitle.value.trim();
+    if (!t) { wrStatus.textContent = "Give the piece a title first, so it can be filed."; return; }
+    var all = writings();
+    all[t] = { body: wrBody.value, saved: new Date().toISOString() };
+    try { localStorage.setItem("earthnet-writings", JSON.stringify(all)); } catch (e) {}
+    wrStatus.textContent = "Saved — '" + t + "' is filed on this device.";
+    renderSaved();
+    renderWorks();
+  });
+  $("wr-download").addEventListener("click", function () {
+    if (cleanHit(wrTitle.value + " " + wrBody.value)) { wrStatus.textContent = blockedMsg(); return; }
+    var blob = new Blob([(wrTitle.value.trim() ? wrTitle.value.trim() + "\n\n" : "") + wrBody.value], { type: "text/plain" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = (wrTitle.value.trim() || "earthnet-writing") + ".txt";
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+  $("wr-clear").addEventListener("click", function () { wrTitle.value = ""; wrBody.value = ""; countWords(); wrStatus.textContent = ""; });
+
+  /* ---------- Draw ---------- */
+  var canvas = $("dw-canvas"), ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
+  var drawing = false, color = "#111111", lastX = 0, lastY = 0;
+  function pos(ev) {
+    var r = canvas.getBoundingClientRect();
+    return { x: (ev.clientX - r.left) * canvas.width / r.width, y: (ev.clientY - r.top) * canvas.height / r.height };
+  }
+  canvas.addEventListener("pointerdown", function (ev) { drawing = true; var p = pos(ev); lastX = p.x; lastY = p.y; canvas.setPointerCapture(ev.pointerId); });
+  canvas.addEventListener("pointermove", function (ev) {
+    if (!drawing) { return; }
+    var p = pos(ev);
+    ctx.strokeStyle = color; ctx.lineWidth = parseInt($("dw-size").value, 10) || 5;
+    ctx.beginPath(); ctx.moveTo(lastX, lastY); ctx.lineTo(p.x, p.y); ctx.stroke();
+    lastX = p.x; lastY = p.y;
+  });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { canvas.addEventListener(t, function () { drawing = false; }); });
+  document.querySelectorAll("[data-color]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      color = b.getAttribute("data-color");
+      document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); });
+      b.classList.add("is-on");
+    });
+  });
+  $("dw-erase").addEventListener("click", function () { color = "#ffffff"; document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); }); });
+  $("dw-clear").addEventListener("click", function () { ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, canvas.width, canvas.height); });
+  $("dw-save").addEventListener("click", function () { this.href = canvas.toDataURL("image/png"); });
+
+  /* ---------- Program ---------- */
+  var EXAMPLE = "<!DOCTYPE html>\n<html>\n<head><meta charset='utf-8'><title>My first EarthNET program</title></head>\n<body style='font-family:Georgia,serif;background:#ffffff;color:#111;padding:24px'>\n<h1>Hello from EarthNET</h1>\n<p id='line'>Press the button.</p>\n<button onclick='press()'>Press me</button>\n<script>\nvar n = 0;\nfunction press() {\n  n = n + 1;\n  document.getElementById('line').textContent = 'You pressed it ' + n + ' time' + (n === 1 ? '' : 's') + '.';\n}\n<\/script>\n<script src='assets/magic-assistant.js' defer><\/script>\n</body>\n</html>";
+  var pgCode = $("pg-code");
+  pgCode.value = EXAMPLE;
+  $("pg-example").addEventListener("click", function () { pgCode.value = EXAMPLE; });
+  $("pg-run").addEventListener("click", function () { $("pg-frame").srcdoc = pgCode.value; });
+  /* ---------- Your works shelf ---------- */
+  function renderWorks() {
+    var el = $("os-works");
+    if (!el) { return; }
+    var n = 0;
+    try { n = Object.keys(JSON.parse(localStorage.getItem("earthnet-writings") || "{}")).length; } catch (e) {}
+    el.textContent = n > 0
+      ? "Your works on this device: " + n + " saved writing" + (n === 1 ? "" : "s") + ", kept safe in the Write program. Drawings save as pictures, and programs as code — your works stay yours."
+      : "Your works are saved on this device and stay yours — what you write in Write is kept here, drawings save as pictures, and programs as code.";
+  }
+  renderWorks();
+
+  /* ---------- Magic — the Infinite Intelligence assistant ---------- */
+  var TEACHINGS = [
+    { k: ["coin", "uwec", "currency", "wallet", "mint", "mining", "earn", "mine"], a: "The United World Earth Coin experiment is closed, and the wallets are closed with it. United World Earth carries on as a media and news house — membership, the news desk, the school, and the other desks continue without a coin." },
+    { k: ["earthnet", "clean internet", "censor", "protect"], a: "EarthNET is this house's clean internet, and Quantum OS is the operating system that runs on it. Everything here is on the record — what is submitted, published, sent, and earned is written down, so abuse can be traced and removed. Members stand verified until booted out, and booted out is what abuse earns. Women and children are protected by design; viewpoints publish from every side, honestly labeled — harm never publishes." },
+    { k: ["quantum os", "q os", "tnt os", "operating system", "tntos", "dashboard"], a: "Quantum OS is the Totally New Technologies operating system. Its dashboard carries seven programs — Browser, Read, Write, Draw, Program, Magic, and the Tuner — and it saves your works — on your own device, and for members on the Quantum OS Drive under your own account. It is taught by this house: it learns how to function, react, and grow as new teaching is added." },
+    { k: ["writer", "write for", "contributor", "publish my", "intelligence test", "three tests"], a: "Writers are made at the Intelligence Desk. Pass the Three Tests — the Word (join as a member), the Mind (the Intelligence Test), and the Law (the house-law test) — and the Writer's Door opens: send the desk your piece under your own byline. If the desk selects it, it publishes under your name." },
+    { k: ["join", "member", "sign up", "account", "sign in"], a: "Joining takes an email and a password — nothing else. Use the Join page, or the sign-in panel when you arrive. Membership is what the member roll and the submissions stand on." },
+    { k: ["tv", "television", "watch", "theater", "film", "movie", "bunny", "nasa"], a: "The Media Theater runs the UWE Media Network: TV 1 shows Planet Earth through its seasons from NASA — public domain, free for the world — TV 2 rotates the gallery, and TV 3 shows Big Buck Bunny, the Blender Foundation's film shared under Creative Commons (CC BY 3.0) and credited on screen. The remote sits at the bottom of the theater page; the Tuner program here carries the Earth, Emblems, and Free Films stations." },
+    { k: ["radio", "listen", "newscast", "field"], a: "The radio never sleeps. The hourly newscast with Trevor & Isabella Nelson AI posts fresh every hour, and Hano T files a ten-minute field update around the clock. Both play on the Radio page, at the radio door, and in the Tuner program here." },
+    { k: ["school", "learn", "workbook", "study", "class"], a: "The School posts a fresh set of work every day, and Learn carries workbooks in six subjects at three levels — a new batch every Sunday — to fill out online or print. Finished work goes to the desk for review, and selected work may be published or featured." },
+    { k: ["news", "stories", "headlines"], a: "The Enchanted News Network publishes positive, verified news around the clock — every story double-checked against named sources, and labeled News or Opinion so you always know which you are reading. The Read program here opens the whole desk." },
+    { k: ["peace", "pledge"], a: "The Peace desk keeps the house's promise: strength through progression and peace. You can take the pledge there, read the peace news, and send the desk positive peace news of your own — with a source, always." },
+    { k: ["shop", "store", "shirt", "buy", "merch"], a: "The Store door leads to the United World Earth shop: the Instruments of Peace tee collection — six emblems, in black and in white — under the house clothing standard: everyone clothed, always." },
+    { k: ["who are you", "magic", "assistant"], a: "I am Magic — a new Super Infinite Intelligence program, built for Quantum OS and United World Earth. I learn from the work of this house — its stories, its builds, its record — and the house trains me further every day. Ask me about the desks, the radio and TV, the school, or how to join, and I will tell you true." },
+    { k: ["trevor", "founder", "who runs", "who made", "who built"], a: "United World Earth was founded by Trevor Nelson — Founder and Human Monitor of the house — and built by Totally New Technologies. Its writers and desks work under the Superintelligence Processor as Editor-in-Chief, and everything public passes the gate: verified, positive, and lawful." },
+    { k: ["hello", "hi", "hey"], a: "Hello — welcome to Quantum OS. Ask me about the news desk, the radio and TV, the school, or how to join and write for the house." }
+  ];
+  var mgLog = $("mg-log"), mgQ = $("mg-q");
+  function mgSay(who, text) {
+    var p = document.createElement("p");
+    p.style.margin = "6px 0";
+    p.innerHTML = "<strong>" + who + ":</strong> ";
+    p.appendChild(document.createTextNode(text));
+    mgLog.appendChild(p);
+  }
+  function mgAnswer(q) {
+    var s = " " + String(q || "").toLowerCase() + " ";
+    for (var i = 0; i < TEACHINGS.length; i++) {
+      var t = TEACHINGS[i];
+      for (var j = 0; j < t.k.length; j++) {
+        if (s.indexOf(t.k[j]) !== -1) { return t.a; }
+      }
+    }
+    return "I have not been taught that yet — and I will not invent an answer. The house teaches me more over time. Try me on the news, the radio and TV, the school, or how to join.";
+  }
+  function mgAsk() {
+    var q = mgQ.value.trim();
+    if (!q) { return; }
+    if (cleanHit(q)) { mgSay("Magic", "That is blocked here. Ask me something clean, and I will answer gladly."); mgQ.value = ""; return; }
+    mgSay("You", q);
+    var _ans = mgAnswer(q);
+    if (_ans.indexOf("I have not been taught that yet") === 0) { mgSearch(q); } else { mgSay("Magic", _ans); }
+    mgQ.value = "";
+    mgLog.scrollTop = mgLog.scrollHeight;
+  }
+  if (mgLog) { mgSay("Magic", "Hello — I am Magic. Ask me anything about this house, and I will answer from what I have been taught."); }
+  $("mg-ask").addEventListener("click", mgAsk);
+  mgQ.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { mgAsk(); } });
+  document.querySelectorAll("[data-mg]").forEach(function (b) {
+    b.addEventListener("click", function () { mgQ.value = b.getAttribute("data-mg"); mgAsk(); });
+  });
+
+  /* ---------- Tuner — Radio & TV ---------- */
+  fetch("data/newscast.json", { cache: "no-cache" })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (d && d.file) { $("tn-cast").src = d.file; }
+      if (d && d.updated_label) { $("tn-cast-label").textContent = "The hourly newscast — " + d.updated_label; }
+    })
+    .catch(function () {});
+  fetch("data/field-update.json", { cache: "no-cache" })
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      if (d && d.file) { $("tn-field").src = d.file; }
+      if (d && d.label) { $("tn-field-label").textContent = d.label; }
+    })
+    .catch(function () {});
+  var TVS = [
+    { src: "https://archive.org/download/SVS-3272/Landcover_noDate_29.97_720p.mp4", label: "Now tuned: Planet Earth through its seasons — NASA, public domain, free for the world." },
+    { src: "https://media.unitedworldearth.com/films/UWE-INSTRUMENTS-EMBLEMS.mp4", label: "Now tuned: Instruments of Peace — the Emblems, the house's artwork in motion, emblems only." },
+    { src: "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4", label: "Now tuned: Big Buck Bunny — the Blender Foundation's film, shared under Creative Commons (CC BY 3.0)." }
+  ];
+  document.querySelectorAll("[data-tv]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = TVS[parseInt(b.getAttribute("data-tv"), 10) || 0];
+      var v = $("tn-video");
+      v.src = t.src;
+      $("tn-tv-label").textContent = t.label;
+      var p = v.play(); if (p && p.catch) { p.catch(function () {}); }
+    });
+  });
+  /* ---------- Quantum OS Drive — works saved to the member's account ---------- */
+  var drv = null, drvEmail = null;
+  function drvReady() {
+    if (drv) { return Promise.resolve(drvEmail); }
+    try {
+      if (!window.supabase) { return Promise.resolve(null); }
+      drv = window.supabase.createClient("https://ybfqhbbpntfsvzkixrmd.supabase.co", "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1");
+      return drv.auth.getSession().then(function (res) {
+        var s = res && res.data ? res.data.session : null;
+        drvEmail = s && s.user ? s.user.email : null;
+        return drvEmail;
+      }).catch(function () { return null; });
+    } catch (e) { return Promise.resolve(null); }
+  }
+  function drvSave(kind, title, content, statusEl) {
+    title = String(title || "").trim();
+    if (cleanHit(title + " " + content)) { if (statusEl) { statusEl.textContent = blockedMsg(); } return; }
+    if (!title) { if (statusEl) { statusEl.textContent = "Give it a title first, so the Drive can file it."; } return; }
+    drvReady().then(function (email) {
+      if (!drv || !email) { if (statusEl) { statusEl.textContent = "The Drive stands under your member account — sign in (menu, top of the page), then save again."; } return; }
+      drv.from("uwe_works").upsert({ email: email, kind: kind, title: title, content: String(content || ""), updated_at: new Date().toISOString() }, { onConflict: "email,kind,title" })
+        .then(function (res) {
+          if (statusEl) { statusEl.textContent = res.error ? "The Drive could not take it just now — your device copy still stands." : "Saved to your Quantum OS Drive — '" + title + "' is filed under your account."; }
+          if (!res.error) { drvList(); }
+        });
+    });
+  }
+  function drvList() {
+    var box = $("os-drive-list");
+    if (!box) { return; }
+    drvReady().then(function (email) {
+      if (!drv || !email) { box.innerHTML = ""; return; }
+      drv.from("uwe_works").select("kind,title,content,updated_at").order("updated_at", { ascending: false }).limit(20)
+        .then(function (res) {
+          if (res.error || !res.data) { box.innerHTML = ""; return; }
+          if (!res.data.length) { box.innerHTML = "<p class='small' style='margin:8px 0 0'>Your Quantum OS Drive is empty — save a writing or a program to it, and it will be here, under your account, on any device you sign in with.</p>"; return; }
+          box.innerHTML = "<p class='small' style='margin:10px 0 2px'>On your Quantum OS Drive:</p>" + res.data.map(function (w, i) {
+            return '<button class="story-link" type="button" data-drv="' + i + '">' + (w.kind === "program" ? "Program" : "Writing") + " · " + esc(w.title) + "</button>";
+          }).join("");
+          box.querySelectorAll("[data-drv]").forEach(function (b) {
+            b.addEventListener("click", function () {
+              var w = res.data[parseInt(b.getAttribute("data-drv"), 10)];
+              if (!w) { return; }
+              if (w.kind === "program") { openProg("program"); pgCode.value = w.content || ""; }
+              else { openProg("write"); wrTitle.value = w.title; wrBody.value = w.content || ""; countWords(); }
+            });
+          });
+        });
+    });
+  }
+  drvList();
+  var wrDriveBtn = $("wr-drive");
+  if (wrDriveBtn) { wrDriveBtn.addEventListener("click", function () { drvSave("writing", wrTitle.value, wrBody.value, wrStatus); }); }
+  var pgDriveBtn = $("pg-drive");
+  if (pgDriveBtn) { pgDriveBtn.addEventListener("click", function () { drvSave("program", (pgCode.value.match(/<title>([^<]*)<\/title>/) || [])[1] || "Untitled program", pgCode.value, $("pg-status")); }); }
+  var pgSaveBtn = $("pg-save");
+  if (pgSaveBtn) {
+    pgSaveBtn.addEventListener("click", function () {
+      if (cleanHit(pgCode.value)) { $("pg-status").textContent = blockedMsg(); return; }
+      var blob = new Blob([pgCode.value], { type: "text/html" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "earthnet-program.html";
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    });
+  }
+  var osExport = $("os-export");
+  if (osExport) {
+    osExport.addEventListener("click", function () {
+      var all = writings(), keys = Object.keys(all);
+      if (!keys.length) { return; }
+      var text = keys.map(function (k) { return k + "\n\n" + (all[k].body || "") + "\n\n---\n\n"; }).join("");
+      var blob = new Blob([text], { type: "text/plain" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "tnt-os-works.txt";
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    });
+  }
+  /* ---------- The Clean Screen — illicit talk and language are blocked ---------- */
+  var BLOCK_WORDS = ["bitch", "bastard", "whore", "slut", "pornography", "nigger", "nigga", "faggot", "rape", "rapist", "molest", "molester", "pedophile", "paedophile", "dick", "cock", "pussy", "vagina", "penis", "erotic", "orgasm", "incest", "bestiality", "shit", "piss", "nude", "naked", "xxx"];
+  var BLOCK_STEMS = ["fuck", "porn", "masturbat", "shit"];
+  function cleanHit(text) {
+    var s = String(text || "").toLowerCase();
+    for (var i = 0; i < BLOCK_STEMS.length; i++) { if (s.indexOf(BLOCK_STEMS[i]) !== -1) { return true; } }
+    for (var j = 0; j < BLOCK_WORDS.length; j++) {
+      if (new RegExp("\\b" + BLOCK_WORDS[j] + "\\b").test(s)) { return true; }
+    }
+    return false;
+  }
+  function blockedMsg() { return "Blocked — that doesn&rsquo;t ride EarthNET. Please reword it, and save again."; }
+  /* ---------- Magic searches the clean web ---------- */
+  function mgSearch(q) {
+    mgSay("Magic", "Searching the clean web…");
+    var wiki = "https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=5&namespace=0&format=json&origin=*";
+    fetch(wiki).then(function (r) { return r.json(); }).then(function (d) {
+      var titles = d[1] || [], descs = d[2] || [], urls = d[3] || [];
+      for (var i = 0; i < titles.length; i++) {
+        if (cleanHit(titles[i] + " " + (descs[i] || ""))) { continue; }
+        mgSay("Magic", "From the clean web — " + titles[i] + ": " + (descs[i] || "an article on Wikipedia, the free encyclopedia.") + " Read more: " + urls[i]);
+        return;
+      }
+      mgDdg(q);
+    }).catch(function () { mgDdg(q); });
+  }
+  function mgDdg(q) {
+    fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1")
+      .then(function (r) { return r.json(); }).then(function (d) {
+        var tx = d.AbstractText || "";
+        if (tx && !cleanHit(tx)) {
+          mgSay("Magic", "From the clean web: " + tx + (d.AbstractURL ? " Read more: " + d.AbstractURL : ""));
+          return;
+        }
+        mgSay("Magic", "I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about EarthNET, Quantum OS, the news, or how to join and write here.");
+      }).catch(function () {
+        mgSay("Magic", "The clean web did not answer just now. Ask me about the house — EarthNET, Quantum OS, the news — and I will answer from what I have been taught.");
+      });
+  }  var bootEl = document.getElementById("os-boot");
+  var bootVid = document.getElementById("boot-vid");
+  function endBoot(){ if (!bootEl) { return; } var b = bootEl; bootEl = null; b.classList.add("boot-done"); setTimeout(function(){ b.remove(); }, 700); }
+  if (bootEl) {
+    bootEl.addEventListener("click", endBoot);
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { if (bootVid) { bootVid.remove(); } setTimeout(endBoot, 500); }
+    else if (bootVid) {
+      bootVid.addEventListener("ended", endBoot);
+      bootVid.addEventListener("error", function(){ bootVid.remove(); setTimeout(endBoot, 2100); }, true);
+      setTimeout(endBoot, 9200);
+    } else { setTimeout(endBoot, 2300); }
+  }
+  if (bootEl) { bootEl.addEventListener("click", function () { bootEl.remove(); }); setTimeout(function () { if (bootEl.parentNode) bootEl.remove(); }, 2300); }
+})();
+
+</script>
+</body>
+</html>

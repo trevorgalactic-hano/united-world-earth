@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join United World Earth — Membership</title>
+<meta name="description" content="Set a new password for your United World Earth member account from a password reset email link.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">MEMBERSHIP</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+
+<main class="wrap">
+
+  <p class="kicker gold">Join · Membership</p>
+  <h1>Join United World Earth</h1>
+  <p class="lede">A union by consent starts with names, freely given. Membership is two fields — an email and a password. <strong>Your email address is your login.</strong> Joining adds you to the member roll and the United World Earth mailing list.</p>
+  <p>There are no dues and nothing to buy. You may be removed at any time — the removal form is at the bottom of this page.</p>
+
+  <div id="auth-forms">
+    <form class="join-form" id="join-form" novalidate>
+      <h2 style="margin-top:0">Create your account</h2>
+      <div class="field">
+        <label for="j-name">Your name (optional)</label>
+        <input type="text" id="j-name" name="name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="j-email">Email address — your login</label>
+        <input type="email" id="j-email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="j-password">Password</label>
+        <input type="password" id="j-password" name="password" autocomplete="new-password" required>
+      </div>
+      <div class="check-field">
+        <input type="checkbox" id="j-consent" name="consent" required>
+        <label for="j-consent">Add me to the United World Earth member roll and the United World Earth mailing list. I understand my email address is my login, and I can be removed at any time — the removal form is on this page.</label>
+      </div>
+      <p class="form-error" id="j-status" role="alert"></p>
+      <button class="btn" type="submit">Create my account</button>
+      <p class="form-note" style="margin-top:14px">Your password is handled only by the site's sign-in service (Supabase Auth), which stores it hashed — this page never stores it, logs it, or sends it anywhere else. Your email joins the member roll and mailing list; the roll is insert-only from this site, so no visitor can ever read the list back.</p>
+    </form>
+
+    <hr class="rule">
+
+    <form class="join-form" id="signin-form" novalidate>
+      <h2 style="margin-top:0">Already a member? Sign in</h2>
+      <div class="field">
+        <label for="s-email">Email address</label>
+        <input type="email" id="s-email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="s-password">Password</label>
+        <input type="password" id="s-password" name="password" autocomplete="current-password" required>
+      </div>
+      <p class="form-error" id="s-status" role="alert"></p>
+      <button class="btn ghost" type="submit">Sign in</button>
+      <p class="form-note"><a href="#" id="s-forgot">Forgot password?</a></p>
+    </form>
+  </div>
+
+  <div id="member-area" hidden>
+    <h2 style="margin-top:0" id="m-name">Welcome.</h2>
+    <p>You're signed in as <strong id="m-email"></strong> — your email is your login.</p>
+    <div class="btn-row">
+        <button class="btn ghost" type="button" id="m-signout">Sign out</button>
+    </div>
+  </div>
+
+  <h2>Remove me</h2>
+  <p>Ask once, and if your address is on the roll it comes off — the member roll and the mailing list alike. Removal requests are processed by hand, the same way as the supporter roll's.</p>
+  <form class="join-form" id="removal-form" novalidate>
+    <div class="field">
+      <label for="r-email">Email address you joined with</label>
+      <input type="email" id="r-email" name="email" autocomplete="email" required>
+    </div>
+    <p class="form-error" id="r-status" role="alert"></p>
+    <button class="btn ghost" type="submit">Request removal</button>
+  </form>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>Consent of the governed, in miniature:</strong> a member roll is the smallest form of the principle this whole house rests on — authority that exists because people freely gave it, counted honestly, and removable on request. A roll that inflated its numbers, or a list that could be read by strangers, would break the very principle it claims to serve — so this one never will.</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+          
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  var wait = document.getElementById("r-wait"), form = document.getElementById("reset-form"),
+      done = document.getElementById("reset-done"), req = document.getElementById("reset-request"),
+      status = document.getElementById("r-status");
+  var sb = null, shown = false;
+  function showForm() { if (shown) { return; } shown = true; wait.hidden = true; req.hidden = true; form.hidden = false; }
+  function showRequest(msg) { if (shown) { return; } shown = true; form.hidden = true; req.hidden = false; wait.textContent = msg || ""; wait.hidden = !msg; }
+  try { sb = window.supabase.createClient(SB_URL, SB_KEY); } catch (e) { sb = null; }
+  if (!sb) { showRequest("The sign-in service could not be reached. Please try again in a moment."); return; }
+  var isRecovery = (window.location.hash || "").indexOf("type=recovery") > -1;
+  sb.auth.onAuthStateChange(function (ev) { if (ev === "PASSWORD_RECOVERY") { showForm(); } });
+  sb.auth.getSession().then(function (r) { if (r.data && r.data.session && isRecovery) { showForm(); } });
+  setTimeout(function () { if (!shown) { showRequest("This page works from a password reset email. If your link has expired, request a fresh one below."); } }, 1600);
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var pw = document.getElementById("r-password").value, pw2 = document.getElementById("r-password2").value;
+    status.textContent = "";
+    if (!pw || pw.length < 6) { status.textContent = "Please choose a password of at least 6 characters."; return; }
+    if (pw !== pw2) { status.textContent = "The two passwords do not match."; return; }
+    sb.auth.updateUser({ password: pw }).then(function (res) {
+      if (res.error) { status.textContent = res.error.message || "That did not work — your reset link may have expired. Request a fresh one below."; req.hidden = false; return; }
+      form.hidden = true; done.hidden = false;
+    }, function () { status.textContent = "That did not work — please try again."; });
+  });
+  var reqForm = document.getElementById("reset-req-form"), rrStatus = document.getElementById("rr-status");
+  reqForm.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var email = (document.getElementById("rr-email").value || "").trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { rrStatus.textContent = "Please add the email address you joined with."; return; }
+    rrStatus.textContent = "Sending\u2026";
+    sb.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + "/reset.html" }).then(function (res) {
+      if (res.error) { rrStatus.textContent = res.error.message || "That did not work — please try again."; return; }
+      rrStatus.textContent = "If that email has an account here, a password reset link is on its way.";
+    }, function () { rrStatus.textContent = "That did not work — please try again."; });
+  });
+})();
+</script>
+<script src="assets/magic-assistant.js" defer></script>
+</body>
+</html>
