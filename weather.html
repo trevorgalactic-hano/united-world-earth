@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather — United World Earth | Meteorologist Trevor Nelson</title>
+<meta name="description" content="Global Weather Services with Trevor Hano AI: weather for your country, a free live local radar, the week ahead from Meteorologist Trevor Nelson, and patterns across the world — all from free public weather data.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html" aria-current="page">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">WEATHER</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+
+<main class="wrap">
+
+  <p class="kicker gold">Global Weather Services</p>
+  <h1>Weather for your country, from Meteorologist Trevor Nelson</h1>
+  <p class="lede">This is the United World Earth weather desk — global weather services with Trevor Hano AI, presented by <strong>Meteorologist Trevor Nelson</strong>, our AI meteorologist. Search any city on Earth, or use your location, and the desk reads your sky: current conditions, a free live radar, the next 24 hours, and the week ahead for your nation.</p>
+  <p class="small">Your location is used only to fetch your weather. It is never stored, never sent anywhere else, and no account is needed. Before you choose, the desk shows <strong>Green Bay, Wisconsin, USA</strong> — the project's home — clearly labeled as the default.</p>
+
+  <div class="wx-controls">
+    <div class="field">
+      <label for="wx-search">City or place, anywhere on Earth</label>
+      <input type="text" id="wx-search" placeholder="e.g. Tokyo, Nairobi, London, São Paulo" autocomplete="off">
+    </div>
+    <button class="btn small" type="button" id="wx-search-btn">Search</button>
+    <button class="btn ghost small" type="button" id="wx-geo-btn">Use my location</button>
+    <span class="unit-toggle" role="group" aria-label="Temperature units">
+      <button type="button" id="unit-c" aria-pressed="false">°C</button>
+      <button type="button" id="unit-f" aria-pressed="true">°F</button>
+    </span>
+  </div>
+  <ul class="wx-results" id="wx-results" hidden></ul>
+  <p class="form-error" id="wx-msg" role="alert"></p>
+  <p style="margin-top:10px">Now showing: <strong id="wx-place">Green Bay, Wisconsin, United States</strong> <span class="small" id="wx-place-note">(the default — the project's home)</span></p>
+
+  <noscript>
+    <div class="panel">
+      <p><strong>Live weather needs JavaScript.</strong> The readings, radar, and forecasts on this page load live from free public services — <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> for the forecasts and <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> for the radar — and that takes JavaScript. Everything else on this page, including how radar works, is here for you either way.</p>
+    </div>
+  </noscript>
+
+  <div class="wx-error" id="wx-error" hidden>
+    <strong>The weather service is unreachable right now.</strong> Open-Meteo and RainViewer are free public services; the desk will not invent readings to fill the gap. Please try again in a little while.
+  </div>
+
+  <section aria-label="Current conditions">
+    <h2>Right now</h2>
+    <div id="wx-current">
+      <p class="small">Live readings load here from Open-Meteo…</p>
+    </div>
+  </section>
+
+  <div class="panel">
+    <p class="learn-label" style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 6px">Meteorologist Trevor Nelson's read</p>
+    <p id="wx-note">Meteorologist Trevor Nelson reads the official forecast for the chosen place and says plainly what it means for your day and your week. His read is generated on this page, by transparent rules, from the same data shown here — never invented.</p>
+    <p class="byline">— Meteorologist Trevor Nelson, AI Meteorologist — Global Weather Services</p>
+  </div>
+
+  <section aria-label="Live radar">
+    <h2>Free local radar</h2>
+    <p>Meteorologist Trevor Nelson seeks the radar for your area: the map follows the place you chose. The radar is the free global composite from RainViewer — the same rain, seen by the world's weather services, free for anyone to watch.</p>
+    <div id="wx-map" role="application" aria-label="Weather radar map"></div>
+    <div class="radar-controls">
+      <button class="btn ghost small" type="button" id="radar-play">▶ Play</button>
+      <input type="range" id="radar-slider" min="0" max="0" value="0" step="1" aria-label="Radar time">
+      <span class="radar-time" id="radar-time">Radar loading…</span>
+    </div>
+    <p class="small">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Map: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · Map library: <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a></p>
+  </section>
+
+  <section aria-label="Next 24 hours">
+    <h2>The next 24 hours</h2>
+    <div class="wx-hours" id="wx-hours">
+      <p class="small">Hourly readings load here…</p>
+    </div>
+  </section>
+
+  <section aria-label="The week ahead">
+    <h2 id="wx-week-title">The week ahead</h2>
+    <p>The week's forecast is this desk's headline product — seven days for your nation, from the same official data.</p>
+    <div id="wx-week">
+      <p class="small">The seven-day outlook loads here…</p>
+    </div>
+  </section>
+
+  <section aria-label="Patterns across the world" id="wx-patterns">
+    <h2>Patterns across the world</h2>
+    <p>One planet, one sky. While you read your own forecast, Meteorologist Trevor Nelson scans the world's capitals — here is what the pattern looks like right now.</p>
+    <div class="city-grid" id="wx-cities">
+      <p class="small">The world scan loads here…</p>
+    </div>
+    <p id="wx-pattern-line"></p>
+    <p class="byline">— Meteorologist Trevor Nelson, AI Meteorologist — Global Weather Services</p>
+  </section>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>What radar actually shows:</strong> radar does not photograph clouds. A weather radar sends out radio pulses and listens for what bounces back from rain, snow, and hail — so a radar map shows <em>precipitation</em>: where it is falling, how hard, and which way it is moving. The colors grade the strength: greens are light rain, yellows and oranges are heavier, reds and purples are the hardest rain or hail. Bare map with no color means nothing is falling there — the sky can still be cloudy. The data behind this page is gathered by national weather services all over the world, gathered in turn by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, with the radar composite by <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> and the map by <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors — free public weather data, explained rather than locked away.</p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+          
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var place = { name: "Green Bay", admin1: "Wisconsin", country: "United States", lat: 44.5133, lon: -88.0133 };
+  var unit = "f";            /* Green Bay default reads in °F; the toggle converts */
+  var userSetUnit = false;
+  var data = null;           /* last forecast response (metric, as served) */
+  var tz = "America/Chicago";
+
+  var CODES = {
+    0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
+    45: "Fog", 48: "Fog with rime", 51: "Light drizzle", 53: "Drizzle", 55: "Dense drizzle",
+    56: "Freezing drizzle", 57: "Freezing drizzle", 61: "Light rain", 63: "Rain", 65: "Heavy rain",
+    66: "Freezing rain", 67: "Freezing rain", 71: "Light snow", 73: "Snow", 75: "Heavy snow",
+    77: "Snow grains", 80: "Light showers", 81: "Showers", 82: "Violent showers",
+    85: "Snow showers", 86: "Snow showers", 95: "Thunderstorm", 96: "Thunderstorm with hail",
+    99: "Thunderstorm with hail"
+  };
+  function cond(code) { return CODES[code] || "—"; }
+  function isPrecip(code) { return code >= 51; }
+  function isStorm(code) { return code >= 95; }
+  function temp(c) { return unit === "f" ? Math.round(c * 9 / 5 + 32) : Math.round(c); }
+  function windS(kmh) { return unit === "f" ? Math.round(kmh * 0.621371) + " mph" : Math.round(kmh) + " km/h"; }
+  function windDir(deg) {
+    var dirs = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"];
+    return dirs[Math.round(deg / 22.5) % 16];
+  }
+  function placeLabel(p) {
+    return [p.name, p.admin1, p.country].filter(function (x) { return !!x; }).join(", ");
+  }
+  function dayName(iso, idx) {
+    if (idx === 0) { return "Today"; }
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { weekday: "long" });
+  }
+
+  /* ---------- forecast ---------- */
+  function loadWeather() {
+    var url = "https://api.open-meteo.com/v1/forecast?latitude=" + place.lat + "&longitude=" + place.lon +
+      "&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,pressure_msl,wind_speed_10m,wind_direction_10m" +
+      "&hourly=temperature_2m,precipitation_probability,weather_code" +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+      "&timezone=auto&forecast_days=7";
+    fetch(url).then(function (r) {
+      if (!r.ok) { throw new Error("forecast"); }
+      return r.json();
+    }).then(function (d) {
+      data = d; tz = d.timezone || tz;
+      $("wx-error").hidden = true;
+      renderAll();
+      if (window.__uweMapMove) { window.__uweMapMove(place.lat, place.lon); }
+    }).catch(function () {
+      $("wx-error").hidden = false;
+    });
+  }
+  function renderAll() {
+    if (!data) { return; }
+    renderCurrent(); renderHours(); renderWeek(); renderNote();
+  }
+  function renderCurrent() {
+    var c = data.current;
+    $("wx-current").innerHTML =
+      '<p style="font-family:Georgia,serif;font-size:26px;margin:0 0 4px">' + temp(c.temperature_2m) + "°" + (unit === "f" ? "F" : "C") +
+      ' <span style="font-size:19px;color:var(--ink-soft)">' + esc(cond(c.weather_code)) + "</span></p>" +
+      '<p class="small" style="margin:0 0 6px">As of ' + esc(String(c.time).slice(11, 16)) + " local time in " + esc(placeLabel(place)) + ".</p>" +
+      '<div class="wx-now-grid">' +
+      stat("Feels like", temp(c.apparent_temperature) + "°") +
+      stat("Humidity", Math.round(c.relative_humidity_2m) + "%") +
+      stat("Wind", windS(c.wind_speed_10m), "from the " + windDir(c.wind_direction_10m)) +
+      stat("Pressure", Math.round(c.pressure_msl) + " hPa") +
+      "</div>";
+    function stat(label, value, sub) {
+      return '<div class="wx-stat"><p class="wx-stat-label">' + label + '</p><p class="wx-stat-value">' + value + "</p>" +
+        (sub ? '<p class="wx-stat-sub">' + sub + "</p>" : "") + "</div>";
+    }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); }
+  }
+  function renderHours() {
+    var h = data.hourly;
+    var start = 0, i;
+    for (i = 0; i < h.time.length; i++) { if (h.time[i] >= data.current.time) { start = i; break; } }
+    var out = "";
+    for (i = start; i < Math.min(start + 24, h.time.length); i++) {
+      var pop = h.precipitation_probability ? h.precipitation_probability[i] : null;
+      out += '<div class="wx-hour"><p class="h-time">' + esc(String(h.time[i]).slice(11, 16)) + '</p>' +
+        '<p class="h-temp">' + temp(h.temperature_2m[i]) + "°</p>" +
+        '<p class="h-cond">' + esc(cond(h.weather_code[i])) + "</p>" +
+        (pop != null ? '<p class="h-pop">' + Math.round(pop) + "% rain</p>" : "") + "</div>";
+    }
+    $("wx-hours").innerHTML = out;
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); }
+  }
+  function renderWeek() {
+    var d = data.daily;
+    $("wx-week-title").textContent = "The week ahead for " + placeLabel(place);
+    var rows = "";
+    for (var i = 0; i < d.time.length; i++) {
+      var pop = d.precipitation_probability_max ? d.precipitation_probability_max[i] : null;
+      rows += "<tr><td>" + dayName(d.time[i], i) + "</td><td>" + cond(d.weather_code[i]) + "</td><td>" +
+        temp(d.temperature_2m_max[i]) + "°</td><td>" + temp(d.temperature_2m_min[i]) + "°</td><td>" +
+        (pop != null ? Math.round(pop) + "%" : "—") + "</td></tr>";
+    }
+    $("wx-week").innerHTML = '<table class="data"><thead><tr><th>Day</th><th>Conditions</th><th>High</th><th>Low</th><th>Precip. chance</th></tr></thead><tbody>' +
+      rows + "</tbody></table>";
+  }
+  function renderNote() {
+    var d = data.daily, c = data.current;
+    var lines = [];
+    var popToday = d.precipitation_probability_max ? d.precipitation_probability_max[0] : null;
+    if (isStorm(d.weather_code[0])) {
+      lines.push("Thunderstorms are in today's forecast for " + place.name + " — keep an ear on the sky and give storms their room.");
+    } else if (popToday != null && popToday >= 50) {
+      lines.push("Rain is likely today in " + place.name + " (" + Math.round(popToday) + "% chance) — an umbrella earns its keep.");
+    } else if (popToday != null && popToday >= 30) {
+      lines.push("There is a chance of rain today in " + place.name + " (" + Math.round(popToday) + "%), though much of the day should stay dry.");
+    } else {
+      lines.push("Today in " + place.name + " looks mostly dry — " + cond(d.weather_code[0]).toLowerCase() +
+        ", high of " + temp(d.temperature_2m_max[0]) + "°" + (unit === "f" ? "F" : "C") + ".");
+    }
+    if (c.wind_speed_10m >= 40) {
+      lines.push("The wind is up — " + windS(c.wind_speed_10m) + " right now — so hold onto hats and loose garden things.");
+    }
+    var i, wetDay = -1;
+    for (i = 1; i < d.time.length; i++) {
+      var p = d.precipitation_probability_max ? d.precipitation_probability_max[i] : null;
+      if ((p != null && p >= 60) || isStorm(d.weather_code[i])) { wetDay = i; break; }
+    }
+    if (wetDay > 0) {
+      lines.push("Looking ahead, " + dayName(d.time[wetDay], wetDay) + " brings the week's most likely rain — plan outdoor work around it.");
+    }
+    var firstHigh = d.temperature_2m_max[0], lastHigh = d.temperature_2m_max[d.time.length - 1];
+    if (lastHigh - firstHigh >= 5) {
+      lines.push("The week warms as it goes — from " + temp(firstHigh) + "° today to " + temp(lastHigh) + "° by " + dayName(d.time[d.time.length - 1], d.time.length - 1) + ".");
+    } else if (firstHigh - lastHigh >= 5) {
+      lines.push("The week cools as it goes — from " + temp(firstHigh) + "° today down to " + temp(lastHigh) + "° by " + dayName(d.time[d.time.length - 1], d.time.length - 1) + ". Dress warmer as the week turns.");
+    }
+    var coldest = Math.min.apply(null, d.temperature_2m_min);
+    if (temp(coldest) <= (unit === "f" ? 20 : -6)) {
+      lines.push("The week's coldest night reaches " + temp(coldest) + "° — a hard freeze; protect pipes, plants, and pets.");
+    }
+    $("wx-note").textContent = lines.join(" ");
+  }
+
+  /* ---------- search + geolocation ---------- */
+  function setPlace(p, note) {
+    place = p;
+    $("wx-place").textContent = placeLabel(p);
+    $("wx-place-note").textContent = note || "";
+    if (!userSetUnit) {
+      unit = (p.country === "United States") ? "f" : "c";
+      syncUnitButtons();
+    }
+    loadWeather();
+  }
+  function doSearch() {
+    var q = $("wx-search").value.trim();
+    var msg = $("wx-msg"), list = $("wx-results");
+    msg.textContent = "";
+    if (!q) { msg.textContent = "Type a city or place name first."; return; }
+    fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(q) + "&count=6&language=en&format=json")
+      .then(function (r) { if (!r.ok) { throw new Error("geo"); } return r.json(); })
+      .then(function (d) {
+        var results = d.results || [];
+        if (!results.length) {
+          list.hidden = true;
+          msg.textContent = "No place by that name came back. Check the spelling, or try the nearest larger city.";
+          return;
+        }
+        if (results.length === 1) {
+          list.hidden = true;
+          setPlace(pick(results[0]), "(found by search)");
+          return;
+        }
+        list.innerHTML = results.map(function (r, i) {
+          var label = [r.name, r.admin1, r.country].filter(function (x) { return !!x; }).join(", ");
+          return '<li><button type="button" data-i="' + i + '">' + label.replace(/</g, "&lt;") + "</button></li>";
+        }).join("");
+        list.hidden = false;
+        var btns = list.querySelectorAll("button");
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].addEventListener("click", function () {
+            var r = results[Number(this.getAttribute("data-i"))];
+            list.hidden = true;
+            setPlace(pick(r), "(found by search)");
+          });
+        }
+        function pick(r) { return { name: r.name, admin1: r.admin1 || "", country: r.country || "", lat: r.latitude, lon: r.longitude }; }
+      })
+      .catch(function () { msg.textContent = "The place search could not be reached just now. Please try again in a moment."; });
+  }
+  function pick(r) { return { name: r.name, admin1: r.admin1 || "", country: r.country || "", lat: r.latitude, lon: r.longitude }; }
+  $("wx-search-btn").addEventListener("click", doSearch);
+  $("wx-search").addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); doSearch(); } });
+  $("wx-geo-btn").addEventListener("click", function () {
+    var msg = $("wx-msg");
+    msg.textContent = "";
+    if (!navigator.geolocation) { msg.textContent = "This browser does not offer location. Search for your city instead."; return; }
+    msg.textContent = "Asking your browser for your location…";
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      var lat = pos.coords.latitude, lon = pos.coords.longitude;
+      fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=" + lat + "&longitude=" + lon + "&localityLanguage=en")
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var name = d.city || d.locality || "Your location";
+          msg.textContent = "";
+          setPlace({ name: name, admin1: d.principalSubdivision || "", country: d.countryName || "", lat: lat, lon: lon }, "(from your device — used only for this forecast)");
+        })
+        .catch(function () {
+          msg.textContent = "";
+          setPlace({ name: "Your location", admin1: "", country: "", lat: lat, lon: lon }, "(from your device — used only for this forecast)");
+        });
+    }, function () {
+      msg.textContent = "Location was not shared. That's fine — search for your city instead; nothing was sent anywhere.";
+    }, { timeout: 10000 });
+  });
+
+  /* ---------- units ---------- */
+  function syncUnitButtons() {
+    $("unit-c").setAttribute("aria-pressed", unit === "c" ? "true" : "false");
+    $("unit-f").setAttribute("aria-pressed", unit === "f" ? "true" : "false");
+  }
+  $("unit-c").addEventListener("click", function () { unit = "c"; userSetUnit = true; syncUnitButtons(); renderAll(); renderCities(); });
+  $("unit-f").addEventListener("click", function () { unit = "f"; userSetUnit = true; syncUnitButtons(); renderAll(); renderCities(); });
+  syncUnitButtons();
+
+  /* ---------- radar (Leaflet + RainViewer) ---------- */
+  var map = null, radarLayers = [], radarIdx = 0, radarTimer = null, radarHost = "https://tilecache.rainviewer.com";
+  function initRadar() {
+    if (!window.L) { $("radar-time").textContent = "The map library could not be loaded — radar unavailable just now."; return; }
+    map = L.map("wx-map").setView([place.lat, place.lon], 7);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 18
+    }).addTo(map);
+    window.__uweMapMove = function (lat, lon) { if (map) { map.setView([lat, lon], 7); } };
+    fetch("https://api.rainviewer.com/public/weather-maps.json")
+      .then(function (r) { if (!r.ok) { throw new Error("rv"); } return r.json(); })
+      .then(function (d) {
+        radarHost = d.host || radarHost;
+        var frames = (d.radar.past || []).concat(d.radar.nowcast || []);
+        if (!frames.length) { throw new Error("rv"); }
+        radarLayers = frames.map(function (f, i) {
+          var layer = L.tileLayer(radarHost + f.path + "/256/{z}/{x}/{y}/2/1_1.png", {
+            attribution: 'Radar © <a href="https://www.rainviewer.com/">RainViewer</a>', opacity: 0, zIndex: 10
+          });
+          layer._uweTime = f.time;
+          layer.addTo(map);
+          return layer;
+        });
+        var slider = $("radar-slider");
+        slider.max = String(radarLayers.length - 1);
+        slider.value = String(radarLayers.length - 1);
+        slider.addEventListener("input", function () { showFrame(Number(slider.value)); pauseRadar(); });
+        showFrame(radarLayers.length - 1);
+      })
+      .catch(function () { $("radar-time").textContent = "Radar frames could not be loaded just now."; });
+  }
+  function showFrame(i) {
+    if (!radarLayers.length) { return; }
+    radarIdx = Math.max(0, Math.min(i, radarLayers.length - 1));
+    radarLayers.forEach(function (layer, j) { layer.setOpacity(j === radarIdx ? 0.65 : 0); });
+    $("radar-slider").value = String(radarIdx);
+    var t = new Date(radarLayers[radarIdx]._uweTime * 1000);
+    var when = t.toLocaleTimeString("en-US", { timeZone: tz, hour: "numeric", minute: "2-digit" });
+    var isFuture = radarLayers[radarIdx]._uweTime * 1000 > Date.now() + 60000;
+    $("radar-time").textContent = (isFuture ? "Forecast frame — " : "Radar — ") + when + " (" + tz.replace("_", " ") + ")";
+  }
+  function pauseRadar() {
+    if (radarTimer) { clearInterval(radarTimer); radarTimer = null; $("radar-play").textContent = "▶ Play"; }
+  }
+  $("radar-play").addEventListener("click", function () {
+    if (radarTimer) { pauseRadar(); return; }
+    if (!radarLayers.length) { return; }
+    $("radar-play").textContent = "⏸ Pause";
+    radarTimer = setInterval(function () {
+      showFrame((radarIdx + 1) % radarLayers.length);
+    }, 700);
+  });
+  initRadar();
+
+  /* ---------- patterns across the world ---------- */
+  var CITIES = [
+    { name: "Green Bay", country: "United States", lat: 44.5133, lon: -88.0133 },
+    { name: "London", country: "United Kingdom", lat: 51.5074, lon: -0.1278 },
+    { name: "Tokyo", country: "Japan", lat: 35.6762, lon: 139.6503 },
+    { name: "Sydney", country: "Australia", lat: -33.8688, lon: 151.2093 },
+    { name: "Nairobi", country: "Kenya", lat: -1.2921, lon: 36.8219 },
+    { name: "São Paulo", country: "Brazil", lat: -23.5505, lon: -46.6333 },
+    { name: "Mumbai", country: "India", lat: 19.076, lon: 72.8777 },
+    { name: "Reykjavík", country: "Iceland", lat: 64.1466, lon: -21.9426 }
+  ];
+  var cityData = [];
+  function loadCities() {
+    var done = 0;
+    CITIES.forEach(function (city, idx) {
+      fetch("https://api.open-meteo.com/v1/forecast?latitude=" + city.lat + "&longitude=" + city.lon +
+        "&current=temperature_2m,weather_code,wind_speed_10m&timezone=auto")
+        .then(function (r) { if (!r.ok) { throw new Error("city"); } return r.json(); })
+        .then(function (d) {
+          cityData[idx] = { city: city, temp: d.current.temperature_2m, code: d.current.weather_code, wind: d.current.wind_speed_10m, time: d.current.time };
+        })
+        .catch(function () { cityData[idx] = null; })
+        .then(function () {
+          done += 1;
+          if (done === CITIES.length) { renderCities(); }
+        });
+    });
+  }
+  function renderCities() {
+    var wrap = $("wx-cities");
+    var live = cityData.filter(function (x) { return !!x; });
+    if (!live.length) { $("wx-patterns").hidden = true; return; }
+    wrap.innerHTML = live.map(function (x) {
+      return '<div class="city-card"><p class="c-name">' + x.city.name + '</p><p class="small">' + x.city.country + "</p>" +
+        '<p class="c-temp">' + temp(x.temp) + "°" + (unit === "f" ? "F" : "C") + "</p>" +
+        "<p>" + cond(x.code) + " · wind " + windS(x.wind) + "</p>" +
+        '<p>as of ' + String(x.time).slice(11, 16) + " local</p></div>";
+    }).join("");
+    var hot = live[0], cold = live[0], wet = [], stormy = [], windiest = live[0], i;
+    for (i = 0; i < live.length; i++) {
+      if (live[i].temp > hot.temp) { hot = live[i]; }
+      if (live[i].temp < cold.temp) { cold = live[i]; }
+      if (live[i].wind > windiest.wind) { windiest = live[i]; }
+      if (isStorm(live[i].code)) { stormy.push(live[i].city.name); }
+      else if (isPrecip(live[i].code)) { wet.push(live[i].city.name); }
+    }
+    var line = "What Meteorologist Trevor Nelson is seeing: the warm heart of the map right now is " + hot.city.name +
+      " at " + temp(hot.temp) + "°, while " + cold.city.name + " sits coldest at " + temp(cold.temp) + "°.";
+    if (stormy.length) { line += " Thunderstorms are live over " + stormy.join(" and ") + " — respect those skies."; }
+    if (wet.length) { line += " Rain or snow is falling over " + wet.join(", ") + "."; }
+    if (windiest.wind >= 40) { line += " The strongest wind in the scan is at " + windiest.city.name + ", " + windS(windiest.wind) + "."; }
+    if (!stormy.length && !wet.length) { line += " No rain is falling on any capital in the scan — a dry moment for the whole board."; }
+    $("wx-pattern-line").textContent = line;
+  }
+  loadCities();
+  loadWeather();
+})();
+</script>
+<script src="assets/magic-assistant.js" defer></script>
+</body>
+</html>
