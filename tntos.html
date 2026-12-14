@@ -140,7 +140,7 @@
       </div>
       <div id="br-results" hidden style="max-height:52vh;overflow:auto;border:1px solid var(--line);padding:12px;margin-bottom:10px"></div>
       <iframe class="os-frame" id="br-frame" title="EarthNET browser" src="https://unitedworldearth.com/news.html"></iframe>
-      <p class="small" id="br-status" role="status">The Magic American Super Intelligence Search Engine rides in this browser: type words to search the clean web, or an address to visit a page.</p>
+      <p class="small" id="br-status" role="status">Search rides in this browser: type words to search the clean web, or an address to visit a page.</p>
       <p class="small">Search results scroll right here, and knowledge articles read in full inside this window — nothing framed, nothing blocked. Some outside sites still refuse to be shown inside another page — EarthNET respects that; use &ldquo;Open in a new tab&rdquo; for those, or search them with Magic.</p>
     </div>
 
@@ -310,7 +310,7 @@
     b.addEventListener("click", closeProg);
   });
 
-  /* ---------- Browser — the Magic American Super Intelligence Search Engine ----------
+  /* ---------- Browser — Search ----------
      Trevor, Dec 12, 2026: websites that refuse to be framed left the old
      browser blank. The fix is Magic: type words and the American Super
      Intelligence searches the clean web (Wikipedia + the open answer rails +
@@ -351,7 +351,7 @@
       brResults.innerHTML = "<p class=\"small\">Magic searched the clean web and found nothing clean to bring back on that yet. Try other words — or ask Magic on the dashboard.</p>";
       return;
     }
-    brResults.innerHTML = "<p class=\"learn-label\" style=\"font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px\">Magic · American Super Intelligence Search</p>" + brCards.map(brCard).join("");
+    brResults.innerHTML = "<p class=\"learn-label\" style=\"font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px\">Magic · Search</p>" + brCards.map(brCard).join("");
     brResults.querySelectorAll("[data-brread]").forEach(function (b) {
       b.addEventListener("click", function () { brReadWiki(b.getAttribute("data-brread")); });
     });
@@ -364,7 +364,7 @@
     if (!brResults) { return; }
     brResults.hidden = false;
     brResults.innerHTML = "<p class=\"small\">Magic is searching the clean web&hellip;</p>";
-    brNote("Magic American Super Intelligence Search — the clean web, screened, scrolled, and on the record.");
+    brNote("Search — the clean web, screened, scrolled, and on the record.");
     brCards = [];
     var pending = 3;
     function done() { pending -= 1; if (pending <= 0) { brRender(); } }
@@ -409,7 +409,7 @@
       else if (cleanHit(text.slice(0, 4000))) { brResults.innerHTML = "<p class=\"small\">The Clean Screen held that article back. <button class=\"btn ghost\" type=\"button\" id=\"br-back\">Back to results</button></p>"; }
       else {
         var paras = text.split(/\n+/).filter(function (p) { return p.trim().length > 1; }).slice(0, 60);
-        brResults.innerHTML = "<p style=\"margin:0 0 6px\"><button class=\"btn ghost\" type=\"button\" id=\"br-back\">&larr; Back to results</button></p><h3 style=\"margin:6px 0\">" + esc(page.title || title) + "</h3><p class=\"small\" style=\"margin:0 0 10px\">From Wikipedia, through the Magic American Super Intelligence Search Engine — screened by the Clean Screen. <a href=\"https://en.wikipedia.org/wiki/" + encodeURIComponent(page.title || title) + "\" target=\"_blank\" rel=\"noopener\">Open at Wikipedia</a></p>" + paras.map(function (p) { return "<p style=\"line-height:1.65\">" + esc(p) + "</p>"; }).join("");
+        brResults.innerHTML = "<p style=\"margin:0 0 6px\"><button class=\"btn ghost\" type=\"button\" id=\"br-back\">&larr; Back to results</button></p><h3 style=\"margin:6px 0\">" + esc(page.title || title) + "</h3><p class=\"small\" style=\"margin:0 0 10px\">From Wikipedia, through Search — screened by the Clean Screen. <a href=\"https://en.wikipedia.org/wiki/" + encodeURIComponent(page.title || title) + "\" target=\"_blank\" rel=\"noopener\">Open at Wikipedia</a></p>" + paras.map(function (p) { return "<p style=\"line-height:1.65\">" + esc(p) + "</p>"; }).join("");
       }
       var back = $("br-back");
       if (back) { back.addEventListener("click", brRender); }
