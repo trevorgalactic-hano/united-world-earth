@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-14T17:36:10.642836+00:00",
+ "updated": "2026-12-14T18:36:12.776957+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
-  {
-   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
-   "category": "Health",
-   "date": "2026-12-09T12:00:00+00:00"
-  },
-  {
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-   "category": "Arts & Culture",
-   "date": "2026-12-09T12:00:00+00:00"
-  },
   {
    "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
    "source": "Good News Network",
@@ -139,14 +123,6 @@
    "date": "2026-12-11T11:50:52+00:00"
   },
   {
-   "title": "Donald Trump delivers G20 opening remarks as Putin addresses world leaders – latest updates",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "summary": "US president says he hopes discussions will be ‘mostly peace’; Vladimir Putin speaks via videolink Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the pres",
-   "category": "World",
-   "date": "2026-12-14T17:18:40+00:00"
-  },
-  {
    "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
@@ -235,20 +211,20 @@
    "date": "2026-12-14T14:00:54+00:00"
   },
   {
-   "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
-   "summary": "Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’ Almost half of the UK’s biggest restaurants and pub businesses have slashed or frozen Christmas menu prices in an effort to win bac",
-   "category": "Science & Space",
-   "date": "2026-12-14T13:31:00+00:00"
-  },
-  {
    "title": "Historical Wind Tunnel Gallery",
    "source": "NASA",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historica",
    "category": "Science & Space",
    "date": "2026-12-11T19:22:28+00:00"
+  },
+  {
+   "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+   "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 20",
+   "category": "Environment",
+   "date": "2026-12-14T18:13:02+00:00"
   },
   {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
