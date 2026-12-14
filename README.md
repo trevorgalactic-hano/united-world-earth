@@ -1,7 +1,7 @@
 # United World Earth — site
 
 The static website for **unitedworldearth.com**: News · Media · Information
-for the United World Agenda and One World United. A project of
+for One World United. A project of
 **GALA♾️ Galactic Media Company**.
 
 Plain HTML/CSS/JS. No build step, no framework. Fonts are system stacks.
@@ -18,9 +18,6 @@ the fleet's vendored Supabase client (a local file) for membership.
 | `index.html` | Home — logo entrance, join ask, mission, four pillars, storyboard, latest headlines |
 | `news.html` | The Enchanted News Network — renders `data/news.json` |
 | `weather.html` | Weather desk — Meteorologist Trevor Nelson, live radar, week forecast |
-| `agenda.html` | The United World Agenda |
-| `constitution.html` | The Constitution drafting project |
-| `bill-of-rights.html` | The Planetary Bill of Rights (draft) |
 | `join.html` | Membership — join / sign in (Supabase Auth), member area, removal |
 | `about.html` | About the project and GALA♾️ Galactic Media Company |
 
