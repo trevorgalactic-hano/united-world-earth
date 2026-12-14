@@ -16,6 +16,7 @@
   var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
   var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1"; /* publishable key — the same one the fleet's pages carry */
   var CONSENT_VERSION = "uwe-1.0";
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
