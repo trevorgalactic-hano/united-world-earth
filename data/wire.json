@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-14T16:36:17.310010+00:00",
+ "updated": "2026-12-14T17:36:10.642836+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
+  {
+   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+   "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
+   "category": "Health",
+   "date": "2026-12-09T12:00:00+00:00"
+  },
+  {
+   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+   "category": "Arts & Culture",
+   "date": "2026-12-09T12:00:00+00:00"
+  },
   {
    "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
    "source": "Good News Network",
@@ -123,6 +139,14 @@
    "date": "2026-12-11T11:50:52+00:00"
   },
   {
+   "title": "Donald Trump delivers G20 opening remarks as Putin addresses world leaders – latest updates",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+   "summary": "US president says he hopes discussions will be ‘mostly peace’; Vladimir Putin speaks via videolink Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the pres",
+   "category": "World",
+   "date": "2026-12-14T17:18:40+00:00"
+  },
+  {
    "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
@@ -195,14 +219,6 @@
    "date": "2026-12-12T05:05:00+00:00"
   },
   {
-   "title": "All of the winners from Sports Personality 2026",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss",
-   "summary": "Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.",
-   "category": "World",
-   "date": "2026-12-13T19:44:51+00:00"
-  },
-  {
    "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
@@ -259,28 +275,12 @@
    "date": "2026-12-04T08:00:11+00:00"
   },
   {
-   "title": "Battles England must win to have any chance of beating SA",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
-   "category": "World",
-   "date": "2026-12-14T07:32:21+00:00"
-  },
-  {
    "title": "How Seahorses Came Home to the Gulf of Naples",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
    "summary": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected. According to Maurizio Simeone, director ",
    "category": "Science & Space",
    "date": "2026-12-03T08:00:37+00:00"
-  },
-  {
-   "title": "Putin to address G20 by video link but will not speak about Ukraine – latest updates",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit The G20 summit is being hosted at the Trump National Doral resort, one of the president’s ",
-   "category": "World",
-   "date": "2026-12-14T16:19:18+00:00"
   },
   {
    "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
