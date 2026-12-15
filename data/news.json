@@ -3,6 +3,58 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "type": "OPINION",
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "date": "2026-12-15",
+   "author": "Regional Desk, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "id": "uwe-2026-12-15-regional-new-york-parkside-commons",
+   "state": "new-york",
+   "headline": "Syracuse is rebuilding Parkside Commons — $269 million to renew 200 homes and add 194 more for the families who need them most.",
+   "dek": "What the States Are Building — Regional Desk: On December 8, 2026, Governor Kathy Hochul announced the start of construction on a $269 million modernization of Parkside Commons in Syracuse — 200 apartments rehabilitated across six buildings and 194 new apartments in two new buildings, affordable to households earning up to 60 percent of the Area Median Income (Office of the Governor of New York, December 8, 2026).",
+   "body": [
+    "The Regional Desk opens this run in Syracuse, New York, where a housing community built in the 1950s is getting a second life instead of a demolition notice. On December 8, 2026, Governor Kathy Hochul announced that construction has begun on a $269 million modernization of Parkside Commons, a nearly 400-unit affordable housing complex on the city's East Side. The plan rehabilitates 200 apartments across six buildings, constructs two new buildings with 194 apartments, and removes four of the oldest structures on the site. (Reported from the Office of the Governor of New York.)",
+    "The finished community is designed around the people who will actually live in it. The apartments will range from one bedroom to four bedrooms and will remain affordable to households earning up to 60 percent of the Area Median Income. Twenty apartments will be fully accessible for residents with mobility disabilities, and eight more will be adapted for residents with sensory disabilities. Residents whose current buildings are slated for demolition will be relocated into apartments in the newly constructed buildings, so the renewal does not begin by pushing people out.",
+    "The buildings themselves are being brought up to date. The project includes new roofs, modernized interiors, updated mechanical systems, upgraded common areas and new landscaping, along with lounges, a fitness center, a playroom, a landscaped courtyard terrace and 1,500 square feet of commercial space. Every building will be all-electric, with energy-efficient appliances, LED lighting, low-flow plumbing, heat pumps and improved ventilation and energy recovery — choices meant to lower utility costs while making homes healthier and more comfortable.",
+    "The financing shows how many hands a project of this size requires. Developers BFC Partners and SAA Canopy Group are leading the work. State and federal Low-Income Housing Tax Credits through New York State Homes and Community Renewal are expected to generate more than $101 million in equity, alongside more than $88 million in subsidy from the same agency and more than $4 million from the Clean Energy Initiative, a partnership between that agency and the New York State Energy Research and Development Authority. Parkside Commons sits inside the Governor's $25 billion five-year Housing Plan, which is on track to create or preserve 100,000 affordable homes statewide, and the state agency has already created or preserved more than 4,300 affordable homes in Onondaga County, including more than 2,300 in Syracuse.",
+    "The lesson from Syracuse is patient and practical. A neighborhood does not have to choose between keeping the homes it already has and building the homes it still needs. Parkside Commons is doing both at once — preserving 200 apartments, adding 194, and treating accessibility and energy savings as part of affordability rather than extras. That is what the states are building when they build well: a place where hardworking families can stay, settle and plan a future."
+   ],
+   "image": "assets/news/uwe-regional-new-york-parkside-commons.webp",
+   "sources": [
+    {
+     "name": "Office of the Governor of New York — Governor Hochul Celebrates Start of Construction on $269 Million Modernization Project for Nearly 400 Affordable Homes in Syracuse, Dec. 8, 2026",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-celebrates-start-construction-269-million-modernization-project-nearly-400"
+    }
+   ]
+  },
+  {
+   "type": "OPINION",
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "date": "2026-12-15",
+   "author": "Regional Desk, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "id": "uwe-2026-12-15-regional-georgia-rural-physicians",
+   "state": "georgia",
+   "headline": "Georgia is training its own rural doctors — a $1.625 million grant that sends every medical student out into the communities that need care most.",
+   "dek": "What the States Are Building — Regional Desk: The University of Georgia School of Medicine has been awarded $1.625 million from the U.S. Department of Health and Human Services, administered by the Health Resources and Services Administration, to train future physicians for rural and underserved communities — an award renewable for up to five years (University of Georgia, December 11, 2026).",
+   "body": [
+    "The Regional Desk's second dispatch comes from Athens, Georgia, where a young medical school is being built around an old promise: train doctors where the need is, and more of them will stay to meet it. The University of Georgia School of Medicine has been awarded $1.625 million from the U.S. Department of Health and Human Services to train future physicians to serve rural and underserved communities across Georgia. The award is administered by the Health Resources and Services Administration under its Value-Based Medical Student Education Training program and is renewable for up to five years. (Reported from the University of Georgia.)",
+    "The need behind the grant is counted county by county. Georgia ranks 39th in the nation for active patient care physicians. In 2024, ten Georgia counties had no physician at all, according to the Georgia Board of Health Care Workforce. Of the state's 159 counties, 42 had no internal medicine doctors, 19 lacked family medicine physicians and 63 had no pediatricians. Those are not abstract shortages. In a county without a pediatrician, a child's care begins with a long drive, and prevention is often the first thing a busy family has to postpone.",
+    "The project, led by Dr. Caroline Gómez-Di Cesare, carries a name that states its method plainly: From Campus to Community for a Healthier Georgia. It will strengthen the curriculum around disease prevention and good chronic disease care through therapeutic lifestyle strategies, and it will develop primary care and rural-based clinical experiences for every student in the school. The work draws on partnerships across the university, including Public Service and Outreach, the Archway Partnership, Cooperative Extension and the department of nutritional sciences — connecting the medical school to the community networks Georgia already trusts.",
+    "Every student will learn the state region by region. Each student is assigned to one of five regions — Appalachia in North Georgia, Metro Atlanta, Piedmont in Central Georgia, Wiregrass in Southwest Georgia, or Coastal in Southeast Georgia — and builds a capstone project with community partners in that region. During the clerkship years, every student also completes a one-month rural rotation, alongside rotations in internal medicine, family medicine and pediatrics. The design gives students real experience of rural practice early, while mentors and community ties are still forming, rather than asking them to imagine it from a lecture hall.",
+    "The lesson from Georgia is that a workforce is built the way a community is built — person by person, place by place. Money for training only matters if it changes where graduates choose to serve. By pairing prevention, primary care and a required rural rotation with a regional home base for every student, Georgia is giving its future doctors a reason and a route to come back. That is what the states are building when they build for the long term: care that starts closer to home."
+   ],
+   "image": "assets/news/uwe-regional-georgia-rural-physicians.webp",
+   "sources": [
+    {
+     "name": "University of Georgia — UGA School of Medicine awarded $1.625M grant, Dec. 11, 2026",
+     "url": "https://news.uga.edu/school-of-medicine-hrsa-grant/"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-15-1135-gcf-housing-cincinnati",
    "type": "OPINION",
    "category": "What I'm Seeing",
