@@ -1,15 +1,7 @@
 {
- "updated": "2026-12-15T10:36:06.299874+00:00",
+ "updated": "2026-12-15T11:36:15.593092+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
-  {
-   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-   "category": "Arts & Culture",
-   "date": "2026-12-09T12:00:00+00:00"
-  },
   {
    "title": "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024",
    "source": "Good News Network",
@@ -235,14 +227,6 @@
    "date": "2026-12-15T09:21:28+00:00"
   },
   {
-   "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
-   "summary": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest High inflation and the prospect of a new savings tax in the UK are creating a dilemma for people with a lot of cash in traditional de",
-   "category": "World",
-   "date": "2026-12-15T08:56:01+00:00"
-  },
-  {
    "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
@@ -321,6 +305,14 @@
    "summary": "Move comes amid renewed scrutiny of companies running outsourced NHS services, including US tech firm Palantir A US-listed consulting firm running the NHS’s online patient referral system has repeatedly missed its performance targets, trigg",
    "category": "Health",
    "date": "2026-12-15T09:00:16+00:00"
+  },
+  {
+   "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
+   "category": "World",
+   "date": "2026-12-14T23:10:23+00:00"
   }
  ]
 }
