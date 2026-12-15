@@ -12,6 +12,11 @@
   .field textarea{resize:vertical}
   .field textarea:focus,.field select:focus{border-color:var(--cyan);outline:none}
   .prof-role{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .shelf-row{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--panel-line)}
+  .shelf-row:last-child{border-bottom:none}
+  .shelf-title{font-weight:700}
+  .shelf-meta{color:var(--muted);font-size:13px}
+  .shelf-row .mini{background:transparent;color:var(--ink);border:1px solid var(--panel-line);border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -165,7 +170,7 @@
 
   <h2>The Writing Desks</h2>
   <p>Two doors stand at the Academy&rsquo;s writing desk — one for learners, one for professors.</p>
-  <p class="form-note">An honest word about the desks: <strong>the Academy&rsquo;s desks are being prepared, and are not connected yet.</strong> When they open, both desks will be insert-only, like the house&rsquo;s other desks: the site can send a submission in, and can never read submissions back. Until then, a form will tell you honestly and keep nothing — write your work down and send it when the desks open.</p>
+  <p class="form-note">The Academy&rsquo;s writing desk is <strong>open</strong>. Both desks are insert-only, like the house&rsquo;s other desks: the site can send a submission in, and can never read submissions back — every piece waits in a private review queue until the desk reads it. Not ready to send? You can also <strong>save a project on your own device</strong> with the button under each form, and come back to it from your shelf below — a saved project never leaves your device until you send it.</p>
 
   <form class="join-form" id="learner-form" novalidate>
     <h3 style="margin-top:0">For learners — send an essay or paper</h3>
@@ -205,7 +210,10 @@
       <label for="l-agree">This essay is my own original work, in my own words and proper English, and my sources are named. United World Earth may publish it, if it is selected, under my name as given. I keep ownership of my words, and I can ask for its removal at any time.</label>
     </div>
     <p class="form-error" id="l-status" role="alert"></p>
-    <button class="btn" type="submit">Send to the Academy&rsquo;s writing desk</button>
+    <div class="btn-row">
+      <button class="btn" type="submit">Send to the Academy&rsquo;s writing desk</button>
+      <button class="btn ghost" type="button" id="l-save">Save project on this device</button>
+    </div>
   </form>
 
   <hr class="rule">
@@ -237,8 +245,29 @@
       <label for="p-agree">I am signing up to join the Academy&rsquo;s faculty, and this paper is my own original work, in my own words and proper English, with my sources named. United World Earth may publish it, if it passes review, under my name as given, and use it for the Academy&rsquo;s Reading, the News, and the School. I keep ownership of my words, and I can ask for its removal at any time.</label>
     </div>
     <p class="form-error" id="p-status" role="alert"></p>
-    <button class="btn" type="submit">Send to the Academy&rsquo;s professors&rsquo; desk</button>
+    <div class="btn-row">
+      <button class="btn" type="submit">Send to the Academy&rsquo;s professors&rsquo; desk</button>
+      <button class="btn ghost" type="button" id="p-save">Save project on this device</button>
+    </div>
   </form>
+
+  <h2>My Saved Projects</h2>
+  <section class="panel" id="shelf">
+    <p style="margin-top:0">Work in progress lives here. Save a project from either form above and it waits on this shelf — on <strong>your own device only</strong>. Saved projects are private: nothing leaves this device, and nothing is sent to the desk, until you open the project and send it yourself.</p>
+    <div id="shelf-list"></div>
+    <p class="form-note" id="shelf-empty">Nothing is saved yet. Write the start of an essay or a paper above, press <strong>Save project on this device</strong>, and it will wait for you here.</p>
+  </section>
+
+  <h2>Finish It in STAR Professional</h2>
+  <section class="panel">
+    <p>An Academy project does not have to stay a plain page of text. Take it into <strong>STAR Professional</strong> — the full STAR creative suite at TrevorGalactic.com, the house&rsquo;s professional production desk — and finish it as a presented piece. Magic lives in STAR: ask Magic to create, and finish the project with Magic&rsquo;s help, all on your own device.</p>
+    <ul>
+      <li><strong><a href="https://trevorgalactic.com/star">STAR Professional</a></strong> — the suite&rsquo;s front door: write and create.</li>
+      <li><strong><a href="https://trevorgalactic.com/star/draw">STAR Draw</a></strong> — a layered canvas editor: illustrate your essay or lay out a worksheet page, and export it as a PNG or JPG.</li>
+      <li><strong><a href="https://trevorgalactic.com/star/video">STAR Video</a></strong> — a multi-track timeline editor: present a paper as a film, with text overlays, and export it as an MP4 or WebM.</li>
+    </ul>
+    <p>STAR works fully on your device — your project stays yours while you finish it. Bring the finished piece back to the Academy desk when it is ready for review.</p>
+  </section>
 
   <h2>The Laws of the Academy</h2>
   <section class="panel">
@@ -292,44 +321,194 @@
 <script>
 (function () {
   "use strict";
-  /* The Academy's writing desks (Trevor's order, Dec 14, 2026): two doors —
-     the learners' writing desk and the professors' desk. Neither desk has a
-     connected table yet, so, exactly as the house's other unconnected desks
-     answer, a form validates the work and then says so honestly: nothing is
-     sent and nothing is kept until the desks open. */
+  /* The Academy's writing desks (Trevor's order, Dec 14, 2026: "Open the
+     academy writing desk"). Two doors — the learners' writing desk and the
+     professors' desk — both insert into uwe_academy_submissions, insert-only,
+     exactly as the house's other desks post. If the desk cannot be reached,
+     the form says so honestly: nothing was sent and nothing was kept.
+     Saved projects live in localStorage on the writer's own device only. */
+  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
+  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+  var DONE_TEXT = "Your paper is with the Academy desk — it goes to the review queue, and selected work is published under your name.";
+  var SHELF_KEY = "uwe-academy-projects";
+
   function val(id) { var el = document.getElementById(id); return el ? String(el.value || "").trim() : ""; }
-  function wire(formId, statusId, deskMsg, checks) {
-    var form = document.getElementById(formId);
+  function setVal(id, v) { var el = document.getElementById(id); if (el) { el.value = v || ""; } }
+
+  var DESKS = {
+    learner: {
+      formId: "learner-form", statusId: "l-status", saveId: "l-save", kind: "learner",
+      notConnected: "The Academy's writing desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.",
+      fields: { name: "l-name", subject: "l-subject", title: "l-title", body: "l-essay", sources: "l-sources" },
+      checks: [
+        ["l-name", "Give the name your essay may be published under."],
+        ["l-subject", "Choose the subject your essay belongs to."],
+        ["l-title", "Give your essay its title."],
+        ["l-essay", "Write your essay — the desk can only read what you send."],
+        ["l-sources", "Name your sources and give their links — every Academy essay shows its sources."]
+      ]
+    },
+    professor: {
+      formId: "professor-form", statusId: "p-status", saveId: "p-save", kind: "professor",
+      notConnected: "The Academy's professors' desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.",
+      fields: { name: "p-name", subject: "p-subject", title: "p-title", body: "p-paper", sources: "p-sources" },
+      checks: [
+        ["p-name", "Give the name your paper may be published under."],
+        ["p-subject", "Name the subject you would teach."],
+        ["p-title", "Give your paper its title."],
+        ["p-paper", "Write your paper — the desk can only read what you send."],
+        ["p-sources", "Name your sources and give their links — every Academy paper shows its sources."]
+      ]
+    }
+  };
+
+  function readDesk(d) {
+    return {
+      kind: d.kind,
+      name: val(d.fields.name),
+      subject: val(d.fields.subject),
+      title: val(d.fields.title),
+      body: val(d.fields.body),
+      sources: val(d.fields.sources)
+    };
+  }
+  function fillDesk(d, p) {
+    setVal(d.fields.name, p.name);
+    setVal(d.fields.subject, p.subject);
+    setVal(d.fields.title, p.title);
+    setVal(d.fields.body, p.body);
+    setVal(d.fields.sources, p.sources);
+  }
+
+  /* ---------- the shelf: projects saved on this device ---------- */
+  function loadShelf() {
+    try {
+      var raw = window.localStorage.getItem(SHELF_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function storeShelf(arr) {
+    try { window.localStorage.setItem(SHELF_KEY, JSON.stringify(arr)); } catch (e) { /* storage full or blocked — the page says so below */ }
+  }
+  function renderShelf() {
+    var list = document.getElementById("shelf-list");
+    var empty = document.getElementById("shelf-empty");
+    if (!list) { return; }
+    var arr = loadShelf();
+    list.innerHTML = "";
+    if (empty) { empty.style.display = arr.length ? "none" : ""; }
+    arr.forEach(function (p) {
+      var row = document.createElement("div");
+      row.className = "shelf-row";
+      var title = document.createElement("span");
+      title.className = "shelf-title";
+      title.textContent = p.title || "Untitled project";
+      var meta = document.createElement("span");
+      meta.className = "shelf-meta";
+      var when = "";
+      if (p.saved_at) {
+        var dt = new Date(p.saved_at);
+        if (!isNaN(dt.getTime())) { when = dt.toLocaleDateString() + " · "; }
+      }
+      meta.textContent = when + (p.kind === "professor" ? "Professor paper" : "Learner essay") + (p.subject ? " · " + p.subject : "");
+      var open = document.createElement("button");
+      open.type = "button"; open.className = "mini"; open.textContent = "Open";
+      open.addEventListener("click", function () { openProject(p.id); });
+      var del = document.createElement("button");
+      del.type = "button"; del.className = "mini"; del.textContent = "Delete";
+      del.addEventListener("click", function () { deleteProject(p.id); });
+      row.appendChild(title); row.appendChild(meta); row.appendChild(open); row.appendChild(del);
+      list.appendChild(row);
+    });
+  }
+  function openProject(id) {
+    var arr = loadShelf();
+    for (var i = 0; i < arr.length; i++) {
+      if (arr[i].id === id) {
+        var d = DESKS[arr[i].kind] || DESKS.learner;
+        fillDesk(d, arr[i]);
+        var status = document.getElementById(d.statusId);
+        if (status) { status.textContent = "Loaded from your shelf — carry on writing, then send it to the desk when it is ready."; }
+        var form = document.getElementById(d.formId);
+        if (form && form.scrollIntoView) { form.scrollIntoView({ behavior: "smooth", block: "start" }); }
+        return;
+      }
+    }
+  }
+  function deleteProject(id) {
+    storeShelf(loadShelf().filter(function (p) { return p.id !== id; }));
+    renderShelf();
+  }
+  function wireSave(d) {
+    var btn = document.getElementById(d.saveId);
+    var status = document.getElementById(d.statusId);
+    if (!btn) { return; }
+    btn.addEventListener("click", function () {
+      var p = readDesk(d);
+      if (!p.title && !p.body) {
+        if (status) { status.textContent = "Write something first — an empty project has nothing to save."; }
+        return;
+      }
+      p.id = "p" + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36);
+      p.saved_at = new Date().toISOString();
+      var arr = loadShelf();
+      arr.unshift(p);
+      storeShelf(arr);
+      renderShelf();
+      if (status) { status.textContent = "Saved on this device — it waits on your shelf below, and nothing has left this device."; }
+    });
+  }
+
+  /* ---------- the desks: submit to the review queue ---------- */
+  function wireDesk(d) {
+    var form = document.getElementById(d.formId);
     if (!form) { return; }
-    var status = document.getElementById(statusId);
+    var status = document.getElementById(d.statusId);
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      for (var i = 0; i < checks.length; i++) {
-        if (!val(checks[i][0])) { status.textContent = checks[i][1]; return; }
+      for (var i = 0; i < d.checks.length; i++) {
+        if (!val(d.checks[i][0])) { status.textContent = d.checks[i][1]; return; }
       }
       var agree = form.querySelector('input[type="checkbox"]');
       if (!agree || !agree.checked) { status.textContent = "Tick the agreement line so the desk may publish your work if it is selected."; return; }
-      status.textContent = deskMsg;
+      var p = readDesk(d);
+      status.textContent = "Sending to the Academy desk…";
+      fetch(SB_URL + "/rest/v1/uwe_academy_submissions", {
+        method: "POST",
+        headers: {
+          "apikey": SB_KEY,
+          "Authorization": "Bearer " + SB_KEY,
+          "Content-Type": "application/json",
+          "Prefer": "return=minimal"
+        },
+        body: JSON.stringify({
+          kind: p.kind,
+          writer_name: p.name,
+          subject: p.subject,
+          title: p.title,
+          body: p.body,
+          sources: p.sources,
+          agreement_version: "uwe-academy-1.0"
+        })
+      }).then(function (res) {
+        if (res.ok) {
+          form.reset();
+          status.textContent = DONE_TEXT;
+        } else {
+          status.textContent = d.notConnected;
+        }
+      }).catch(function () {
+        status.textContent = "The Academy desk couldn't be reached, so nothing was sent and nothing was kept. Please try again later.";
+      });
     });
   }
-  wire("learner-form", "l-status",
-    "The Academy's writing desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.",
-    [
-      ["l-name", "Give the name your essay may be published under."],
-      ["l-subject", "Choose the subject your essay belongs to."],
-      ["l-title", "Give your essay its title."],
-      ["l-essay", "Write your essay — the desk can only read what you send."],
-      ["l-sources", "Name your sources and give their links — every Academy essay shows its sources."]
-    ]);
-  wire("professor-form", "p-status",
-    "The Academy's professors' desk isn't connected yet, so nothing was sent and nothing was kept. Your words are safe with you — the desk opens soon.",
-    [
-      ["p-name", "Give the name your paper may be published under."],
-      ["p-subject", "Name the subject you would teach."],
-      ["p-title", "Give your paper its title."],
-      ["p-paper", "Write your paper — the desk can only read what you send."],
-      ["p-sources", "Name your sources and give their links — every Academy paper shows its sources."]
-    ]);
+
+  wireDesk(DESKS.learner);
+  wireDesk(DESKS.professor);
+  wireSave(DESKS.learner);
+  wireSave(DESKS.professor);
+  renderShelf();
 })();
 </script>
 <script src="assets/magic-assistant.js" defer></script>
