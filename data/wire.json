@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T13:36:11.562777+00:00",
+ "updated": "2026-12-15T14:36:10.212152+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
+  {
+   "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+   "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+   "category": "Arts & Culture",
+   "date": "2026-12-09T12:00:00+00:00"
+  },
   {
    "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
    "source": "Good News Network",
@@ -203,14 +211,6 @@
    "date": "2026-12-15T05:05:00+00:00"
   },
   {
-   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
-   "category": "Science & Space",
-   "date": "2026-12-12T05:05:00+00:00"
-  },
-  {
    "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
    "source": "NPR News",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
@@ -259,6 +259,14 @@
    "date": "2026-12-10T15:53:44+00:00"
   },
   {
+   "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
+   "summary": "Artificial intelligence seems to be dominating the field of theoretical mathematics. Now, it's entering new areas of science, making discoveries easier and more accessible, but also worrying experts about the future of their fields",
+   "category": "Science & Space",
+   "date": "2026-12-15T14:00:00+00:00"
+  },
+  {
    "title": "The women helping each other to beat addiction",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&at_campaign=rss",
@@ -299,20 +307,20 @@
    "date": "2026-12-03T08:00:37+00:00"
   },
   {
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+   "category": "Community",
+   "date": "2026-12-15T13:58:16+00:00"
+  },
+  {
    "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
    "summary": "Move comes amid renewed scrutiny of companies running outsourced NHS services, including US tech firm Palantir A US-listed consulting firm running the NHS’s online patient referral system has repeatedly missed its performance targets, trigg",
    "category": "Health",
    "date": "2026-12-15T12:12:27+00:00"
-  },
-  {
-   "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
-   "category": "World",
-   "date": "2026-12-14T23:10:23+00:00"
   }
  ]
 }
