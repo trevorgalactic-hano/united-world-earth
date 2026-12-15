@@ -170,7 +170,34 @@
 
   <h2>The Writing Desks</h2>
   <p>Two doors stand at the Academy&rsquo;s writing desk — one for learners, one for professors.</p>
-  <p class="form-note">The Academy&rsquo;s writing desk is <strong>open</strong>. Both desks are insert-only, like the house&rsquo;s other desks: the site can send a submission in, and can never read submissions back — every piece waits in a private review queue until the desk reads it. Not ready to send? You can also <strong>save a project on your own device</strong> with the button under each form, and come back to it from your shelf below — a saved project never leaves your device until you send it.</p>
+  <p class="form-note">The Academy&rsquo;s writing desk is <strong>open</strong> — with an Academy account. Create your Academy account or sign in below, and the two desks will carry your work into a <strong>private review queue</strong>: a piece can be sent in, and never read back through the site, until the desk reads it. Not ready to send? You can also <strong>save a project on your own device</strong> with the button under each form, and come back to it from your shelf below — a saved project never leaves your device until you send it.</p>
+
+  <section class="panel" id="academy-account">
+    <h3 style="margin-top:0">Your Academy account</h3>
+    <p>To send work to the Academy desk, you need an Academy account — it takes an email and a password, and it is free. <strong>Academy accounts live at the Academy only</strong>: they are separate from United World Earth membership, and they are used for nothing but the Academy&rsquo;s writing desks.</p>
+    <p class="form-note" id="acct-soon">Academy accounts open soon.</p>
+    <div id="acct-out" hidden>
+      <div class="field">
+        <label for="acct-email">Email</label>
+        <input type="email" id="acct-email" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="acct-password">Password</label>
+        <input type="password" id="acct-password" autocomplete="new-password">
+      </div>
+      <div class="btn-row">
+        <button class="btn" type="button" id="acct-create">Create your Academy account</button>
+        <button class="btn ghost" type="button" id="acct-signin">Sign in</button>
+      </div>
+    </div>
+    <div id="acct-in" hidden>
+      <p style="margin-top:0">You are signed in to the Academy as <strong id="acct-who"></strong> — the writing desks below are open to you.</p>
+      <div class="btn-row">
+        <button class="btn ghost" type="button" id="acct-signout">Sign out</button>
+      </div>
+    </div>
+    <p class="form-error" id="acct-status" role="alert"></p>
+  </section>
 
   <form class="join-form" id="learner-form" novalidate>
     <h3 style="margin-top:0">For learners — send an essay or paper</h3>
@@ -318,18 +345,47 @@
 <script src="assets/site.js"></script>
 <script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
 <script src="assets/member.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 (function () {
   "use strict";
   /* The Academy's writing desks (Trevor's order, Dec 14, 2026: "Open the
      academy writing desk"). Two doors — the learners' writing desk and the
-     professors' desk — both insert into uwe_academy_submissions, insert-only,
-     exactly as the house's other desks post. If the desk cannot be reached,
-     the form says so honestly: nothing was sent and nothing was kept.
+     professors' desk. Submissions ride the Academy's own Firebase account
+     system (Trevor's decision, Dec 14, 2026: the free Firebase route): a
+     writer signs in with an Academy account, and the piece is added to the
+     academy_submissions collection, where it waits in a private review
+     queue. If the desk cannot be reached — or the Firebase config below
+     has not been pasted in yet — the form says so honestly: nothing was
+     sent and nothing was kept, and no Firebase call is made at all.
      Saved projects live in localStorage on the writer's own device only. */
-  var SB_URL = "https://ybfqhbbpntfsvzkixrmd.supabase.co";
-  var SB_KEY = "sb_publishable_eql-gimqJiKlIG7jFeb5ew_uw_QuQa1";
+
+  /* ===== FIREBASE CONFIG — paste the Academy's Firebase web config here =====
+     Until real values replace the placeholder, the desk stays in its
+     honest unconnected state: the account area shows its "open soon"
+     note, the forms answer with their not-connected line, and Firebase
+     is never called. */
+  var FIREBASE_CONFIG = { apiKey: "PASTE-FIREBASE-CONFIG", authDomain: "", projectId: "", appId: "" };
+  var FB_READY = FIREBASE_CONFIG.apiKey.indexOf("PASTE") !== 0 && typeof window.firebase !== "undefined";
+  var fbAuth = null;
+  var fbDb = null;
+  var fbUser = null;
+  if (FB_READY) {
+    try {
+      firebase.initializeApp(FIREBASE_CONFIG);
+      fbAuth = firebase.auth();
+      fbDb = firebase.firestore();
+    } catch (e) {
+      FB_READY = false;
+      fbAuth = null;
+      fbDb = null;
+    }
+  }
+
   var DONE_TEXT = "Your paper is with the Academy desk — it goes to the review queue, and selected work is published under your name.";
+  var SIGNIN_TEXT = "Sign in to your Academy account first — your words are still here, and your project is saved on this device if you save it.";
   var SHELF_KEY = "uwe-academy-projects";
 
   function val(id) { var el = document.getElementById(id); return el ? String(el.value || "").trim() : ""; }
@@ -467,6 +523,8 @@
     var status = document.getElementById(d.statusId);
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
+      if (!FB_READY || !fbDb) { status.textContent = d.notConnected; return; }
+      if (!fbUser) { status.textContent = SIGNIN_TEXT; return; }
       for (var i = 0; i < d.checks.length; i++) {
         if (!val(d.checks[i][0])) { status.textContent = d.checks[i][1]; return; }
       }
@@ -474,36 +532,108 @@
       if (!agree || !agree.checked) { status.textContent = "Tick the agreement line so the desk may publish your work if it is selected."; return; }
       var p = readDesk(d);
       status.textContent = "Sending to the Academy desk…";
-      fetch(SB_URL + "/rest/v1/uwe_academy_submissions", {
-        method: "POST",
-        headers: {
-          "apikey": SB_KEY,
-          "Authorization": "Bearer " + SB_KEY,
-          "Content-Type": "application/json",
-          "Prefer": "return=minimal"
-        },
-        body: JSON.stringify({
-          kind: p.kind,
-          writer_name: p.name,
-          subject: p.subject,
-          title: p.title,
-          body: p.body,
-          sources: p.sources,
-          agreement_version: "uwe-academy-1.0"
-        })
-      }).then(function (res) {
-        if (res.ok) {
-          form.reset();
-          status.textContent = DONE_TEXT;
-        } else {
-          status.textContent = d.notConnected;
-        }
+      fbDb.collection("academy_submissions").add({
+        kind: p.kind,
+        writer_name: p.name,
+        subject: p.subject,
+        title: p.title,
+        body: p.body,
+        sources: p.sources,
+        agreement_version: "uwe-academy-firebase-1.0",
+        status: "pending",
+        uid: fbUser.uid,
+        email: fbUser.email || "",
+        created_at: firebase.firestore.FieldValue.serverTimestamp()
+      }).then(function () {
+        form.reset();
+        status.textContent = DONE_TEXT;
       }).catch(function () {
         status.textContent = "The Academy desk couldn't be reached, so nothing was sent and nothing was kept. Please try again later.";
       });
     });
   }
 
+  /* ---------- the Academy account ---------- */
+  function acctError(err) {
+    var code = err && err.code ? String(err.code) : "";
+    if (code === "auth/user-not-found" || code === "auth/wrong-password" || code === "auth/invalid-credential") {
+      return "That email and password do not match an Academy account. Check them and try again.";
+    }
+    if (code === "auth/email-already-in-use") {
+      return "That email already has an Academy account — sign in with it instead.";
+    }
+    if (code === "auth/weak-password") {
+      return "That password is too weak — choose at least six characters.";
+    }
+    if (code === "auth/invalid-email") {
+      return "That email address does not look right — check it and try again.";
+    }
+    if (code === "auth/too-many-requests") {
+      return "Too many tries in a row — wait a little while, then try again.";
+    }
+    if (code === "auth/network-request-failed") {
+      return "The Academy could not be reached — check your connection and try again.";
+    }
+    return "Something went wrong at the Academy desk — please try again.";
+  }
+
+  function wireAccount() {
+    var soon = document.getElementById("acct-soon");
+    var out = document.getElementById("acct-out");
+    var signedIn = document.getElementById("acct-in");
+    var who = document.getElementById("acct-who");
+    var status = document.getElementById("acct-status");
+    if (!FB_READY || !fbAuth) { return; } /* placeholder state: the "open soon" note stays, and no Firebase call is made */
+    if (soon) { soon.style.display = "none"; }
+    fbAuth.onAuthStateChanged(function (user) {
+      fbUser = user || null;
+      if (out) { out.hidden = !!fbUser; }
+      if (signedIn) { signedIn.hidden = !fbUser; }
+      if (fbUser && who) { who.textContent = fbUser.email || ""; }
+    });
+    function creds() {
+      var emailEl = document.getElementById("acct-email");
+      var pwEl = document.getElementById("acct-password");
+      return {
+        email: emailEl ? String(emailEl.value || "").trim() : "",
+        password: pwEl ? String(pwEl.value || "") : ""
+      };
+    }
+    var createBtn = document.getElementById("acct-create");
+    if (createBtn) {
+      createBtn.addEventListener("click", function () {
+        var c = creds();
+        if (!c.email) { status.textContent = "Give your email address first."; return; }
+        if (!c.password) { status.textContent = "Choose a password for your Academy account first."; return; }
+        status.textContent = "Creating your Academy account…";
+        fbAuth.createUserWithEmailAndPassword(c.email, c.password).then(function () {
+          status.textContent = "Your Academy account is ready, and you are signed in — the writing desks below are open to you.";
+        }).catch(function (err) { status.textContent = acctError(err); });
+      });
+    }
+    var signinBtn = document.getElementById("acct-signin");
+    if (signinBtn) {
+      signinBtn.addEventListener("click", function () {
+        var c = creds();
+        if (!c.email) { status.textContent = "Give your email address first."; return; }
+        if (!c.password) { status.textContent = "Give your Academy account password first."; return; }
+        status.textContent = "Signing you in to the Academy…";
+        fbAuth.signInWithEmailAndPassword(c.email, c.password).then(function () {
+          status.textContent = "You are signed in — the writing desks below are open to you.";
+        }).catch(function (err) { status.textContent = acctError(err); });
+      });
+    }
+    var signoutBtn = document.getElementById("acct-signout");
+    if (signoutBtn) {
+      signoutBtn.addEventListener("click", function () {
+        fbAuth.signOut().then(function () {
+          status.textContent = "You are signed out of the Academy. Your saved projects stay on this device.";
+        }).catch(function (err) { status.textContent = acctError(err); });
+      });
+    }
+  }
+
+  wireAccount();
   wireDesk(DESKS.learner);
   wireDesk(DESKS.professor);
   wireSave(DESKS.learner);
