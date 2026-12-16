@@ -3,6 +3,156 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "type": "OPINION",
+   "category": "Room to Grow",
+   "column": "Room to Grow",
+   "date": "2026-12-16",
+   "author": "Clara Nelson, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "desk": "Education",
+   "id": "uwe-2026-12-16-clara-louisiana-third-grade-reading",
+   "headline": "Sixty-two of every hundred Louisiana third graders started this school year reading on or above grade level — the strongest start any grade has ever posted since the state began checking every young reader.",
+   "dek": "Room to Grow — Enchanted News Network: The Louisiana Department of Education released beginning-of-year literacy screener results on December 8, 2026, showing 62 percent of the state's third graders reading on or above grade level, the highest beginning-of-year rate for any grade since universal kindergarten-through-third-grade screening began in 2023-2024 (Louisiana Department of Education, December 8, 2026).",
+   "body": [
+    "Room to Grow opens its first shift in Louisiana, where the state has spent three years doing an unglamorous thing very well: checking, early and often, whether its youngest children can read — and then teaching to what the check reveals. On December 8, 2026, the Louisiana Department of Education released the beginning-of-year results of its statewide literacy screener for kindergarten through third grade. Sixty-two percent of third graders are reading on or above grade level. That is the highest beginning-of-year rate any grade has posted since universal screening began in 2023-2024, the first time any grade has started a year above sixty percent, and three points above last fall.",
+    "The detail underneath the headline is the part worth learning from. This year's third graders were the first class of kindergarteners ever to take the statewide screener, and over their three measured years they have more than doubled their reading proficiency. Every returning class began this year ahead of where it had started the year before. Across all four grades, 50.1 percent of children read on or above level, up from 49.7 percent, and participation rose in every grade — 99.3 percent in grades one through three — which means the numbers describe nearly every child in the state, not a chosen sample. State Superintendent Dr. Jenna Chiasson credited, in the department's words, \"strong daily instruction, effective academic support, and student-centered policies.\"",
+    "The honest shadow belongs in the same report, and this desk will always print it. Kindergarten results dipped, to 27.8 percent from 29.1 percent last fall. The department itself notes why that number should be read carefully: the fall screener is given in the first thirty days of school, so a kindergartener's score mostly measures the reading a child brings through the door, not what Louisiana's teachers have yet had the chance to teach. That is the screener's purpose. Given three times a year, it checks the building blocks — phonemic awareness, phonics, fluency, and comprehension — so that a child who is behind is flagged for extra help early, while help works best, rather than discovered years later. Families can ask their child's teacher for the results.",
+    "Louisiana's climb has been noticed beyond its borders: the department reports the state ranked first among the states for reading growth on the Education Scorecard kept by researchers at Harvard, Stanford, and Dartmouth. But the lesson Clara Nelson takes from this first story is smaller and more portable than a ranking. Measure honestly. Start early. Teach every day. Report the dip alongside the gain, and say what you are doing about it. A state that reads its own results truthfully is teaching its children something before the first lesson even begins — and sixty-two percent is what that honesty, compounded over three years, looks like."
+   ],
+   "image": "assets/news/louisiana-third-grade-reading-2026-12-16.webp",
+   "sources": [
+    {
+     "name": "Education Daily Wire — Louisiana third graders reach record start-of-year reading proficiency, December 2026 (reporting the Louisiana Department of Education release of December 8, 2026)",
+     "url": "https://educationdailywire.com/louisiana-third-graders-reach-record-start-of-year-reading-proficiency"
+    },
+    {
+     "name": "The Now Live — Louisiana Third Graders Start the Year at a Record 62% Reading on Grade Level, December 8, 2026",
+     "url": "https://thenowlive.com/article.html?id=2026-12-08-louisiana-third-graders-start-year-at-record-62-percent-on-grade-level-reading"
+    },
+    {
+     "name": "EIN Presswire — Louisiana third graders reach record reading proficiency on beginning-of-year literacy screener (Louisiana Department of Education release), December 9, 2026",
+     "url": "https://www.einpresswire.com/article-print/961382434/louisiana-third-graders-reach-record-reading-proficiency-on-beginning-of-year-literacy-screener"
+    }
+   ]
+  },
+  {
+   "type": "OPINION",
+   "category": "The Wild Is Coming Back",
+   "column": "The Wild Is Coming Back",
+   "date": "2026-12-16",
+   "author": "Willow Nelson, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "desk": "Nature",
+   "id": "uwe-2026-12-16-willow-bison-return-cuatrocienegas",
+   "headline": "They were gone from this desert for more than a century — and this spring, bison calves opened their eyes again on the grasslands of Cuatro Ciénegas.",
+   "dek": "The Wild Is Coming Back — Enchanted News Network: A founding herd of 47 American bison released at the El Santuario reserve in Coahuila, Mexico, in 2025 has produced the land's first calves in over a century, and a peer-reviewed review now counts four conservation herds in Mexico totalling about 726 animals (Fundación Pro Cuatrociénegas; Frontiers in Ecology and Evolution, 2026).",
+   "body": [
+    "The Wild Is Coming Back opens its first shift in the Chihuahuan Desert of northern Mexico, where the grassland had been quiet for a very long time. Bison vanished from the Cuatro Ciénegas valley more than a century ago. In 2025, the gates of the El Santuario reserve opened to a founding herd of 47 American bison — most of them brought from the El Uno ranch in Chihuahua, with three from the Museo del Desierto — in an alliance of the Fundación Pro Cuatrociénegas, the N'dee (Apache) Nation, Mexico's National Commission of Natural Protected Areas (CONANP), the Mexican Fund for the Conservation of Nature, Cuenca Los Ojos, and the Museo del Desierto. This spring, the herd answered: the first calves in more than a century were born on that ground, and the foundation counts nine calves born in 2026.",
+    "The land is answering too. The foundation reports the grasses coming back, and species never before recorded in the reserve appearing again — puma, bobcat, and javelina now share the ground with black bear, mule deer, white-tailed deer, the kit fox, and dozens of kinds of birds and reptiles. That is how a keystone animal works: graze, wander, and churn, and a whole community of life reorganises itself around the pattern. The honest scale belongs in the story as well: nine calves is a beginning, not a multitude, and the prairie's full recovery is measured in years of patient watching, not in one good spring.",
+    "El Santuario is one chapter of a longer book. Mexico's comeback began in 2009, when 23 genetically pure bison from Wind Cave National Park in South Dakota founded the herd at El Uno ranch in Chihuahua, inside what became the Janos Biosphere Reserve. A second herd followed at El Carmen, a third at El Santuario, and in February 2026 a fourth — 29 animals — at Cuenca Los Ojos in Sonora, returning the species there after some two hundred years. A peer-reviewed review in Frontiers in Ecology and Evolution now counts the four herds together at about 726 animals, and sets out the plan to keep monitoring the herds and the grasslands their grazing can restore.",
+    "The lesson this desk will keep returning to is the shape of the work itself. Nobody declared the bison saved; a foundation, a nation of first peoples, a parks commission, and ranchers simply did the next right thing for seventeen years — one herd, one valley, one spring of calves at a time. The wild comes back the way it left: gradually, and then, one April morning, unmistakably. Willow Nelson's first report from the desk is that morning, in Cuatro Ciénegas, with nine small witnesses standing in the grass."
+   ],
+   "image": "assets/news/bison-return-cuatrocienegas-2026-12-16.webp",
+   "sources": [
+    {
+     "name": "Fundación Pro Cuatrociénegas — El Santuario Reserve: Rewilding in the Chihuahuan Desert (the foundation's own project page)",
+     "url": "https://www.procuatrocienegas.org/en/"
+    },
+    {
+     "name": "Frontiers in Ecology and Evolution — Bison extirpation and recovery in Mexico: perspectives for large-scale rewilding (peer-reviewed review, 2026)",
+     "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1952571/full"
+    },
+    {
+     "name": "Fix the News — Mexico's bison herd produces ten calves after century-long absence, December 15, 2026",
+     "url": "https://fixthenews.com/s/mexico-s-bison-herd-produces-ten-calves-after-century-long-657b82"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-16-1635-openai-foundation-beacon-200m",
+   "type": "OPINION",
+   "category": "What I'm Seeing",
+   "column": "What I'm Seeing",
+   "date": "2026-12-16",
+   "headline": "Two hundred million dollars is now aimed at the two quiet killers that take the most vulnerable first, and eleven thousand newborns are about to be watched every minute so that warning signs are caught in time.",
+   "dek": "What I'm Seeing - Enchanted News Network: The OpenAI Foundation announced on December 16, 2026, a 200 million dollar program of grants against tuberculosis and newborn deaths, including 77.2 million dollars to the University of Cape Town for tuberculosis vaccine work and 37.4 million dollars to Northwestern University for Project BEACON, which will collect 1.6 million hours of continuous data from about 11,000 newborns in 19 hospitals in six countries (Reuters, December 16, 2026; Northwestern University, December 16, 2026).",
+   "body": [
+    "The most important positive story of this hour is the whole world deciding to watch over its smallest patients. The OpenAI Foundation announced today that it will give 200 million dollars to researchers in the United States, the United Kingdom, and South Africa who are working on tuberculosis and newborn mortality, two burdens that fall hardest on low- and middle-income countries. The Foundation describes its new program as an attack on high-burden diseases, the conditions that cause extraordinary harm through sickness, death, and strain on health systems. This is the world desk doing its proper work: bringing a global effort home to American readers, because the largest single project in it is led from an American university. (Sources: Reuters, December 16, 2026; Northwestern University, December 16, 2026.)",
+    "The newborn half of the program carries the moral weight of the hour, because it begins with a number every parent should know. About 2.3 million newborn babies die worldwide every year, and Northwestern states plainly that many of those deaths could be prevented if health workers could recognize the warning signs in time. Complications of premature birth, oxygen deprivation during delivery, and severe infections account for roughly three-quarters of newborn deaths, and the signs of trouble, small changes in heart rate, breathing, blood oxygen, and temperature, often go unseen in busy wards where one nurse may care for ten to twenty babies and vital signs are checked by hand only a few times a day. (Source: Northwestern University, December 16, 2026.)",
+    "Project BEACON is the answer being built to that gap, and its scale is the news. Led by bioelectronics pioneer John A. Rogers, the three-year program, funded with 37.4 million dollars, will enroll about 11,000 newborns across 19 hospitals in six countries, including 9,000 babies in India, Nigeria, and Brazil, and will collect 1.6 million hours of continuous physiological data. The babies will wear button-sized wireless sensors, soft devices small enough to rest on delicate skin, that record heart rate, heart rate variability, breathing, blood oxygen, body temperature, and movement without the tangle of wires that conventional monitors require. Rogers said the goal is to uncover patterns that were previously invisible and to give health workers an early-warning system that helps them intervene sooner. The team aims at systems that can flag a risk of serious deterioration within the next 24 to 72 hours, detect early signs of sepsis, and work even in hospitals that cannot monitor continuously. (Source: Northwestern University, December 16, 2026.)",
+    "The tuberculosis half of the program reaches just as far. Reuters reports that the largest grant, 77.2 million dollars, goes to the University of Cape Town in South Africa for work on tuberculosis vaccines, including candidates designed with the help of artificial intelligence. A further 18.6 million dollars goes to Simprints, a British technology nonprofit, to build a dataset of 25,000 facial images and clinical growth measurements of children under five in Ghana, Ethiopia, South Sudan, and Bangladesh. Tuberculosis is the same enemy this morning's history of science named: the bacterium Robert Koch identified in 1882, which a Canadian team reported a new antibiotic against only hours ago. The fight is old, and today it received new money, new tools, and new people. (Source: Reuters, December 16, 2026.)",
+    "This column keeps its hope honest, so the caveat belongs in the same breath. A grant is a commitment, not a cure. No vaccine candidate, early-warning model, or dataset announced today has yet proved that it saves lives in routine care; that proof must still be earned in testing, in validation, and in the wards themselves, and the Northwestern team itself plans to seek regulatory clearance for its newest devices. What has changed today is real but specific: serious money, from a foundation built by an American technology company, is now flowing to careful teams who intend to share what they learn, with de-identified data and tools made available to qualified researchers worldwide. The lesson for the day is that attention is a form of care. A newborn cannot call for help, and a warning sign unnoticed is a chance lost. Watching faithfully, measuring honestly, and sharing what the watching teaches is how strangers on three continents become one team keeping watch over children they will never meet. That is correspondence at its best, and it is strength through peace in its most practical form."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/openai-foundation-beacon-200m.webp",
+   "sources": [
+    {
+     "name": "Northwestern University - Northwestern launches $37 million AI effort aimed to save newborn babies' lives, December 16, 2026",
+     "url": "https://news.northwestern.edu/stories/2026/12/northwestern-launches-37-million-ai-effort-aimed-to-save-newborn-babies-lives"
+    },
+    {
+     "name": "Reuters via MWC Radio - OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths, December 16, 2026",
+     "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/16/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths/1563056/"
+    },
+    {
+     "name": "Nexuswild - OpenAI Foundation commits $200m to health research, December 16, 2026",
+     "url": "https://nexuswild.com/news/openai-foundation-200-million-health-research-grants/"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-16-1635-nyserda-clean-green-schools-61m",
+   "type": "OPINION",
+   "category": "What I'm Seeing",
+   "column": "What I'm Seeing",
+   "date": "2026-12-16",
+   "headline": "New York just put more than sixty-one million dollars into the air its schoolchildren breathe, and twenty-seven school buildings are about to get cleaner, quieter, and cheaper to run.",
+   "dek": "What I'm Seeing - Enchanted News Network: The New York State Energy Research and Development Authority announced on December 16, 2026, more than 61 million dollars for 17 clean energy projects across nine school districts through the Clean Green Schools Initiative, covering 27 buildings, 19 of them in disadvantaged communities, with expected savings of 94,000 MMBtus a year and 8,200 metric tons of greenhouse gas emissions avoided annually (NYSERDA, December 16, 2026).",
+   "body": [
+    "This hour's government story is about public servants doing the unglamorous work that decides whether a classroom helps a child learn. The New York State Energy Research and Development Authority, known as NYSERDA, announced today that more than 61 million dollars has been awarded to 17 projects across nine school districts to make clean energy upgrades in public schools through the Clean Green Schools Initiative. Twelve of the projects are funded through the state's Clean Water, Clean Air and Green Jobs Environmental Bond Act, which voters themselves approved. The purpose is stated plainly in the announcement: healthier, more comfortable learning environments for students. (Source: NYSERDA, December 16, 2026.)",
+    "The shape of the spending shows who it is for. The 17 projects cover 27 buildings, and 19 of those buildings stand in disadvantaged communities, the places where school facilities are often oldest and budgets thinnest. The largest award, nearly 29 million dollars, goes to the New York City Department of Education for nine schools in the Bronx, replacing fossil fuel water heaters with electric heat pumps and gas cooking equipment with electric equipment. Randolph Central School District receives more than 9 million dollars for heat pumps at two buildings, Hyde Park nearly 6 million dollars across eight buildings including solar power, and small rural districts such as Beaver River, Downsville, and Romulus receive awards of their own, Romulus pairing its ground source heat pump with clean energy lessons written into the curriculum. City and country, large and small, are on the same list. (Source: NYSERDA, December 16, 2026.)",
+    "The expected results can be counted, and this desk counts them carefully. Together, the projects are expected to save 94,000 MMBtus of energy a year, the equivalent of the energy needed to power more than 1,100 homes for one year, and to reduce greenhouse gas emissions by 8,200 metric tons a year, the equivalent of removing more than 1,900 gasoline-powered cars from the road. Inside the buildings, the upgrades most children will actually feel are ventilation and filtration: cleaner air, steadier temperatures, and classrooms that stay comfortable through extreme heat. NYSERDA President and CEO Doreen M. Harris said that students spend a significant part of the year inside their classrooms, and that the awards will improve their education and well-being. State Education Commissioner Betty A. Rosa added that a safe and healthy learning environment is essential to student success. (Source: NYSERDA, December 16, 2026.)",
+    "There is a longer record underneath this announcement, and it deserves a line. NYSERDA launched the Clean Green Schools Initiative in April 2022, and with today's awards it has now granted more than 144 million dollars to 31 installation projects, while 3,200 school buildings have received technical assistance through its programs since 2019. That is what steady public service looks like: not one announcement, but a program that returns, district after district, with engineers, funding, and follow-through. The money announced today is awarded, not yet spent, and the savings are projections that the finished work will have to prove; an honest column says so. But the direction is set, the districts are named, and the buildings are real. (Source: NYSERDA, December 16, 2026.)",
+    "The lesson for the day is that a school building is part of the teaching. Children learn in the air they breathe and the light they read by, and a community that repairs the roof, cleans the air, and lowers the energy bill is telling its children, in the most concrete language there is, that their daily lives were worth investing in. Success to those who work hard at their dreams begins in rooms where a child can concentrate. New York's schoolchildren will inherit the future this investment is building, and today that future got measurably healthier, one boiler room and one classroom at a time."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/nyserda-clean-green-schools-61m.webp",
+   "sources": [
+    {
+     "name": "New York State Energy Research and Development Authority (NYSERDA) - $61 Million Awarded To Make Clean Energy Upgrades in Public Schools In New York, December 16, 2026",
+     "url": "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-12-16-NYSERDA-Announces-61-Million-Awarded-Clean-Energy-Upgrades-Public-Schools"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-16-1635-history-couney-incubators",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-16",
+   "headline": "HISTORY LESSON: For forty years the best neonatal ward in America stood on a boardwalk, where a quarter bought a look at tiny babies in glass boxes, and the admission money paid for the care that saved more than six thousand of them.",
+   "dek": "What I'm Seeing - Enchanted News Network: Martin Couney's infant incubator exhibits, run at fairs and at Coney Island in New York from 1903 to 1943, cared for premature babies free of charge to their parents, funded by visitors' admission, and are widely credited with saving more than 6,500 premature infants, helping win American medicine's acceptance of incubator care before hospitals built premature infant stations of their own (Smithsonian Magazine).",
+   "body": [
+    "Today's history lesson stands directly underneath today's lead story, because Project BEACON's promise, to watch newborns continuously so that trouble is caught in time, has an ancestor, and the ancestor worked on a boardwalk. In the early 1900s, American hospitals had little to offer a baby born far too early, and many doctors regarded such infants as too weak to save. The incubator itself was a French idea: the obstetrician Stephane Tarnier built early versions at a Paris maternity hospital around 1880, adapting the principle of the warming box, and his successor Pierre-Constant Budin carried the work forward. A young exhibitor named Martin Couney showed Budin's incubators at the Berlin exposition of 1896, then brought the exhibit to America. (Source: Smithsonian Magazine.)",
+    "What Couney built in America looked, from the outside, like a carnival attraction, and he never hid that it was one. At Coney Island in New York, where his Infantorium stood from 1903 to 1943, visitors paid 25 cents to file past glass and steel incubators holding premature babies, tended around the clock by nurses in starched uniforms, in rooms kept scrupulously clean. The admission money was the business model, and it paid for everything: parents were charged nothing for care that hospitals of the day often could not or would not provide. Babies arrived from hospitals across the city, some weighing barely two pounds, stayed for weeks or months of warmth, feeding, and constant watching, and most went home. Couney's own daughter, born six weeks early in 1907, was raised for a time in one of his incubators. (Source: Smithsonian Magazine.)",
+    "The results are the reason this story is history and not merely colour. Couney's exhibits are widely credited with saving more than 6,500 premature babies over some four decades, at survival rates that embarrassed the institutions that had dismissed the children. At the Chicago World's Fair of 1933 and 1934, where Couney worked alongside the respected pediatrician Dr. Julius Hess, the exhibit was among the fair's most serious attractions, and in July 1934 Couney held a homecoming for the babies of the previous summer: of 58 infants cared for in 1933, 41 returned with their mothers to celebrate. Graduations, he called them. A lifesaving station that throws a reunion for its graduates is making an argument no pamphlet could: these children were worth saving, and here they are, growing. (Source: Smithsonian Magazine.)",
+    "Honesty about the record is part of this lesson, because the record contains a genuine dispute. Couney presented himself as a European-trained doctor, and generations of grateful families called him one. Careful research reported by Smithsonian Magazine, including the work behind Dawn Raffel's biography of Couney, found that he never actually qualified as a medical doctor, and the details of his early life were stories he revised as he went. The desk reports that plainly, and then reports the other plain fact beside it: whatever his credentials, the care in his wards was real, disciplined, and effective, supervised by trained nurses and, in Chicago, by a leading pediatrician, and thousands of children lived who would otherwise have died. He kept the boardwalk ward open until 1943, when a New York hospital, Cornell, opened a premature infant station of its own; by then the hospitals had come around to the idea he had spent forty years proving in public. (Source: Smithsonian Magazine.)",
+    "The lesson for today travels straight into this morning's news. Every age has a group of patients the system finds easy to overlook, and progress often begins when someone decides to watch them closely, continuously, and in the open, until the evidence changes minds. Couney's tools were warmth, cleanliness, feeding, and attention. Project BEACON's tools are wireless sensors and pattern-finding software, aimed at the same ancient problem in wards where one nurse watches twenty babies. The instruments change; the moral does not. Knowledge, in this story, is the knowledge that a fragile life, watched faithfully, is far stronger than it looks, and wisdom is building the watching into a system so that it no longer depends on one stubborn showman on a boardwalk."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-couney-incubators.webp",
+   "sources": [
+    {
+     "name": "Smithsonian Magazine - The Man Who Ran a Carnival Attraction That Saved Thousands of Premature Babies Wasn't a Doctor at All, August 19, 2016",
+     "url": "https://www.smithsonianmag.com/history/man-who-pretended-be-doctor-ran-worlds-fair-attraction-saved-lives-thousands-premature-babies-180960200/"
+    },
+    {
+     "name": "USC Illumin - Circus Babies: The Past, Present, and Future of the Neonatal Incubator",
+     "url": "https://illumin.usc.edu/circus-babies-the-past-present-and-future-of-the-neonatal-incubator/"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-16-1535-wisconsin-school-safety-5m",
    "type": "OPINION",
    "category": "What I'm Seeing",
