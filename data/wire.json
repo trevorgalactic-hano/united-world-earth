@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:36:07.309695+00:00",
+ "updated": "2026-12-16T10:36:10.525340+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -75,7 +75,7 @@
    "date": "2026-12-16T01:53:22+00:00"
   },
   {
-   "title": "Controversial boxer Khelif wins first fight since Olympics",
+   "title": "Boxer Khelif wins first fight since Olympic controversy",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
    "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
@@ -227,6 +227,14 @@
    "date": "2026-12-15T12:00:07+00:00"
   },
   {
+   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+   "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top",
+   "category": "Environment",
+   "date": "2026-12-16T10:00:00+00:00"
+  },
+  {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
@@ -275,36 +283,12 @@
    "date": "2026-12-04T08:00:11+00:00"
   },
   {
-   "title": "Single-digit temperatures to return as wind and rain sweep across UK",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&at_campaign=rss",
-   "summary": "Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.",
-   "category": "Arts & Culture",
-   "date": "2026-12-16T07:18:59+00:00"
-  },
-  {
    "title": "How Seahorses Came Home to the Gulf of Naples",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
    "summary": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected. According to Maurizio Simeone, director ",
    "category": "Science & Space",
    "date": "2026-12-03T08:00:37+00:00"
-  },
-  {
-   "title": "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&at_campaign=rss",
-   "summary": "G20 tensions and BBC funding plans are the top stories in Wednesday's papers.",
-   "category": "World",
-   "date": "2026-12-16T05:36:03+00:00"
-  },
-  {
-   "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-   "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-   "category": "Arts & Culture",
-   "date": "2026-12-16T04:54:22+00:00"
   },
   {
    "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
@@ -321,6 +305,14 @@
    "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
    "category": "World",
    "date": "2026-12-15T19:11:15+00:00"
+  },
+  {
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+   "category": "Community",
+   "date": "2026-12-15T13:58:16+00:00"
   }
  ]
 }
