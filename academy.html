@@ -17,6 +17,12 @@
   .shelf-title{font-weight:700}
   .shelf-meta{color:var(--muted);font-size:13px}
   .shelf-row .mini{background:transparent;color:var(--ink);border:1px solid var(--panel-line);border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .grade-row{padding:14px 0;border-bottom:1px solid var(--panel-line)}
+  .grade-row:last-child{border-bottom:none}
+  .grade-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+  .grade-score{font-weight:700}
+  .grade-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  .grade-text{white-space:pre-wrap;line-height:1.6;margin:0}
 </style>
 </head>
 <body>
@@ -300,6 +306,15 @@
     <p style="margin-top:0">Work in progress lives here. Save a project from either form above and it waits on this shelf — on <strong>your own device only</strong>. Saved projects are private: nothing leaves this device, and nothing is sent to the desk, until you open the project and send it yourself.</p>
     <div id="shelf-list"></div>
     <p class="form-note" id="shelf-empty">Nothing is saved yet. Write the start of an essay or a paper above, press <strong>Save project on this device</strong>, and it will wait for you here.</p>
+  </section>
+
+  <h2>My Grades and Feedback</h2>
+  <section class="panel" id="grades">
+    <p style="margin-top:0">The professors read what you send, and now their marks come back to you. This is your private grade book: every piece you have sent to the desk is listed here, and once a professor has graded one, you will find the grade, the professor&rsquo;s feedback, and <strong>your own work returned with the professor&rsquo;s edits applied</strong> — so you can see exactly what was corrected, and learn from every line.</p>
+    <p class="form-note" id="grades-signin">Sign in to your Academy account above to see your grades and feedback.</p>
+    <p class="form-note" id="grades-empty" hidden>Nothing has come back from the professors yet. Work you send waits in the private review queue, and its grade and feedback will appear here once the professor for its subject has read it.</p>
+    <div id="grades-list"></div>
+    <p class="form-note">A grade is private — it is shown to you alone, and grading never publishes anything. When the feedback shows you the way forward, revise your piece and send the new version to the writing desk above as a fresh submission. That is the Academy&rsquo;s road: <strong>Learn &rarr; Write &rarr; Excel</strong>.</p>
   </section>
 
   <h2>Finish It in STAR Professional</h2>
@@ -651,12 +666,113 @@
     }
   }
 
+  /* ---------- my grades and feedback ----------
+     A signed-in writer reads back their own submissions from
+     academy_submissions (the Firestore rules allow a writer to read only
+     their own). Graded pieces show the grade, the professor's feedback,
+     and the learner's work with the professor's edits applied. Nothing
+     here writes anything — grading happens at the professors' desk, and
+     this view only reads. */
+  function gradeWhen(ts) {
+    if (!ts) { return ""; }
+    var d = null;
+    if (typeof ts.toDate === "function") { d = ts.toDate(); }
+    else if (typeof ts.seconds === "number") { d = new Date(ts.seconds * 1000); }
+    else { d = new Date(ts); }
+    return (d && !isNaN(d.getTime())) ? d.toLocaleDateString() : "";
+  }
+  function gradeRow(d) {
+    var row = document.createElement("div");
+    row.className = "grade-row";
+    var head = document.createElement("div");
+    head.className = "grade-head";
+    var title = document.createElement("span");
+    title.className = "shelf-title";
+    title.textContent = d.title || "Untitled submission";
+    var meta = document.createElement("span");
+    meta.className = "shelf-meta";
+    var when = gradeWhen(d.created_at);
+    meta.textContent = (when ? when + " · " : "") + (d.kind === "professor" ? "Professor paper" : "Learner essay") + (d.subject ? " · " + d.subject : "") + " · " + (d.status === "graded" ? "Graded" : "Waiting for a grade");
+    head.appendChild(title);
+    head.appendChild(meta);
+    row.appendChild(head);
+    if (d.status === "graded") {
+      var score = document.createElement("p");
+      score.style.margin = "10px 0 0";
+      var s = document.createElement("span");
+      s.className = "grade-score";
+      s.textContent = "Grade: " + (typeof d.grade === "number" ? d.grade + " / 100" : String(d.grade || "—"));
+      score.appendChild(s);
+      var by = gradeWhen(d.graded_at);
+      score.appendChild(document.createTextNode((d.graded_by ? " — graded by " + d.graded_by : "") + (by ? " · " + by : "")));
+      row.appendChild(score);
+      if (d.feedback) {
+        var fl = document.createElement("p");
+        fl.className = "grade-label";
+        fl.textContent = "The professor's feedback";
+        var fb = document.createElement("p");
+        fb.className = "grade-text";
+        fb.textContent = d.feedback;
+        row.appendChild(fl);
+        row.appendChild(fb);
+      }
+      if (d.edited_text) {
+        var el = document.createElement("p");
+        el.className = "grade-label";
+        el.textContent = "Your work, with the professor's edits";
+        var eb = document.createElement("p");
+        eb.className = "grade-text";
+        eb.textContent = d.edited_text;
+        row.appendChild(el);
+        row.appendChild(eb);
+      }
+    }
+    return row;
+  }
+  function wireGrades() {
+    var list = document.getElementById("grades-list");
+    var signin = document.getElementById("grades-signin");
+    var empty = document.getElementById("grades-empty");
+    if (!list) { return; }
+    if (!FB_READY || !fbAuth || !fbDb) {
+      if (signin) { signin.textContent = "The Academy's grading desk isn't connected yet, so grades cannot be read back today. Work you send is still read at the desk, exactly as before."; }
+      return;
+    }
+    fbAuth.onAuthStateChanged(function (user) {
+      if (!user) {
+        list.innerHTML = "";
+        if (signin) { signin.hidden = false; }
+        if (empty) { empty.hidden = true; }
+        return;
+      }
+      if (signin) { signin.hidden = true; }
+      fbDb.collection("academy_submissions").where("uid", "==", user.uid).get().then(function (snap) {
+        var docs = [];
+        snap.forEach(function (doc) { docs.push(doc.data()); });
+        docs.sort(function (a, b) {
+          var ta = a.created_at && typeof a.created_at.seconds === "number" ? a.created_at.seconds : 0;
+          var tb = b.created_at && typeof b.created_at.seconds === "number" ? b.created_at.seconds : 0;
+          return tb - ta;
+        });
+        list.innerHTML = "";
+        if (empty) { empty.hidden = docs.length !== 0; }
+        docs.forEach(function (d) { list.appendChild(gradeRow(d)); });
+      }).catch(function () {
+        if (empty) {
+          empty.hidden = false;
+          empty.textContent = "Your grade book could not be loaded just now — refresh the page and try again. Nothing has been lost.";
+        }
+      });
+    });
+  }
+
   wireAccount();
   wireDesk(DESKS.learner);
   wireDesk(DESKS.professor);
   wireSave(DESKS.learner);
   wireSave(DESKS.professor);
   renderShelf();
+  wireGrades();
 })();
 </script>
 <script src="assets/magic-assistant.js" defer></script>
