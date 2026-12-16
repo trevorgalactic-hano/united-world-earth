@@ -7,30 +7,56 @@
 <meta name="description" content="EarthNET: a simple operating system for a clean internet, by Totally New Technologies — a dashboard with professional programs to browse, read, write, draw, and program, where everything is on the record and everyone is protected.">
 <link rel="stylesheet" href="assets/style.css">
 <style>
-  /* The opening (Trevor, Dec 14, 2026): Quantum OS opens like the United
-     World Earth homepage — inside a starfield that ZOOMS, the visitor
-     flying into the stars — then the flight settles and the Desk (OSD)
-     stands open. Pure black and white. Skippable on tap / click / key;
-     under reduced motion there is no flight at all. Ported from
-     index.html's #uwe-zoom entrance. */
-  #uwe-zoom{position:fixed;inset:0;z-index:10000;background:#000;overflow:hidden}
-  #uwe-zoom.fading{background:transparent;pointer-events:none;transition:background .8s ease}
-  #uwe-zoom.settled{z-index:-1;background:transparent;pointer-events:none}
-  #uwe-zoom-stars{position:absolute;inset:0;width:100%;height:100%;display:block}
-  #uwe-zoom-word{position:absolute;left:0;right:0;top:42%;text-align:center;color:#fff;
-    font:600 clamp(19px,4.2vw,32px)/1.25 Georgia,'Times New Roman',serif;
-    letter-spacing:.5em;text-indent:.5em;opacity:0;pointer-events:none;
-    text-shadow:0 0 24px rgba(255,255,255,.45)}
-  #uwe-zoom-hint{position:absolute;left:0;right:0;bottom:5%;text-align:center;color:rgba(255,255,255,.75);
-    font-size:12px;letter-spacing:.28em;text-indent:.28em;text-transform:uppercase;opacity:0;pointer-events:none}
-  #uwe-zoom.settled #uwe-zoom-word,#uwe-zoom.settled #uwe-zoom-hint{display:none}
+  /* The opening (Trevor, Dec 16, 2026): the Quantum OS entrance is
+     just a loading animation — an infinity sign that draws itself as
+     the bar, with the sun, the Earth, and the moon lighting along the
+     loop — then the Desk (OSD) stands open. Pure black and white.
+     Skippable on tap / click / key; under reduced motion it completes
+     at once. (Replaces the Dec 14 starfield zoom.) */
+  #qos-load{position:fixed;inset:0;z-index:10000;background:#000;display:flex;
+    flex-direction:column;align-items:center;justify-content:center;gap:20px}
+  #qos-load.done{opacity:0;pointer-events:none;transition:opacity .45s ease}
+  #qos-load-word{color:#fff;font:600 clamp(19px,4.2vw,32px)/1.25 Georgia,'Times New Roman',serif;
+    letter-spacing:.5em;text-indent:.5em;text-align:center}
+  #qos-load-svg{width:min(440px,78vw);height:auto;display:block}
+  #qos-load-path{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round}
+  .qos-body{opacity:.22;transition:opacity .3s ease}
+  .qos-body.lit{opacity:1}
+  #qos-load-pct{color:rgba(255,255,255,.75);font-size:12px;letter-spacing:.28em;
+    text-indent:.28em;text-transform:uppercase}
 </style>
 </head>
 <body>
 
-<div id="uwe-zoom" aria-hidden="true">
-  <canvas id="uwe-zoom-stars"></canvas>
-  <div id="uwe-zoom-word">QUANTUM OS</div>
+<div id="qos-load" role="progressbar" aria-label="Quantum OS is loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <div id="qos-load-word">QUANTUM OS</div>
+  <svg id="qos-load-svg" viewBox="0 0 440 220" aria-hidden="true">
+    <path id="qos-load-path" d="M 220 110 C 220 58 296 18 356 36 C 428 57 428 163 356 184 C 296 202 220 162 220 110 C 220 58 144 18 84 36 C 12 57 12 163 84 184 C 144 202 220 162 220 110 Z"/>
+    <g class="qos-body" id="qos-sun" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round">
+      <circle cx="110" cy="110" r="13" fill="#fff" stroke="none"/>
+      <line x1="110" y1="82" x2="110" y2="90"/><line x1="110" y1="130" x2="110" y2="138"/>
+      <line x1="82" y1="110" x2="90" y2="110"/><line x1="130" y1="110" x2="138" y2="110"/>
+      <line x1="90" y1="90" x2="96" y2="96"/><line x1="124" y1="124" x2="130" y2="130"/>
+      <line x1="130" y1="90" x2="124" y2="96"/><line x1="96" y1="124" x2="90" y2="130"/>
+    </g>
+    <g class="qos-body" id="qos-earth">
+      <circle cx="220" cy="110" r="14" fill="none" stroke="#fff" stroke-width="3"/>
+      <path d="M 211 102 q 5 -5 10 -1 q -1 5 -6 6 q -5 0 -4 -5 Z" fill="#fff"/>
+      <path d="M 222 116 q 6 -2 8 3 q -3 4 -8 2 q -3 -2 0 -5 Z" fill="#fff"/>
+    </g>
+    <g class="qos-body" id="qos-moon">
+      <circle cx="330" cy="110" r="13" fill="#fff"/>
+      <circle cx="325" cy="104" r="3" fill="#000" opacity=".28"/>
+      <circle cx="335" cy="114" r="2.4" fill="#000" opacity=".28"/>
+      <circle cx="328" cy="117" r="1.7" fill="#000" opacity=".28"/>
+    </g>
+    <circle id="qos-dot" r="5" fill="#fff"/>
+  </svg>
+  <div id="qos-load-pct">0%</div>
+</div>
+  <div id="qos-load-track"><div id="qos-load-fill"></div></div>
+  <div id="qos-load-pct">0%</div>
+</div>
   <div id="uwe-zoom-hint">Tap anywhere to enter</div>
 </div>
 
@@ -782,144 +808,72 @@
 
 </script>
 <script>
-/* The opening flight (Trevor, Dec 14, 2026): Quantum OS opens the same
-   way the United World Earth homepage opens — inside a starfield that
-   zooms, stars streaming outward from the center, streaking as the
-   flight quickens — then the flight eases, the layer's black fades
-   away, and the Desk (OSD) stands open underneath, exactly as it does
-   today: no second boot animation, the Desk simply there.
-   Tap / click / any key skips the flight straight to the open Desk.
-   Reduced motion: no flight at all — the Desk is open from the first
-   frame. Ported from index.html's #uwe-zoom entrance. */
+/* The opening (Trevor, Dec 16, 2026): the Quantum OS entrance is just a
+   loading animation — an infinity sign drawing itself as the loading
+   bar, a bright point riding the loop, and the sun, the Earth, and the
+   moon lighting up as the draw passes them. When the loop closes, the
+   layer fades and the Desk (OSD) stands open underneath. Tap / click /
+   any key finishes it at once. Reduced motion: completes immediately. */
 (function () {
   "use strict";
-  var layer = document.getElementById("uwe-zoom");
-  var cv = document.getElementById("uwe-zoom-stars");
-  if (!layer || !cv || !cv.getContext) { if (layer) { layer.style.display = "none"; } return; }
-  var word = document.getElementById("uwe-zoom-word");
-  var hint = document.getElementById("uwe-zoom-hint");
+  var layer = document.getElementById("qos-load");
+  if (!layer) { return; }
+  var path = document.getElementById("qos-load-path");
+  var dot = document.getElementById("qos-dot");
+  var pct = document.getElementById("qos-load-pct");
+  var bodies = [
+    { el: document.getElementById("qos-moon"), at: 0.25 },
+    { el: document.getElementById("qos-earth"), at: 0.50 },
+    { el: document.getElementById("qos-sun"), at: 0.78 }
+  ];
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var ctx = cv.getContext("2d");
-  var DPR = Math.min(window.devicePixelRatio || 1, 1.5);
-  var W = 0, H = 0, CX = 0, CY = 0, MAXD = 0;
-  function size() {
-    W = window.innerWidth; H = window.innerHeight; CX = W / 2; CY = H / 2;
-    MAXD = Math.sqrt(CX * CX + CY * CY);
-    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  var done = false;
+  var LEN = 0;
+  if (path && path.getTotalLength) {
+    LEN = path.getTotalLength();
+    path.style.strokeDasharray = String(LEN);
+    path.style.strokeDashoffset = String(LEN);
   }
-  size();
-  var N = W < 640 ? 150 : 240, stars = [], i;
-  function spawn(s, anywhere) {
-    s.a = Math.random() * Math.PI * 2;
-    s.d = anywhere ? (0.04 + Math.random() * 0.96) * MAXD : Math.random() * 10;
-    s.p = 0.7 + Math.random() * 0.6;
-    s.tw = Math.random() * Math.PI * 2;
-    s.tws = 0.6 + Math.random() * 1.8;
-    return s;
-  }
-  for (i = 0; i < N; i++) { stars.push(spawn({}, true)); }
-
-  function drawField(t, paceNow, dimNow, streaks) {
-    ctx.clearRect(0, 0, W, H);
-    if (t < 2.2 && dimNow > 0.9) {
-      var gr = Math.min(t / 1.5, 1) * MAXD * 0.42;
-      var ga = 0.30 * (1 - t / 2.2);
-      if (gr > 1 && ga > 0) {
-        var g = ctx.createRadialGradient(CX, CY, 0, CX, CY, gr);
-        g.addColorStop(0, "rgba(255,255,255," + ga.toFixed(3) + ")");
-        g.addColorStop(1, "rgba(255,255,255,0)");
-        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  function render(v) {
+    if (path && LEN) {
+      path.style.strokeDashoffset = String(LEN * (1 - v));
+      if (dot) {
+        var pt = path.getPointAtLength(LEN * v);
+        dot.setAttribute("cx", String(pt.x));
+        dot.setAttribute("cy", String(pt.y));
       }
     }
-    ctx.lineCap = "round";
-    for (var j = 0; j < stars.length; j++) {
-      var s = stars[j], frac = s.d / MAXD;
-      var tw = 0.72 + 0.28 * Math.sin(s.tw + t * s.tws * 2);
-      var al = Math.min(frac * 2.4, 1) * tw * dimNow;
-      if (al <= 0.01) { continue; }
-      var x = CX + Math.cos(s.a) * s.d, y = CY + Math.sin(s.a) * s.d;
-      var r = 0.35 + frac * 1.7;
-      if (streaks && s.pd !== undefined && paceNow > 0.9) {
-        var px = CX + Math.cos(s.a) * s.pd, py = CY + Math.sin(s.a) * s.pd;
-        ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(x, y);
-        ctx.strokeStyle = "rgba(255,255,255," + (al * 0.55).toFixed(3) + ")";
-        ctx.lineWidth = r * 0.9;
-        ctx.stroke();
-      }
-      ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(255,255,255," + al.toFixed(3) + ")";
-      ctx.fill();
+    for (var i = 0; i < bodies.length; i++) {
+      if (bodies[i].el && v >= bodies[i].at) { bodies[i].el.classList.add("lit"); }
     }
+    var n = Math.round(v * 100);
+    if (pct) { pct.textContent = n + "%"; }
+    layer.setAttribute("aria-valuenow", String(n));
   }
-
-  if (reduced) {
-    /* Still sky, already settled behind the page — no flight, no loop. */
-    drawField(5, 0, 0.55, false);
-    layer.classList.add("settled");
-    return;
-  }
-
-  var t0 = Date.now(), last = t0, raf = 0;
-  var settling = false, settled = false;
-  var paceNow = 0.3, dimNow = 1;
-  function paceTarget(t) {
-    if (settling) { return 0.10; }
-    if (t < 2.5) { var u = t / 2.5; return 0.3 + 2.3 * u * u; }
-    if (t < 3.6) { var v = (t - 2.5) / 1.1; v = v * v * (3 - 2 * v); return 2.6 + (0.10 - 2.6) * v; }
-    return 0.10;
-  }
-  function beginSettle(skip) {
-    if (settling) { return; }
-    settling = true;
-    if (word) { word.style.opacity = "0"; }
-    if (hint) { hint.style.opacity = "0"; }
-    layer.classList.add("fading");
-    setTimeout(function () {
-      layer.classList.remove("fading");
-      layer.classList.add("settled");
-      settled = true;
-    }, 850);
+  function finish() {
+    if (done) { return; }
+    done = true;
+    render(1);
+    layer.classList.add("done");
+    setTimeout(function () { layer.style.display = "none"; }, 500);
   }
   function onSkip(ev) {
-    if (settled || settling) { return; }
     if (ev && ev.type === "keydown" && (ev.key === "Tab" || ev.key === "Shift")) { return; }
-    beginSettle(true);
+    finish();
   }
   layer.addEventListener("pointerdown", onSkip);
   window.addEventListener("keydown", onSkip);
-  window.addEventListener("resize", size);
-
+  if (reduced) { finish(); return; }
+  var DURATION = 1800, t0 = Date.now();
   function frame() {
-    var now = Date.now();
-    var t = (now - t0) / 1000;
-    var dt = Math.min((now - last) / 1000, 0.05); last = now;
-    var target = paceTarget(t);
-    var rate = settling ? 1.8 : 3.2;
-    paceNow += (target - paceNow) * Math.min(1, dt * rate);
-    var dimTarget = settling ? 0.55 : 1;
-    dimNow += (dimTarget - dimNow) * Math.min(1, dt * 1.6);
-    if (!settling && t >= 3.6) { beginSettle(false); }
-    for (var j = 0; j < stars.length; j++) {
-      var s = stars[j];
-      s.pd = s.d;
-      var frac = s.d / MAXD;
-      var v = paceNow * s.p * (16 + frac * 150);
-      s.d += v * dt;
-      if (s.d > MAXD * 1.02) { spawn(s, false); s.pd = s.d; }
-    }
-    drawField(t, paceNow, dimNow, !settled);
-    if (word && !settling) {
-      var wo = t < 0.8 ? 0 : t < 1.6 ? (t - 0.8) / 0.8 : t < 2.7 ? 1 : t < 3.4 ? 1 - (t - 2.7) / 0.7 : 0;
-      word.style.opacity = String(wo * 0.95);
-    }
-    if (hint && !settling) {
-      var ho = t < 1.2 ? 0 : t < 2.0 ? (t - 1.2) / 0.8 : 1;
-      hint.style.opacity = String(ho * 0.85);
-    }
-    raf = window.requestAnimationFrame(frame);
+    if (done) { return; }
+    var t = (Date.now() - t0) / DURATION;
+    if (t >= 1) { finish(); return; }
+    render(1 - Math.pow(1 - t, 3));
+    window.requestAnimationFrame(frame);
   }
-  raf = window.requestAnimationFrame(frame);
+  render(0);
+  window.requestAnimationFrame(frame);
 })();
 </script>
 </body>
