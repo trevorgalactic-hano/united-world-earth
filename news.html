@@ -26,6 +26,93 @@
   .field textarea{width:100%;padding:12px 14px;border-radius:10px;background:var(--bg-2);border:1px solid var(--panel-line);color:var(--ink);font-size:16px;font-family:inherit;line-height:1.55;resize:vertical}
   .field textarea:focus{border-color:var(--cyan);outline:none}
   .corr-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+
+  /* ============================================================
+     FUTURISTIC NEWS NETWORK — presentation layer (Trevor's order,
+     Dec 16, 2026). Black-and-white house law holds: the future is
+     carried by form — letterspacing, thin rules, mono time, motion
+     with restraint — never by color. Style only: no words, links,
+     ids, or story logic were moved to lay this on.
+     ============================================================ */
+  .netbar{
+    max-width:var(--max);margin:0 auto;padding:10px 22px;
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    border-bottom:1px solid var(--panel-line);
+    font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);
+  }
+  .netbar .nb-brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:700;letter-spacing:.34em}
+  .netbar .nb-emblem{width:26px;height:26px;object-fit:contain;display:block}
+  .netbar .nb-clock{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:12px;letter-spacing:.08em;text-transform:none;color:var(--ink-soft);
+  }
+  .netbar .nb-right{margin-left:auto;display:flex;align-items:center}
+  .onair{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--ink);color:var(--ink);
+    padding:4px 11px;font-size:10px;font-weight:700;letter-spacing:.3em;
+  }
+  .onair .dot{width:7px;height:7px;border-radius:50%;background:var(--ink);animation:onairPulse 2.2s ease-in-out infinite}
+  @keyframes onairPulse{0%,100%{opacity:1}50%{opacity:.22}}
+
+  .ticker{
+    max-width:var(--max);margin:0 auto;padding:0 22px;
+    display:flex;align-items:stretch;
+    border-bottom:3px double var(--ink);
+  }
+  .ticker .tk-label{
+    display:flex;align-items:center;padding:9px 14px 9px 0;margin-right:14px;
+    border-right:1px solid var(--panel-line);
+    font-size:10.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--ink);white-space:nowrap;
+  }
+  .ticker .tk-viewport{position:relative;flex:1;overflow:hidden;min-height:39px}
+  .ticker .tk-item{
+    position:absolute;inset:0;display:flex;align-items:center;gap:12px;
+    opacity:0;pointer-events:none;transition:opacity .5s ease;
+    font-size:13.5px;color:var(--ink-soft);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .ticker .tk-item.is-on{opacity:1;pointer-events:auto}
+  .ticker .tk-cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+  .ticker .tk-item a{color:var(--ink);text-decoration:none}
+  .ticker .tk-item a:hover{text-decoration:underline}
+  .ticker .tk-time{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11.5px;color:var(--muted);white-space:nowrap;
+  }
+
+  /* Stories as network panels: the lead story featured large like a
+     broadcast lead, the rest in a clean grid of thin-ruled panels. */
+  #news-list{display:grid;grid-template-columns:1fr;gap:18px;margin:8px 0 12px}
+  @media (min-width:760px){ #news-list{grid-template-columns:1fr 1fr} }
+  #news-list .story{
+    border:1px solid var(--panel-line);background:var(--bg-2);
+    padding:22px 22px 14px;margin:0;
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+  }
+  #news-list .story:hover{
+    transform:translateY(-3px);border-color:var(--ink-soft);
+    box-shadow:0 12px 28px rgba(0,0,0,.35);
+  }
+  body.uwe-light #news-list .story:hover{box-shadow:0 12px 28px rgba(0,0,0,.14)}
+  #news-list .story-img{border-radius:0}
+  #news-list .story .meta{letter-spacing:.22em}
+  #news-list .story .meta time{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    letter-spacing:.06em;
+  }
+  @media (min-width:760px){
+    #news-list .story:first-child{grid-column:1 / -1;padding:30px 32px 20px}
+    #news-list .story:first-child h3{font-size:clamp(28px,3.6vw,38px);line-height:1.2}
+    #news-list .story:first-child .story-img{max-height:440px;object-fit:cover}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .onair .dot{animation:none}
+    .ticker .tk-item{transition:none}
+    #news-list .story{transition:none}
+    #news-list .story:hover{transform:none}
+  }
 </style>
 </head>
 <body>
@@ -62,7 +149,15 @@
     <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
   </div>
 </header>
-<p class="paper-dateline"><span class="pd-sec">NEWS</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+<div class="netbar">
+  <span class="nb-brand"><img class="nb-emblem" src="assets/logo-emblem.webp" alt="" width="26" height="26">UNITED WORLD EARTH</span>
+  <span class="nb-clock" id="net-clock">Central Time</span>
+  <span class="nb-right"><span class="onair"><span class="dot" aria-hidden="true"></span>ON AIR</span></span>
+</div>
+<div class="ticker" id="news-ticker">
+  <span class="tk-label">Latest</span>
+  <div class="tk-viewport" id="ticker-viewport"><span class="tk-item is-on"><span class="tk-cat">Enchanted News Network</span> Loading the latest headlines…</span></div>
+</div>
 
 <main class="wrap">
 
@@ -247,6 +342,72 @@
     .catch(function () {
       box.innerHTML = '<div class="panel"><p>The story file could not be loaded. The project record so far: unitedworldearth.com was secured on December 11, 2026, and the Enchanted News Network has carried verified, positive news — labeled as news or opinion, with sources shown — ever since.</p></div>';
     });
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  /* Futuristic network layer (Trevor's order, Dec 16, 2026): the live
+     Central clock in the network bar, and the headline ticker fed by the
+     same data/news.json the desk below loads. Presentation only — the
+     story logic lives in the loader above, untouched. */
+  var clockEl = document.getElementById("net-clock");
+  function tickClock() {
+    if (!clockEl) { return; }
+    try {
+      var now = new Date();
+      var datePart = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", weekday: "long", month: "long", day: "numeric", year: "numeric" }).format(now);
+      var timePart = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", hour: "numeric", minute: "2-digit", second: "2-digit", hour12: true }).format(now);
+      clockEl.textContent = datePart + " · " + timePart + " CT";
+    } catch (e) { /* the bar still reads Central Time */ }
+  }
+  tickClock();
+  setInterval(tickClock, 1000);
+
+  var viewport = document.getElementById("ticker-viewport");
+  if (!viewport) { return; }
+  var reduceMotion = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmt(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+  }
+  fetch("data/news.json")
+    .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
+    .then(function (data) {
+      var stories = (data.stories || []).slice(0, 8);
+      if (!stories.length) { return; }
+      viewport.innerHTML = stories.map(function (s, i) {
+        return '<span class="tk-item' + (i === 0 ? " is-on" : "") + '"><span class="tk-cat">' +
+          esc(s.category || "News") + '</span><a href="#' + esc(s.id) + '">' + esc(s.headline) +
+          '</a><span class="tk-time">' + esc(fmt(s.date)) + "</span></span>";
+      }).join("");
+      var items = viewport.querySelectorAll(".tk-item");
+      if (items.length < 2 || reduceMotion) { return; }
+      var idx = 0, timer = null;
+      function step() {
+        items[idx].classList.remove("is-on");
+        idx = (idx + 1) % items.length;
+        items[idx].classList.add("is-on");
+      }
+      function start() { if (!timer) { timer = setInterval(step, 5000); } }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      var ticker = document.getElementById("news-ticker");
+      if (ticker) {
+        ticker.addEventListener("mouseenter", stop);
+        ticker.addEventListener("mouseleave", start);
+        ticker.addEventListener("touchstart", stop, { passive: true });
+      }
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) { stop(); } else { start(); }
+      });
+      start();
+    })
+    .catch(function () { /* the desk below carries the same failure message */ });
 })();
 </script>
 <script>
