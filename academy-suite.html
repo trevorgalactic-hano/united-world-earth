@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Academy Suite — United World Earth Academy</title>
+<meta name="description" content="The Academy Suite: the Academy's own tools for the Learn, Write, Excel path — a word processor, a table desk, a slides desk, and a drawing desk. Every project saves on the writer's own device.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/webp" href="assets/academy-emblem.webp">
+<style>
+  .desk-picker{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 4px}
+  .desk-btn{flex:1 1 150px;min-height:56px;padding:12px 10px;background:var(--panel);border:1px solid var(--panel-line);border-radius:10px;color:var(--ink-soft);font:inherit;font-size:13px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+  .desk-btn small{display:block;letter-spacing:.04em;text-transform:none;font-size:12.5px;margin-top:4px;color:var(--muted);font-weight:400}
+  .desk-btn[aria-selected="true"]{background:var(--ink);color:#0b0b0b;font-weight:700;border-color:var(--ink)}
+  .desk-btn[aria-selected="true"] small{color:inherit;opacity:.72}
+  body.uwe-light .desk-btn[aria-selected="true"]{color:#f7f7f7}
+  .tool-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+  .tbtn{background:transparent;color:var(--ink);border:1px solid var(--panel-line);border-radius:8px;padding:9px 16px;font:inherit;font-size:13.5px;cursor:pointer;min-height:44px}
+  .tbtn:hover{border-color:var(--ink)}
+  .tbtn[aria-pressed="true"]{background:var(--ink);color:#0b0b0b;font-weight:700}
+  body.uwe-light .tbtn[aria-pressed="true"]{color:#f7f7f7}
+  .desk-status{color:var(--muted);font-size:13.5px;margin:12px 0 0}
+  .suite-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .suite-input{width:100%;padding:12px 14px;border-radius:10px;background:var(--bg-2);border:1px solid var(--panel-line);color:var(--ink);font-size:16px;font-family:inherit;line-height:1.55}
+  .suite-input:focus{border-color:var(--ink);outline:none}
+  textarea.suite-input{resize:vertical}
+  .write-area{min-height:320px;background:var(--bg-2);border:1px solid var(--panel-line);border-radius:10px;padding:16px 18px;color:var(--ink);line-height:1.7;font-size:16.5px}
+  .write-area:focus{border-color:var(--ink);outline:none}
+  .write-area:empty:before{content:"Begin writing here — your essay, your paper, in your own words.";color:var(--muted)}
+  .sheet-wrap{overflow-x:auto;margin:14px 0}
+  table.sheet{border-collapse:collapse;width:100%}
+  table.sheet td{border:1px solid var(--panel-line);padding:0}
+  table.sheet td.gutter{background:var(--panel);color:var(--muted);font-size:12px;letter-spacing:.12em;text-align:center;padding:9px 6px;width:52px;min-width:52px}
+  table.sheet input{width:100%;min-width:88px;background:transparent;border:none;color:var(--ink);font:inherit;font-size:15px;padding:9px 10px}
+  table.sheet input:focus{outline:2px solid var(--ink);outline-offset:-2px;background:var(--bg-2)}
+  table.sheet tr.total td{background:var(--panel);color:var(--ink);font-weight:700;padding:9px 10px;font-size:15px}
+  table.sheet tr.total td.gutter{color:var(--ink)}
+  .slides-list{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+  .slide-chip{background:transparent;color:var(--ink-soft);border:1px solid var(--panel-line);border-radius:8px;padding:8px 14px;font:inherit;font-size:13.5px;cursor:pointer;min-height:44px;max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .slide-chip[aria-pressed="true"]{background:var(--ink);color:#0b0b0b;font-weight:700;border-color:var(--ink)}
+  body.uwe-light .slide-chip[aria-pressed="true"]{color:#f7f7f7}
+  #create-canvas{width:100%;height:auto;background:#ffffff;border:1px solid var(--panel-line);border-radius:10px;touch-action:none;cursor:crosshair;display:block}
+  .swatch{width:44px;height:44px;border-radius:50%;border:2px solid var(--panel-line);cursor:pointer;padding:0;flex:none}
+  .swatch[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+  .present{position:fixed;inset:0;background:#000000;color:#ffffff;z-index:80;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:6vh 6vw}
+  .present[hidden]{display:none}
+  .present h2{color:#ffffff;font-size:clamp(30px,6vw,54px);margin:0 0 18px}
+  .present .p-body{font-size:clamp(18px,2.6vw,24px);color:#e8e8e8;max-width:44em;white-space:pre-wrap;line-height:1.6;margin:0 0 26px}
+  .present .p-count{color:#a3a3a3;letter-spacing:.22em;font-size:12px;text-transform:uppercase;margin:0 0 18px}
+  .present .tbtn{border-color:#3a3a3a;color:#ffffff}
+  .present .tbtn:hover{border-color:#ffffff}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="academy.html" aria-current="page">Academy</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">ACADEMY SUITE</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date" id="suite-date"></span></p>
+
+<main class="wrap">
+
+  <p style="text-align:center;margin:8px 0 4px;"><img src="assets/academy-emblem.webp" alt="The United World Earth Academy seal — an open book, a globe, and a radiant star within laurel branches" width="168" height="168" style="width:168px;height:168px;"></p>
+  <p class="kicker">United World Earth Academy</p>
+  <h1>The Academy Suite</h1>
+  <p class="lede">The Academy&rsquo;s own tools for the <strong>Learn &rarr; Write &rarr; Excel</strong> path — four quiet desks for writing, reckoning, showing, and drawing. Every project saves on the writer&rsquo;s own device, in the writer&rsquo;s own browser, and nowhere else.</p>
+  <p>A plain note: these tools are the Academy&rsquo;s own, built here for its learners and its AI teachers. What you make at these desks stays on your device until you choose to download it or carry it to the Academy.</p>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>How a suite of tools serves one path:</strong> learn the lesson, then do the work with the right desk — draft the essay at <strong>Write</strong>, reckon the figures at <strong>Sheets</strong>, show the work at <strong>Shows</strong>, and draw the idea at <strong>Create</strong>. One desk open at a time, each with one job to do.</p>
+  </div>
+
+  <div class="desk-picker" role="tablist" aria-label="Choose a desk">
+    <button class="desk-btn" type="button" role="tab" id="tab-write" data-desk="write" aria-selected="true" aria-controls="panel-write">Write<small>The word processor</small></button>
+    <button class="desk-btn" type="button" role="tab" id="tab-sheets" data-desk="sheets" aria-selected="false" aria-controls="panel-sheets">Sheets<small>The table desk</small></button>
+    <button class="desk-btn" type="button" role="tab" id="tab-shows" data-desk="shows" aria-selected="false" aria-controls="panel-shows">Shows<small>The slides desk</small></button>
+    <button class="desk-btn" type="button" role="tab" id="tab-create" data-desk="create" aria-selected="false" aria-controls="panel-create">Create<small>The drawing desk</small></button>
+  </div>
+
+  <section class="panel" id="panel-write" role="tabpanel" aria-labelledby="tab-write" data-panel="write">
+    <p class="suite-label">Desk One — Write</p>
+    <h2>Write — the word processor</h2>
+    <p>The finishing desk for essays and papers. Draft your piece here, polish it here, and when it is ready, carry it to the <a href="academy.html">Academy</a> writing desk and send it in under your own name.</p>
+    <p class="suite-label"><label for="write-title">Title</label></p>
+    <input class="suite-input" id="write-title" type="text" placeholder="The title of your essay or paper" autocomplete="off">
+    <div class="tool-row" role="toolbar" aria-label="Formatting">
+      <button class="tbtn" type="button" id="fmt-bold" aria-pressed="false"><strong>B</strong> Bold</button>
+      <button class="tbtn" type="button" id="fmt-italic" aria-pressed="false"><em>I</em> Italic</button>
+      <button class="tbtn" type="button" id="fmt-underline" aria-pressed="false"><u>U</u> Underline</button>
+    </div>
+    <div class="write-area" id="write-body" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Your writing"></div>
+    <p class="desk-status" id="write-count">0 words · 0 characters</p>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="write-save">Save on this device</button>
+      <button class="tbtn" type="button" id="write-download">Download as .txt</button>
+      <button class="tbtn" type="button" id="write-clear">Clear</button>
+    </div>
+    <p class="desk-status" id="write-status">Not saved yet. Your work is kept only on this device.</p>
+  </section>
+
+  <section class="panel" id="panel-sheets" role="tabpanel" aria-labelledby="tab-sheets" data-panel="sheets" hidden>
+    <p class="suite-label">Desk Two — Sheets</p>
+    <h2>Sheets — the table desk</h2>
+    <p>A simple table for figures, lists, and reckonings. Type into any cell. The <strong>Total</strong> row at the bottom adds up every column of numbers — words and empty cells count as nothing.</p>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="sheets-add-row">Add row</button>
+      <button class="tbtn" type="button" id="sheets-del-row">Remove row</button>
+      <button class="tbtn" type="button" id="sheets-add-col">Add column</button>
+      <button class="tbtn" type="button" id="sheets-del-col">Remove column</button>
+    </div>
+    <div class="sheet-wrap">
+      <table class="sheet" id="sheets-table" aria-label="Your table"></table>
+    </div>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="sheets-save">Save on this device</button>
+      <button class="tbtn" type="button" id="sheets-download">Download as .csv</button>
+    </div>
+    <p class="desk-status" id="sheets-status">Not saved yet. Your table is kept only on this device.</p>
+  </section>
+
+  <section class="panel" id="panel-shows" role="tabpanel" aria-labelledby="tab-shows" data-panel="shows" hidden>
+    <p class="suite-label">Desk Three — Shows</p>
+    <h2>Shows — the slides desk</h2>
+    <p>Build a small show, one slide at a time — a title and the words that carry it. When the show is ready, present it full-screen and walk your audience through it.</p>
+    <div class="slides-list" id="shows-list" aria-label="Your slides"></div>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="shows-add">Add slide</button>
+      <button class="tbtn" type="button" id="shows-del">Delete slide</button>
+    </div>
+    <p class="suite-label"><label for="shows-title">Slide title</label></p>
+    <input class="suite-input" id="shows-title" type="text" placeholder="The title of this slide" autocomplete="off">
+    <p class="suite-label" style="margin-top:14px"><label for="shows-body">Slide words</label></p>
+    <textarea class="suite-input" id="shows-body" rows="6" placeholder="The words this slide carries"></textarea>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="shows-present">Present</button>
+      <button class="tbtn" type="button" id="shows-save">Save on this device</button>
+    </div>
+    <p class="desk-status" id="shows-status">Not saved yet. Your show is kept only on this device.</p>
+  </section>
+
+  <section class="panel" id="panel-create" role="tabpanel" aria-labelledby="tab-create" data-panel="create" hidden>
+    <p class="suite-label">Desk Four — Create</p>
+    <h2>Create — the drawing desk</h2>
+    <p>A sheet of white paper and a pen in black, white, and grays — the Academy&rsquo;s own colors. Sketch the idea, the map, the diagram. What you draw here is yours.</p>
+    <div class="tool-row" role="toolbar" aria-label="Pen colors">
+      <button class="swatch" type="button" data-color="#000000" style="background:#000000" aria-pressed="true" aria-label="Black pen"></button>
+      <button class="swatch" type="button" data-color="#404040" style="background:#404040" aria-pressed="false" aria-label="Dark gray pen"></button>
+      <button class="swatch" type="button" data-color="#808080" style="background:#808080" aria-pressed="false" aria-label="Mid gray pen"></button>
+      <button class="swatch" type="button" data-color="#c8c8c8" style="background:#c8c8c8" aria-pressed="false" aria-label="Light gray pen"></button>
+      <button class="swatch" type="button" data-color="#ffffff" style="background:#ffffff" aria-pressed="false" aria-label="White pen"></button>
+    </div>
+    <div class="tool-row" role="toolbar" aria-label="Pen sizes">
+      <button class="tbtn" type="button" data-size="3" aria-pressed="false">Fine pen</button>
+      <button class="tbtn" type="button" data-size="8" aria-pressed="true">Pen</button>
+      <button class="tbtn" type="button" data-size="16" aria-pressed="false">Broad pen</button>
+      <button class="tbtn" type="button" id="create-eraser" aria-pressed="false">Eraser</button>
+    </div>
+    <canvas id="create-canvas" width="960" height="540" aria-label="Drawing paper"></canvas>
+    <div class="tool-row">
+      <button class="tbtn" type="button" id="create-save">Save on this device</button>
+      <button class="tbtn" type="button" id="create-download">Download as .png</button>
+      <button class="tbtn" type="button" id="create-clear">Clear</button>
+    </div>
+    <p class="desk-status" id="create-status">Not saved yet. Your drawing is kept only on this device.</p>
+  </section>
+
+  <hr class="rule">
+  <p><strong>United World Earth Academy — Learn · Write · Excel.</strong> When your work is ready, take it to the Academy and send it in under your own name.</p>
+  <p><a href="academy.html">&larr; Back to the Academy</a></p>
+
+</main>
+
+<div class="present" id="present" hidden>
+  <p class="p-count" id="present-count"></p>
+  <h2 id="present-title"></h2>
+  <p class="p-body" id="present-body"></p>
+  <div class="tool-row" style="justify-content:center">
+    <button class="tbtn" type="button" id="present-back">&larr; Back</button>
+    <button class="tbtn" type="button" id="present-next">Next &rarr;</button>
+    <button class="tbtn" type="button" id="present-close">Close</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- helpers ---------- */
+  function $(id) { return document.getElementById(id); }
+  function lsGet(key) {
+    try { var v = window.localStorage.getItem(key); return v ? JSON.parse(v) : null; }
+    catch (e) { return null; }
+  }
+  function lsSet(key, value) {
+    try { window.localStorage.setItem(key, JSON.stringify(value)); return true; }
+    catch (e) { return false; }
+  }
+  function debounce(fn, ms) {
+    var t = null;
+    return function () { if (t) { clearTimeout(t); } t = setTimeout(fn, ms); };
+  }
+  function timeNow() {
+    try { return new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); }
+    catch (e) { return ""; }
+  }
+  function savedMsg(el, ok) {
+    el.textContent = ok
+      ? "Saved on this device · " + timeNow() + ". Kept only in this browser."
+      : "This device could not save just now — use Download to keep a copy.";
+  }
+  function restoredMsg(el) {
+    el.textContent = "Restored from this device. Your work is kept only in this browser.";
+  }
+  function downloadBlob(name, blob) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 400);
+  }
+  function slug(text, fallback) {
+    var s = (text || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return s || fallback;
+  }
+  function trim(s) { return String(s == null ? "" : s).replace(/^\s+|\s+$/g, ""); }
+
+  /* ---------- dateline ---------- */
+  var dateEl = $("suite-date");
+  if (dateEl) {
+    try {
+      dateEl.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+    } catch (e) { /* the dateline simply stays blank */ }
+  }
+
+  /* ---------- desk picker ---------- */
+  var deskBtns = document.querySelectorAll(".desk-btn");
+  var panels = document.querySelectorAll("[data-panel]");
+  function openDesk(name) {
+    var i;
+    for (i = 0; i < deskBtns.length; i++) {
+      deskBtns[i].setAttribute("aria-selected", deskBtns[i].getAttribute("data-desk") === name ? "true" : "false");
+    }
+    for (i = 0; i < panels.length; i++) {
+      panels[i].hidden = panels[i].getAttribute("data-panel") !== name;
+    }
+  }
+  var d;
+  for (d = 0; d < deskBtns.length; d++) {
+    deskBtns[d].addEventListener("click", function () { openDesk(this.getAttribute("data-desk")); });
+  }
+  var hashDesk = (window.location.hash || "").replace("#", "");
+  if (hashDesk === "write" || hashDesk === "sheets" || hashDesk === "shows" || hashDesk === "create") {
+    openDesk(hashDesk);
+  }
+
+  /* ---------- WRITE ---------- */
+  var WKEY = "uwe-academy-suite-write";
+  var wTitle = $("write-title"), wBody = $("write-body"), wCount = $("write-count"), wStatus = $("write-status");
+  function writeCount() {
+    var raw = wBody.innerText || wBody.textContent || "";
+    var flat = trim(raw.replace(/\s+/g, " "));
+    var words = flat ? flat.split(" ").length : 0;
+    wCount.textContent = words + (words === 1 ? " word" : " words") + " · " + raw.length + (raw.length === 1 ? " character" : " characters");
+  }
+  function writeSave() { savedMsg(wStatus, lsSet(WKEY, { title: wTitle.value, html: wBody.innerHTML })); }
+  var writeAuto = debounce(writeSave, 700);
+  wTitle.addEventListener("input", writeAuto);
+  wBody.addEventListener("input", function () { writeCount(); writeAuto(); });
+  function fmt(id, cmd) {
+    var b = $(id);
+    b.addEventListener("mousedown", function (ev) { ev.preventDefault(); });
+    b.addEventListener("click", function () {
+      try { document.execCommand(cmd, false, null); } catch (e) { /* older browsers simply skip */ }
+      var on = false;
+      try { on = document.queryCommandState(cmd); } catch (e) { on = false; }
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      wBody.focus(); writeAuto();
+    });
+  }
+  fmt("fmt-bold", "bold");
+  fmt("fmt-italic", "italic");
+  fmt("fmt-underline", "underline");
+  $("write-save").addEventListener("click", writeSave);
+  $("write-download").addEventListener("click", function () {
+    var text = (wTitle.value ? wTitle.value + "\n\n" : "") + (wBody.innerText || wBody.textContent || "");
+    downloadBlob(slug(wTitle.value, "academy-writing") + ".txt", new Blob([text], { type: "text/plain" }));
+  });
+  $("write-clear").addEventListener("click", function () {
+    if (!window.confirm("Clear the title and the writing? This cannot be undone.")) { return; }
+    wTitle.value = ""; wBody.innerHTML = ""; writeCount(); writeSave(); wBody.focus();
+  });
+  (function () {
+    var saved = lsGet(WKEY);
+    if (saved) {
+      wTitle.value = saved.title || "";
+      wBody.innerHTML = saved.html || "";
+      restoredMsg(wStatus);
+    }
+    writeCount();
+  })();
+
+  /* ---------- SHEETS ---------- */
+  var SKEY = "uwe-academy-suite-sheets";
+  var sTable = $("sheets-table"), sStatus = $("sheets-status");
+  var sheet = { cols: 6, rows: 8, cells: [] };
+  (function () {
+    var saved = lsGet(SKEY);
+    if (saved && saved.cells && saved.cells.length && saved.cols) {
+      sheet = saved;
+    } else {
+      var r, c, row;
+      sheet.cells = [];
+      for (r = 0; r < sheet.rows; r++) {
+        row = [];
+        for (c = 0; c < sheet.cols; c++) { row.push(""); }
+        sheet.cells.push(row);
+      }
+    }
+  })();
+  function escapeAttr(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  }
+  function sheetTotals() {
+    var totals = [], r, c, v, sum, count;
+    for (c = 0; c < sheet.cols; c++) {
+      sum = 0; count = 0;
+      for (r = 0; r < sheet.rows; r++) {
+        v = trim(sheet.cells[r][c]);
+        if (v !== "" && !isNaN(Number(v))) { sum += Number(v); count++; }
+      }
+      totals.push(count ? String(parseFloat(sum.toFixed(2))) : "—");
+    }
+    return totals;
+  }
+  function renderSheet() {
+    var r, c, html = "", totals = sheetTotals();
+    for (r = 0; r < sheet.rows; r++) {
+      html += "<tr><td class=\"gutter\">" + (r + 1) + "</td>";
+      for (c = 0; c < sheet.cols; c++) {
+        html += "<td><input type=\"text\" data-r=\"" + r + "\" data-c=\"" + c + "\" value=\"" + escapeAttr(sheet.cells[r][c]) + "\" aria-label=\"Row " + (r + 1) + ", column " + (c + 1) + "\"></td>";
+      }
+      html += "</tr>";
+    }
+    html += "<tr class=\"total\"><td class=\"gutter\">TOTAL</td>";
+    for (c = 0; c < sheet.cols; c++) { html += "<td>" + totals[c] + "</td>"; }
+    html += "</tr>";
+    sTable.innerHTML = html;
+  }
+  function sheetSave() { savedMsg(sStatus, lsSet(SKEY, sheet)); }
+  var sheetAuto = debounce(sheetSave, 700);
+  sTable.addEventListener("input", function (ev) {
+    var t = ev.target;
+    if (!t || t.tagName !== "INPUT") { return; }
+    var r = parseInt(t.getAttribute("data-r"), 10), c = parseInt(t.getAttribute("data-c"), 10);
+    if (sheet.cells[r]) { sheet.cells[r][c] = t.value; }
+    var totals = sheetTotals();
+    var totalRow = sTable.querySelector("tr.total");
+    if (totalRow) {
+      for (var i = 0; i < sheet.cols; i++) { totalRow.children[i + 1].textContent = totals[i]; }
+    }
+    sheetAuto();
+  });
+  $("sheets-add-row").addEventListener("click", function () {
+    if (sheet.rows >= 60) { return; }
+    var row = [], c;
+    for (c = 0; c < sheet.cols; c++) { row.push(""); }
+    sheet.cells.push(row); sheet.rows++;
+    renderSheet(); sheetSave();
+  });
+  $("sheets-del-row").addEventListener("click", function () {
+    if (sheet.rows <= 1) { return; }
+    sheet.cells.pop(); sheet.rows--;
+    renderSheet(); sheetSave();
+  });
+  $("sheets-add-col").addEventListener("click", function () {
+    if (sheet.cols >= 12) { return; }
+    var r;
+    for (r = 0; r < sheet.rows; r++) { sheet.cells[r].push(""); }
+    sheet.cols++;
+    renderSheet(); sheetSave();
+  });
+  $("sheets-del-col").addEventListener("click", function () {
+    if (sheet.cols <= 1) { return; }
+    var r;
+    for (r = 0; r < sheet.rows; r++) { sheet.cells[r].pop(); }
+    sheet.cols--;
+    renderSheet(); sheetSave();
+  });
+  $("sheets-save").addEventListener("click", sheetSave);
+  $("sheets-download").addEventListener("click", function () {
+    function csvCell(v) {
+      v = String(v == null ? "" : v);
+      return /[",\n]/.test(v) ? "\"" + v.replace(/"/g, "\"\"") + "\"" : v;
+    }
+    var lines = [], r, c, line;
+    for (r = 0; r < sheet.rows; r++) {
+      line = [];
+      for (c = 0; c < sheet.cols; c++) { line.push(csvCell(sheet.cells[r][c])); }
+      lines.push(line.join(","));
+    }
+    downloadBlob("academy-sheet.csv", new Blob([lines.join("\n")], { type: "text/csv" }));
+  });
+  if (lsGet(SKEY)) { restoredMsg(sStatus); }
+  renderSheet();
+
+  /* ---------- SHOWS ---------- */
+  var HKEY = "uwe-academy-suite-shows";
+  var hList = $("shows-list"), hTitle = $("shows-title"), hBody = $("shows-body"), hStatus = $("shows-status");
+  var show = { slides: [{ title: "", body: "" }], current: 0 };
+  (function () {
+    var saved = lsGet(HKEY);
+    if (saved && saved.slides && saved.slides.length) {
+      show = saved;
+      if (typeof show.current !== "number" || show.current < 0 || show.current >= show.slides.length) { show.current = 0; }
+    }
+  })();
+  function showSave() { savedMsg(hStatus, lsSet(HKEY, show)); }
+  var showAuto = debounce(showSave, 700);
+  function renderShowList() {
+    hList.innerHTML = "";
+    show.slides.forEach(function (s, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "slide-chip";
+      b.setAttribute("aria-pressed", i === show.current ? "true" : "false");
+      b.textContent = "Slide " + (i + 1) + (s.title ? " — " + s.title : "");
+      b.addEventListener("click", function () { selectSlide(i); });
+      hList.appendChild(b);
+    });
+  }
+  function selectSlide(i) {
+    show.current = i;
+    hTitle.value = show.slides[i].title || "";
+    hBody.value = show.slides[i].body || "";
+    renderShowList();
+  }
+  hTitle.addEventListener("input", function () {
+    show.slides[show.current].title = hTitle.value;
+    renderShowList(); showAuto();
+  });
+  hBody.addEventListener("input", function () {
+    show.slides[show.current].body = hBody.value;
+    showAuto();
+  });
+  $("shows-add").addEventListener("click", function () {
+    if (show.slides.length >= 30) { return; }
+    show.slides.push({ title: "", body: "" });
+    selectSlide(show.slides.length - 1);
+    showSave(); hTitle.focus();
+  });
+  $("shows-del").addEventListener("click", function () {
+    if (show.slides.length <= 1) { return; }
+    var s = show.slides[show.current];
+    if ((s.title || s.body) && !window.confirm("Delete this slide? This cannot be undone.")) { return; }
+    show.slides.splice(show.current, 1);
+    selectSlide(Math.min(show.current, show.slides.length - 1));
+    showSave();
+  });
+  $("shows-save").addEventListener("click", showSave);
+  if (lsGet(HKEY)) { restoredMsg(hStatus); }
+  selectSlide(show.current);
+
+  /* present mode */
+  var present = $("present"), pTitle = $("present-title"), pBody = $("present-body"), pCount = $("present-count");
+  var pIndex = 0, inFull = false;
+  function paintPresent() {
+    var s = show.slides[pIndex];
+    pTitle.textContent = (s && s.title) || "Untitled slide";
+    pBody.textContent = (s && s.body) || "";
+    pCount.textContent = "Slide " + (pIndex + 1) + " of " + show.slides.length;
+  }
+  function openPresent() {
+    pIndex = show.current;
+    present.hidden = false;
+    paintPresent();
+    if (present.requestFullscreen) {
+      try {
+        var p = present.requestFullscreen();
+        if (p && p.catch) { p.catch(function () { /* overlay still shows without fullscreen */ }); }
+      } catch (e) { /* overlay still shows without fullscreen */ }
+    }
+  }
+  function closePresent() {
+    present.hidden = true;
+    if (document.fullscreenElement) { document.exitFullscreen(); }
+  }
+  $("shows-present").addEventListener("click", openPresent);
+  $("present-close").addEventListener("click", closePresent);
+  $("present-next").addEventListener("click", function () {
+    if (pIndex < show.slides.length - 1) { pIndex++; paintPresent(); }
+  });
+  $("present-back").addEventListener("click", function () {
+    if (pIndex > 0) { pIndex--; paintPresent(); }
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (present.hidden) { return; }
+    if (ev.key === "ArrowRight") { if (pIndex < show.slides.length - 1) { pIndex++; paintPresent(); } }
+    if (ev.key === "ArrowLeft") { if (pIndex > 0) { pIndex--; paintPresent(); } }
+    if (ev.key === "Escape") { closePresent(); }
+  });
+  document.addEventListener("fullscreenchange", function () {
+    if (document.fullscreenElement) { inFull = true; }
+    else if (inFull) { inFull = false; present.hidden = true; }
+  });
+
+  /* ---------- CREATE ---------- */
+  var CKEY = "uwe-academy-suite-create";
+  var canvas = $("create-canvas"), cStatus = $("create-status");
+  var ctx = canvas.getContext("2d");
+  var pen = { color: "#000000", size: 8, eraser: false, drawing: false, lastX: 0, lastY: 0 };
+  function paper() {
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  }
+  function createSave() {
+    var ok = false;
+    try {
+      window.localStorage.setItem(CKEY, JSON.stringify({ img: canvas.toDataURL("image/png") }));
+      ok = true;
+    } catch (e) { ok = false; }
+    if (ok) { savedMsg(cStatus, true); }
+    else { cStatus.textContent = "This drawing is too large to save on this device — use Download to keep it as a .png file."; }
+  }
+  var createAuto = debounce(createSave, 800);
+  paper();
+  (function () {
+    var saved = lsGet(CKEY);
+    if (saved && saved.img) {
+      var img = new Image();
+      img.onload = function () {
+        ctx.drawImage(img, 0, 0);
+        restoredMsg(cStatus);
+      };
+      img.src = saved.img;
+    }
+  })();
+  function penColor() { return pen.eraser ? "#ffffff" : pen.color; }
+  function canvasPos(ev) {
+    var rect = canvas.getBoundingClientRect();
+    return {
+      x: (ev.clientX - rect.left) * canvas.width / rect.width,
+      y: (ev.clientY - rect.top) * canvas.height / rect.height
+    };
+  }
+  canvas.addEventListener("pointerdown", function (ev) {
+    ev.preventDefault();
+    try { canvas.setPointerCapture(ev.pointerId); } catch (e) { /* drawing still works */ }
+    var p = canvasPos(ev);
+    pen.drawing = true; pen.lastX = p.x; pen.lastY = p.y;
+    ctx.fillStyle = penColor();
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, pen.size / 2, 0, Math.PI * 2);
+    ctx.fill();
+  });
+  canvas.addEventListener("pointermove", function (ev) {
+    if (!pen.drawing) { return; }
+    var p = canvasPos(ev);
+    ctx.strokeStyle = penColor();
+    ctx.lineWidth = pen.size;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(pen.lastX, pen.lastY);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+    pen.lastX = p.x; pen.lastY = p.y;
+  });
+  function endStroke() {
+    if (pen.drawing) { pen.drawing = false; createAuto(); }
+  }
+  canvas.addEventListener("pointerup", endStroke);
+  canvas.addEventListener("pointercancel", endStroke);
+  var swatches = document.querySelectorAll(".swatch");
+  var sw;
+  for (sw = 0; sw < swatches.length; sw++) {
+    swatches[sw].addEventListener("click", function () {
+      pen.color = this.getAttribute("data-color");
+      pen.eraser = false;
+      $("create-eraser").setAttribute("aria-pressed", "false");
+      for (var i = 0; i < swatches.length; i++) {
+        swatches[i].setAttribute("aria-pressed", swatches[i] === this ? "true" : "false");
+      }
+    });
+  }
+  var sizeBtns = document.querySelectorAll("[data-size]");
+  var sz;
+  for (sz = 0; sz < sizeBtns.length; sz++) {
+    sizeBtns[sz].addEventListener("click", function () {
+      pen.size = parseInt(this.getAttribute("data-size"), 10);
+      for (var i = 0; i < sizeBtns.length; i++) {
+        sizeBtns[i].setAttribute("aria-pressed", sizeBtns[i] === this ? "true" : "false");
+      }
+    });
+  }
+  $("create-eraser").addEventListener("click", function () {
+    pen.eraser = !pen.eraser;
+    this.setAttribute("aria-pressed", pen.eraser ? "true" : "false");
+  });
+  $("create-save").addEventListener("click", createSave);
+  $("create-download").addEventListener("click", function () {
+    var a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = "academy-drawing.png";
+    document.body.appendChild(a); a.click();
+    document.body.removeChild(a);
+  });
+  $("create-clear").addEventListener("click", function () {
+    if (!window.confirm("Clear the drawing paper? This cannot be undone.")) { return; }
+    paper(); createSave();
+  });
+})();
+</script>
+<script src="assets/magic-assistant.js" defer></script>
+</body>
+</html>
