@@ -47,6 +47,8 @@
     font-size:12px;letter-spacing:.08em;text-transform:none;color:var(--ink-soft);
   }
   .netbar .nb-right{margin-left:auto;display:flex;align-items:center}
+  .netbar .nb-paper{color:var(--ink);text-decoration:none;letter-spacing:.26em;margin-right:16px;white-space:nowrap}
+  .netbar .nb-paper:hover{text-decoration:underline}
   .onair{
     display:inline-flex;align-items:center;gap:8px;
     border:1px solid var(--ink);color:var(--ink);
@@ -152,7 +154,7 @@
 <div class="netbar">
   <span class="nb-brand"><img class="nb-emblem" src="assets/logo-emblem.webp" alt="" width="26" height="26">UNITED WORLD EARTH</span>
   <span class="nb-clock" id="net-clock">Central Time</span>
-  <span class="nb-right"><span class="onair"><span class="dot" aria-hidden="true"></span>ON AIR</span></span>
+  <span class="nb-right"><a class="nb-paper" href="newspaper.html">📰 THE DAILY PAPER</a><span class="onair"><span class="dot" aria-hidden="true"></span>ON AIR</span></span>
 </div>
 <div class="ticker" id="news-ticker">
   <span class="tk-label">Latest</span>
