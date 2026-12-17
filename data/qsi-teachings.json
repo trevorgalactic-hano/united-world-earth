@@ -1,0 +1,78 @@
+{
+  "teachings": [
+    {
+      "id": "klyvaria-population",
+      "patterns": [
+        "population of klyvaria",
+        "klyvaria population",
+        "how many people live in klyvaria"
+      ],
+      "answer": "The record does not hold a population for Klyvaria, and it holds no such place at all. Klyvaria was the stand-in question for the Rung 2 proof run on December 16, 2026 -- an invented name, used because the record does not hold it in any form. No count of its people exists to give, and the engine will not invent one.",
+      "sources": [
+        {
+          "name": "The house record -- the Enchanted News Network feed and the Positive Wire, United World Earth",
+          "url": "https://unitedworldearth.com/data/news.json"
+        }
+      ]
+    },
+    {
+      "id": "mars-city-population",
+      "patterns": [
+        "population of mars city",
+        "mars city population",
+        "how many people live in mars city",
+        "people in mars city",
+        "residents of mars city"
+      ],
+      "answer": "The record does not hold a population for Mars City, and it holds no such city at all. The house record -- the Enchanted News Network feed and the Positive Wire -- reports on the Earth it covers; no city named Mars City appears anywhere in it, and no count of its people exists to give. The engine will not invent one. If the record ever comes to hold such a city, the Desk will answer from the record then.",
+      "sources": [
+        {
+          "name": "The house record -- the Enchanted News Network feed and the Positive Wire, United World Earth",
+          "url": "https://unitedworldearth.com/data/news.json"
+        }
+      ]
+    },
+    {
+      "id": "academy-dripping-faucet",
+      "patterns": [
+        "cartridge do in a dripping faucet",
+        "dripping faucet cartridge",
+        "worn washer or cartridge"
+      ],
+      "answer": "In Chuck Nelson's third lesson, 'A Dripping Faucet: Small Leaks and Steady Hands,' the teaching is that a drip usually begins with a worn washer or a worn cartridge: find where the drip begins, shut off the water with confidence, and the worn washer or cartridge is usually the whole story. The lesson belongs to his Academy course 'Advice from Grandfather: Fix What's in Front of You.' Its full text is still in preparation; this teaching is drawn from the course paper's outline, in the paper Trevor approved.",
+      "sources": [
+        {
+          "name": "Advice from Grandfather: Fix What's in Front of You -- Chuck Nelson, United World Earth Academy (accepted paper, course outline, Lesson 3)",
+          "url": "https://unitedworldearth.com/courses.html"
+        }
+      ]
+    },
+    {
+      "id": "academy-bioavailability-measure",
+      "patterns": [
+        "bioavailability measure",
+        "bioavailability",
+        "percentage of the dose"
+      ],
+      "answer": "In Grace Nelson's Lesson 2, 'How the Body Uses Medicine: A Plain Guide,' from the Academy course 'Medicine Works: How Treatments Help Families Heal': It varies with the route of administration and with the medicine's own properties. Pharmacologists measure this with a careful number called bioavailability, which is the percentage of the dose given that actually gets into the blood.",
+      "sources": [
+        {
+          "name": "Medicine Works: How Treatments Help Families Heal -- Grace Nelson, United World Earth Academy (accepted paper)",
+          "url": "https://unitedworldearth.com/courses.html"
+        },
+        {
+          "name": "National Institute of General Medical Sciences, National Institutes of Health, \"What Happens to Medicine in Your Body?\"",
+          "url": "https://nigms.nih.gov/biobeat/2023/09/what-happens-to-medicine-in-your-body"
+        },
+        {
+          "name": "StatPearls, \"Drug Elimination,\" NCBI Bookshelf, National Library of Medicine",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK547662/"
+        },
+        {
+          "name": "Centers for Disease Control and Prevention, \"Medication Safety and Your Health\"",
+          "url": "https://www.cdc.gov/medication-safety/about/index.html"
+        }
+      ]
+    }
+  ]
+}
