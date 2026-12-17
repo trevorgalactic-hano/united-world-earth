@@ -300,6 +300,44 @@
           "url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
         }
       ]
+    },
+    {
+      "id": "research-population-france",
+      "kind": "research-auto",
+      "patterns": [
+        "population of france",
+        "population france"
+      ],
+      "answer": "France is home to about 68.6 million people. France's own statistics office, INSEE, put the total population at 68.6 million on 1 January 2025, with about 66.4 million in metropolitan France and about 2.3 million in the overseas departments. The CIA World Factbook's 2025 estimate of 68,512,806 and the German Federal Statistical Office profile for France, which lists about 68.7 million for 2025, land in the same place. No one counts every person one by one; these figures are careful estimates built from censuses and registers, so they agree closely rather than exactly.",
+      "sources": [
+        {
+          "name": "INSEE, France's National Statistics Institute (National Institute of Statistics and Economic Studies), \"Demographic Balance 2024\"",
+          "url": "https://www.insee.fr/fr/statistiques/8327319"
+        },
+        {
+          "name": "CIA World Factbook — France",
+          "url": "https://www.cia.gov/the-world-factbook/countries/france/"
+        },
+        {
+          "name": "Destatis, Federal Statistical Office of Germany (National Statistics Office), \"Basic Indicators: France\"",
+          "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Country/Europe/FR.html"
+        }
+      ],
+      "lane": "auto",
+      "trusted_sources": [
+        {
+          "name": "INSEE, France's National Statistics Institute (National Institute of Statistics and Economic Studies), \"Demographic Balance 2024\"",
+          "url": "https://www.insee.fr/fr/statistiques/8327319"
+        },
+        {
+          "name": "CIA World Factbook — France",
+          "url": "https://www.cia.gov/the-world-factbook/countries/france/"
+        },
+        {
+          "name": "Destatis, Federal Statistical Office of Germany (National Statistics Office), \"Basic Indicators: France\"",
+          "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Country/Europe/FR.html"
+        }
+      ]
     }
   ]
 }
