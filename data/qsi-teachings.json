@@ -229,6 +229,66 @@
           "url": "https://en.wikipedia.org/wiki/Pacific_Ocean"
         }
       ]
+    },
+    {
+      "id": "research-temperature-water-boil",
+      "kind": "research-auto",
+      "patterns": [
+        "temperature does water boil",
+        "temperature water boil"
+      ],
+      "answer": "Water boils at 100 degrees Celsius — 212 degrees Fahrenheit — at standard atmospheric pressure, the pressure of the air at sea level. That is the temperature at which heated water turns to vapor. Where the pressure is lower, high on a mountain, water boils at a lower temperature.",
+      "sources": [
+        {
+          "name": "National Institute of Standards and Technology (NIST), \"SI Units – Temperature\"",
+          "url": "https://www.nist.gov/pml/owm/si-units-temperature"
+        },
+        {
+          "name": "NASA, \"Phases of Matter\"",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/phases-of-matter/"
+        }
+      ],
+      "lane": "auto",
+      "trusted_sources": [
+        {
+          "name": "National Institute of Standards and Technology (NIST), \"SI Units – Temperature\"",
+          "url": "https://www.nist.gov/pml/owm/si-units-temperature"
+        },
+        {
+          "name": "NASA, \"Phases of Matter\"",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/phases-of-matter/"
+        }
+      ]
+    },
+    {
+      "id": "research-tallest-mountain-earth",
+      "kind": "research-auto",
+      "patterns": [
+        "tallest mountain on earth",
+        "tallest mountain earth"
+      ],
+      "answer": "Mount Everest, on the border between Nepal and Tibet, is the tallest mountain on Earth measured above sea level: its summit stands 8,848 meters (29,029 feet) above the sea. One honest footnote: measured from its base on the ocean floor rather than from sea level, Hawaii's Mauna Kea rises farther, more than 10,210 meters from base to peak, so the title depends on where the measuring starts — and above sea level it belongs to Everest.",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory, \"Close-Up of Mount Everest\"",
+          "url": "https://science.nasa.gov/earth/earth-observatory/close-up-of-mount-everest-149632"
+        },
+        {
+          "name": "NOAA Ocean Service, \"What is the highest point on Earth as measured from Earth's center?\"",
+          "url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+        }
+      ],
+      "lane": "auto",
+      "trusted_sources": [
+        {
+          "name": "NASA Earth Observatory, \"Close-Up of Mount Everest\"",
+          "url": "https://science.nasa.gov/earth/earth-observatory/close-up-of-mount-everest-149632"
+        },
+        {
+          "name": "NOAA Ocean Service, \"What is the highest point on Earth as measured from Earth's center?\"",
+          "url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+        }
+      ]
     }
   ]
 }
