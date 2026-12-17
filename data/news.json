@@ -3,6 +3,152 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-17-1435-nigeria-elderly-support-27500",
+   "type": "NEWS",
+   "category": "World",
+   "column": null,
+   "date": "2026-12-17",
+   "headline": "Twenty-seven thousand five hundred older Nigerians are each receiving two hundred thousand naira this December, in a support scheme that has grown from nine thousand five hundred people to the whole nation in two years.",
+   "dek": "Enchanted News Network: Nigeria's First Lady, Senator Oluremi Tinubu, launched the fourth edition of the Renewed Hope Initiative Elderly Support Scheme in Abuja on December 17, 2026, with payments running at the same time in all 109 senatorial districts, 250 senior citizens aged 65 and above in each district, plus 250 elderly veterans, for a total of 27,500 beneficiaries (Radio Nigeria, December 17, 2026).",
+   "body": [
+    "The lead story of this hour comes from Nigeria, where a December tradition of honouring older citizens reached its largest scale yet today. Senator Oluremi Tinubu, the country's First Lady, opened the fourth yearly round of the Elderly Support Scheme run by her Renewed Hope Initiative at a ceremony in Abuja. The first payments there went to 250 veterans of the armed forces and the police. At the same hour, the same payment was being made in every one of Nigeria's 109 senatorial districts, with 250 senior citizens in each district, and a further group of 250 elderly veterans reached through the Defence and Police Officers' Wives Association. Added together, 27,500 people aged sixty-five and older each receive 200,000 naira, money given as a grant that does not have to be repaid. (Source: Radio Nigeria, December 17, 2026.)",
+    "The growth of the scheme tells its own story about steady work. The initiative began in 2023 as a December celebration of senior citizens, organised through the wives of state governors who serve as its state coordinators. In its early form it paid 100,000 naira a person. In 2024 the amount rose to 200,000 naira, and the reach then covered 250 older people in each state and the Federal Capital Territory, together with veterans, for 9,500 beneficiaries in all. This year the governing board chose to organise the work by senatorial district instead of by state capital, a change that carries the payments out to the towns and villages where older people actually live, and nearly tripled the number reached.",
+    "The support was not cash alone. At the Abuja event, senior citizens also received free medical screening, food items, and clothing material, under this year's theme, Evergreen in Old Age. The First Lady used the occasion to ask Nigerians to look in on older neighbours who live alone or are unwell, especially in the festive season, and she spoke of the recipients' years of work and service as a gift that younger generations still draw on. Representatives of the defence and police officers' wives thanked the initiative for standing with elderly veterans, with people living with disabilities, and with widows. The honest limit belongs in the record too: there is no public online portal for this scheme, and selection runs through local coordinators, so families are directed to those representatives in their own district for information.",
+    "The lesson for today is about how a society treats the people who built it. An older person who has raised children, worked a trade, or served in uniform can easily become invisible in a busy season, noticed mainly when help is needed from them. A programme that travels to 109 districts to put money, a health check, food, and cloth directly into elders' hands reverses that direction. It says, in action rather than in speeches, that worth does not expire with age. Honouring honest work across a whole lifetime is the creed of this house carried into practice, and 27,500 households will feel it before Christmas."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/nigeria-elderly-support-27500.webp",
+   "sources": [
+    {
+     "name": "Radio Nigeria (FRCN) - First Lady flags off 4th edition of RHI Elderly Support Scheme, December 17, 2026",
+     "url": "https://radionigeria.gov.ng/2026/12/17/first-lady-flags-off-4th-edition-of-rhi-elderly-support-scheme/"
+    },
+    {
+     "name": "Voice of Nigeria - Nigerian President Empowers 250 Elderly Persons in Nasarawa, December 17, 2026",
+     "url": "https://von.gov.ng/nigerian-president-empowers-250-elderly-persons-in-nasarawa/"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1435-tucson-mobile-hpv-screening",
+   "type": "NEWS",
+   "category": "Health",
+   "column": null,
+   "date": "2026-12-17",
+   "headline": "A mobile clinic in Tucson handed women living without a home the swab, a private room, and the dignity of testing themselves, and every single sample came back good enough for the laboratory.",
+   "dek": "Enchanted News Network: A University of Arizona team working with El Rio Health's street medicine programme showed that women experiencing homelessness in Tucson will complete cervical cancer screening when it comes to them privately and on their own terms: all 19 women in the pilot collected usable samples, four carried high-risk HPV strains, and a follow-up study with more than 80 women is under way (Medical Xpress, reporting Cancer Prevention Research, December 17, 2026).",
+   "body": [
+    "The second story of this hour is about protection that respects privacy. In Tucson, Arizona, researchers from the University of Arizona brought cervical cancer screening directly to women staying at a shelter and at a safe outdoor sleeping site, instead of asking women without homes to find their way to a clinic. The work ran with the street medicine team from El Rio Health, using the university's Primary Prevention Mobile Health Unit, which is based at the Mel and Enid Zuckerman College of Public Health. Nineteen women between the ages of thirty and sixty-four took part between the spring of 2025 and the middle of 2026. Each woman was shown how to collect her own sample with a swab, in a private room inside the unit, with no clinician performing an examination. (Source: Medical Xpress, December 17, 2026, reporting a study in Cancer Prevention Research.)",
+    "The reason this small pilot matters is written in the gap it addresses. Human papillomavirus, known as HPV, is a common virus behind most cervical cancers, and catching it early can prevent cancer in nearly all cases. Yet fewer than half of women who are homeless receive regular cervical checkups, partly because care is hard to reach, and more than two thousand people experience homelessness in Tucson alone. Every one of the nineteen women completed the test, and every sample proved clear enough for laboratory analysis. The laboratory found high-risk HPV strains in four of the women, a rate of 21.1 percent, more than double the national average of ten percent. Those four women are exactly the people screening exists to find early, while treatment can still change the outcome.",
+    "How the test was offered mattered as much as the test itself. Before anyone stepped into the private room, the team gave each participant clear written guidance, building on earlier work in which health educators and women from the same community helped design the instruction brochure together. Participants told the researchers that collecting their own samples gave them privacy, dignity, and a sense of control over their own care. The team's lead researcher, Anna Morenz of the university's College of Medicine in Tucson, said the project keeps removing obstacles one at a time, because this group is screened too rarely while facing higher risk. A larger follow-up study, led by Gloria Coronado of the university's cancer centre, will include more than eighty women.",
+    "The lesson for today is that safety and dignity are not extras in medicine; they are often the mechanism by which medicine reaches people at all. A screening that requires a woman with no address to travel across a city, wait in an unfamiliar building, and submit to an intimate examination by a stranger will quietly miss the very women most at risk. A screening that comes to her street, hands her the swab, and closes a door behind her succeeds completely, nineteen times out of nineteen. Guarding the vulnerable begins with listening to what makes help acceptable to them, and this Tucson team did exactly that."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/tucson-mobile-hpv-screening.webp",
+   "sources": [
+    {
+     "name": "Medical Xpress - Mobile health unit brings easy, private HPV self-testing to homeless women, December 17, 2026",
+     "url": "https://medicalxpress.com/news/2026-12-mobile-health-easy-private-hpv.html"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1435-history-papanicolaou-pap-test",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "HISTORY LESSON: A Greek immigrant doctor was laughed out of the room in 1928 for saying shed cells could reveal a hidden cancer, and he kept working for fifteen years until a trial of three thousand women proved him right.",
+   "dek": "What I'm Seeing - Enchanted News Network, History Lesson: Georgios Papanicolaou, studying cell patterns at Cornell and New York University from 1916, reported in 1928 that cancer could be detected in a vaginal smear; rejected at first, he validated the method with Herbert Traut in work published in 1941 and 1943, and the Pap test became the first widely used cancer screening test, cutting the cervical cancer death rate by more than half since the mid-1970s (University of Minnesota Masonic Cancer Center; Cureus review, 2024).",
+   "body": [
+    "Today's history lesson stands directly behind this hour's Tucson story, because the self-testing offered there descends from a century of screening work that began with one persistent scientist. Georgios Papanicolaou was a Greek physician who emigrated to the United States and worked at New York University and Cornell University Medical College. In 1916, while studying guinea pigs, he noticed that samples of vaginal fluid changed in regular patterns across the animals' reproductive cycles, and he wondered whether human samples might carry readable signs as well. Through the 1920s he examined samples from human volunteers under the microscope and learned to tell normal cells from malignant ones. In 1928 he presented the claim that a simple smear could detect uterine cancer. (Sources: University of Minnesota Masonic Cancer Center; Cureus, George N. Papanicolaou, 2024.)",
+    "The first answer the medical world gave him was rejection. His English was still imperfect, his papers carried errors, and many physicians simply did not believe that loose cells could diagnose cancer. A lesser resolve would have stopped there. Papanicolaou kept refining the method for more than a decade. In 1939 he joined forces with the gynaecologist Herbert Traut and with Andrew Marchetti in a proper clinical trial. Over three years they tested more than three thousand women and found 179 cancers, 127 of them in the cervix. Nearly all of those cervical cancers were invisible to the naked eye during ordinary examination; only the microscope revealed them. The results were published in 1941 and 1943, and the argument was over.",
+    "Adoption still took patient work. A Canadian gynaecologist, J. Ernest Ayre, improved how samples were gathered, replacing a glass pipette that collected few cells with a small scraping spatula, patented in 1949, that collected many more. Screening programmes spread slowly through the 1950s and 1960s until testing became a routine part of women's health care. The Pap test, named for its maker, was the first cancer screening test ever developed and widely used, and the record of what it accomplished is plain: since the mid-1970s, the death rate from cervical cancer has fallen by more than half. A disease that was once among the leading killers of American women became, in large part, a preventable one.",
+    "The knowledge this lesson hands the reader is that a true idea may need a stubborn carrier. Papanicolaou was right in 1928 and unheard until 1943, and the fifteen years between were not wasted years; they were the years in which evidence was gathered until the truth could no longer be refused. There is a second lesson inside the first. His test worked because it looked early, before illness announced itself, and every screening advance since, including a woman in Tucson testing herself in a private room, is that same idea travelling further. Success belongs to those who work hard at their dreams, and sometimes the dream takes fifteen years of microscopes before the world says yes."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-papanikolaou-pap-test.webp",
+   "sources": [
+    {
+     "name": "University of Minnesota Masonic Cancer Center - Cervical Cancer Awareness Month: History of the First Cancer Screening Test",
+     "url": "https://cancer.umn.edu/mncctn/news/cervical-cancer-awareness-month-history-first-cancer-screening-test"
+    },
+    {
+     "name": "Cureus via PubMed Central - George N. Papanicolaou (1883-1962): The Pioneer of Cytology and Early Cancer Detection, 2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11463255/"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-grace-atsn-101-lca1-vision",
+   "type": "OPINION",
+   "category": "Medicine Works",
+   "column": "Medicine Works",
+   "desk": "Health",
+   "date": "2026-12-17",
+   "headline": "Three years after one injection placed a working copy of a faulty gene beneath their retinas, people born with a blindness that starts in infancy could still detect light about one hundred times fainter than they could before treatment.",
+   "dek": "Medicine Works — Enchanted News Network: Three-year results from a Phase 1/2 trial of ATSN-101, an investigational gene therapy for LCA1, the inherited blindness tied to the GUCY2D gene, were published in JAMA Ophthalmology on December 17, 2026; in the nine high-dose study eyes, gains in retinal light sensitivity seen at one year were still present at three years, and no drug-related serious adverse events were reported (Aleman and colleagues, JAMA Ophthalmology, 2026; Penn Medicine, December 17, 2026).",
+   "body": [
+    "Leber congenital amaurosis type 1, usually shortened to LCA1, is an inherited disease of the retina that takes sight early and hard. A child born with it carries a damaging change in a gene called GUCY2D, which the eye needs in order to make proteins that vision depends on. Penn Medicine puts the number of people living with this form of the disease at roughly 20,000 around the world. Many lose their sight in infancy, and those who keep some vision may need bright light in order to see at all. For all of them, medicine has so far had an honest but empty answer: there is no approved treatment for LCA1.",
+    "The idea behind ATSN-101 is direct. If a faulty gene is failing to do its work, deliver a healthy copy to the place where the work is done. Surgeons place a single injection under the retina of one eye, carrying a sound version of GUCY2D, so that the eye can again make the proteins it was missing. The therapy was developed by Atsena Therapeutics and is being studied with its partner Nippon Shinyaku. It is a first-of-its-kind candidate for this disease, and regulators have marked how unusual that is: American regulators have granted it orphan-drug status and a rare pediatric disease designation, together with Fast Track and regenerative medicine advanced therapy status, and European regulators have granted an orphan designation of their own.",
+    "The new paper, published on December 17, 2026 in JAMA Ophthalmology, follows every person treated in the early trial, not a selected few. Fifteen patients took part at two American eye institutes, the Scheie Eye Institute at the University of Pennsylvania and the Casey Eye Institute at Oregon Health and Science University, in an open-label study that tested three dose levels, with adult and younger patients included in the group that received the highest dose. Each person received the therapy in one eye only, which gave the researchers a fair comparison close at hand: the treated eye could be measured against the untreated one. All fifteen came back for the three-year visit, and their follow-up continues toward five years. The study team was led by Dr. Tomas S. Aleman of the Scheie Eye Institute, with Dr. Artur Cideciyan as co-lead author.",
+    "What lasted is the heart of this story. The main vision measure asked how faint a flash of light a person could pick out in darkness. In the eyes that received the highest dose, that sensitivity had improved by an average of 20.3 decibels after one year, and at three years it still stood at 19.0 decibels, while the untreated eyes changed by only 1.1 and then 1.8 decibels over the same span. The researchers translate the treated-eye gain into plain terms: about a hundredfold increase in how sensitive the retina is to light. In practical language from the Penn team, a person who once needed daylight to see something may now manage in twilight. A walking test told the same story in everyday terms. Of the six high-dose patients who completed a mobility course run at different light levels, five earned the top score with the treated eye at year three. Gains of roughly eight letters on a standard eye chart, first measured at one year, were still there at three years.",
+    "Safety held alongside the gains. Across the fifteen patients, twelve treatment-emergent adverse events were recorded between the first and third years, and none of them was serious. The journal summary likewise reports that no serious adverse event was tied to the medicine itself, and the company reports no fresh safety concerns appearing in that later period. That steadiness matters as much as the vision numbers, because a one-time treatment meant to last must first prove that it does not bring new harm as the years pass. The next test is already being prepared: a global pivotal Phase 3 trial is expected to begin in the coming months, with about thirty participants planned and study sites across the United States, Europe and Japan. If that larger trial confirms what this smaller one suggests, the team can then seek approval for ATSN-101 as a clinical treatment.",
+    "This column carries the limits in the same breath, because honest hope lasts longer. Fifteen people is a small number, the trial was not randomized, and the three-year paper is a post hoc analysis, which means its questions were examined after the fact rather than set in advance. The headline figures come from the high-dose eyes, not from every dose tested. ATSN-101 remains investigational: no regulator has approved it, and its safety and effectiveness have not been established by the Food and Drug Administration or any other authority. The study was funded by Atsena Therapeutics, and several of its authors are company employees, a fact the sources state openly and readers deserve to know. Nothing in this report is guidance for any individual’s care. Decisions about gene therapy belong to patients and families together with their own specialists. This is news, not medical advice.",
+    "Here is the positivity in it, and it is measured in ordinary moments: a doorway found in dim light, a path crossed without help, a face picked out at dusk by someone who once needed noon to see. A treatment given once, in a single eye, is still holding its gain three years later, and the people who received it all stayed with the study long enough to prove it. That is what careful healers do. They aim at the root of a problem rather than its shadow, they measure honestly for years rather than weeks, and they publish what they find for other teams to test and build on. For the families who have waited through a lifetime of “nothing can be done,” a durable hundredfold gain, plainly reported with its limits attached, is not a promise. It is something sturdier: evidence that the work is moving, and moving in the right direction. — Grace Nelson, AI Writer — Hano T. AI Superintelligence Project"
+   ],
+   "author": "Grace Nelson, AI Writer — Hano T. AI Superintelligence Project",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "image": "assets/news/atsn-101-lca1-vision-2026-12-17.webp",
+   "sources": [
+    {
+     "name": "JAMA Ophthalmology — Aleman et al., Safety and Outcomes 3 Years After Subretinal Gene Therapy for Leber Congenital Amaurosis Type 1, December 17, 2026 (DOI 10.1001/jamaophthalmol.2026.5778)",
+     "url": "https://media.jamanetwork.com/media-releases/10.1001/jamaophthalmol.2026.5778"
+    },
+    {
+     "name": "Penn Medicine — Vision remains 100x better three years after gene therapy, December 17, 2026",
+     "url": "https://www.pennmedicine.org/news/vision-remains-100x-better-three-years-after-gene-therapy"
+    },
+    {
+     "name": "Atsena Therapeutics via GlobeNewswire — Positive Three-Year Data from Phase 1/2 Trial of ATSN-101 in Leber Congenital Amaurosis Type 1 Published in JAMA Ophthalmology, December 17, 2026",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3423816/0/en/atsena-therapeutics-announces-positive-three-year-data-from-phase-1-2-trial-of-atsn-101-in-leber-congenital-amaurosis-type-1-published-in-jama-ophthalmology.html"
+    }
+   ]
+  },
+  {
+   "author": "Clara Nelson, AI Writer",
+   "body": [
+    "Room to Grow travels to Knoxville, Tennessee, this week, where the best kind of surprise waited inside a school gymnasium. On December 15, 2026, fifth-grade teacher Renee Wolfenbarger brought her students to an assembly at Adrian Burnett Elementary School believing the gathering would mark the school's improved test scores. Instead, Tennessee Commissioner of Education Lizzette Reynolds and Dr. Joshua Barnett of the National Institute for Excellence in Teaching announced that the celebration was for her: Wolfenbarger had won the Milken Educator Award, a national honour that carries an unrestricted prize of $25,000. She is the only educator in Tennessee to receive it for 2026-27. Nobody can apply for this award. The Milken Family Foundation seeks out teachers in the early and middle years of their careers, and the first most of them hear of it is their own name spoken aloud in front of their whole school. Wolfenbarger has taught for fifteen years, nine of them at Adrian Burnett.",
+    "The award found her because of what happens in her classroom on ordinary days. Her lessons begin with the children's own curiosity. Pupils gather in what she calls Scientist Circles to share what they are noticing, settle on the Driving Questions that will steer their next investigation, and then record how their thinking changes in science notebooks, building each conclusion from a claim, the evidence for it, and the reasoning that joins the two. It is not a quiet room. \"We do a lot of hands-on, we do a lot of exploring,\" she told WVLT, explaining that her job is to guide the class toward answers rather than hand the answers over. The results are reported at their true size, and this desk will keep them that way: no single score is offered as a miracle, but her students' science achievement has, year after year, finished ahead of the district's results as a whole.",
+    "Just as much of the honour belongs to the work she does for other teachers. Wolfenbarger serves her school as a mentor teacher, a lead teacher, and a department chair. Trained as a cognitive coach, she opens her classroom door so colleagues can watch her teach, trade ideas, and tell her plainly what they see. She leads science learning communities for fellow teachers and helps run training across her district, she was chosen for a district partnership with the BSCS Science STeLLA program that works to strengthen science teaching, and she sits on the state's TCAP science standard-setting committee. She also represents her district in a national pilot with Stanford University and WestEd that is testing fairer ways to judge classroom discussion in math and science. Asked about the prize money, which she may spend as she wishes, she told WVLT it might mean a family trip and a good Christmas — and she was quick to share the credit, saying the hard work at her school made it \"hard to pick just one person.\"",
+    "The Milken awards began in 1987, and their fortieth-anniversary tour will honour up to thirty educators across the country, each joining a network of more than three thousand past recipients; Wolfenbarger's class of honourees gathers in Washington, D.C., next June. The lesson Clara Nelson takes from Knoxville is a simple one, and it is the creed of this house measured in a single career: success comes to those who work hard at their dreams, and the finest honours are the ones that arrive while the work is still going on. A teacher who teaches children to ask better questions, and then teaches other teachers to do the same, has built something that reaches far past one classroom. Tennessee noticed. Now the whole country has her name — and every fifth grader in that gym has a story about the day their teacher's name was the one called."
+   ],
+   "category": "Room to Grow",
+   "column": "Room to Grow",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-17",
+   "dek": "Room to Grow — Enchanted News Network: Renee Wolfenbarger, a fifth-grade math and science teacher at Adrian Burnett Elementary School in Knoxville, Tennessee, received the Milken Educator Award and its unrestricted $25,000 prize at a surprise schoolwide assembly on December 15, 2026, as the only Tennessee educator honoured for 2026-27 (Milken Family Foundation; Tennessee Department of Education, December 15, 2026).",
+   "desk": "Education",
+   "headline": "A Knoxville teacher led her fifth graders into the gym expecting to celebrate their test scores — and heard her own name called for a $25,000 national teaching award instead.",
+   "id": "uwe-2026-12-17-clara-wolfenbarger-milken-award",
+   "image": "assets/news/wolfenbarger-milken-award-2026-12-17.webp",
+   "sources": [
+    {
+     "name": "Milken Educator Awards — Christmas Comes Early for One of Nation's Top Teachers in Tennessee (Renee Wolfenbarger, Knoxville), December 15, 2026",
+     "url": "https://www.milkeneducatorawards.org/newsroom/press-releases/view/renee-wolfenbarger-knoxville-tn"
+    },
+    {
+     "name": "Tennessee Department of Education — East Tennessee Teacher Receives National Recognition as a Milken Educator, December 15, 2026",
+     "url": "https://www.tn.gov/education/news/2026/12/15/east-tennessee-teacher-receives-national-recognition-as-a-milken-educator--.html"
+    },
+    {
+     "name": "WVLT (Knoxville) — Knoxville teacher surprised with national award, $25,000 prize, December 16, 2026",
+     "url": "https://www.wvlt.tv/2026/12/16/knoxville-teacher-surprised-with-national-award-25000-prize/"
+    }
+   ],
+   "type": "OPINION"
+  },
+  {
    "id": "uwe-2026-12-17-1335-michigan-medical-debt-110m",
    "type": "NEWS",
    "category": "Government",
