@@ -89,7 +89,7 @@
   </section>
 
   <h2>How the Desk answers</h2>
-  <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching.</p>
+  <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching. A teaching may begin as research: when the house goes out and researches a question it could not answer, the researched answer — written in the house&rsquo;s own words, with its sources named — becomes a teaching only on approval at the same gate, and when it answers, it is labeled as research.</p>
   <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry the question&rsquo;s own distinctive words in the very fields the answer is drawn from: its headline, its summary, and its opening. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
   <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
   <p><strong>And pure reckoning:</strong> ask a question that is a computation and nothing else &mdash; a square root, a percentage, a conversion between units, the days between two dates &mdash; and the Desk works it out exactly, right here on your device, and labels the answer <strong>Computed</strong>, showing its work in one line. A value that cannot be printed exactly is printed as approximate, never as exact.</p>
@@ -120,8 +120,12 @@
  * question's distinctive terms in the fields the answer is composed
  * from, judged on the question's own terms alone), then the
  * Academy's written lessons under the same bar and floor, and
- * otherwise the honest miss. Pure functions only -- no DOM, no
- * network, no storage. The question never leaves this script.
+ * otherwise the honest miss. A teaching may be a research finding
+ * (Rung 7): an answer the house went out and researched, approved
+ * at the same gate, which answers under the label "From research,
+ * approved at the Processor gate," with its sources named. Pure
+ * functions only -- no DOM, no network, no storage. The question
+ * never leaves this script.
  *
  * The record is the news feed and the Positive Wire together,
  * normalised into one list of records exactly as the engine
@@ -1000,9 +1004,10 @@ function qsiAnswer(question, data) {
   var matched = qsiMatchTeaching(data.teachings, question);
   if (matched) {
     var t = qsiComposeTeachingAnswer(matched.teaching);
+    var isResearch = String(matched.teaching.kind || "").toLowerCase() === "research";
     return {
-      road: "teaching",
-      label: "From an approved teaching",
+      road: isResearch ? "research" : "teaching",
+      label: isResearch ? "From research, approved at the Processor gate" : "From an approved teaching",
       teaching_id: matched.teaching.id || "",
       text: t.text,
       sources: t.sources
