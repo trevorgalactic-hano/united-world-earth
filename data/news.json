@@ -3,6 +3,81 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-17-1635-co2-plastic-air",
+   "type": "NEWS",
+   "category": "World",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Scientists in Japan have pulled carbon dioxide straight out of ordinary air and turned it into a plastic that turns hard the instant something strikes it.",
+   "dek": "Enchanted News Network: A team led by Takuzo Aida at the RIKEN Center for Emergent Matter Science in Japan reported in Science on December 17, 2026, that a room-temperature mixture of an amine and a guanidine captures even the dilute carbon dioxide in ordinary air and converts it into a supramolecular plastic, one version of which stiffens sharply on sudden impact and, when recycled, keeps its captured carbon locked away as calcium carbonate (Science, Hong and colleagues, 2026; RIKEN via Phys.org, December 17, 2026).",
+   "body": [
+    "The lead story of this hour begins with the air in the room where you are reading. Carbon dioxide makes up only about 0.045 percent of that air, and for half a century chemists have wanted to build useful plastic out of it, because a material made from a waste gas would not need fresh fossil fuel for every new object. The obstacle was always the gas itself. It barely reacts with anything, so older methods forced it into plastics with heat, pressure, and special catalysts, spending much of the benefit before the material even existed, and the plastics that resulted were limited in what they could do.",
+    "The RIKEN team's answer, published in Science on December 17, works at room temperature and asks for none of that force. Two families of compounds, amines and guanidines, are mixed as a liquid. Amines naturally grab carbon dioxide and form a compound called a carbamate, but that compound normally falls apart when warmed and lets the gas escape again. The team's insight was to let the carbamate hand a proton to the guanidine, so the two charged partners lock together in what chemists call salt bridges. Those bridges hold the new plastic together, keep it stable at temperatures up to 140 degrees Celsius, and form within seconds when pure carbon dioxide is used. Exposed only to open air, the same mixture still made plastic, over several hours, at a capture rate the researchers describe as comparable to current standards.",
+    "One version of the material does something extra, and it is the part of this story that touches safety directly. It stays soft and workable under slow, ordinary pressure, then becomes dramatically stiffer the moment a sudden blow lands. In the team's demonstration, a cherry tomato protected by a thin layer of the plastic survived a hammer strike that destroyed an unprotected tomato. Measured against a leading commercial impact-stiffening material, the new plastic scored about six times higher both in stiffness under slow pressure and in how strongly it stiffens as the deformation speeds up. The researchers point to protective equipment as an early use, which means a material born from waste gas could one day stand between a worker, a rider, or a child and an injury.",
+    "The recycling story matters just as much, because a carbon plastic that releases its carbon at the end of its life would be a loan, not a saving. These plastics are taken apart in a liquid containing calcium hydroxide. The salt bridges open, the amine and guanidine ingredients are recovered for another round, and the carbon dioxide combines with calcium to form calcium carbonate, a stable mineral used in concrete and in some medicines. The carbon stays out of the sky, the ingredients go back to work, and the laboratory is now trying to scale the process up and make the recipe simpler to manufacture.",
+    "What I am seeing in this hour's lead is a pattern worth learning from. The breakthrough did not come from pushing harder on the old method, with more heat and more pressure. It came from noticing that two ordinary reactions could be joined so that each one covers the other's weakness. That is how a great deal of honest progress actually happens, in laboratories and in towns alike: somebody studies why the first attempt kept falling apart, and builds the partnership that holds. A gas the world has too much of became, in careful hands, a shield. The lesson for the day is to look again at the thing everyone calls waste, and ask what it could protect."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/co2-plastic-air.webp",
+   "sources": [
+    {
+     "name": "Phys.org (Science X) - Scientists turn CO2 from thin air into plastic, and it stiffens on impact, December 17, 2026",
+     "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html"
+    },
+    {
+     "name": "Science - Yang Hong et al., Supramolecular plastics from carbon dioxide, 2026 (DOI 10.1126/science.aeg3072)",
+     "url": "https://www.science.org/doi/10.1126/science.aeg3072"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1635-ohio-shelter-housing-203m",
+   "type": "NEWS",
+   "category": "Government",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Ohio is sending more than twenty million dollars to the shelters and housing programs that will carry over twenty-nine thousand of its people through the hardest nights of the year.",
+   "dek": "Enchanted News Network: The Ohio Department of Development announced on December 16, 2026, that more than $20.3 million in grants, awarded through the Homeless Crisis Response Program from the Ohio Housing Trust Fund and the federal Emergency Solutions Grant, will help more than 29,000 Ohioans facing housing instability find emergency shelter and permanent housing, supporting 45 agencies that run 40 shelters and 13 housing stability programs (Ohio Department of Development, December 16, 2026).",
+   "body": [
+    "The second story of this hour is government doing the quiet work it exists to do. On December 16, the Ohio Department of Development announced grants of more than $20.3 million, and the department's own count of who they reach is the number to hold on to: more than 29,000 Ohioans who are facing housing instability or homelessness. The money flows through the state's Homeless Crisis Response Program, drawing on the Ohio Housing Trust Fund together with the federal Emergency Solutions Grant, and it lands with 45 agencies across the state. Those agencies operate 40 emergency shelters and 13 housing stability programs between them.",
+    "The program is built in two halves, and the design is the hopeful part. The first half keeps shelter doors open: it pays for the daily operations of emergency shelters, their administration, and the careful counting that shows whether the help is working. The second half works on the far side of the shelter door. It funds work that prevents a family from losing its home in the first place, and rapid re-housing that moves people quickly from shelter into a home of their own. A bed for tonight and a plan for next month are different kinds of help, and Ohio is funding both at once, which is how a crisis response becomes a road back instead of a revolving door.",
+    "Department Director Lydia Mihalik put the purpose plainly, saying, as a short quotation from her statement: \"Everyone who lives here should have access to safe and reliable housing.\" She added that the agencies doing this work can make an enormous difference for individuals and families in hard times. The grants are awarded every year across the state's 25 homeless planning regions, which together cover all 88 Ohio counties, with roughly half of the regions funded in each cycle for a two-year period. That rhythm matters: shelter work cannot be planned one winter at a time, and a two-year horizon lets a small agency hire, keep good people, and know its neighbours by name.",
+    "What I am seeing here is the creed of this desk carried out in a state budget line. Strength through peace begins with a safe place to sleep, because nobody builds a life, holds a job, or raises a child well from a doorway in December. Progress through correspondence shows up in the structure itself: a state department, a federal grant program, 45 local agencies, and 25 regional plans all writing to one another, in effect, until the help reaches a particular family on a particular street. If you live in Ohio and your church, town, or workplace supports one of these shelters, this is a good week to ask what they need. The lesson for the day is simple: a community is measured by what it does on the coldest night, and this week Ohio chose to be measured well."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/ohio-shelter-housing.webp",
+   "sources": [
+    {
+     "name": "Ohio Department of Development - Ohio Department of Development Awards More Than $20.3 Million to Address Homelessness, December 16, 2026",
+     "url": "https://content.govdelivery.com/accounts/OHDOD/bulletins/436837f"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1635-history-fessenden-1906",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "HISTORY LESSON: In December 1906 a Canadian inventor on the Massachusetts coast proved that the air itself could carry a human voice and music, and every broadcast since then has been walking through the door he opened.",
+   "dek": "Enchanted News Network: Reginald Aubrey Fessenden (1866-1932), who developed the principle of amplitude modulation, transmitted what the Engineering and Technology History Wiki records as the first music and voice program sent over a long distance, from the station he built at Brant Rock, Massachusetts, on Christmas Eve 1906, an achievement the IEEE has designated a Milestone in Electrical Engineering and Computing (Engineering and Technology History Wiki, IEEE).",
+   "body": [
+    "This hour's history lesson is about the moment the air learned to carry more than signals. Before it, wireless telegraphy could send only the dots and dashes of Morse code, tapped out one letter at a time. Reginald Aubrey Fessenden, a Canadian who had worked as chief chemist in Thomas Edison's laboratories and as chief electrician at Westinghouse, believed a radio wave could be shaped to carry sound itself. Working for the United States Weather Bureau from 1900, he pursued voice transmission and developed the principle of amplitude modulation, known ever since as AM, in which a steady radio wave is varied in step with the waves of a voice or an instrument.",
+    "At Brant Rock, on the Massachusetts coast, Fessenden built a station for his experiments. There, on Christmas Eve 1906, according to the record kept by the Engineering and Technology History Wiki, he sent out a program rather than a message: two musical selections, a poem, and a short talk, carried over a long distance for the first time. Wireless operators on ships within several hundred miles, and listeners as far away as Virginia, heard that first radio program. Nothing like a home radio set existed yet, and household listening would have to wait until after the First World War, when wartime restrictions on radio were relaxed. What Brant Rock proved was the capability itself: music and speech could travel through empty air to anyone with a receiver.",
+    "Honesty about the record belongs in this lesson, as it does in every lesson this desk teaches. The Christmas Eve account rests heavily on Fessenden's own later telling, and historians have debated details of that night. What is not in dispute is the engineering underneath it: Fessenden really did transmit voice by radio, he really did build the modulation method that made broadcasting possible, and the IEEE, the world's largest association of technical professionals, has formally designated the Brant Rock broadcast a Milestone in Electrical Engineering and Computing. A careful reader holds both truths at once, the documented achievement and the debated decoration, and the achievement needs no decoration to stand.",
+    "Fessenden kept inventing for the rest of his life, working on radio compasses, on signalling devices for submarines, and on long-distance transmission, and he held hundreds of patents by the end. Yet the Christmas Eve program remains the invention people remember, because of what it started. Every radio station, every song sent across a continent, every voice that reaches a lonely listener at night descends from the idea demonstrated at Brant Rock: that correspondence does not need wires, and that a voice raised in one place can keep company with strangers hundreds of miles away.",
+    "The knowledge this lesson hands the reader is the founding fact of the medium you may be listening to this network on. Broadcasting began as an act of connection before it was ever an industry. The lesson for today is to use the inheritance the way its inventor first used it: send something worth hearing across the distance. A song, a true story, a word of encouragement carried to someone you will never meet is not a small thing. In December 1906 it was the newest wonder on Earth."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-fessenden-1906.webp",
+   "sources": [
+    {
+     "name": "Engineering and Technology History Wiki (IEEE) - Fessenden's Christmas Eve Broadcast",
+     "url": "https://ethw.org/Fessenden%27s_Christmas_Eve_Broadcast"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-17-1535-potassium-salt-health",
    "type": "NEWS",
    "category": "World",
