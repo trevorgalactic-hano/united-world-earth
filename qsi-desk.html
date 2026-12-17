@@ -512,13 +512,21 @@ function qsiComposeAnswer(ranked) {
   return { text: lines.join("\n"), sources: sources };
 }
 function qsiMatchTeaching(teachings, question) {
+  // A teaching matches when the question's stemmed words cover one
+  // of its patterns' stemmed words: every word of the pattern, in
+  // its stemmed family form (qsiWordStem -- "boil", "boiling", and
+  // "boils" are one family), in any order -- the engine's rule,
+  // ported term for term. Coverage is still total, so a teaching
+  // answers only its own ground.
   var qset = {};
-  qsiWords(question).forEach(function (w) { qset[w] = true; });
+  qsiWords(question).forEach(function (w) { qset[qsiWordStem(w)] = true; });
   var best = null, bestPattern = null, bestSize = 0;
   (teachings || []).forEach(function (teaching) {
     (teaching.patterns || []).forEach(function (pattern) {
       var pw = qsiWords(pattern);
-      var all = pw.length > 0 && pw.every(function (w) { return qset[w]; });
+      var all = pw.length > 0 && pw.every(function (w) {
+        return qset[qsiWordStem(w)];
+      });
       if (all && pw.length > bestSize) {
         best = teaching; bestPattern = pattern; bestSize = pw.length;
       }
