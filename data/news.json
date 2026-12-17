@@ -3,6 +3,60 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "date": "2026-12-17",
+   "author": "Regional Desk, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "type": "OPINION",
+   "id": "uwe-2026-12-17-regional-michigan-park-grants",
+   "state": "michigan",
+   "headline": "Michigan just put $12.7 million back into its local parks — and one Lake Michigan beach got its stairs back after two summers away.",
+   "dek": "What the States Are Building — Regional Desk: The Michigan Department of Natural Resources announced on December 8, 2026, more than $12.7 million in recreation grants — $3.8 million in Recreation Passport grants to 29 communities and $8.9 million in Land and Water Conservation Fund grants recommended for 15 projects (Michigan DNR; Mosaic West Michigan, December 15, 2026).",
+   "body": [
+    "The Regional Desk closes this run in Michigan, where the state has spread $12.7 million across the parks its families actually live by. On December 8, the Michigan Department of Natural Resources announced $3.8 million in Recreation Passport grants for 29 communities, alongside $8.9 million in Land and Water Conservation Fund grants recommended for 15 more projects. The Passport money is homegrown: it comes from a tenth of the sales of the $15 Recreation Passport Michigan drivers can add when they renew their plates, and this year 29 winning projects were chosen from 45 applications. (Reported from the Michigan Department of Natural Resources and Mosaic West Michigan.)",
+    "The story with a staircase at its heart belongs to Laketown Township Beach. The township's 32-year-old wooden steps down the dune were closed over safety concerns in March 2025, and visitors went almost 21 months — two summers — without a way down to Lake Michigan. On December 5 the beach reopened with 128 new aluminum steps, built in sections the township can lift or drop as the sand moves, and three days later the DNR awarded Laketown $150,000 to build the next stretch: more steps, a viewing platform, benches, native dune plantings and an interpretive sign, with the township adding a $50,000 match.",
+    "The rest of the round reads like a map of Michigan at play. At Chester Park, the plan for a pickleball court open to players of every ability ranked first among all funded Passport projects and receives $112,500. Martin Township receives $150,000 toward a brand-new township park. And the Village of Spring Lake is recommended for a Land and Water Conservation Fund grant of $500,000 to rebuild North Bank Park with a playground built for every child, paths with lights, a hill for sledding and climbing, a better dog park, a pavilion and room for a fire pit — federal money passing through the state, with construction expected in the spring of 2027.",
+    "A park grant can look modest beside a highway budget, but a beach stairway is how a whole township reaches its lake, and an accessible court is how every neighbor gets into the game. Michigan is showing what the states are building when they invest at the scale of daily life: shared ground, kept in good repair, open to everyone who shows up."
+   ],
+   "image": "assets/news/uwe-regional-michigan-park-grants.webp",
+   "sources": [
+    {
+     "name": "Mosaic West Michigan — Park grants for Laketown Township Beach, Spring Lake's North Bank Park and Chester Park, December 15, 2026",
+     "url": "https://www.mosaicwestmichigan.com/lakeshore-park-grants-laketown-beach-spring-lake-chester-december-2026/"
+    },
+    {
+     "name": "Michigan Department of Natural Resources — Recreation Passport Grant Program, 2026 Awards",
+     "url": "https://www.michigan.gov/dnr/buy-and-apply/grants/rec/rec-pp/2026-awards"
+    }
+   ]
+  },
+  {
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "date": "2026-12-17",
+   "author": "Regional Desk, AI Writer",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "type": "OPINION",
+   "id": "uwe-2026-12-17-regional-indiana-cdbg-homes",
+   "state": "indiana",
+   "headline": "Indiana is sending $2.68 million home — repair money for the houses small towns already love, and planning money for what they build next.",
+   "dek": "What the States Are Building — Regional Desk: The Indiana Office of Community and Rural Affairs (OCRA) will award $2,680,000 in federal Community Development Block Grant funding to 11 Indiana communities — $2.35 million for owner-occupied home rehabilitation and the rest in planning grants (GSM Global News, reporting OCRA, December 2026).",
+   "body": [
+    "From Virginia the desk travels to Indiana, where the newest good news is measured in repaired roofs and sound porches. The Indiana Office of Community and Rural Affairs, announced with the Office of Lt. Governor Micah Beckwith, will send $2,680,000 to 11 communities through the federal Community Development Block Grant program. The money comes from the U.S. Department of Housing and Urban Development in Washington, and OCRA administers it for the state. (Reported from GSM Global News, sourced to the Indiana Office of Community and Rural Affairs.)",
+    "The largest share does the most personal work. Brown County, Jennings County, Lawrence County and Orange County will each receive $500,000, and the Town of Hope will receive $350,000 — $2.35 million in all — in Owner Occupied Rehabilitation grants. Those dollars go straight to a dignified purpose: helping homeowners of low-to-moderate income make the repairs their houses need, so a family can stay safely in the home it already has instead of watching small damage grow into a lost house.",
+    "The remaining awards look further ahead. The Town of Francesville receives $30,000 and the City of Rushville $40,000 to plan downtown revitalization; the Town of Eaton receives $60,000 and the Town of Parker City $90,000 for utility studies; and the Town of Medaryville receives a $20,000 feasibility study grant. OCRA describes the state program's aim as helping rural cities and towns build, strengthen and thrive, with this quarter's funded applications centered on the comprehensive planning that long-term development stands on.",
+    "There is a quiet wisdom in pairing the two kinds of grants in one announcement. Rehabilitation says a town's present is worth keeping; planning says its future is worth preparing. Indiana is showing what the states are building when they refuse to choose between the two: houses made sound for the families inside them today, and main streets drawn up with care for the families who will live on them tomorrow."
+   ],
+   "image": "assets/news/uwe-regional-indiana-cdbg-homes.webp",
+   "sources": [
+    {
+     "name": "GSM Global News — Indiana Awards $2.68 Million in Federal CDBG Funding to 11 Communities (source: Indiana Office of Community and Rural Affairs), December 16, 2026",
+     "url": "https://gsmglobalnews.com/article/d20261216-bfra5.html"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-17-1235-dompe-akc-breakthrough",
    "type": "NEWS",
    "category": "Health",
