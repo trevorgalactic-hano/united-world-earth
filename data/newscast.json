@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T09:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "4 minutes 32 seconds",
+ "updated": "2026-12-17T10:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "8 minutes 49 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 21
   },
   {
-   "title": "A satellite built to last six years has taken its last look at Earth after nearly twenty-seven, leaving a daily record of a changing planet that anyone can still read. (opinion)",
+   "title": "A heart procedure that once took careful, repeated work can now deliver its treatment in 3.8 seconds, and the first real-world results behind it are strong. (opinion)",
    "host": "Trevor",
-   "start": 57
+   "start": 63
   },
   {
-   "title": "Students in one Iowa school district packed twenty-five thousand meals in a single service project, turning a school day into food for families around the world. (opinion)",
+   "title": "A rural library is replacing an elevator that served for nearly fifty years, so every reader in town can reach every floor again. (opinion)",
    "host": "Isabella",
-   "start": 115
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: A seventy-eight-day weather satellite in 1960 and a land-watching satellite in 1972 built the road that Terra walked for nearly twenty-seven years. (opinion)",
+   "title": "A tiny galaxy made of almost nothing but the first two elements in the universe stayed untouched for more than a billion years, and astronomers just found it hiding in the light of a far brighter one. (opinion)",
    "host": "Trevor",
-   "start": 171
+   "start": 162
+  },
+  {
+   "title": "A helicopter that weighs about one gram and is barely wider than a quarter has lifted more than four times its own weight, kept upright by a stabiliser folded from a single sheet of carbon fibre. (opinion)",
+   "host": "Isabella",
+   "start": 207
+  },
+  {
+   "title": "HISTORY LESSON: A quartz thread thinner than a hair learned to write down the heartbeat in 1903, and every heart tracing since then follows the road it opened. (opinion)",
+   "host": "Trevor",
+   "start": 252
+  },
+  {
+   "title": "Music \u2014 U or Me by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 302
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 236
+   "start": 492
   }
  ]
 }
