@@ -3,6 +3,79 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-17-0735-portugal-family-allowance",
+   "type": "OPINION",
+   "category": "What I'm Seeing",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Portugal is doubling the family allowance this December, and the extra month of support will reach about seven hundred thousand families and more than a million children and young people.",
+   "dek": "What I'm Seeing - Enchanted News Network: Prime Minister Luis Montenegro announced on December 16, 2026 that every family allowance beneficiary will receive an extraordinary payment equal to a full extra month of allowance by December 31, reaching about 700,000 families and 1.045 million children and young people at a cost of about 120 million euros.",
+   "body": [
+    "The most important positive story of this hour is about money arriving where families feel pressure first: food, rent, school costs, and the ordinary bills of raising children. The Portuguese Government has approved an extraordinary payment for everyone receiving family allowance. Prime Minister Luis Montenegro announced the decision on Wednesday, December 16, 2026, at the prime minister's official residence in Sao Bento, Lisbon, following a meeting of the Council of Ministers. The additional payment will equal one hundred percent of the regular monthly allowance and will be paid by December 31. It will benefit approximately 700,000 families across Portugal, reach around 1.045 million children and young people, and is expected to cost the Government about 120 million euros. In simple terms, a family entitled to the payment will receive the equivalent of two months of family allowance in December instead of one. (Source: PortuGuide, Portugal to Double Family Allowance in December 2026, reporting the official announcement of the Portuguese Government.)",
+    "The design of the payment matters, because it follows the help families already receive rather than inventing a new system in a hurry. The supplement corresponds to the full monthly amount each beneficiary receives, and it covers children and young people on regular family allowance, pregnant women receiving prenatal family allowance, and single-parent families receiving additional support, with other statutory increases included in the calculation. According to figures presented by the prime minister and reported by RTP, the average monthly allowance for children and young people is 107 euros, with amounts ranging from about 45 euros to about 450 euros. A family receiving 150 euros a month would therefore receive an extra 150 euros, for a December total of 300 euros. The Government was clear that this is a one-time extraordinary payment for December 2026, not a permanent increase, and families should plan with that honesty in mind. Contas Poupanca reported that the supplement would be paid automatically through the usual payment methods, without a separate application. (Source: PortuGuide, December 2026.)",
+    "Why did the Government act now? The prime minister explained that many families continue to face difficulties with everyday living expenses, particularly households with lower incomes and more children, and that Portugal's economic performance and the execution of the 2026 State Budget had created room to provide additional support before the end of the year. The measure is described as part of wider efforts to support parents and children, reduce poverty, and improve the financial situation of vulnerable households. Economy Minister Manuel Castro Almeida put the cost at approximately 120 million euros. There is a plain lesson in the timing as well. Help that arrives automatically, through a channel a family already trusts, respects the dignity of the people receiving it. No new queue, no new form, and no need to prove need twice.",
+    "The lesson for today is that a government earns trust in the small, concrete promises it keeps. Strength through peace, in a household, often begins with a budget that balances without fear. Success for those who work hard at their dreams begins with children who are fed, clothed, and able to learn. Portugal chose to share a good budget year with the families carrying the heaviest everyday costs, and to say plainly what the payment is and what it is not. That clarity is part of the help itself."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/portugal-family-allowance.webp",
+   "sources": [
+    {
+     "name": "PortuGuide - Portugal to Double Family Allowance in December 2026",
+     "url": "https://portuguide.pt/portugal-to-double-family-allowance-in-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-0735-verekitug-vibrant",
+   "type": "OPINION",
+   "category": "What I'm Seeing",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Two injections in six months helped people with severe nasal polyps breathe, smell, and in many cases avoid surgery, and the results now stand in one of medicine's most respected journals.",
+   "dek": "What I'm Seeing - Enchanted News Network: Upstream Bio announced on December 17, 2026 that The Lancet Respiratory Medicine has published the positive Phase 2 VIBRANT results for verekitug in chronic rhinosinusitis with nasal polyps, with dosing every twelve weeks, a 76 percent reduction in the need for surgery or systemic corticosteroids, and improvements seen as early as two weeks.",
+   "body": [
+    "From the health desk comes a story about something most people never think about until they lose it: breathing easily through the nose and smelling the world. Upstream Bio announced on December 17, 2026 that The Lancet Respiratory Medicine has published the positive Phase 2 VIBRANT trial results for verekitug, a treatment for chronic rhinosinusitis with nasal polyps, a chronic inflammatory disease of the nose and sinuses. The condition affects up to four percent of the general population, and about forty percent of those people have disease that current treatments do not control. Its main symptoms are a runny nose or postnasal drip, nasal congestion, facial pressure or pain, and loss of smell or taste. Verekitug is the only known treatment in clinical development that targets and blocks the receptor for thymic stromal lymphopoietin, a signal that sits near the start of the inflammatory cascade. (Source: Upstream Bio via Globe Newswire, published by Morningstar, December 17, 2026.)",
+    "The trial itself was careful and global. VIBRANT was a randomized, placebo-controlled Phase 2 trial in adults who were also receiving intranasal corticosteroid therapy. Participants received either 100 milligrams of verekitug or placebo under the skin every twelve weeks for twenty-four weeks, which means just two injections carried the whole treatment period. The study met its main goal, with a placebo-adjusted reduction in the endoscopic nasal polyp score of minus 1.77 points, and minus 1.95 points after adjustment for rescue therapy, nearly double the one-point reduction generally considered clinically meaningful. Nasal congestion improved as well, and the need for surgery or systemic corticosteroids fell by seventy-six percent. Participants receiving verekitug were up to twenty-three times more likely than those on placebo to achieve clinically meaningful improvement across polyp burden, congestion, sense of smell, and imaging markers of sinus disease. About eighty percent achieved a meaningful improvement in polyp score. Improvements in congestion appeared as early as two weeks, and in sense of smell as early as week four. The treatment was generally well tolerated. (Source: Upstream Bio via Globe Newswire, December 17, 2026.)",
+    "The human meaning sits inside those numbers. Principal investigator Joseph K. Han of Old Dominion University noted that persistent congestion and loss of smell can have a profound impact on daily life, and that the magnitude of improvement, achieved with dosing every twelve weeks, was particularly encouraging. Chief Medical Officer Aaron Deykin said the results provide a strong foundation for the Phase 3 programme. More than five hundred participants have now been treated with verekitug across its development programmes, with positive Phase 2 results in both severe asthma and this sinus condition, and a further Phase 2 trial in chronic obstructive pulmonary disease is under way. The honest boundary must also be stated plainly: this is a Phase 2 result, not an approved medicine, and Phase 3 must still confirm the benefit before any patient can be prescribed it.",
+    "The lesson for today is that convenience is a form of care. A treatment given four times a year asks far less of a working person, a parent, or an older patient than one that demands constant attention, and a treatment that reduces the need for surgery spares people risk, cost, and recovery time. Knowledge becomes wisdom when researchers measure not only whether a medicine works, but whether real people can actually live with it. That is the standard this result now has to meet in Phase 3, and it is a standard worth cheering as it is tested."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/verekitug-breathing.webp",
+   "sources": [
+    {
+     "name": "Morningstar / Globe Newswire - The Lancet Respiratory Medicine Publishes Positive Results from Phase 2 VIBRANT Trial Evaluating Verekitug in Chronic Rhinosinusitis with Nasal Polyps, December 17, 2026",
+     "url": "https://www.morningstar.com/news/globe-newswire/9897878/the-lancet-respiratory-medicine-publishes-positive-results-from-phase-2-vibrant-trial-evaluating-verekitug-in-chronic-rhinosinusitis-with-nasal-polyps"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-0735-history-vogue-1892",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "HISTORY LESSON: On December 17, 1892, a ten-cent weekly paper in New York set out to chronicle the ceremonial side of life, and it grew into the most influential fashion magazine in the world.",
+   "dek": "What I'm Seeing - Enchanted News Network: HISTORY records that Arthur Baldwin Turnure first published Vogue on December 17, 1892, dedicated to the ceremonial side of life, with a black-and-white drawing of a debutante on its first cover, and that Conde Nast later purchased it and built its international editions.",
+   "body": [
+    "Today's history lesson begins in New York City on December 17, 1892, when American businessman Arthur Baldwin Turnure published the first issue of a new magazine called Vogue. HISTORY records that Turnure dedicated it to the ceremonial side of life and aimed it at the sage as well as the debutante, men of affairs as well as the belle. The first issue cost ten cents and featured a black-and-white drawing of a debutante on its cover. The Library of Congress notes that Josephine Redding served as its first editor, from 1892 to 1900, and that the magazine set out to serve New York's most distinguished families and those who aspired to that world. From the beginning it was a mixed and lively publication, carrying fashion for women and men, etiquette, political commentary, book and theatre reviews, music criticism, interior design, and serialized fiction. (Sources: HISTORY, First issue of Vogue is published, December 17, 1892; Library of Congress, Reading Vogue, Then and Now.)",
+    "The world Vogue chronicled was the Gilded Age, when industrial wealth had created a small, highly visible class of rich Americans. Early issues covered the Four Hundred, the set of elite socialites said to be named for the capacity of the Astors' ballroom. Turnure saw, in his own phrase, endless opportunities for running comment and occasional rebuke, and he called the magazine a magnetic wielding force. That ambition matters for understanding what followed. Vogue was never only a catalogue of dresses. It was a record of how a society presented itself, what it admired, and how it wished to be seen, written week by week while that society was still forming.",
+    "The turning point came after Turnure's death. Publisher Conde Nast purchased Vogue in 1905, according to HISTORY, and reshaped it to focus almost entirely on women and fashion, creating the first of its international editions. There are now more than twenty international editions, and the magazine's archive holds more than four hundred thousand pages of the American edition from 1892 to the present, serving as primary source material for the study of fashion, business, and history. A ten-cent weekly social gazette had become a global institution that still publishes today, one hundred and thirty-four years after its first issue.",
+    "What this teaches for today is that a clear purpose, faithfully kept, can outlive its founder. Turnure knew exactly what his paper was for: to chronicle a world with accuracy and style. Editors who came after him changed its focus, its format, and its audience, but they kept the discipline of recording their moment carefully. Every newsroom, including this one, works under the same charge. Write in your own words, name your sources, record what is true, and the record you build today becomes the history someone learns from tomorrow. Knowledge, kept honestly, is how wisdom travels."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-vogue-1892.webp",
+   "sources": [
+    {
+     "name": "HISTORY - First issue of Vogue is published, December 17, 1892",
+     "url": "https://www.history.com/this-day-in-history/december-17/first-issue-of-vogue-magazine-is-published"
+    },
+    {
+     "name": "Library of Congress - Reading Vogue, Then and Now",
+     "url": "https://blogs.loc.gov/kluge/2024/04/reading-vogue-then-and-now/"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-17-0635-uk-council-homes-60bn",
    "type": "OPINION",
    "category": "What I'm Seeing",
