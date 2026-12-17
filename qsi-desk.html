@@ -92,7 +92,7 @@
   <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching. A teaching may begin as research: when the house goes out and researches a question it could not answer, the researched answer — written in the house&rsquo;s own words, with its sources named — becomes a teaching only on approval at the same gate, and when it answers, it is labeled as research.</p>
   <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry the question&rsquo;s own distinctive words in the very fields the answer is drawn from: its headline, its summary, and its opening. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
   <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
-  <p><strong>And pure reckoning:</strong> ask a question that is a computation and nothing else &mdash; a square root, a percentage, a conversion between units, the days between two dates &mdash; and the Desk works it out exactly, right here on your device, and labels the answer <strong>Computed</strong>, showing its work in one line. A value that cannot be printed exactly is printed as approximate, never as exact.</p>
+  <p><strong>And pure reckoning:</strong> ask a question that is a computation and nothing else &mdash; a square root, a percentage, a conversion between units, the days between two dates &mdash; and the Desk works it out exactly, right here on your device, and labels the answer <strong>Computed</strong>, showing its work in one line. A value that cannot be printed exactly is printed as approximate, never as exact. And when a question joins reckonings together &mdash; one computation feeding another, a count across the record, or two reckonings set side by side &mdash; the Desk reasons it out step by step, every step grounded in a reckoning or in the record itself, and labels the answer <strong>Reasoned, step by step</strong>.</p>
   <p><strong>And when nothing holds it:</strong> the Desk answers, <em>the record does not hold that yet</em>. That is the whole of it. The Desk never invents a fact, a number, or a source.</p>
 
   <h2>Your question stays yours</h2>
@@ -123,9 +123,16 @@
  * otherwise the honest miss. A teaching may be a research finding
  * (Rung 7): an answer the house went out and researched, approved
  * at the same gate, which answers under the label "From research,
- * approved at the Processor gate," with its sources named. Pure
- * functions only -- no DOM, no network, no storage. The question
- * never leaves this script.
+ * approved at the Processor gate," with its sources named. The
+ * Reasoning stage (Rung 8) stands between the teachings and the
+ * Tools stage: a question the Tools stage cannot carry whole,
+ * but whose answer can be derived -- computations joined in
+ * words, a count across the record, a comparison of two
+ * reckonings -- is worked out step by step, every step grounded,
+ * under the label "Reasoned, step by step"; anything it cannot
+ * fully ground falls through to the rest of the road unchanged.
+ * Pure functions only -- no DOM, no network, no storage. The
+ * question never leaves this script.
  *
  * The record is the news feed and the Positive Wire together,
  * normalised into one list of records exactly as the engine
@@ -1000,6 +1007,330 @@ function qsiComputeAnswer(question) {
   }
   return null;
 }
+/*
+ * Rung 8 -- the Reasoning stage, a faithful port of the engine's
+ * reasoning stage (qsi.py): derived answers, step by step. The
+ * stage is tried only where the Tools stage above cannot carry
+ * the question whole -- if qsiComputeAnswer answers or declines
+ * the question as it stands, the stage stands aside and the road
+ * runs on unchanged. A question it can fully ground is answered
+ * under the label "Reasoned, step by step", every step shown; if
+ * any step cannot be grounded, the chain is abandoned silently
+ * to the normal road. A chain carries each step's value exactly
+ * as shown (the Tools stage's four-place convention), so the
+ * whole chain can be checked with the numbers on the page. V1
+ * coverage is exactly three families: (a) chained computation --
+ * pieces the Tools stage reckons alone, joined in words; (b)
+ * counting across the record -- whole-word counts over the
+ * headline, dek, and body fields, per origin; (c) comparison --
+ * two sides each grounded by the Tools stage, quantities
+ * comparing only within one dimension in its base unit.
+ */
+var QSI_REASON_TAIL_RE = /^(.*) (=|≈) (-?(?:\d+(?:\.\d+)?|\.\d+))$/;
+var QSI_REASON_CONV_TAIL_RE =
+  /^(.*) (=|≈) (-?(?:\d+(?:\.\d+)?|\.\d+)) (\S+)$/;
+var QSI_REASON_CONT_RE =
+  /^(.*?)[,]?\s+(?:and\s+)?then\s+(double|halve|triple)\s+it$/;
+var QSI_REASON_FORM_C_RE = new RegExp("^(.*)\\s+(times|multiplied by" +
+  "|divided by|plus|minus)\\s+(" + QSI_TOOLS_NUM + ")$");
+var QSI_REASON_COMPARE_RE =
+  /^which is (?:bigger|larger|greater|more)(?:,|:)?\s+(.+?)\s+or\s+(.+)$/;
+var QSI_REASON_COUNT_RES = [
+  /^how many (?:stories|articles|items|posts|reports) (?:are )?(?:about|mentioning|on|covering) (.+)$/,
+  /^how many (?:stories|articles|items|posts|reports) (?:mention|discuss|cover) (.+)$/
+];
+var QSI_REASON_OP_SYMBOL = { "times": "×", "multiplied by": "×",
+  "divided by": "÷", "plus": "+", "minus": "-" };
+var QSI_REASON_BASE_ALIAS = { "length": "meters", "mass": "grams",
+  "time": "seconds", "temperature": "°c" };
+function qsiReasonN(n, one, many) {
+  return n + " " + (n === 1 ? one : many);
+}
+function qsiReasonLineValue(line) {
+  var m = String(line || "").match(QSI_REASON_TAIL_RE);
+  if (!m) { return null; }
+  return { value: parseFloat(m[3]), valueText: m[3], work: m[1] };
+}
+function qsiReasonUnwrap(t) {
+  t = String(t || "").trim();
+  while (t.charAt(0) === "(" && t.charAt(t.length - 1) === ")") {
+    var depth = 0, wraps = true, i, ch;
+    for (i = 0; i < t.length; i++) {
+      ch = t.charAt(i);
+      if (ch === "(") { depth += 1; }
+      else if (ch === ")") {
+        depth -= 1;
+        if (depth === 0 && i !== t.length - 1) { wraps = false; break; }
+      }
+    }
+    if (!wraps || depth !== 0) { break; }
+    t = t.slice(1, -1).trim();
+  }
+  return t;
+}
+function qsiReasonPiece(text) {
+  var t = qsiReasonUnwrap(qsiToolsStripFraming(qsiToolsNormalize(text)));
+  if (!t) { return null; }
+  var result = qsiComputeAnswer(t);
+  if (!result || result.kind !== "answer") { return null; }
+  var parsed = qsiReasonLineValue(result.text);
+  if (!parsed) { return null; }
+  return { line: result.text, value: parsed.value,
+    valueText: parsed.valueText };
+}
+function qsiReasonApply(left, symbol, right) {
+  if (symbol === "+") { return left + right; }
+  if (symbol === "-") { return left - right; }
+  if (symbol === "×") { return left * right; }
+  if (symbol === "÷") {
+    if (right === 0) { return null; }
+    return left / right;
+  }
+  return null;
+}
+function qsiReasonCombineStep(leftText, symbol, rightText, value) {
+  var line = qsiToolsJoin(leftText + " " + symbol + " " + rightText,
+    value);
+  if (line === null) { return null; }
+  var parsed = qsiReasonLineValue(line);
+  if (!parsed) { return null; }
+  return { line: line, value: parsed.value,
+    valueText: parsed.valueText };
+}
+function qsiReasonChain(q) {
+  var head = q, cont = null;
+  var m = q.match(QSI_REASON_CONT_RE);
+  if (m) { head = m[1].replace(/,+$/, "").trim(); cont = m[2]; }
+  var steps = [], current = null;
+  var parts = head.split(/\s+(plus|minus)\s+/);
+  if (parts.length === 3) {
+    var first = qsiReasonPiece(parts[0]);
+    var second = qsiReasonPiece(parts[2]);
+    if (first && second) {
+      var symbol = parts[1] === "plus" ? "+" : "-";
+      var value = qsiReasonApply(first.value, symbol, second.value);
+      var combined = value === null ? null :
+        qsiReasonCombineStep(first.valueText, symbol,
+          second.valueText, value);
+      if (!combined) { return null; }
+      steps.push(first.line, second.line, combined.line);
+      current = { value: combined.value, valueText: combined.valueText };
+    }
+  }
+  if (!current) {
+    var m2 = head.match(QSI_REASON_FORM_C_RE);
+    var piece = m2 ? qsiReasonPiece(m2[1]) : null;
+    if (piece) {
+      var operand = parseFloat(m2[3]);
+      var operandFmt = qsiToolsFmt(operand);
+      if (!operandFmt) { return null; }
+      var symbol2 = QSI_REASON_OP_SYMBOL[m2[2]];
+      var value2 = qsiReasonApply(piece.value, symbol2, operand);
+      var combined2 = value2 === null ? null :
+        qsiReasonCombineStep(piece.valueText, symbol2,
+          operandFmt.text, value2);
+      if (!combined2) { return null; }
+      steps.push(piece.line, combined2.line);
+      current = { value: combined2.value,
+        valueText: combined2.valueText };
+    } else if (cont) {
+      var piece2 = qsiReasonPiece(head);
+      if (!piece2) { return null; }
+      steps.push(piece2.line);
+      current = { value: piece2.value, valueText: piece2.valueText };
+    } else { return null; }
+  }
+  if (cont) {
+    var symbol3 = cont === "halve" ? "÷" : "×";
+    var operandText = cont === "triple" ? "3" : "2";
+    var value3 = qsiReasonApply(current.value, symbol3,
+      parseFloat(operandText));
+    var combined3 = value3 === null ? null :
+      qsiReasonCombineStep(current.valueText, symbol3, operandText,
+        value3);
+    if (!combined3) { return null; }
+    steps.push(combined3.line);
+    current = { value: combined3.value,
+      valueText: combined3.valueText };
+  }
+  if (steps.length < 2) { return null; }
+  return { steps: steps, answer: current.valueText };
+}
+function qsiReasonBaseUnit(dim) {
+  for (var i = 0; i < QSI_TOOLS_UNITS.length; i++) {
+    var unit = QSI_TOOLS_UNITS[i];
+    if (unit[0] !== dim) { continue; }
+    if (dim === "temperature") { if (unit[1] === "°C") { return unit; } }
+    else if (unit[3] === 1.0) { return unit; }
+  }
+  return null;
+}
+function qsiReasonToBase(value, unit) {
+  if (unit[0] === "temperature") {
+    return unit[1] === "°C" ? value : (value - 32.0) * 5.0 / 9.0;
+  }
+  return value * unit[3];
+}
+function qsiReasonSide(text) {
+  var t = qsiReasonUnwrap(qsiToolsStripFraming(qsiToolsNormalize(text)));
+  if (!t) { return null; }
+  var result = qsiComputeAnswer(t);
+  if (result) {
+    if (result.kind !== "answer") { return null; }
+    var line = result.text;
+    var parsed = qsiReasonLineValue(line);
+    if (parsed) {
+      return { kind: "number", name: t, line: line,
+        value: parsed.value, valueText: parsed.valueText };
+    }
+    var m = line.match(QSI_REASON_CONV_TAIL_RE);
+    if (m) {
+      var unit = QSI_TOOLS_UNIT_BY_ALIAS[m[4].toLowerCase()];
+      if (unit) {
+        return { kind: "unit", name: t, line: line, dim: unit[0],
+          base: qsiReasonToBase(parseFloat(m[3]), unit) };
+      }
+    }
+    return null;
+  }
+  var num = qsiToolsNumber(t);
+  if (num !== null) {
+    var fmt = qsiToolsFmt(num);
+    if (!fmt) { return null; }
+    return { kind: "number", name: t, line: fmt.text,
+      value: parseFloat(fmt.text), valueText: fmt.text };
+  }
+  var mq = t.match(new RegExp("^(" + QSI_TOOLS_NUM + ")\\s+(" +
+    QSI_TOOLS_UNIT_ALT + ")$"));
+  if (!mq) { return null; }
+  var qunit = QSI_TOOLS_UNIT_BY_ALIAS[mq[2]];
+  var baseUnit = qsiReasonBaseUnit(qunit[0]);
+  if (!baseUnit) { return null; }
+  var shown = parseFloat(mq[1]);
+  if (qunit === baseUnit) {
+    var fmt2 = qsiToolsFmt(shown);
+    if (!fmt2) { return null; }
+    return { kind: "unit", name: t,
+      line: fmt2.text + " " + qsiToolsUnitName(qunit, shown),
+      dim: qunit[0], base: parseFloat(fmt2.text) };
+  }
+  var converted = qsiComputeAnswer(mq[1] + " " + mq[2] + " in " +
+    QSI_REASON_BASE_ALIAS[qunit[0]]);
+  if (!converted || converted.kind !== "answer") { return null; }
+  var tail = converted.text.match(QSI_REASON_CONV_TAIL_RE);
+  if (!tail) { return null; }
+  return { kind: "unit", name: t, line: converted.text,
+    dim: qunit[0], base: parseFloat(tail[3]) };
+}
+function qsiReasonCompare(q) {
+  var m = q.match(QSI_REASON_COMPARE_RE);
+  if (!m) { return null; }
+  var a = qsiReasonSide(m[1]);
+  var b = qsiReasonSide(m[2]);
+  if (!a || !b) { return null; }
+  var steps = [a.line, b.line];
+  if (a.kind === "number" && b.kind === "number") {
+    if (a.value === b.value) {
+      return { steps: steps, answer: "They are equal — both come to " +
+        a.valueText + "." };
+    }
+    var big = a.value > b.value ? a : b;
+    var small = a.value > b.value ? b : a;
+    var combined = qsiReasonCombineStep(big.valueText, "-",
+      small.valueText, big.value - small.value);
+    if (!combined) { return null; }
+    steps.push(combined.line);
+    return { steps: steps, answer: big.name + " is more — " +
+      big.valueText + ", by " + combined.valueText + "." };
+  }
+  if (a.kind === "unit" && b.kind === "unit" && a.dim === b.dim) {
+    var baseUnit = qsiReasonBaseUnit(a.dim);
+    var fa = qsiToolsFmt(a.base), fb = qsiToolsFmt(b.base);
+    if (!fa || !fb) { return null; }
+    a.baseText = fa.text; b.baseText = fb.text;
+    a.baseValue = parseFloat(fa.text); b.baseValue = parseFloat(fb.text);
+    if (a.baseValue === b.baseValue) {
+      return { steps: steps, answer: "They are equal — both come to " +
+        fa.text + " " + qsiToolsUnitName(baseUnit, a.baseValue) + "." };
+    }
+    var bigU = a.baseValue > b.baseValue ? a : b;
+    var smallU = a.baseValue > b.baseValue ? b : a;
+    var diff = qsiToolsFmt(bigU.baseValue - smallU.baseValue);
+    if (!diff) { return null; }
+    steps.push(bigU.baseText + " " +
+      qsiToolsUnitName(baseUnit, bigU.baseValue) + " - " +
+      smallU.baseText + " " +
+      qsiToolsUnitName(baseUnit, smallU.baseValue) +
+      (diff.exact ? " = " : " ≈ ") + diff.text + " " +
+      qsiToolsUnitName(baseUnit, bigU.baseValue - smallU.baseValue));
+    return { steps: steps, answer: bigU.name + " is more — " +
+      bigU.baseText + " " +
+      qsiToolsUnitName(baseUnit, bigU.baseValue) + ", by " + diff.text +
+      " " + qsiToolsUnitName(baseUnit,
+        bigU.baseValue - smallU.baseValue) + "." };
+  }
+  return null;
+}
+function qsiReasonCount(question, records) {
+  var q = qsiToolsNormalize(question);
+  var term = null, i, m;
+  for (i = 0; i < QSI_REASON_COUNT_RES.length; i++) {
+    m = q.match(QSI_REASON_COUNT_RES[i]);
+    if (m) { term = m[1].trim(); break; }
+  }
+  if (!term || !/[a-z0-9]/i.test(term)) { return null; }
+  var esc = term.split(" ").map(function (w) {
+    return w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }).join("\\s+");
+  var pat = new RegExp("(?<!\\w)" + esc + "(?!\\w)", "i");
+  var newsTotal = 0, wireTotal = 0, newsHits = 0, wireHits = 0;
+  records.forEach(function (rec) {
+    var isNews = rec.origin === "news";
+    if (isNews) { newsTotal += 1; } else { wireTotal += 1; }
+    var fields = [rec.headline, rec.dek, rec.body], hit = false, j;
+    for (j = 0; j < fields.length; j++) {
+      if (pat.test(String(fields[j] || ""))) { hit = true; break; }
+    }
+    if (hit) {
+      if (isNews) { newsHits += 1; } else { wireHits += 1; }
+    }
+  });
+  var total = newsHits + wireHits;
+  var verb = total === 1 ? "names" : "name";
+  var steps = [
+    "The house record holds " +
+      qsiReasonN(newsTotal, "news story", "news stories") + " and " +
+      qsiReasonN(wireTotal, "wire item", "wire items") + ", " +
+      qsiReasonN(records.length, "item", "items") + " in all.",
+    qsiReasonN(total, "item", "items") + " " + verb + " \"" + term +
+      "\" in a headline, dek, or body (whole words, exactly as " +
+      "written): " + newsHits + " in the news, " + wireHits +
+      " on the wire."
+  ];
+  var answer = qsiReasonN(total, "item", "items") + " " + verb +
+    " \"" + term + "\" — " +
+    qsiReasonN(newsHits, "news story", "news stories") + " and " +
+    qsiReasonN(wireHits, "wire item", "wire items") + ".";
+  return { steps: steps, answer: answer };
+}
+function qsiReasonCompose(r) {
+  var lines = r.steps.map(function (s, i) {
+    return "Step " + (i + 1) + ": " + s;
+  });
+  lines.push("Answer: " + r.answer);
+  return { text: lines.join("\n") };
+}
+function qsiReasoningAnswer(question, data) {
+  if (qsiComputeAnswer(question) !== null) { return null; }
+  var counted = qsiReasonCount(question, data.recordIndex);
+  if (counted) { return qsiReasonCompose(counted); }
+  var q = qsiToolsStripFraming(qsiToolsNormalize(question));
+  var compared = qsiReasonCompare(q);
+  if (compared) { return qsiReasonCompose(compared); }
+  var chained = qsiReasonChain(q);
+  if (chained) { return qsiReasonCompose(chained); }
+  return null;
+}
 function qsiAnswer(question, data) {
   var matched = qsiMatchTeaching(data.teachings, question);
   if (matched) {
@@ -1011,6 +1342,15 @@ function qsiAnswer(question, data) {
       teaching_id: matched.teaching.id || "",
       text: t.text,
       sources: t.sources
+    };
+  }
+  var reasoned = qsiReasoningAnswer(question, data);
+  if (reasoned) {
+    return {
+      road: "reasoning",
+      label: "Reasoned, step by step",
+      text: reasoned.text,
+      sources: []
     };
   }
   var computed = qsiComputeAnswer(question);
