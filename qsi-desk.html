@@ -90,8 +90,8 @@
 
   <h2>How the Desk answers</h2>
   <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching. A teaching may begin as research: when the house goes out and researches a question it could not answer, the researched answer — written in the house&rsquo;s own words, with its sources named — becomes a teaching only on approval at the same gate, and when it answers, it is labeled as research.</p>
-  <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry the question&rsquo;s own distinctive words in the very fields the answer is drawn from: its headline, its summary, and its opening. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
-  <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
+  <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry every one of the question&rsquo;s own words in the very fields the answer is drawn from: its headline, its summary, and its opening — each word in at least two of those fields when the question carries more than one. A column&rsquo;s own name riding at the head of a story never counts as the story speaking. And a word the record holds in no form at all names a subject the record does not hold, however the question is phrased. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
+  <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. A lesson answers only when one single paragraph of it holds the question&rsquo;s own words together; mentions scattered across a long lesson do not count. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
   <p><strong>And pure reckoning:</strong> ask a question that is a computation and nothing else &mdash; a square root, a percentage, a conversion between units, the days between two dates &mdash; and the Desk works it out exactly, right here on your device, and labels the answer <strong>Computed</strong>, showing its work in one line. A value that cannot be printed exactly is printed as approximate, never as exact. And when a question joins reckonings together &mdash; one computation feeding another, a count across the record, or two reckonings set side by side &mdash; the Desk reasons it out step by step, every step grounded in a reckoning or in the record itself, and labels the answer <strong>Reasoned, step by step</strong>.</p>
   <p><strong>And when nothing holds it:</strong> the Desk answers, <em>the record does not hold that yet</em>. That is the whole of it. The Desk never invents a fact, a number, or a source.</p>
 
@@ -116,9 +116,15 @@
  * which works it out exactly and labels it Computed, then the
  * record under the same evidence bar (including the phrase bar
  * for multi-word
- * subjects and the evidence floor: an answer's lead must cover the
- * question's distinctive terms in the fields the answer is composed
- * from, judged on the question's own terms alone), then the
+ * subjects and the evidence floor: an answer's lead must cover
+ * every one of the question's own terms in the fields the answer
+ * is composed from, judged on the question's own terms alone --
+ * the floor as tightened on December 17, 2026: the desk's
+ * standing furniture never counts as coverage, a multi-term
+ * question's terms must each appear in at least two of those
+ * fields, an Academy lesson must hold the terms together in one
+ * paragraph, and a word the record holds in no form at all names
+ * a subject it does not hold), then the
  * Academy's written lessons under the same bar and floor, and
  * otherwise the honest miss. A teaching may be a research finding
  * (Rung 7): an answer the house went out and researched, approved
@@ -325,29 +331,64 @@ function qsiRank(records, terms, anchor, lessonTerms, phrases, subjectPhrase) {
   return scored;
 }
 /*
- * The evidence floor -- the engine's floor, ported term for term.
- * A question's distinctive terms are its present content terms
- * whose document frequency is at most QSI_FLOOR_FACTOR times the
- * rarest present term's. When the question names a subject (the
- * anchor), a distinctive term that no record about that subject
- * uses at all is dropped from the required set; the anchor itself
- * is never dropped. An item clears the floor when every required
- * term appears in the fields its answer is composed from: for a
- * record story, its headline, dek, and first paragraph; for an
- * Academy lesson, the lesson's whole text. Lesson terms may
- * reorder evidence that clears the floor; they may never promote
- * an item that does not.
+ * The evidence floor -- the engine's floor, ported term for term
+ * (tightened December 17, 2026, on Trevor's word; the principle:
+ * no answer stands unless its lead item covers the question's
+ * real subject on the first read). The required set is every
+ * present term of the question. When the question names a subject
+ * (the anchor), a term that no record about that subject uses at
+ * all is dropped from the required set; the anchor itself is
+ * never dropped. The unspoken gate: a term the corpus holds in
+ * no form at all -- no word in it sharing the term's stem, as
+ * "approved" speaks for "approve" -- names a subject the corpus
+ * does not hold, and that road misses. A record story clears the
+ * floor when every required term is covered in the fields its
+ * answer is composed from -- its headline, dek, and first
+ * paragraph, with the desk's standing furniture (a column's own
+ * name, the network credit) removed before counting, and, when
+ * the question carries more than one present term, each term in
+ * at least two distinct fields (a Wire summary standing as both
+ * dek and first paragraph counts as one field). An Academy
+ * lesson clears the floor when every required term appears
+ * together inside one single paragraph of the written lesson.
+ * Lesson terms may reorder evidence that clears the floor; they
+ * may never promote an item that does not.
  */
-var QSI_FLOOR_FACTOR = 4;
-function qsiDistinctiveTerms(terms, df) {
-  var present = terms.filter(function (t) { return (df[t] || 0) > 0; });
-  if (!present.length) { return []; }
-  var rarest = Math.min.apply(null, present.map(function (t) { return df[t]; }));
-  var limit = Math.max(2, QSI_FLOOR_FACTOR * rarest);
-  return present.filter(function (t) { return df[t] <= limit; });
+var QSI_STEM_SUFFIXES = ["ingly", "edly", "ing", "es", "ed", "er",
+  "est", "ly", "s", "e"];
+function qsiWordStem(word) {
+  for (var i = 0; i < QSI_STEM_SUFFIXES.length; i++) {
+    var suffix = QSI_STEM_SUFFIXES[i];
+    if (word.length - suffix.length >= 4 &&
+        word.slice(word.length - suffix.length) === suffix) {
+      return word.slice(0, word.length - suffix.length);
+    }
+  }
+  return word;
+}
+function qsiUnspokenTerms(records, terms, df) {
+  var stems = {};
+  records.forEach(function (rec) {
+    Object.keys(rec.all_words).forEach(function (w) {
+      stems[qsiWordStem(w)] = true;
+    });
+  });
+  var stemList = Object.keys(stems), unspoken = [];
+  terms.forEach(function (t) {
+    if ((df[t] || 0) > 0) { return; }
+    var stem = qsiWordStem(t), spoken = !!stems[stem];
+    if (!spoken) {
+      spoken = stemList.some(function (s) {
+        return (s.indexOf(stem) === 0 || stem.indexOf(s) === 0) &&
+          Math.min(s.length, stem.length) >= 5;
+      });
+    }
+    if (!spoken) { unspoken.push(t); }
+  });
+  return unspoken;
 }
 function qsiFloorRequiredTerms(records, terms, df, anchor) {
-  var required = qsiDistinctiveTerms(terms, df);
+  var required = terms.filter(function (t) { return (df[t] || 0) > 0; });
   if (anchor !== null && anchor !== undefined && required.length) {
     var about = records.filter(function (rec) {
       return (rec.all_words[anchor] || 0) > 0;
@@ -360,17 +401,46 @@ function qsiFloorRequiredTerms(records, terms, df, anchor) {
   }
   return required;
 }
-function qsiRecordClearsFloor(rec, required) {
+function qsiStripFurniture(rec, text) {
+  var category = rec.category || "";
+  if (category.split(/\s+/).filter(Boolean).length >= 2) {
+    var pat = category.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+      .split("'").join("['\u2019]");
+    text = text.replace(new RegExp(pat, "gi"), " ");
+  }
+  return text.replace(/enchanted news network/gi, " ");
+}
+function qsiFloorFieldCounters(rec) {
+  var counters = [rec.headline_words];
+  var dek = rec.dek || "", first = rec.first_para || "";
+  if (dek.trim() && dek.trim() === first.trim()) {
+    counters.push(qsiCounter(qsiStripFurniture(rec, dek)));
+  } else {
+    if (dek.trim()) {
+      counters.push(qsiCounter(qsiStripFurniture(rec, dek)));
+    }
+    if (first.trim()) {
+      counters.push(qsiCounter(qsiStripFurniture(rec, first)));
+    }
+  }
+  return counters;
+}
+function qsiRecordClearsFloor(rec, required, fieldsNeeded) {
   if (!required.length) { return true; }
-  var fp = qsiCounter(rec.first_para);
+  var need = fieldsNeeded || 1, counters = qsiFloorFieldCounters(rec);
   return required.every(function (t) {
-    return (rec.headline_words[t] || 0) + (rec.dek_words[t] || 0) +
-      (fp[t] || 0) > 0;
+    var fields = 0;
+    counters.forEach(function (c) { if ((c[t] || 0) > 0) { fields++; } });
+    return fields >= need;
   });
 }
 function qsiAcademyClearsFloor(rec, required) {
   if (!required.length) { return true; }
-  return required.every(function (t) { return (rec.all_words[t] || 0) > 0; });
+  return (rec.paragraphs || []).some(function (para) {
+    var seen = {};
+    qsiWords(para).forEach(function (w) { seen[w] = true; });
+    return required.every(function (t) { return !!seen[t]; });
+  });
 }
 function qsiApplyFloor(ranked, required, clearsFloor) {
   if (!ranked.length) { return { ranked: ranked, note: "empty" }; }
@@ -539,6 +609,9 @@ function qsiAcademyAnswer(question, lessonRecords) {
     ? qsiRank(lessonRecords, terms, look.anchor, null, [], phraseReq)
     : [];
   if (!ranked.length) { return null; }
+  if (qsiUnspokenTerms(lessonRecords, terms, look.df).length) {
+    return null;
+  }
   var required = qsiFloorRequiredTerms(lessonRecords, terms, look.df,
     look.anchor);
   var gated = qsiApplyFloor(ranked, required, qsiAcademyClearsFloor);
@@ -1394,9 +1467,16 @@ function qsiAnswer(question, data) {
     ? qsiRank(records, terms, look.anchor, lessonTerms, phrases, phraseReq)
     : [];
   if (second.length) {
-    var required = qsiFloorRequiredTerms(records, terms, look.df,
-      look.anchor);
-    second = qsiApplyFloor(second, required, qsiRecordClearsFloor).ranked;
+    if (qsiUnspokenTerms(records, terms, look.df).length) {
+      second = [];
+    } else {
+      var required = qsiFloorRequiredTerms(records, terms, look.df,
+        look.anchor);
+      var fieldsNeeded = look.present.length >= 2 ? 2 : 1;
+      second = qsiApplyFloor(second, required, function (rec, req) {
+        return qsiRecordClearsFloor(rec, req, fieldsNeeded);
+      }).ranked;
+    }
   }
   var composed = qsiComposeAnswer(second);
   if (composed.text !== QSI_FALLBACK) {
