@@ -178,7 +178,10 @@
       "kind": "research",
       "patterns": [
         "largest planet in our solar system",
-        "largest planet our solar system"
+        "largest planet our solar system",
+        "biggest planet in our solar system",
+        "biggest planet in the solar system",
+        "largest planet in the solar system"
       ],
       "answer": "Jupiter is the largest planet in our solar system. It is a gas giant more than twice as massive as all the other planets combined, and over thirteen hundred Earths could fit inside it.",
       "sources": [
@@ -197,7 +200,8 @@
       "kind": "research",
       "patterns": [
         "longest river in the world",
-        "longest river world"
+        "longest river world",
+        "longest river on earth"
       ],
       "answer": "The Nile is generally regarded as the longest river in the world, flowing about 6,650 kilometers (about 4,130 miles) from its headwaters in East Africa north to the Mediterranean Sea. Some measurements argue the Amazon is longer, and the question is still debated, but the Nile holds the title in most references.",
       "sources": [
@@ -216,7 +220,9 @@
       "kind": "research",
       "patterns": [
         "largest ocean on earth",
-        "largest ocean earth"
+        "largest ocean earth",
+        "biggest ocean on earth",
+        "largest ocean in the world"
       ],
       "answer": "The Pacific Ocean is the largest ocean on Earth. It covers more area than all of the world's land combined and holds more than half of the ocean water on the planet.",
       "sources": [
@@ -235,7 +241,9 @@
       "kind": "research-auto",
       "patterns": [
         "temperature does water boil",
-        "temperature water boil"
+        "temperature water boil",
+        "boiling point of water",
+        "boiling point water"
       ],
       "answer": "Water boils at 100 degrees Celsius — 212 degrees Fahrenheit — at standard atmospheric pressure, the pressure of the air at sea level. That is the temperature at which heated water turns to vapor. Where the pressure is lower, high on a mountain, water boils at a lower temperature.",
       "sources": [
@@ -265,7 +273,10 @@
       "kind": "research-auto",
       "patterns": [
         "tallest mountain on earth",
-        "tallest mountain earth"
+        "tallest mountain earth",
+        "highest mountain on earth",
+        "highest mountain in the world",
+        "tallest mountain in the world"
       ],
       "answer": "Mount Everest, on the border between Nepal and Tibet, is the tallest mountain on Earth measured above sea level: its summit stands 8,848 meters (29,029 feet) above the sea. One honest footnote: measured from its base on the ocean floor rather than from sea level, Hawaii's Mauna Kea rises farther, more than 10,210 meters from base to peak, so the title depends on where the measuring starts — and above sea level it belongs to Everest.",
       "sources": [
