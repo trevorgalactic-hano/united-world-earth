@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Answer Desk — Quantum OS · United World Earth</title>
+<meta name="description" content="The Answer Desk of Quantum OS at United World Earth: ask a question and the desk answers from the house record, the approved teachings, and the Academy's accepted papers — or says plainly that the record does not hold it yet. Your question stays on your device.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
+<style>
+  .desk-panel{margin:22px 0;padding:22px}
+  .desk-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .desk-row{display:flex;flex-wrap:wrap;gap:10px}
+  .desk-row input{flex:1 1 260px;padding:12px 14px;border-radius:10px;background:var(--bg-2);border:1px solid var(--panel-line);color:var(--ink);font-size:16px;font-family:inherit;line-height:1.55}
+  .desk-row input:focus{border-color:var(--ink);outline:none}
+  .desk-row button{background:transparent;color:var(--ink);border:1px solid var(--panel-line);border-radius:10px;padding:12px 22px;font:inherit;font-size:16px;cursor:pointer}
+  .desk-status{color:var(--muted);font-size:14px;margin:12px 0 0}
+  .desk-road{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .desk-answer{white-space:pre-wrap;line-height:1.65;margin:0}
+  .desk-sources{margin:16px 0 0;padding:0;list-style:none}
+  .desk-sources li{padding:6px 0;border-bottom:1px solid var(--panel-line)}
+  .desk-sources li:last-child{border-bottom:none}
+  .desk-privacy{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="academy.html">Academy</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">THE ANSWER DESK</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date" id="desk-date"></span></p>
+
+<main class="wrap">
+
+  <p class="kicker">Quantum OS · The Answer Desk</p>
+  <h1>The Answer Desk</h1>
+  <p class="lede">Ask a question, and the Desk answers from what the house actually holds: its <strong>approved teachings</strong> first, then the <strong>record</strong> of the Enchanted News Network, then the <strong>Academy&rsquo;s accepted papers</strong>. When none of them holds the answer, the Desk says so plainly — <em>the record does not hold that yet</em> — and invents nothing. Every answer names the road it came by and the sources it stands on.</p>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>How an honest desk answers:</strong> it checks what it has been taught, then what it has published, then what its teachers have written — and it would rather tell you the record does not hold a thing than make the thing up. An honest miss is an answer too: it marks exactly where knowledge ends today, and where it can grow tomorrow.</p>
+  </div>
+
+  <section class="panel desk-panel" id="desk-panel">
+    <p class="desk-label"><label for="desk-q">Search</label></p>
+    <div class="desk-row">
+      <input id="desk-q" type="text" autocomplete="off" placeholder="Ask the Desk a question">
+      <button id="desk-ask" type="button">Ask</button>
+    </div>
+    <p class="desk-status" id="desk-status">The Desk is loading the record.</p>
+    <p class="desk-privacy">Your question stays on your device. Nothing is collected.</p>
+  </section>
+
+  <section class="panel desk-panel" id="desk-stopped" hidden>
+    <p class="desk-road">The Desk is stopped</p>
+    <p class="desk-answer">The Answer Desk is stopped, by the house&rsquo;s own order, and answers nothing while the Stop holds. The record, the teachings, and the Academy&rsquo;s papers all stand exactly as they were. When the Desk is set running again, it will answer from the same road, in the same order.</p>
+  </section>
+
+  <section class="panel desk-panel" id="desk-result" hidden>
+    <p class="desk-road" id="desk-road-label"></p>
+    <p class="desk-answer" id="desk-answer-text"></p>
+    <ul class="desk-sources" id="desk-sources"></ul>
+  </section>
+
+  <h2>How the Desk answers</h2>
+  <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching.</p>
+  <p><strong>Then, the record.</strong> The Desk reads the published record of the Enchanted News Network. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
+  <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
+  <p><strong>And when nothing holds it:</strong> the Desk answers, <em>the record does not hold that yet</em>. That is the whole of it. The Desk never invents a fact, a number, or a source.</p>
+
+  <h2>Your question stays yours</h2>
+  <p>The Desk works entirely on your own device. The page carries the house&rsquo;s published record, its approved teachings, and the Academy&rsquo;s written lessons down to your device, and your question is answered there. <strong>Your question stays on your device. Nothing is collected</strong> — no question is sent anywhere, stored anywhere, or written into any log. A question the record cannot answer is shown to you, and to you only, and is forgotten when the page closes.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="color:var(--muted);font-size:14px;text-align:center;">United World Earth · The Answer Desk of Quantum OS — answers only from the house record, the approved teachings, and the Academy&rsquo;s accepted papers.</p>
+  </div>
+</footer>
+
+<script id="qsi-core">
+"use strict";
+/*
+ * The Answer Desk core -- a faithful port of the HANO T QSI Engine's
+ * road (qsi.py), so the Desk on this page answers exactly as the
+ * engine answers: approved teachings first, then the record under
+ * the same evidence bar (including the phrase bar for multi-word
+ * subjects), then the Academy's written lessons under the same bar,
+ * and otherwise the honest miss. Pure functions only -- no DOM, no
+ * network, no storage. The question never leaves this script.
+ */
+var QSI_FALLBACK = "The record does not hold that yet.";
+var QSI_STOPWORDS = {};
+("a an the and or of to in on for with is are was were be been being " +
+ "what who whom whose when where why how which did do does done has " +
+ "have had it its this that these those there here about into from " +
+ "by at as if than then so such any some can could will would should " +
+ "may might much many more most very just also").split(" ").forEach(function (w) {
+  QSI_STOPWORDS[w] = true;
+});
+var QSI_WORD_RE = /[a-z0-9]+(?:'[a-z]+)?/g;
+var QSI_TOKEN_RE = /[A-Za-z0-9]+(?:'[A-Za-z]+)?/g;
+var QSI_SENTENCE_RE = /[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g;
+
+function qsiWords(text) {
+  return String(text || "").toLowerCase().match(QSI_WORD_RE) || [];
+}
+function qsiTokens(text) {
+  return String(text || "").match(QSI_TOKEN_RE) || [];
+}
+function qsiContentTerms(question) {
+  var seen = {}, out = [];
+  qsiWords(question).forEach(function (w) {
+    if (!QSI_STOPWORDS[w] && !seen[w]) { seen[w] = true; out.push(w); }
+  });
+  return out;
+}
+function qsiSubjectTerms(question) {
+  var named = [];
+  qsiTokens(question).slice(1).forEach(function (tok) {
+    var low = tok.toLowerCase();
+    if (/[A-Z]/.test(tok) && !QSI_STOPWORDS[low] && named.indexOf(low) < 0) {
+      named.push(low);
+    }
+  });
+  return named;
+}
+function qsiSubjectPhrase(question, anchor) {
+  var tokens = qsiTokens(question), runs = [], current = [], i, r;
+  for (i = 1; i < tokens.length; i++) {
+    var low = tokens[i].toLowerCase();
+    if (/[A-Z]/.test(tokens[i]) && !QSI_STOPWORDS[low]) {
+      current.push(low);
+    } else {
+      if (current.length >= 2) { runs.push(current); }
+      current = [];
+    }
+  }
+  if (current.length >= 2) { runs.push(current); }
+  if (!runs.length) { return null; }
+  if (anchor !== null && anchor !== undefined) {
+    for (r = 0; r < runs.length; r++) {
+      if (runs[r].indexOf(anchor) >= 0) { return runs[r].join(" "); }
+    }
+  }
+  var best = runs[0];
+  for (r = 1; r < runs.length; r++) {
+    if (runs[r].length > best.length) { best = runs[r]; }
+  }
+  return best.join(" ");
+}
+function qsiRecordHasPhrase(rec, phrase) {
+  var pat = new RegExp("\\b" + phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b");
+  var fields = ["headline", "dek", "body"], i;
+  for (i = 0; i < fields.length; i++) {
+    if (pat.test(String(rec[fields[i]] || "").toLowerCase())) { return true; }
+  }
+  return false;
+}
+function qsiCounter(text) {
+  var c = {};
+  qsiWords(text).forEach(function (w) { c[w] = (c[w] || 0) + 1; });
+  return c;
+}
+function qsiAddCounters(a, b) {
+  var out = {}, k;
+  for (k in a) { out[k] = a[k]; }
+  for (k in b) { out[k] = (out[k] || 0) + b[k]; }
+  return out;
+}
+function qsiPrepare(rec) {
+  rec.headline_words = qsiCounter(rec.headline);
+  rec.dek_words = qsiCounter(rec.dek);
+  rec.body_words = qsiCounter(rec.body);
+  rec.all_words = qsiAddCounters(qsiAddCounters(rec.headline_words, rec.dek_words), rec.body_words);
+  return rec;
+}
+function qsiBuildRecordIndex(newsData) {
+  var records = [];
+  ((newsData && newsData.stories) || []).forEach(function (story) {
+    var paras = Array.isArray(story.body) ? story.body : (story.body ? [story.body] : []);
+    var sources = (story.sources || []).map(function (s) {
+      return { name: s.name || "", url: s.url || "" };
+    });
+    records.push(qsiPrepare({
+      origin: "news",
+      headline: story.headline || "",
+      dek: story.dek || "",
+      body: paras.join(" "),
+      first_para: paras.length ? paras[0] : "",
+      category: story.category || "",
+      sources: sources
+    }));
+  });
+  return records;
+}
+function qsiBuildLessonIndex(lessonsData) {
+  var records = [];
+  ((lessonsData && lessonsData.lessons) || []).forEach(function (rec) {
+    records.push(qsiPrepare({
+      origin: "academy",
+      headline: rec.headline || "",
+      dek: rec.dek || "",
+      body: rec.body || "",
+      first_para: rec.first_para || "",
+      category: rec.category || "",
+      sources: rec.sources || [],
+      teacher: rec.teacher || "",
+      lesson_number: rec.lesson_number,
+      lesson_title: rec.lesson_title || "",
+      paragraphs: rec.paragraphs || []
+    }));
+  });
+  return records;
+}
+function qsiDocFreq(records, terms) {
+  var df = {};
+  terms.forEach(function (t) {
+    df[t] = 0;
+    records.forEach(function (rec) { if ((rec.all_words[t] || 0) > 0) { df[t] += 1; } });
+  });
+  return df;
+}
+function qsiFieldHits(rec, term) {
+  return 3 * (rec.headline_words[term] || 0)
+       + 2 * (rec.dek_words[term] || 0)
+       + 1 * (rec.body_words[term] || 0);
+}
+function qsiScoreRecord(rec, terms, lessonTerms, phrases) {
+  var score = 0, matched = {};
+  terms.forEach(function (t) {
+    var h = qsiFieldHits(rec, t);
+    if (h) { matched[t] = true; score += h; }
+  });
+  if (lessonTerms && lessonTerms.length && Object.keys(matched).length) {
+    lessonTerms.forEach(function (t) { score += qsiFieldHits(rec, t); });
+  }
+  (phrases || []).forEach(function (p) {
+    if (p && rec.headline.toLowerCase().indexOf(p) >= 0) { score += 6; }
+  });
+  return { score: score, matched: matched };
+}
+function qsiRank(records, terms, anchor, lessonTerms, phrases, subjectPhrase) {
+  var scored = [];
+  records.forEach(function (rec) {
+    if (subjectPhrase && !qsiRecordHasPhrase(rec, subjectPhrase)) { return; }
+    var s = qsiScoreRecord(rec, terms, lessonTerms, phrases);
+    if (s.score <= 0) { return; }
+    if (anchor && !s.matched[anchor]) { return; }
+    if (terms.length > 1 && Object.keys(s.matched).length < 2) { return; }
+    scored.push({ rec: rec, score: s.score, matched: s.matched });
+  });
+  scored.sort(function (a, b) {
+    if (b.score !== a.score) { return b.score - a.score; }
+    if (a.rec.headline < b.rec.headline) { return -1; }
+    if (a.rec.headline > b.rec.headline) { return 1; }
+    return 0;
+  });
+  return scored;
+}
+function qsiProtect(text) {
+  var p = String(text || "").replace(/(\d)\.(\d)/g, "$1<dot>$2");
+  p = p.replace(/(?:[A-Za-z]\.){2,}/g, function (m) {
+    return m.split(".").join("<dot>");
+  });
+  return p;
+}
+function qsiSentences(text) {
+  var raw = qsiProtect(text).match(QSI_SENTENCE_RE) || [], parts = [];
+  raw.forEach(function (p) {
+    var s = p.trim();
+    if (s) { parts.push(s.split("<dot>").join(".")); }
+  });
+  return parts;
+}
+function qsiFirstSentences(text, count) {
+  return qsiSentences(text).slice(0, count).join(" ");
+}
+function qsiComposeAnswer(ranked) {
+  if (!ranked.length) { return { text: QSI_FALLBACK, sources: [] }; }
+  var lead = ranked[0].rec;
+  var lines = [lead.headline, ""];
+  var extract = String(lead.dek || "").trim();
+  var extra = qsiFirstSentences(lead.first_para, 2);
+  if (extra && extract.indexOf(extra) < 0) {
+    extract = extract ? (extract + " " + extra).trim() : extra;
+  }
+  if (extract) { lines.push(extract); }
+  var supporting = ranked.slice(1, 4).map(function (item) { return item.rec; });
+  if (supporting.length) {
+    lines.push("");
+    supporting.forEach(function (rec) {
+      lines.push("Also in the record: " + rec.headline + " (" +
+        (rec.category || "the record") + ", " + rec.origin + ").");
+    });
+  }
+  var seen = {}, sources = [];
+  [lead].concat(supporting).forEach(function (rec) {
+    rec.sources.forEach(function (src) {
+      if (src.url && !seen[src.url]) { seen[src.url] = true; sources.push(src); }
+    });
+  });
+  return { text: lines.join("\n"), sources: sources };
+}
+function qsiMatchTeaching(teachings, question) {
+  var qset = {};
+  qsiWords(question).forEach(function (w) { qset[w] = true; });
+  var best = null, bestPattern = null, bestSize = 0;
+  (teachings || []).forEach(function (teaching) {
+    (teaching.patterns || []).forEach(function (pattern) {
+      var pw = qsiWords(pattern);
+      var all = pw.length > 0 && pw.every(function (w) { return qset[w]; });
+      if (all && pw.length > bestSize) {
+        best = teaching; bestPattern = pattern; bestSize = pw.length;
+      }
+    });
+  });
+  return best ? { teaching: best, pattern: bestPattern } : null;
+}
+function qsiComposeTeachingAnswer(teaching) {
+  var sources = [];
+  (teaching.sources || []).forEach(function (src) {
+    if (!src || typeof src !== "object") { return; }
+    var name = String(src.name || "").trim();
+    var url = String(src.url || "").trim();
+    if (name) { sources.push({ name: name, url: url }); }
+  });
+  return { text: String(teaching.answer || "").trim(), sources: sources };
+}
+function qsiAnchorFor(question, records, terms) {
+  var df = qsiDocFreq(records, terms);
+  var present = terms.filter(function (t) { return (df[t] || 0) > 0; });
+  var named = qsiSubjectTerms(question).filter(function (t) {
+    return present.indexOf(t) >= 0;
+  });
+  var anchor = null;
+  if (named.length) {
+    anchor = named.slice().sort(function (a, b) {
+      if (df[a] !== df[b]) { return df[a] - df[b]; }
+      if (a < b) { return -1; }
+      if (a > b) { return 1; }
+      return 0;
+    })[0];
+  }
+  return { df: df, present: present, anchor: anchor };
+}
+function qsiAcademyExtract(rec, weights) {
+  function weightedHits(text) {
+    var s = 0;
+    qsiWords(text).forEach(function (w) { s += (weights[w] || 0); });
+    return s;
+  }
+  var bestPara = null, bestHits = -1;
+  rec.paragraphs.forEach(function (para) {
+    var h = weightedHits(para);
+    if (h > bestHits) { bestHits = h; bestPara = para; }
+  });
+  if (bestPara === null) { return qsiFirstSentences(rec.first_para, 2); }
+  var sentences = qsiSentences(bestPara);
+  if (!sentences.length) { return qsiFirstSentences(rec.first_para, 2); }
+  if (sentences.length === 1) { return sentences[0]; }
+  var bestI = 0;
+  bestHits = -1;
+  for (var i = 0; i < sentences.length - 1; i++) {
+    var h2 = weightedHits(sentences[i]) + weightedHits(sentences[i + 1]);
+    if (h2 > bestHits) { bestHits = h2; bestI = i; }
+  }
+  return sentences.slice(bestI, bestI + 2).join(" ");
+}
+function qsiComposeAcademyAnswer(ranked, weights) {
+  var lead = ranked[0].rec;
+  var lines = [
+    lead.headline + " -- Lesson " + lead.lesson_number + ": " +
+      lead.lesson_title + ", taught by " + lead.teacher +
+      " at the United World Earth Academy.",
+    ""
+  ];
+  var extract = qsiAcademyExtract(lead, weights);
+  if (extract) { lines.push(extract); }
+  var supporting = ranked.slice(1, 4).map(function (item) { return item.rec; });
+  if (supporting.length) {
+    lines.push("");
+    supporting.forEach(function (rec) {
+      lines.push("Also in the Academy's papers: " + rec.headline +
+        " -- Lesson " + rec.lesson_number + ": " + rec.lesson_title +
+        " (" + rec.teacher + ").");
+    });
+  }
+  var seen = {}, sources = [];
+  [lead].concat(supporting).forEach(function (rec) {
+    rec.sources.forEach(function (src) {
+      if (src.url && !seen[src.url]) { seen[src.url] = true; sources.push(src); }
+    });
+  });
+  return {
+    text: lines.join("\n"),
+    sources: sources,
+    extract: extract,
+    paper: lead.headline,
+    teacher: lead.teacher,
+    lesson_number: lead.lesson_number,
+    lesson_title: lead.lesson_title
+  };
+}
+function qsiAcademyAnswer(question, lessonRecords) {
+  var terms = qsiContentTerms(question);
+  var look = qsiAnchorFor(question, lessonRecords, terms);
+  var phraseReq = qsiSubjectPhrase(question, look.anchor);
+  var ranked = look.present.length
+    ? qsiRank(lessonRecords, terms, look.anchor, null, [], phraseReq)
+    : [];
+  if (!ranked.length) { return null; }
+  var weights = {};
+  look.present.forEach(function (t) { weights[t] = 1.0 / look.df[t]; });
+  var composed = qsiComposeAcademyAnswer(ranked, weights);
+  composed.lead_score = ranked[0].score;
+  return composed;
+}
+function qsiAnswer(question, data) {
+  var matched = qsiMatchTeaching(data.teachings, question);
+  if (matched) {
+    var t = qsiComposeTeachingAnswer(matched.teaching);
+    return {
+      road: "teaching",
+      label: "From an approved teaching",
+      teaching_id: matched.teaching.id || "",
+      text: t.text,
+      sources: t.sources
+    };
+  }
+  var records = data.recordIndex;
+  var terms = qsiContentTerms(question);
+  var look = qsiAnchorFor(question, records, terms);
+  var phraseReq = qsiSubjectPhrase(question, look.anchor);
+  var first = look.present.length
+    ? qsiRank(records, terms, look.anchor, null, [], phraseReq)
+    : [];
+  var kept = first.slice(0, 8);
+  var boiler = { "i'm": true, "seeing": true, "enchanted": true, "network": true };
+  var termSet = {};
+  terms.forEach(function (t2) { termSet[t2] = true; });
+  var counts = new Map();
+  kept.forEach(function (item) {
+    qsiWords(item.rec.headline + " " + item.rec.dek).forEach(function (w) {
+      if (!QSI_STOPWORDS[w] && !boiler[w] && !termSet[w] &&
+          w.length >= 3 && !/^\d+$/.test(w)) {
+        counts.set(w, (counts.get(w) || 0) + 1);
+      }
+    });
+  });
+  var lessonTerms = Array.from(counts.entries())
+    .sort(function (a, b) { return b[1] - a[1]; })
+    .slice(0, 12)
+    .map(function (e) { return e[0]; });
+  var qwords = qsiWords(question), phrases = [], i;
+  for (i = 0; i < qwords.length - 1; i++) {
+    phrases.push(qwords[i] + " " + qwords[i + 1]);
+  }
+  var second = look.present.length
+    ? qsiRank(records, terms, look.anchor, lessonTerms, phrases, phraseReq)
+    : [];
+  var composed = qsiComposeAnswer(second);
+  if (composed.text !== QSI_FALLBACK) {
+    return {
+      road: "record",
+      label: "From the record",
+      text: composed.text,
+      sources: composed.sources,
+      lead_headline: second[0].rec.headline,
+      lead_score: second[0].score
+    };
+  }
+  var academy = qsiAcademyAnswer(question, data.lessonIndex);
+  if (academy) {
+    return {
+      road: "academy",
+      label: "From the Academy's accepted papers",
+      text: academy.text,
+      sources: academy.sources,
+      extract: academy.extract,
+      paper: academy.paper,
+      teacher: academy.teacher,
+      lesson_number: academy.lesson_number,
+      lesson_title: academy.lesson_title,
+      lead_score: academy.lead_score
+    };
+  }
+  return { road: "miss", label: "", text: QSI_FALLBACK, sources: [] };
+}
+function qsiBuildData(newsData, teachingsData, lessonsData) {
+  return {
+    teachings: (teachingsData && teachingsData.teachings) || [],
+    recordIndex: qsiBuildRecordIndex(newsData),
+    lessonIndex: qsiBuildLessonIndex(lessonsData)
+  };
+}
+</script>
+<script id="qsi-ui">
+"use strict";
+/*
+ * The Answer Desk page wiring. It fetches only the house's own data
+ * files (the record, the teachings snapshot, the lessons snapshot,
+ * and the Desk state file) and answers on this device through the
+ * core above. The visitor's question is never fetched, sent, stored,
+ * or logged anywhere -- it is read from the input, answered, shown,
+ * and forgotten when the page closes.
+ */
+(function () {
+  var input = document.getElementById("desk-q");
+  var button = document.getElementById("desk-ask");
+  var status = document.getElementById("desk-status");
+  var panel = document.getElementById("desk-panel");
+  var stoppedPanel = document.getElementById("desk-stopped");
+  var result = document.getElementById("desk-result");
+  var roadLabel = document.getElementById("desk-road-label");
+  var answerText = document.getElementById("desk-answer-text");
+  var sourcesList = document.getElementById("desk-sources");
+  var dateEl = document.getElementById("desk-date");
+  var DATA = null;
+  var STOPPED = false;
+
+  if (dateEl) {
+    try {
+      dateEl.textContent = new Date().toLocaleDateString("en-US", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric"
+      });
+    } catch (e) { /* the dateline simply stays undated */ }
+  }
+
+  function showStopped() {
+    STOPPED = true;
+    if (panel) { panel.hidden = true; }
+    if (result) { result.hidden = true; }
+    if (stoppedPanel) { stoppedPanel.hidden = false; }
+    window.__qsiReady = true;
+  }
+
+  function render(res) {
+    roadLabel.textContent = res.road === "miss"
+      ? "The Desk answers honestly"
+      : res.label;
+    answerText.textContent = res.text;
+    sourcesList.innerHTML = "";
+    (res.sources || []).forEach(function (src) {
+      var li = document.createElement("li");
+      if (src.url) {
+        var a = document.createElement("a");
+        a.href = src.url;
+        a.textContent = src.name || src.url;
+        li.appendChild(a);
+      } else {
+        li.textContent = src.name || "";
+      }
+      sourcesList.appendChild(li);
+    });
+    result.hidden = false;
+  }
+
+  function ask() {
+    if (STOPPED) { showStopped(); return; }
+    if (!DATA) {
+      status.textContent = "The Desk is still loading the record — one moment more.";
+      return;
+    }
+    var q = (input.value || "").trim();
+    if (!q) {
+      status.textContent = "Type a question first, and the Desk will answer it.";
+      return;
+    }
+    var res = qsiAnswer(q, DATA);
+    status.textContent = res.road === "miss"
+      ? "The record does not hold that yet — and the Desk will not invent it."
+      : "Answered from the house's own record, on your device.";
+    render(res);
+  }
+
+  button.addEventListener("click", ask);
+  input.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter") { ev.preventDefault(); ask(); }
+  });
+  window.__ask = function (q) { input.value = q; ask(); };
+
+  function getJson(url) {
+    return fetch(url).then(function (r) {
+      if (!r.ok) { throw new Error(url); }
+      return r.json();
+    });
+  }
+
+  getJson("data/qsi-state.json").then(function (state) {
+    if (state && state.stopped) { showStopped(); return null; }
+    return Promise.all([
+      getJson("data/news.json"),
+      getJson("data/qsi-teachings.json"),
+      getJson("data/qsi-lessons.json")
+    ]).then(function (parts) {
+      DATA = qsiBuildData(parts[0], parts[1], parts[2]);
+      status.textContent = "The Desk is ready. Ask, and it answers from the record it holds.";
+      window.__qsiReady = true;
+    });
+  }).catch(function () {
+    if (!STOPPED) {
+      status.textContent = "The Desk could not load the record just now — refresh the page and try again. Nothing has been lost.";
+      window.__qsiReady = true;
+    }
+  });
+})();
+</script>
+</body>
+</html>
