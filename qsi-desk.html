@@ -92,6 +92,7 @@
   <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching.</p>
   <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry the question&rsquo;s own distinctive words in the very fields the answer is drawn from: its headline, its summary, and its opening. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
   <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
+  <p><strong>And pure reckoning:</strong> ask a question that is a computation and nothing else &mdash; a square root, a percentage, a conversion between units, the days between two dates &mdash; and the Desk works it out exactly, right here on your device, and labels the answer <strong>Computed</strong>, showing its work in one line. A value that cannot be printed exactly is printed as approximate, never as exact.</p>
   <p><strong>And when nothing holds it:</strong> the Desk answers, <em>the record does not hold that yet</em>. That is the whole of it. The Desk never invents a fact, a number, or a source.</p>
 
   <h2>Your question stays yours</h2>
@@ -110,8 +111,11 @@
 /*
  * The Answer Desk core -- a faithful port of the HANO T QSI Engine's
  * road (qsi.py), so the Desk on this page answers exactly as the
- * engine answers: approved teachings first, then the record under
- * the same evidence bar (including the phrase bar for multi-word
+ * engine answers: approved teachings first, then -- for a question
+ * that is a computation through and through -- the Tools stage,
+ * which works it out exactly and labels it Computed, then the
+ * record under the same evidence bar (including the phrase bar
+ * for multi-word
  * subjects and the evidence floor: an answer's lead must cover the
  * question's distinctive terms in the fields the answer is composed
  * from, judged on the question's own terms alone), then the
@@ -535,6 +539,463 @@ function qsiAcademyAnswer(question, lessonRecords) {
   composed.lead_score = ranked[0].score;
   return composed;
 }
+/*
+ * The Tools stage (Rung 6) -- the engine's tools, ported term for
+ * term. The stage recognises a question that is a computation
+ * through and through, and only such a question: every recogniser
+ * must consume the whole normalised question, so a knowledge
+ * question that merely contains a number is never computed. The
+ * reckoning is deterministic and safe by construction -- a
+ * hand-built tokenizer and a whitelist grammar (numbers, the four
+ * operations, parentheses, powers, and square roots); the question
+ * text is never evaluated as code. One line shows the work: exact
+ * values print exact after an equals sign; a value that must be
+ * rounded prints to four decimal places after an approximately
+ * sign, trailing zeros trimmed. A rounded value is never printed
+ * as exact. Division by zero is declined plainly, never fudged.
+ */
+var QSI_TOOLS_DIV_ZERO = "That computation has no answer: division by zero.";
+var QSI_TOOLS_NUM = "-?(?:\\d+(?:\\.\\d+)?|\\.\\d+)";
+var QSI_TOOLS_NUM_RE = /^-?(?:\d+(?:\.\d+)?|\.\d+)$/;
+function qsiToolsNumber(text) {
+  if (!QSI_TOOLS_NUM_RE.test(String(text || ""))) { return null; }
+  return parseFloat(text);
+}
+function qsiToolsNormalize(question) {
+  var q = String(question || "").trim().toLowerCase();
+  q = q.split("×").join("*").split("÷").join("/");
+  q = q.replace(/−/g, "-").replace(/–/g, "-");
+  q = q.split("√").join(" sqrt ");
+  q = q.replace(/(\d)°/g, "$1 °");
+  var folded;
+  do {
+    folded = q;
+    q = q.replace(/(\d),(\d)/g, "$1$2");
+  } while (q !== folded);
+  q = q.replace(/\s+/g, " ").trim();
+  q = q.replace(/[?.!]+$/, "").trim();
+  return q;
+}
+var QSI_TOOLS_FRAMING = ["please calculate ", "please compute ",
+  "what is ", "what's ", "how much is ", "calculate ", "compute ",
+  "tell me ", "please "];
+function qsiToolsStripFraming(q) {
+  var changed = true, i, phrase;
+  while (changed) {
+    changed = false;
+    for (i = 0; i < QSI_TOOLS_FRAMING.length; i++) {
+      phrase = QSI_TOOLS_FRAMING[i];
+      if (q.indexOf(phrase) === 0) {
+        q = q.slice(phrase.length).replace(/^\s+/, "");
+        changed = true;
+      }
+    }
+  }
+  return q;
+}
+function qsiToolsFmt(value) {
+  if (typeof value !== "number" || !isFinite(value)) { return null; }
+  if (Math.abs(value) >= 1e15) { return null; }
+  if (value !== 0 && Math.abs(value) < 0.00005) { return null; }
+  var text = value.toFixed(4);
+  if (text.indexOf(".") >= 0) {
+    text = text.replace(/0+$/, "").replace(/\.$/, "");
+  }
+  if (text === "" || text === "-0") { text = "0"; }
+  var exact = Math.abs(parseFloat(text) - value) < 1e-9;
+  return { text: text, exact: exact };
+}
+function qsiToolsJoin(work, value) {
+  var fmt = qsiToolsFmt(value);
+  if (!fmt) { return null; }
+  return work + (fmt.exact ? " = " : " ≈ ") + fmt.text;
+}
+function qsiToolsPow(base, exp) {
+  if (base === 0 && exp < 0) { throw "qsi-tools-div-zero"; }
+  if (base < 0 && exp !== Math.floor(exp)) { return null; }
+  return Math.pow(base, exp);
+}
+var QSI_TOOLS_MONTHS = ["january", "february", "march", "april",
+  "may", "june", "july", "august", "september", "october",
+  "november", "december"];
+var QSI_TOOLS_MONTH_NUM = {};
+QSI_TOOLS_MONTHS.forEach(function (name, i) {
+  QSI_TOOLS_MONTH_NUM[name] = i + 1;
+  QSI_TOOLS_MONTH_NUM[name.slice(0, 3)] = i + 1;
+});
+QSI_TOOLS_MONTH_NUM["sept"] = 9;
+var QSI_TOOLS_WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday",
+  "Thursday", "Friday", "Saturday"];
+function qsiToolsDaysInMonth(year, month) {
+  if (month === 2) {
+    var leap = (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+    return leap ? 29 : 28;
+  }
+  return [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1];
+}
+function qsiToolsDaysFromCivil(year, month, day) {
+  var y = year - (month <= 2 ? 1 : 0);
+  var era = Math.floor(y / 400);
+  var yoe = y - era * 400;
+  var mp = (month + 9) % 12;
+  var doy = Math.floor((153 * mp + 2) / 5) + day - 1;
+  var doe = yoe * 365 + Math.floor(yoe / 4) - Math.floor(yoe / 100) + doy;
+  return era * 146097 + doe - 719468;
+}
+function qsiToolsParseDate(text) {
+  var t = String(text || "").trim().replace(/^,+|,+$/g, "");
+  var m, year = null, month = null, day = null;
+  m = t.match(/^([a-z]+) (\d{1,2}),? (\d{4})$/);
+  if (m && QSI_TOOLS_MONTH_NUM[m[1]] !== undefined) {
+    month = QSI_TOOLS_MONTH_NUM[m[1]];
+    day = parseInt(m[2], 10);
+    year = parseInt(m[3], 10);
+  } else {
+    m = t.match(/^(\d{1,2}) ([a-z]+) (\d{4})$/);
+    if (m && QSI_TOOLS_MONTH_NUM[m[2]] !== undefined) {
+      month = QSI_TOOLS_MONTH_NUM[m[2]];
+      day = parseInt(m[1], 10);
+      year = parseInt(m[3], 10);
+    } else {
+      m = t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+      if (m) {
+        year = parseInt(m[1], 10);
+        month = parseInt(m[2], 10);
+        day = parseInt(m[3], 10);
+      } else {
+        m = t.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (!m) { return null; }
+        month = parseInt(m[1], 10);
+        day = parseInt(m[2], 10);
+        year = parseInt(m[3], 10);
+      }
+    }
+  }
+  if (!(month >= 1 && month <= 12 && year >= 1 && year <= 9999)) {
+    return null;
+  }
+  if (!(day >= 1 && day <= qsiToolsDaysInMonth(year, month))) {
+    return null;
+  }
+  return [year, month, day];
+}
+function qsiToolsRenderDate(date) {
+  var name = QSI_TOOLS_MONTHS[date[1] - 1];
+  return name.charAt(0).toUpperCase() + name.slice(1) + " " +
+    date[2] + ", " + date[0];
+}
+function qsiToolsDates(q) {
+  var m = q.match(/^(?:how many )?days? (?:are )?between (.+?) and (.+)$/);
+  if (!m) { m = q.match(/^(?:how many )?days? from (.+?) to (.+)$/); }
+  if (m) {
+    var first = qsiToolsParseDate(m[1]);
+    var second = qsiToolsParseDate(m[2]);
+    if (!first || !second) { return null; }
+    var n = Math.abs(
+      qsiToolsDaysFromCivil(second[0], second[1], second[2]) -
+      qsiToolsDaysFromCivil(first[0], first[1], first[2]));
+    return { kind: "answer", text: qsiToolsRenderDate(first) + " to " +
+      qsiToolsRenderDate(second) + " = " + n + (n === 1 ? " day" : " days") };
+  }
+  m = q.match(/^(?:what )?(?:day of the week|weekday) is (.+)$/);
+  if (!m) { m = q.match(/^what day is (.+)$/); }
+  if (!m) { m = q.match(/^what day does (.+?) fall on$/); }
+  if (m) {
+    var date = qsiToolsParseDate(m[1]);
+    if (!date) { return null; }
+    var weekday = QSI_TOOLS_WEEKDAYS[
+      ((qsiToolsDaysFromCivil(date[0], date[1], date[2]) + 4) % 7 + 7) % 7];
+    return { kind: "answer", text: qsiToolsRenderDate(date) +
+      " falls on " + weekday };
+  }
+  return null;
+}
+var QSI_TOOLS_UNITS = [
+  ["length", "mile", "miles", 1609.344, ["miles", "mile", "mi"]],
+  ["length", "kilometer", "kilometers", 1000.0,
+   ["kilometers", "kilometer", "km"]],
+  ["length", "foot", "feet", 0.3048, ["feet", "foot", "ft"]],
+  ["length", "meter", "meters", 1.0, ["meters", "meter"]],
+  ["length", "inch", "inches", 0.0254, ["inches", "inch"]],
+  ["length", "centimeter", "centimeters", 0.01,
+   ["centimeters", "centimeter", "cm"]],
+  ["mass", "pound", "pounds", 453.59237, ["pounds", "pound", "lbs", "lb"]],
+  ["mass", "kilogram", "kilograms", 1000.0,
+   ["kilograms", "kilogram", "kg"]],
+  ["mass", "ounce", "ounces", 28.349523125, ["ounces", "ounce", "oz"]],
+  ["mass", "gram", "grams", 1.0, ["grams", "gram"]],
+  ["time", "hour", "hours", 3600.0, ["hours", "hour", "hrs", "hr"]],
+  ["time", "minute", "minutes", 60.0, ["minutes", "minute", "mins", "min"]],
+  ["time", "second", "seconds", 1.0, ["seconds", "second", "secs", "sec"]],
+  ["time", "day", "days", 86400.0, ["days", "day"]],
+  ["time", "week", "weeks", 604800.0, ["weeks", "week"]],
+  ["temperature", "°F", "°F", null,
+   ["degrees fahrenheit", "degree fahrenheit", "fahrenheit", "°f"]],
+  ["temperature", "°C", "°C", null,
+   ["degrees celsius", "degree celsius", "celsius", "°c"]]
+];
+var QSI_TOOLS_UNIT_BY_ALIAS = {};
+QSI_TOOLS_UNITS.forEach(function (unit) {
+  unit[4].forEach(function (alias) {
+    QSI_TOOLS_UNIT_BY_ALIAS[alias] = unit;
+  });
+});
+var QSI_TOOLS_UNIT_ALT = Object.keys(QSI_TOOLS_UNIT_BY_ALIAS)
+  .sort(function (a, b) {
+    if (b.length !== a.length) { return b.length - a.length; }
+    if (a < b) { return -1; }
+    if (a > b) { return 1; }
+    return 0;
+  })
+  .map(function (a) {
+    return a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  })
+  .join("|");
+function qsiToolsUnitName(unit, value) {
+  if (unit[0] === "temperature") { return unit[1]; }
+  return Math.abs(value) === 1 ? unit[1] : unit[2];
+}
+function qsiToolsConversion(q) {
+  var s = q;
+  if (s.indexOf("convert ") === 0) { s = s.slice(8); }
+  else if (s.indexOf("what is ") === 0) { s = s.slice(8); }
+  var m = s.match(new RegExp("^how many (" + QSI_TOOLS_UNIT_ALT +
+    ") (?:are |is )?(?:there )?in (" + QSI_TOOLS_NUM + ") (" +
+    QSI_TOOLS_UNIT_ALT + ")$"));
+  var num, fromUnit, toUnit;
+  if (m) {
+    toUnit = QSI_TOOLS_UNIT_BY_ALIAS[m[1]];
+    num = parseFloat(m[2]);
+    fromUnit = QSI_TOOLS_UNIT_BY_ALIAS[m[3]];
+  } else {
+    m = s.match(new RegExp("^(" + QSI_TOOLS_NUM + ") (" +
+      QSI_TOOLS_UNIT_ALT + ") (?:in|to|into) (" +
+      QSI_TOOLS_UNIT_ALT + ")$"));
+    if (!m) { return null; }
+    num = parseFloat(m[1]);
+    fromUnit = QSI_TOOLS_UNIT_BY_ALIAS[m[2]];
+    toUnit = QSI_TOOLS_UNIT_BY_ALIAS[m[3]];
+  }
+  if (fromUnit[0] !== toUnit[0]) { return null; }
+  var value;
+  if (fromUnit[0] === "temperature") {
+    if (fromUnit === toUnit) { value = num; }
+    else if (fromUnit[1] === "°F") { value = (num - 32.0) * 5.0 / 9.0; }
+    else { value = num * 9.0 / 5.0 + 32.0; }
+  } else {
+    value = num * fromUnit[3] / toUnit[3];
+  }
+  var numFmt = qsiToolsFmt(num);
+  var fmt = qsiToolsFmt(value);
+  if (!numFmt || !fmt) { return null; }
+  return { kind: "answer", text: numFmt.text + " " +
+    qsiToolsUnitName(fromUnit, num) + (fmt.exact ? " = " : " ≈ ") +
+    fmt.text + " " + qsiToolsUnitName(toUnit, value) };
+}
+function qsiToolsPowerWord(n, power) {
+  var f = qsiToolsFmt(n);
+  if (!f) { return null; }
+  var base = n >= 0 ? f.text : "(" + f.text + ")";
+  var value = power === 2 ? n * n : n * n * n;
+  var line = qsiToolsJoin(base + "^" + power, value);
+  return line === null ? null : { kind: "answer", text: line };
+}
+function qsiToolsWordForms(q) {
+  var s = qsiToolsStripFraming(q);
+  var m = s.match(new RegExp("^(?:the )?square root of (" +
+    QSI_TOOLS_NUM + ")$"));
+  if (!m) {
+    m = s.match(new RegExp("^sqrt of (" + QSI_TOOLS_NUM + ")$"));
+  }
+  if (m) {
+    var n = parseFloat(m[1]);
+    if (n < 0) { return null; }
+    var f = qsiToolsFmt(n);
+    if (!f) { return null; }
+    var line = qsiToolsJoin("√" + f.text, Math.sqrt(n));
+    return line === null ? null : { kind: "answer", text: line };
+  }
+  m = s.match(new RegExp("^(" + QSI_TOOLS_NUM + ") squared$"));
+  if (m) { return qsiToolsPowerWord(parseFloat(m[1]), 2); }
+  m = s.match(new RegExp("^(" + QSI_TOOLS_NUM + ") cubed$"));
+  if (m) { return qsiToolsPowerWord(parseFloat(m[1]), 3); }
+  m = s.match(new RegExp("^(" + QSI_TOOLS_NUM +
+    ") to the power of (" + QSI_TOOLS_NUM + ")$"));
+  if (m) {
+    var baseN = parseFloat(m[1]), expN = parseFloat(m[2]);
+    var fBase = qsiToolsFmt(baseN), fExp = qsiToolsFmt(expN);
+    if (!fBase || !fExp) { return null; }
+    var value;
+    try {
+      value = qsiToolsPow(baseN, expN);
+    } catch (e) {
+      return { kind: "decline", text: QSI_TOOLS_DIV_ZERO };
+    }
+    if (value === null) { return null; }
+    var baseText = baseN >= 0 ? fBase.text : "(" + fBase.text + ")";
+    var line2 = qsiToolsJoin(baseText + "^" + fExp.text, value);
+    return line2 === null ? null : { kind: "answer", text: line2 };
+  }
+  m = s.match(new RegExp("^(" + QSI_TOOLS_NUM + ")\\s*%\\s*of\\s+(" +
+    QSI_TOOLS_NUM + ")$"));
+  if (!m) {
+    m = s.match(new RegExp("^(" + QSI_TOOLS_NUM +
+      ")\\s+percent\\s+of\\s+(" + QSI_TOOLS_NUM + ")$"));
+  }
+  if (m) {
+    var p = parseFloat(m[1]), n2 = parseFloat(m[2]);
+    var fP = qsiToolsFmt(p), fN = qsiToolsFmt(n2);
+    if (!fP || !fN) { return null; }
+    var line3 = qsiToolsJoin(fP.text + "% of " + fN.text,
+      p / 100.0 * n2);
+    return line3 === null ? null : { kind: "answer", text: line3 };
+  }
+  return null;
+}
+function qsiToolsTokenize(s) {
+  var tokens = [], i = 0, m;
+  var re = /(\d+(?:\.\d+)?|\.\d+|sqrt|[()+\-*/^])/y;
+  while (i < s.length) {
+    if (/\s/.test(s.charAt(i))) { i += 1; continue; }
+    re.lastIndex = i;
+    m = re.exec(s);
+    if (!m) { throw "qsi-tools-parse-fail"; }
+    tokens.push(m[1]);
+    i = re.lastIndex;
+  }
+  return tokens;
+}
+function qsiToolsParse(tokens) {
+  var state = { pos: 0, ops: 0 };
+  function peek() {
+    return state.pos < tokens.length ? tokens[state.pos] : null;
+  }
+  function advance() {
+    var tok = peek();
+    state.pos += 1;
+    return tok;
+  }
+  function parseExpr() {
+    var r = parseTerm(), v = r[0], text = r[1];
+    while (peek() === "+" || peek() === "-") {
+      var op = advance();
+      state.ops += 1;
+      var r2 = parseTerm();
+      v = op === "+" ? v + r2[0] : v - r2[0];
+      text = text + " " + op + " " + r2[1];
+    }
+    return [v, text];
+  }
+  function parseTerm() {
+    var r = parseFactor(), v = r[0], text = r[1];
+    while (peek() === "*" || peek() === "/") {
+      var op = advance();
+      state.ops += 1;
+      var r2 = parseFactor();
+      if (op === "*") {
+        v = v * r2[0];
+        text = text + " × " + r2[1];
+      } else {
+        if (r2[0] === 0) { throw "qsi-tools-div-zero"; }
+        v = v / r2[0];
+        text = text + " ÷ " + r2[1];
+      }
+    }
+    return [v, text];
+  }
+  function parseFactor() {
+    var r = parseUnary(), v = r[0], text = r[1];
+    if (peek() === "^") {
+      advance();
+      state.ops += 1;
+      var r2 = parseFactor();
+      v = qsiToolsPow(v, r2[0]);
+      if (v === null) { throw "qsi-tools-parse-fail"; }
+      if (text.charAt(0) === "-") { text = "(" + text + ")"; }
+      text = text + "^" + r2[1];
+    }
+    return [v, text];
+  }
+  function parseUnary() {
+    var tok = peek();
+    if (tok === "-") {
+      advance();
+      var r = parseUnary();
+      return [-r[0], "-" + r[1]];
+    }
+    if (tok === "+") {
+      advance();
+      return parseUnary();
+    }
+    return parseAtom();
+  }
+  function parseAtom() {
+    var tok = advance();
+    if (tok === null) { throw "qsi-tools-parse-fail"; }
+    if (tok === "(") {
+      var r = parseExpr();
+      if (advance() !== ")") { throw "qsi-tools-parse-fail"; }
+      return [r[0], "(" + r[1] + ")"];
+    }
+    if (tok === "sqrt") {
+      state.ops += 1;
+      if (peek() === "(") {
+        advance();
+        var r2 = parseExpr();
+        if (advance() !== ")") { throw "qsi-tools-parse-fail"; }
+        if (r2[0] < 0) { throw "qsi-tools-parse-fail"; }
+        return [Math.sqrt(r2[0]), "√(" + r2[1] + ")"];
+      }
+      var num = qsiToolsNumber(advance());
+      if (num === null || num < 0) { throw "qsi-tools-parse-fail"; }
+      var f = qsiToolsFmt(num);
+      if (!f) { throw "qsi-tools-parse-fail"; }
+      return [Math.sqrt(num), "√" + f.text];
+    }
+    var n = qsiToolsNumber(tok);
+    if (n === null) { throw "qsi-tools-parse-fail"; }
+    var fmt = qsiToolsFmt(n);
+    if (!fmt) { throw "qsi-tools-parse-fail"; }
+    return [n, fmt.text];
+  }
+  var result = parseExpr();
+  if (state.pos !== tokens.length || state.ops < 1) {
+    throw "qsi-tools-parse-fail";
+  }
+  return result;
+}
+function qsiToolsExpression(q) {
+  var s = qsiToolsStripFraming(q);
+  s = s.replace(/\bmultiplied by\b/g, " * ");
+  s = s.replace(/\bdivided by\b/g, " / ");
+  s = s.replace(/\bplus\b/g, " + ");
+  s = s.replace(/\bminus\b/g, " - ");
+  s = s.replace(/\btimes\b/g, " * ");
+  s = s.replace(/\bx\b/g, " * ");
+  var parsed;
+  try {
+    parsed = qsiToolsParse(qsiToolsTokenize(s));
+  } catch (e) {
+    if (e === "qsi-tools-div-zero") {
+      return { kind: "decline", text: QSI_TOOLS_DIV_ZERO };
+    }
+    return null;
+  }
+  var line = qsiToolsJoin(parsed[1], parsed[0]);
+  if (line === null) { return null; }
+  return { kind: "answer", text: line };
+}
+function qsiComputeAnswer(question) {
+  var q = qsiToolsNormalize(question);
+  if (!q) { return null; }
+  var stages = [qsiToolsDates, qsiToolsConversion,
+    qsiToolsWordForms, qsiToolsExpression];
+  for (var i = 0; i < stages.length; i++) {
+    var result = stages[i](q);
+    if (result !== null) { return result; }
+  }
+  return null;
+}
 function qsiAnswer(question, data) {
   var matched = qsiMatchTeaching(data.teachings, question);
   if (matched) {
@@ -545,6 +1006,15 @@ function qsiAnswer(question, data) {
       teaching_id: matched.teaching.id || "",
       text: t.text,
       sources: t.sources
+    };
+  }
+  var computed = qsiComputeAnswer(question);
+  if (computed) {
+    return {
+      road: "tools",
+      label: "Computed",
+      text: computed.text,
+      sources: []
     };
   }
   var records = data.recordIndex;
