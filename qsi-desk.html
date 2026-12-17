@@ -60,7 +60,7 @@
 
   <p class="kicker">Quantum OS · The Answer Desk</p>
   <h1>The Answer Desk</h1>
-  <p class="lede">Ask a question, and the Desk answers from what the house actually holds: its <strong>approved teachings</strong> first, then the <strong>record</strong> of the Enchanted News Network, then the <strong>Academy&rsquo;s accepted papers</strong>. When none of them holds the answer, the Desk says so plainly — <em>the record does not hold that yet</em> — and invents nothing. Every answer names the road it came by and the sources it stands on.</p>
+  <p class="lede">Ask a question, and the Desk answers from what the house actually holds: its <strong>approved teachings</strong> first, then the <strong>record</strong> — the Enchanted News Network&rsquo;s feed together with the Positive Wire — then the <strong>Academy&rsquo;s accepted papers</strong>. When none of them holds the answer, the Desk says so plainly — <em>the record does not hold that yet</em> — and invents nothing. Every answer names the road it came by and the sources it stands on.</p>
 
   <div class="learn">
     <p class="learn-label">What this page teaches</p>
@@ -90,7 +90,7 @@
 
   <h2>How the Desk answers</h2>
   <p><strong>First, the teachings.</strong> A teaching is an answer the house has examined and approved at its gate, written in its own words with its sources named. When a question matches an approved teaching, the teaching answers at once, labeled as a teaching.</p>
-  <p><strong>Then, the record.</strong> The Desk reads the published record of the Enchanted News Network. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
+  <p><strong>Then, the record.</strong> The Desk reads the house&rsquo;s published record: the Enchanted News Network&rsquo;s stories and the Positive Wire&rsquo;s screened stories together, one record under one bar. A story counts as evidence only when it is truly about the question&rsquo;s subject — a name split across two stories is not a mention — and the story that leads an answer must carry the question&rsquo;s own distinctive words in the very fields the answer is drawn from: its headline, its summary, and its opening. A story that merely shares common words, however strongly the reading scores it, may not lead. The answer is drawn from the story that carries the strongest evidence, with its sources named.</p>
   <p><strong>Then, the Academy.</strong> When the record misses, the Desk reads the Academy&rsquo;s accepted papers and teaches from the lessons written in full — never from a lesson that exists only as a title in an outline. An Academy answer names the paper, its teacher, and the lesson it teaches from.</p>
   <p><strong>And when nothing holds it:</strong> the Desk answers, <em>the record does not hold that yet</em>. That is the whole of it. The Desk never invents a fact, a number, or a source.</p>
 
@@ -112,9 +112,18 @@
  * road (qsi.py), so the Desk on this page answers exactly as the
  * engine answers: approved teachings first, then the record under
  * the same evidence bar (including the phrase bar for multi-word
- * subjects), then the Academy's written lessons under the same bar,
- * and otherwise the honest miss. Pure functions only -- no DOM, no
+ * subjects and the evidence floor: an answer's lead must cover the
+ * question's distinctive terms in the fields the answer is composed
+ * from, judged on the question's own terms alone), then the
+ * Academy's written lessons under the same bar and floor, and
+ * otherwise the honest miss. Pure functions only -- no DOM, no
  * network, no storage. The question never leaves this script.
+ *
+ * The record is the news feed and the Positive Wire together,
+ * normalised into one list of records exactly as the engine
+ * normalises them (Rung 5): a wire story's headline is its title,
+ * its text is its brief summary, and its citation is the source
+ * name and story link the wire itself credits it with.
  */
 var QSI_FALLBACK = "The record does not hold that yet.";
 var QSI_STOPWORDS = {};
@@ -221,6 +230,21 @@ function qsiBuildRecordIndex(newsData) {
   });
   return records;
 }
+function qsiBuildWireIndex(wireData) {
+  var records = [];
+  ((wireData && wireData.stories) || []).forEach(function (story) {
+    records.push(qsiPrepare({
+      origin: "wire",
+      headline: story.title || "",
+      dek: story.summary || "",
+      body: story.summary || "",
+      first_para: story.summary || "",
+      category: story.category || "",
+      sources: [{ name: story.source || "", url: story.url || "" }]
+    }));
+  });
+  return records;
+}
 function qsiBuildLessonIndex(lessonsData) {
   var records = [];
   ((lessonsData && lessonsData.lessons) || []).forEach(function (rec) {
@@ -284,6 +308,69 @@ function qsiRank(records, terms, anchor, lessonTerms, phrases, subjectPhrase) {
     return 0;
   });
   return scored;
+}
+/*
+ * The evidence floor -- the engine's floor, ported term for term.
+ * A question's distinctive terms are its present content terms
+ * whose document frequency is at most QSI_FLOOR_FACTOR times the
+ * rarest present term's. When the question names a subject (the
+ * anchor), a distinctive term that no record about that subject
+ * uses at all is dropped from the required set; the anchor itself
+ * is never dropped. An item clears the floor when every required
+ * term appears in the fields its answer is composed from: for a
+ * record story, its headline, dek, and first paragraph; for an
+ * Academy lesson, the lesson's whole text. Lesson terms may
+ * reorder evidence that clears the floor; they may never promote
+ * an item that does not.
+ */
+var QSI_FLOOR_FACTOR = 4;
+function qsiDistinctiveTerms(terms, df) {
+  var present = terms.filter(function (t) { return (df[t] || 0) > 0; });
+  if (!present.length) { return []; }
+  var rarest = Math.min.apply(null, present.map(function (t) { return df[t]; }));
+  var limit = Math.max(2, QSI_FLOOR_FACTOR * rarest);
+  return present.filter(function (t) { return df[t] <= limit; });
+}
+function qsiFloorRequiredTerms(records, terms, df, anchor) {
+  var required = qsiDistinctiveTerms(terms, df);
+  if (anchor !== null && anchor !== undefined && required.length) {
+    var about = records.filter(function (rec) {
+      return (rec.all_words[anchor] || 0) > 0;
+    });
+    required = required.filter(function (t) {
+      return t === anchor || about.some(function (rec) {
+        return (rec.all_words[t] || 0) > 0;
+      });
+    });
+  }
+  return required;
+}
+function qsiRecordClearsFloor(rec, required) {
+  if (!required.length) { return true; }
+  var fp = qsiCounter(rec.first_para);
+  return required.every(function (t) {
+    return (rec.headline_words[t] || 0) + (rec.dek_words[t] || 0) +
+      (fp[t] || 0) > 0;
+  });
+}
+function qsiAcademyClearsFloor(rec, required) {
+  if (!required.length) { return true; }
+  return required.every(function (t) { return (rec.all_words[t] || 0) > 0; });
+}
+function qsiApplyFloor(ranked, required, clearsFloor) {
+  if (!ranked.length) { return { ranked: ranked, note: "empty" }; }
+  if (clearsFloor(ranked[0].rec, required)) {
+    return { ranked: ranked, note: "lead-clears" };
+  }
+  for (var i = 0; i < ranked.length; i++) {
+    if (clearsFloor(ranked[i].rec, required)) {
+      return {
+        ranked: [ranked[i]].concat(ranked.slice(0, i), ranked.slice(i + 1)),
+        note: "promoted"
+      };
+    }
+  }
+  return { ranked: [], note: "none-clears" };
 }
 function qsiProtect(text) {
   var p = String(text || "").replace(/(\d)\.(\d)/g, "$1<dot>$2");
@@ -437,6 +524,11 @@ function qsiAcademyAnswer(question, lessonRecords) {
     ? qsiRank(lessonRecords, terms, look.anchor, null, [], phraseReq)
     : [];
   if (!ranked.length) { return null; }
+  var required = qsiFloorRequiredTerms(lessonRecords, terms, look.df,
+    look.anchor);
+  var gated = qsiApplyFloor(ranked, required, qsiAcademyClearsFloor);
+  if (!gated.ranked.length) { return null; }
+  ranked = gated.ranked;
   var weights = {};
   look.present.forEach(function (t) { weights[t] = 1.0 / look.df[t]; });
   var composed = qsiComposeAcademyAnswer(ranked, weights);
@@ -486,14 +578,21 @@ function qsiAnswer(question, data) {
   var second = look.present.length
     ? qsiRank(records, terms, look.anchor, lessonTerms, phrases, phraseReq)
     : [];
+  if (second.length) {
+    var required = qsiFloorRequiredTerms(records, terms, look.df,
+      look.anchor);
+    second = qsiApplyFloor(second, required, qsiRecordClearsFloor).ranked;
+  }
   var composed = qsiComposeAnswer(second);
   if (composed.text !== QSI_FALLBACK) {
+    var leadOrigin = second[0].rec.origin;
     return {
       road: "record",
-      label: "From the record",
+      label: leadOrigin === "wire" ? "From the record — the Wire" : "From the record",
       text: composed.text,
       sources: composed.sources,
       lead_headline: second[0].rec.headline,
+      lead_origin: leadOrigin,
       lead_score: second[0].score
     };
   }
@@ -514,10 +613,10 @@ function qsiAnswer(question, data) {
   }
   return { road: "miss", label: "", text: QSI_FALLBACK, sources: [] };
 }
-function qsiBuildData(newsData, teachingsData, lessonsData) {
+function qsiBuildData(newsData, wireData, teachingsData, lessonsData) {
   return {
     teachings: (teachingsData && teachingsData.teachings) || [],
-    recordIndex: qsiBuildRecordIndex(newsData),
+    recordIndex: qsiBuildRecordIndex(newsData).concat(qsiBuildWireIndex(wireData)),
     lessonIndex: qsiBuildLessonIndex(lessonsData)
   };
 }
@@ -526,8 +625,9 @@ function qsiBuildData(newsData, teachingsData, lessonsData) {
 "use strict";
 /*
  * The Answer Desk page wiring. It fetches only the house's own data
- * files (the record, the teachings snapshot, the lessons snapshot,
- * and the Desk state file) and answers on this device through the
+ * files (the record — the news feed and the wire — the teachings
+ * snapshot, the lessons snapshot, and the Desk state file) and
+ * answers on this device through the
  * core above. The visitor's question is never fetched, sent, stored,
  * or logged anywhere -- it is read from the input, answered, shown,
  * and forgotten when the page closes.
@@ -618,10 +718,11 @@ function qsiBuildData(newsData, teachingsData, lessonsData) {
     if (state && state.stopped) { showStopped(); return null; }
     return Promise.all([
       getJson("data/news.json"),
+      getJson("data/wire.json"),
       getJson("data/qsi-teachings.json"),
       getJson("data/qsi-lessons.json")
     ]).then(function (parts) {
-      DATA = qsiBuildData(parts[0], parts[1], parts[2]);
+      DATA = qsiBuildData(parts[0], parts[1], parts[2], parts[3]);
       status.textContent = "The Desk is ready. Ask, and it answers from the record it holds.";
       window.__qsiReady = true;
     });
