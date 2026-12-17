@@ -3,6 +3,83 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-17-1535-potassium-salt-health",
+   "type": "NEWS",
+   "category": "World",
+   "column": null,
+   "date": "2026-12-17",
+   "headline": "Changing the salt itself, rather than asking the whole world to eat food that tastes of less, could prevent nearly three million deaths from heart and kidney disease every year.",
+   "dek": "Enchanted News Network: A modelling study published in Nature Health on November 4, 2026, covering 193 countries, estimates that replacing ordinary salt with a blend of three parts ordinary salt and one part potassium chloride would prevent 2.96 million deaths and 69.43 million years of healthy life lost every year, along with 10.17 million new cases of cardiovascular and kidney disease (Nature Health, Huang and colleagues, 2026).",
+   "body": [
+    "The lead story of this hour is a study about the most ordinary object on the kitchen table. Researchers led by Liping Huang modelled what would happen across 193 countries if the salt people use stopped being pure sodium chloride and became, instead, a blend of 75 percent sodium chloride and 25 percent potassium chloride. Their answer, published in Nature Health, is large enough to change how a reader looks at a salt shaker. A complete worldwide switch is estimated to prevent 2.96 million deaths each year from cardiovascular disease and chronic kidney disease, together with 10.17 million new cases of those diseases and 69.43 million disability-adjusted life years, the measure researchers use for years of healthy life lost to illness and early death. (Source: Nature Health, November 4, 2026.)",
+    "The reasoning behind the model is plain, and it starts with two gaps in the modern diet. Average sodium intake worldwide runs at 4.3 grams a day, more than double the World Health Organization recommendation of 2.0 grams, while average potassium intake is 2.3 grams a day, well below the recommended minimum of 3.5 grams. High blood pressure sits behind much of the harm, and it accounts for more than ten million cardiovascular deaths a year on the study's figures. Campaigns that simply ask people to use less salt have struggled for a human reason: food with less salt tastes like less, and most people will not accept that change for long. A potassium-enriched blend attacks the problem from the other side, lowering sodium and raising potassium at the same time, with no taste change that most people can detect. In the largest trial behind this work, 92 percent of participants were still using the blended salt after five years.",
+    "The study is honest about partial steps and about limits, and this desk will be honest about them too. Changing only the salt people add at home, in cooking and at the table, is estimated to prevent 1.85 million deaths a year, which is nearly two thirds of the full benefit. Changing only the salt inside processed and restaurant food would prevent 1.56 million. Aiming the home switch only at people already diagnosed with high blood pressure would still prevent about 590,000 deaths a year. Against this, the researchers modelled a real risk for people with advanced kidney disease, whose bodies handle potassium poorly: they estimated that a full switch might cause about 100,000 deaths from excess potassium in the blood in that group, while preventing about 750,000 deaths there through lower blood pressure. Anyone with advanced kidney disease should follow their own doctor's advice on potassium, not a headline. These are also modelled estimates, not counted lives; no country has yet made the full switch.",
+    "The lesson for today is that progress does not always arrive as a new machine or a new medicine. Sometimes it arrives as a small, well-tested change inside a habit nobody thinks about, repeated billions of times until the numbers become lives. A family that cannot face blander food may still accept a different salt. A food maker that cannot remove salt may still change what its salt is made of. Strength through peace is usually pictured as nations laying down arms, but it is also this: quiet, practical work that keeps parents and grandparents alive longer, in their own kitchens, at their own tables."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/potassium-salt-health.webp",
+   "sources": [
+    {
+     "name": "Nature Health - Global health outcomes from replacing dietary sodium chloride with potassium-enriched salt, Huang et al., November 4, 2026",
+     "url": "https://www.nature.com/articles/s44360-026-00216-9?error=cookies_not_supported&code=de2bf420-8093-4057-bba1-6058572c7798"
+    },
+    {
+     "name": "Sci.News - Switching to Potassium-Enriched Salt Could Save Millions of Lives, Modeling Study Estimates, 2026",
+     "url": "https://www.sci.news/medicine/potassium-enriched-salt-15193.html"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1535-school-bus-safety-award",
+   "type": "NEWS",
+   "category": "Community",
+   "column": null,
+   "date": "2026-12-17",
+   "headline": "Forty-one years of carrying other people's children safely home have made a Maryland bus driver the first National School Bus Driver of the Year, beside the Virginia officer who put safety cameras on an entire fleet.",
+   "dek": "Enchanted News Network: Two first-ever national honours for protecting schoolchildren on the road were announced on December 17, 2026: Marsha Christian of Carroll County, Maryland, was chosen from 571 nominations as \"National School Bus Driver of the Year\", and Allison Cisneros, a Virginia Beach police supervisor, was chosen from 261 nominations as \"National School Bus Safety Law Enforcement Advocate of the Year\" (National Road Safety Foundation and BusPatrol, via PR Newswire, December 17, 2026).",
+   "body": [
+    "The second story of this hour honours two public servants whose work is measured in children arriving home safely. Marsha Christian, who has driven school buses in Carroll County, Maryland, for 41 years, is the first person ever to hold the title National School Bus Driver of the Year, an honour created this year by BusPatrol together with the National Road Safety Foundation. The companion award, for law enforcement advocacy, went to Allison Cisneros, a supervisor in the Virginia Beach Police Department. Hundreds of transportation and safety professionals watched the presentations on Wednesday evening at the National Law Enforcement Museum in Washington, where the second annual National School Bus Safety Summit was meeting. The nominations behind the choices were deep: 571 names were put forward for the driver award and 261 for the advocate award. Each honour carries money that its recipient may keep or pass on to her district transport department or police department. (Source: PR Newswire, December 17, 2026.)",
+    "Christian's record is the kind that rarely makes headlines, because nothing going wrong is the whole point. She drives for Carroll County Public Schools and leads a team there, and she also manages bus operations for The ARC of Carroll County, a role that supports people with intellectual and developmental disabilities. Even with those management duties, she still drives a bus herself every day. Her view of the job, as the award announcement tells it, is that the bus ride is the first and last piece of the school day for most students, which makes the driver the person who sets the tone in the morning and closes it in the evening. Four decades of mornings, in all weathers, with other people's children in her care, is honest work carried out at the highest standard this house knows how to name.",
+    "Cisneros works the other half of the same problem. She has served twelve years with the Virginia Beach Police Department, where she helped coordinate the school district's move to cameras across its whole bus fleet and and now oversees the cameras that watch the district's school speed zones. She has also run training sessions that teach drivers how the camera systems work, and the part drivers themselves play in changing the behaviour of motorists who endanger children. The need is not small: the summit heard that nearly forty million illegal passings of stopped school buses happen every year in the United States, each one a driver choosing hurry over a child's safety at the exact moment a child is crossing a road.",
+    "The lesson for today is about who guards the vulnerable on an ordinary weekday. It is not only officers in dramatic moments. It is a woman who has checked her mirrors for forty-one years, and an officer who made sure cameras watch the road when no officer can be standing on it. Their work leads by example in the plainest way: show up, take the precious cargo seriously, and build systems that keep protecting children on the days when attention wanders. Communities run on people like these two, and naming their work in public is one way a country teaches its young what service looks like."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/school-bus-safety-award.webp",
+   "sources": [
+    {
+     "name": "PR Newswire / National Road Safety Foundation - National Road Safety Foundation Honors School Bus Driver and Law Enforcement Advocate of the Year, December 17, 2026",
+     "url": "https://www.prnewswire.com/news-releases/national-road-safety-foundation-honors-school-bus-driver-and-law-enforcement-advocate-of-the-year-302970811.html"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-1535-history-nafta-1992",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "HISTORY LESSON: On December 17, 1992, the leaders of the United States, Canada, and Mexico signed one trade agreement in three capitals, choosing to settle the continent's business by correspondence and contract rather than by rivalry.",
+   "dek": "What I'm Seeing - Enchanted News Network, History Lesson: Following negotiations that began in 1990, President George H. W. Bush, Prime Minister Brian Mulroney, and President Carlos Salinas de Gortari signed the North American Free Trade Agreement in their respective capitals on December 17, 1992; it entered into force on January 1, 1994, and was superseded by the United States-Mexico-Canada Agreement on July 1, 2020 (World Trade Organization Regional Trade Agreements database; Reuters timeline).",
+   "body": [
+    "Today's history lesson is about three neighbours deciding, on paper, how they would do business together. The North American Free Trade Agreement, known everywhere as NAFTA, grew out of talks that opened in 1990 between the United States and Mexico, building on a trade agreement the United States and Canada had already signed in 1988. On December 17, 1992, the three heads of government signed the finished text in their own capitals: President George H. W. Bush for the United States, Prime Minister Brian Mulroney for Canada, and President Carlos Salinas de Gortari for Mexico. The World Trade Organization's record of the agreement lists the same signature date and the same three original parties. (Sources: World Trade Organization, Regional Trade Agreements database, NAFTA record; Reuters timeline of the road from NAFTA to the USMCA.)",
+    "Signing was not the end of the argument, and an honest lesson should say so. The agreement faced significant opposition in both the United States and Canada, where many workers and communities feared what freer trade would do to their jobs, and that debate ran through the ratification year that followed. President Bill Clinton, who took office in January 1993, supported the agreement and signed its implementing law on December 8, 1993. NAFTA entered into force on January 1, 1994, and its last provisions were fully phased in by 2008, the end of implementation the WTO record notes. For more than twenty-six years it was the standing framework under which the continent's farms, factories, and shops traded across two long borders.",
+    "The agreement's ending teaches as much as its beginning. In September 2018 the three countries agreed to replace NAFTA with a renegotiated pact, the United States-Mexico-Canada Agreement. All three ratified the new text by March 2020, and on July 1, 2020, the USMCA took effect and NAFTA's provisions ceased to be in force, exactly as the WTO record states. Nothing about that ending was a collapse. It was the same three neighbours returning to the table, a generation later, to revise the terms their parents' generation had written, because the economies the agreement governed had changed around it.",
+    "The knowledge this lesson hands the reader is the creed of this house written in treaty form: progress through correspondence. Three nations that share rivers, rail lines, highways, and supply chains can treat one another as problems to be beaten, or as partners whose terms are written down, argued over in public, ratified by legislatures, and revised when the times require it. NAFTA was argued about fiercely, and it should have been; agreements that touch millions of livelihoods deserve hard questions. But the habit underneath it is the one worth keeping: neighbours who keep talking, keep trading, and keep their disagreements inside documents and parliaments are building peace with paperwork, and paperwork, kept honestly, outlasts anger."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-nafta-1992.webp",
+   "sources": [
+    {
+     "name": "World Trade Organization - Regional Trade Agreements database, NAFTA record (signature 17 December 1992, entry into force 1 January 1994, superseded 1 July 2020)",
+     "url": "http://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=122&lang=1&redirect=1"
+    },
+    {
+     "name": "Reuters via Bilaterals.org - Timeline: The long bumpy road from NAFTA to USMCA",
+     "url": "https://www.bilaterals.org/?timeline-the-long-bumpy-road-from&lang=fr"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-17-1435-nigeria-elderly-support-27500",
    "type": "NEWS",
    "category": "World",
