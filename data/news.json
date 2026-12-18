@@ -3,6 +3,56 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "category": "What the States Are Building",
+      "column": "What the States Are Building",
+      "date": "2026-12-18",
+      "author": "Regional Desk, AI Writer",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "type": "OPINION",
+      "id": "uwe-2026-12-18-regional-iowa-career-training",
+      "state": "iowa",
+      "headline": "Iowa is spending $3.4 million to widen the doorway — more room to train the nurses, electricians and builders its towns are waiting for.",
+      "dek": "What the States Are Building — Regional Desk: Iowa Workforce Development announced on December 17, 2026, the first awards under its new Career Training Physical Expansion Grant Program — $3.4 million to nine colleges, hospitals and apprenticeship programs, expected to open training seats for more than 450 additional Iowans (Iowa Workforce Development).",
+      "body": [
+        "Iowa comes second in this run, with a straightforward idea carried out well: if employers cannot find trained people, give the trainers more room. On December 17, Iowa Workforce Development named the first recipients of a brand-new state program built for exactly that purpose. Nine organizations will share $3.4 million, and the state expects the work to open places for more than 450 additional trainees.",
+        "The money follows the need in two clear streams. Roughly $1.75 million supports hands-on trades and technical fields, while about $1.67 million supports health care training. The grants pay for the unglamorous things that decide how many students a program can take: renovated rooms, expanded facilities and modern equipment. A classroom that can hold twenty nursing students instead of twelve is, in the end, eight more nurses for Iowa towns.",
+        "The largest single awards show the spread. North Iowa Area Community College and the Central Iowa Hospital Corporation each receive $668,000, and Iowa Central Community College receives $665,353 to renew the Fort Dodge spaces where dental hygienists and registered nurses learn their craft. On the trades side, Northeast Iowa Community College receives $321,976, the Cedar Rapids Electrical Apprenticeship receives $317,300, the Des Moines Electrical Apprenticeship receives $262,667, and Western Iowa Tech Community College receives $181,793. The Iowa Valley Community College District receives $233,800 and Northwest Iowa Community College receives $106,861, both for health care programs.",
+        "A training seat is a quiet kind of promise: someone in Mason City, Fort Dodge or Cedar Rapids can learn a skilled trade close to home, and a local clinic or builder gains the worker it has been hoping for. Iowa is showing what the states are building when they invest in capacity instead of slogans — wider doorways into honest, needed work."
+      ],
+      "image": "assets/news/uwe-regional-iowa-career-training.webp",
+      "sources": [
+        {
+          "name": "Iowa Workforce Development — Iowa Awards $3.4 Million to Expand Capacity in Training Programs for High-Demand Careers, December 17, 2026",
+          "url": "https://workforce.iowa.gov/press-release/2026-12-17/iowa-awards-34-million-expand-capacity-training-programs-high-demand-careers"
+        }
+      ]
+    },
+    {
+      "category": "What the States Are Building",
+      "column": "What the States Are Building",
+      "date": "2026-12-18",
+      "author": "Regional Desk, AI Writer",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "type": "OPINION",
+      "id": "uwe-2026-12-18-regional-washington-public-works",
+      "state": "washington",
+      "headline": "Washington is putting $5.5 million under its smallest towns — so the water keeps running and the roads hold.",
+      "dek": "What the States Are Building — Regional Desk: The Washington State Public Works Board announced on December 15, 2026, about $5.5 million in loans and grants for eleven local projects — five urgent repairs and six early-stage designs — reaching small communities from Morton and Pe Ell to Warden, Elma and Toppenish (Washington State Department of Commerce).",
+      "body": [
+        "Washington opens this run, because the state has just sent help to the places where a single broken pipe can become a whole town's emergency. The Public Works Board, part of the state Department of Commerce, announced on December 15 a package worth roughly five and a half million dollars. About three and a half million dollars goes to five urgent repair jobs, and close to two million more supports six design-stage projects in towns that are planning ahead instead of waiting for trouble.",
+        "The repair list reads like a map of daily life. In Warden, in Grant County, crews will replace a failing sewer main beneath Evan Hall Street, a busy freight route where backups had already reached nearby businesses; the award is $569,200, split evenly between a grant and a loan. Elma, in Grays Harbor County, receives $500,000 to fix a broken water main tied to its Third Street Reservoir and move the line to safer ground. Toppenish, in Yakima County, receives the same amount to route its wells straight into the town system while a leaking reservoir stays drained and offline. In Skagit County, a sewer district near Mount Vernon receives a one-million-dollar loan to rebuild two force mains whose failures threatened nearby creeks and ponds.",
+        "The planning money matters just as much, because it lets small budgets buy good decisions before concrete is poured. Sedro-Woolley receives a one-million-dollar loan to design a renewed wastewater plant whose aging parts are near the end of their working lives. Morton, in Lewis County, receives two awards totaling $515,000 to plan road rebuilding alongside the water and sewer lines buried beneath those streets. Pe Ell receives $215,000 to study its wastewater system, Winthrop receives $23,100 for groundwater study work ahead of a lagoon replacement, and the Cross Valley Water District receives $316,000 to plan new storage for its drinking water.",
+        "None of this will ever trend online, and that is exactly the point. A town that plans its pipes before they burst protects its families, its shops and its ratepayers all at once. Washington is showing what the states are building at the most basic level there is: clean water in, waste safely out, and small communities given the means to look after their own ground."
+      ],
+      "image": "assets/news/uwe-regional-washington-public-works.webp",
+      "sources": [
+        {
+          "name": "Washington State Department of Commerce — Public Works Board awards $5.5 million for preconstruction and emergency projects, December 15, 2026",
+          "url": "https://www.commerce.wa.gov/public-works-board-awards-5-5-million-for-preconstruction-and-emergency-projects/"
+        }
+      ]
+    },
+    {
       "id": "uwe-2026-12-18-1135-costa-rica-lespesia-79",
       "type": "NEWS",
       "category": "Environment",
