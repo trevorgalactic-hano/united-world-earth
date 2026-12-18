@@ -3,6 +3,90 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-18-0335-madrid-lung-transplant",
+   "type": "NEWS",
+   "category": "World",
+   "column": "What I'm Seeing",
+   "date": "2026-12-18",
+   "headline": "A six-month-old girl in Madrid is breathing on her own with lungs no bigger than a plum, in what her doctors say is the youngest double lung transplant ever recorded.",
+   "dek": "Enchanted News Network: Surgeons at La Paz Hospital in Madrid transplanted both lungs into a baby named Julieta when she was six months old. The donated organs measured only six to eight centimetres and came from a newborn donor after circulatory death, the youngest such donor on record. Julieta had been diagnosed at two months old with a surfactant deficiency that left her lungs unable to work, and she now breathes without support, needing only a little extra oxygen (Madrid regional government reporting via News101 and Goodable, December 2026).",
+   "body": [
+    "The lead story of this hour is measured in centimetres, and it concerns the smallest patient this desk has ever led with. At La Paz Hospital in Madrid, a surgical team replaced both lungs of a six-month-old girl named Julieta. The new organs were just six to eight centimetres long, taken from a newborn, and Madrid's regional government says no transplant of this kind and at this scale appears anywhere in the published medical record. Both sides of the operation set a mark: the youngest recipient of a lung transplant, and the youngest donor after circulatory death.",
+    "Julieta's need was plain and urgent. At two months old she was found to have a genetic fault in surfactant, the substance that helps lungs do their work, and the condition brought very severe breathing failure with no cure of its own. She was moved to La Paz, which serves all of Spain as a referral centre for difficult children's chest surgery, and while the team searched for lungs tiny enough to fit her chest, a machine called ECMO did the breathing work for her, taking blood out, adding oxygen, and returning it to her body.",
+    "Finding those lungs was itself part of the achievement, because suitable donors are scarce and Julieta needed, in surgeon Carlos de la Torre's assessment, the smallest donor yet documented. The donation also came after circulatory death, meaning the donor's heart had stopped and blood flow had ended for good, which adds difficulty to every step. Team member Maria Velayos described the size simply: organs of six to eight centimetres, the lungs of a newborn child. The care before surgery and the months in intensive care afterwards were, the team stresses, as demanding as the operation itself.",
+    "The recovery is the part of this story a parent will read twice. After months in the paediatric intensive care unit, Julieta breathes by herself. Her mother says that after almost nine months she needs only a small amount of added oxygen rather than a machine breathing for her. Velayos says the little girl is happy, and that she is looking ahead to a first Christmas spent with her family. La Paz reports seventy-five children's transplants carried out so far this year, and this one will be remembered longest.",
+    "What I am seeing here is two families joined by an act neither could have planned. On one side stands a family that, at the hardest moment of its life, gave a gift that let another family smile again, a point de la Torre himself made in remembering the donor family. On the other side stands a team of public hospital surgeons, nurses, and intensive care staff who refused to accept that a patient could be too small to save. The lesson for the day is that generosity scales down as well as up. A gift measured at eight centimetres has given a child her breath, her Christmas, and in all likelihood her life."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/madrid-lung-transplant.webp",
+   "sources": [
+    {
+     "name": "News101 - Madrid hospital performs world's youngest double lung transplant on six-month-old baby, December 14, 2026",
+     "url": "https://news101.org/en/article/madrid-hospital-performs-world-s-youngest-double-lung-transplant-on-six-month-old-baby"
+    },
+    {
+     "name": "Goodable - At Just Six Months Old, Baby Receives World-First Lung Transplant In Madrid, December 2026",
+     "url": "https://goodable.co/health/at-just-six-months-old-baby-receives-world-first-lung-transplant-in-madrid/"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-18-0335-plymouth-melanoma-vaccine",
+   "type": "NEWS",
+   "category": "Health",
+   "column": "What I'm Seeing",
+   "date": "2026-12-18",
+   "headline": "A Plymouth man named John has become the first person in the world to receive a new melanoma vaccine in a global trial that will reach five hundred and fifty patients.",
+   "dek": "Enchanted News Network: University Hospitals Plymouth NHS Trust announced that its patient John, who lives with metastatic melanoma, was the first person enrolled anywhere in a Phase 3 trial of inzitagene plasmivec, a melanoma-specific DNA plasmid vaccine made by Scancell. The vaccine is given into muscle by a non-needle injection, alongside standard immunotherapy with ipilimumab and nivolumab. The randomised, double-blind trial aims to recruit 550 patients worldwide, after Phase 2 results showed 71 percent progression-free survival and 87 percent overall survival at 24 months in the target population (University Hospitals Plymouth NHS Trust and Scancell, December 14, 2026).",
+   "body": [
+    "The second story of this hour also begins with one patient, and it also carries hope far beyond one hospital room. At Derriford Hospital in Plymouth, a man named John has received the first dose in a worldwide Phase 3 trial of a vaccine aimed at metastatic melanoma, the form of skin cancer that has spread to other parts of the body. John was the first person enrolled anywhere on Earth, and Plymouth was the first site in the world to open the trial to patients.",
+    "The treatment under test has a name worth learning slowly: inzitagene plasmivec. It is a DNA plasmid vaccine designed for melanoma, delivered into a muscle with an injection system that uses no needle, and given together with two established immunotherapy medicines, ipilimumab and nivolumab. The trial is randomised and double-blind, which means patients are assigned by chance to the vaccine or a placebo, and neither they nor their treating team knows which. That strict design is how medicine earns the right to trust its own answers.",
+    "The reason this trial exists is that the earlier results demanded a larger test. In the Phase 2 study that came before it, patients in the target group who received the vaccine alongside the two immunotherapy drugs showed progression-free survival of 71 percent and overall survival of 87 percent when measured at 24 months. Those figures, reported in November 2026, do not prove the vaccine works; they prove the question is worth asking at full scale. The Phase 3 trial, called SCOPE Plus, plans to recruit about 550 patients at roughly 90 sites, spread across Britain, continental Europe, North America, and Australia, and it carries fast track status from the United States Food and Drug Administration. The vaccine itself remains investigational and is not approved anywhere yet, and this desk states that plainly.",
+    "John's own words after his first dose carry the spirit of this story better than any statistic. He said he was proud to be first, that his main focus was simply getting on with treatment, and that taking part mattered to him because it could improve care for people with this disease in the future. Principal investigator Dr. Gihan Ratnayake placed that courage in its history: immunotherapy transformed advanced melanoma outcomes almost two decades ago, around half of patients now do well even ten years after starting certain treatments, and the task now is to do better for those who still need more.",
+    "What I am seeing here is a patient lending his own illness to science so that strangers he will never meet may live longer, and a regional hospital team that outran every other site in the world to open the door for him. That is correspondence in its most practical form: one man's consent, one team's readiness, and five hundred and fifty future patients connected by a single careful experiment. The lesson for the day is that progress in medicine is not only discovered. It is volunteered for, by ordinary people who decide that their hardest chapter should also be useful."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/plymouth-melanoma-vaccine.webp",
+   "sources": [
+    {
+     "name": "University Hospitals Plymouth NHS Trust - Derriford patient first in the world to receive new treatment for metastatic melanoma, December 2026",
+     "url": "https://www.plymouthhospitals.nhs.uk/research-news/derriford-patient-first-in-the-world-to-receive-new-treatment-for-metastatic-melanoma-9460"
+    },
+    {
+     "name": "Scancell via GlobeNewswire - First Patient Dosed for Global Phase 3 Trial of Lead Cancer Vaccine Inzitagene Plasmivec in Advanced Melanoma, December 14, 2026",
+     "url": "https://www.morningstar.com/news/globe-newswire/9894874/scancell-announces-first-patient-dosed-for-global-phase-3-trial-of-lead-cancer-vaccine-inzitagene-plasmivec-in-advanced-melanoma"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-18-0335-history-mayflower-1620",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-18",
+   "headline": "HISTORY LESSON: On this day in 1620, after storms kept them waiting a week, the Mayflower finally reached Plymouth Harbor, and one hundred and two travellers began the settlement they had already promised to govern by common consent.",
+   "dek": "Enchanted News Network: The Mayflower left England on September 6, 1620, carrying 102 passengers. It anchored off Cape Cod on November 11, where 41 men signed the Mayflower Compact before coming ashore. Scouting parties found a harbour west of Cape Cod Bay around December 10, but bad weather held the landing until December 18, when the ship reached the place that became Plymouth Colony (HISTORY, This Day in History, December 18, 1620).",
+   "body": [
+    "Four hundred and six years ago today, a crowded merchant ship finally came to rest in a cold New England harbour, and American self-government gained one of its founding addresses. The Mayflower had sailed from England on September 6, 1620, with 102 people aboard. Many were Separatists who had first left England for the Netherlands, lived there twelve years, and then sought backing from London merchants for a colony across the Atlantic where they could worship freely and make a decent living.",
+    "The crossing did not go to plan, and that is precisely why the lesson matters. Storms and rough seas kept the ship from its intended ground near the Hudson River, so it was steered toward Cape Cod instead, anchoring on November 11 at what is now Provincetown Harbor. Before anyone settled ashore, 41 of the men aboard signed a short agreement that still repays reading: the Mayflower Compact. In it, travellers who did not all share the same faith or purpose bound themselves into one body, promised a government chosen by common consent, and pledged to obey laws made for the good of the whole colony.",
+    "The landing itself teaches patience. For a month, small parties went ashore to gather firewood and search for the right place to build. Around December 10, one party found a harbour they liked, on the western side of Cape Cod Bay, and carried the news back to the ship. Then the weather closed in again, and the final landing waited until December 18. The settlers took a cleared site once occupied by the Wampanoag people, whose village had been emptied years earlier by disease carried from Europe, and there Plymouth Colony began.",
+    "Honest teaching must carry the hard winter that followed. Cold, hunger, and sickness pressed the settlement at once, and by spring 50 of the original 102 passengers had died. The survivors then met the returning Wampanoag, and in March they made a peace agreement with the chief Massasoit. With Wampanoag help, above all from Squanto, who spoke English, the settlers learned to plant corn and beans in that ground, crops that kept the colony alive. The Mayflower itself sailed back to England on April 5, 1621, leaving the settlers to stand, or fall, on the promises they had signed together.",
+    "The knowledge this lesson hands the reader is that consent came before comfort in this founding. These travellers wrote their agreement while still aboard a ship, in disagreement and difficulty, before a single house stood. The lesson for today follows plainly: a community that decides together how it will be governed, and writes that decision down, has given itself something to hold onto when the winter comes. Strength through peace and progress through correspondence both begin exactly there, with neighbours bound by a promise they chose."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-mayflower-1620.webp",
+   "sources": [
+    {
+     "name": "HISTORY - Mayflower arrives at Plymouth Harbor, December 18, 1620",
+     "url": "https://www.history.com/this-day-in-history/december-18/mayflower-docks-at-plymouth-harbor"
+    },
+    {
+     "name": "Encyclopaedia Britannica - Pilgrim Fathers",
+     "url": "http://britannica.com/topic/pilgrim-fathers"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-18-0235-sudbury-coop-324",
    "type": "NEWS",
    "category": "World",
