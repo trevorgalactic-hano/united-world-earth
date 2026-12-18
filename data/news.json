@@ -3,6 +3,82 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-17-2235-wa-housing-11b",
+   "type": "NEWS",
+   "category": "Government",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Washington just proposed putting 1.1 billion dollars behind homes, enough to build nearly 7,500 new ones, preserve more than 3,700 more, and support an estimated 19,000 jobs a year.",
+   "dek": "Enchanted News Network: Governor Bob Ferguson unveiled his proposed Capital Budget for the 2027 to 2029 biennium in Olympia on December 17, 2026, with 1.1 billion dollars for housing at its center, the largest such figure in state history. The full capital plan totals 7.7 billion dollars across more than 1,000 projects in all 39 counties (Office of the Governor of Washington, December 17, 2026).",
+   "body": [
+    "The lead story of this hour is a budget, and a budget is a promise written in numbers before it is anything else. In Olympia on December 17, Governor Bob Ferguson presented his first full two-year capital budget proposal, covering 2027 through 2029. Its centerpiece is 1.1 billion dollars aimed at housing, a figure the governor's office describes as a state record, following the 1 billion dollars directed to housing in his 2025 supplemental budget. The whole capital plan comes to 7.7 billion dollars and is expected to support about 19,000 jobs each year. It is a proposal, not yet a law: the Legislature will weigh it when it convenes, and this desk reports it as exactly that.",
+    "The largest share is 775 million dollars for the Housing Trust Fund, which finances nonprofit builders who construct homes for households with low incomes. The governor's office projects that this single line will produce nearly 7,500 new homes and keep more than 3,700 existing affordable homes from being lost. Around it sit newer tools. A workforce housing loan fund, created by lawmakers in 2024 but never funded until now, would receive 55 million dollars for low-interest loans to builders; homes financed through it must stay affordable to lower-income residents for 99 years under a legal covenant. A further 55 million dollars would start a union-built housing programme that pairs the state with union pension investors and requires the homes to be raised by union labour.",
+    "Homes also need ground that is ready for them, and the proposal spends heavily there. The Public Works Board would receive 250 million dollars to lend at low or no interest for the pipes, roads, and utilities that housing depends on. The Connecting Housing to Infrastructure Program would receive 160 million dollars, the most it has ever been given. Another 10 million dollars would help city and county governments modernise the permitting systems whose delays slow construction across the state.",
+    "The rest of the plan reaches well beyond housing, and its scale is worth seeing whole. School districts would receive nearly 827 million dollars to build, replace, and modernise school buildings. Natural resources would receive nearly 2.2 billion dollars, including 475 million dollars for salmon recovery grants, the largest amount ever proposed for that work. Workforce training facilities would receive 224 million dollars, among them a health sciences center at Renton Technical College, an engineering technology building at Bellingham Technical College, and a new apprenticeship center of 56,000 square feet at Spokane Community College. Economic development projects across the state would receive 53 million dollars.",
+    "What I am seeing here is a government treating shelter as the foundation every other good stands on, and saying so with arithmetic instead of slogans. A family that can afford its rent can keep a job, keep a child in one school, and save toward a dream; a worker who can live near the work can actually take the job. The honest caveat belongs in the same paragraph as the praise: none of this is built yet, and a proposal earns its celebration only when keys change hands. The lesson for the day is that progress through correspondence includes the plain correspondence between a promise and its delivery. Watch what a plan funds, then watch whether the funding becomes doors that open."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/wa-housing-11b.webp",
+   "sources": [
+    {
+     "name": "Office of the Governor of Washington - Governor Ferguson announces Capital Budget proposal with historic $1.1 billion investment into housing, December 17, 2026",
+     "url": "https://governor.wa.gov/news/2026/governor-ferguson-announces-capital-budget-proposal-historic-11-billion-investment-housing"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-2235-australia-protected-255",
+   "type": "NEWS",
+   "category": "World",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "Australia now protects a quarter of its entire continent, 196 million hectares of land, and Indigenous protected areas make up more than half of that estate.",
+   "dek": "Enchanted News Network: Australia's environment minister reported in December 2026 that protected land now covers more than 25.5 percent of the country, about 196 million hectares, after more than 4.8 million hectares were added during 2026 alone, led by the 4.7 million hectare Simpson Desert Indigenous Protected Area (Australian Government, Department of Climate Change, Energy, the Environment and Water, December 2026).",
+   "body": [
+    "The world story of this hour is measured in hectares, and the number is large enough to need a comparison. Australia now protects about 196 million hectares of its land, more than 25.5 percent of the continent and an area bigger than the whole state of Queensland. During 2026 alone, more than 4.8 million additional hectares entered protection. Since 2022, when the country committed itself to protecting 30 percent of its land by 2030, the protected estate has grown by 26.4 million hectares, or 3.4 percentage points. Four and a half points remain, and the government states the target plainly rather than rounding its progress up to meet it.",
+    "The single largest addition of the year shows who is doing much of this guarding. The Simpson Desert Indigenous Protected Area covers 4.7 million hectares of wetlands and red sand dunes. It shelters threatened animals including the greater bilby, the central rock-rat, the night parrot, and the princess parrot. Indigenous Protected Areas together account for more than half of everything Australia protects, a fact the environment minister, Murray Watt, singled out with pride. Consultation is under way for sixteen further Indigenous Protected Areas, which would extend protection into regions that are currently under-represented and add shelter for species such as the swift parrot and the great desert skink.",
+    "Money for the next stretch is already assigned. The federal government has committed more than 138 million dollars to help secure a further 20 million hectares in the coming years. Two programmes carry the work. The Australian Bushland Program partners with five states, New South Wales, South Australia, Queensland, Tasmania, and Victoria, to expand private land conservation agreements, create new national parks, and test new kinds of conserved areas. A second programme works with state governments to protect habitat for named threatened species, among them the black cockatoo, the malleefowl, and the Tasmanian giant freshwater crayfish. Future additions are expected to include peatlands and coastal saltmarshes, ecosystems the release calls nationally significant and vulnerable.",
+    "Honest reporting keeps two truths in the same frame. The first is that protection on paper is not the same as a living landscape: a boundary on a map must still be managed, funded, and watched, season after season, by people on the ground. The second is that the direction and the pace are real, and that the model matters beyond one country. Where the original custodians of a landscape lead its care, with the state supplying money and legal standing rather than instructions, protection tends to endure because it belongs to the people who live with it.",
+    "What I am seeing here is correspondence at continental scale: a national promise made in 2022, kept in annual instalments that anyone can count, and carried largely by Indigenous communities whose knowledge of that land is older than the nation itself. Strength through peace is not only the absence of conflict. It is also a continent deciding, hectare by hectare, what will still be alive for its grandchildren. The lesson for the day is that stewardship is a form of success that compounds quietly. Plant, protect, and keep your word about it, and one year the protected quarter of a continent is simply the ground you stand on."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/australia-protected-255.webp",
+   "sources": [
+    {
+     "name": "Australian Government, Minister for the Environment and Water - Significant progress made towards 30 by 30 in 2026, December 2026",
+     "url": "https://minister.dcceew.gov.au/watt/media-releases/significant-progress-made-towards-30-30-2026"
+    }
+   ]
+  },
+  {
+   "id": "uwe-2026-12-17-2235-history-nutcracker-1892",
+   "type": "OPINION",
+   "category": "History",
+   "column": "What I'm Seeing",
+   "date": "2026-12-17",
+   "headline": "HISTORY LESSON: The Christmas ballet that reviewers shrugged at in 1892 became the most performed ballet in the world, because audiences kept it alive for 134 years.",
+   "dek": "Enchanted News Network: The Nutcracker, with music by Pyotr Ilyich Tchaikovsky, was first performed on December 18, 1892, at the Imperial Mariinsky Theatre in Saint Petersburg, on a double bill with his opera Iolanta. The first night was judged no great success, yet the ballet grew into the defining Christmas production of theatres across the world (Boston Symphony Orchestra; EBSCO Research Starters).",
+   "body": [
+    "Tomorrow, December 18, marks 134 years since one of the most familiar evenings in music history, and it began as a disappointment. The Nutcracker received its first performance on December 18, 1892, at the Imperial Mariinsky Theatre in Saint Petersburg, Russia. It shared the bill with Tchaikovsky's one-act opera Iolanta, and by the standards of the house it landed softly. The first performance was not deemed a success. The composer himself thought less of this score than of his earlier ballets, and he died the following November without ever seeing what it would become.",
+    "The ballet had been commissioned by Ivan Vsevolozhsky, director of the Imperial Theatres, after the triumph of The Sleeping Beauty in 1890. Its story descends through three tellings: E. T. A. Hoffmann published his tale of the Nutcracker and the Mouse King in 1816; Alexandre Dumas retold it in a gentler version in 1844; and Marius Petipa shaped that version into the ballet's scenario, the story of a girl, Clara, whose nutcracker doll comes alive on Christmas Eve and carries her to a land of sweets. Petipa began the choreography in August 1892 but fell ill, and his assistant Lev Ivanov completed the dances. Riccardo Drigo conducted the premiere. Antonietta Dell'Era danced the Sugar Plum Fairy, Stanislava Belinskaya danced Clara, Sergei Legat danced the Nutcracker Prince, and Timofey Stukolkin played the mysterious Drosselmeyer.",
+    "Tchaikovsky had prepared for the evening in a way that tells you how craftsmen think. Before the premiere he drew eight numbers from the score into a concert suite, so the music could live in the concert hall whatever the ballet's fate. The score also carried a new sound into the orchestra: the celesta, a keyboard instrument whose bells ring like falling light, which he gave to the Sugar Plum Fairy's dance. Generations of listeners who could not name the instrument know its voice by heart. The suite succeeded in concert long before the full ballet conquered the stage, and it kept the music in the world's ears while theatres made up their minds.",
+    "The conquest, when it came, came from outside Russia and from the audience upward. The ballet was first seen in England in 1934. Its transformation into a phenomenon waited until 1954, when George Balanchine staged it for the New York City Ballet and American families adopted it as a Christmas rite: children in their best clothes, parents who had once been taken themselves, and local dance schools everywhere casting their own Claras by the thousand. Today it is regarded as the quintessential Christmas ballet and probably the most performed ballet in the world, the financial backbone of many companies and the first ballet most children ever see.",
+    "The knowledge this lesson hands the reader is that a first verdict is not a final one, in art or in any honest work. The men and women of 1892 who shrugged at The Nutcracker were not fools; they simply could not see what time and love would do with it. Tchaikovsky never saw it either, and that is the sober part of the story: the maker does not always get to witness the harvest. The lesson for today is to finish the work well anyway, and to let the years judge it. Success to those who work hard at their dreams is sometimes paid to the dreamer's grandchildren, in a theatre full of children, every December, forever."
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/history-nutcracker-1892.webp",
+   "sources": [
+    {
+     "name": "Boston Symphony Orchestra - Tchaikovsky, The Nutcracker, Act 2, programme note",
+     "url": "https://www.bso.org/works/tchaikovsky-the-nutcracker-act-2"
+    },
+    {
+     "name": "EBSCO Research Starters - The Nutcracker (ballet)",
+     "url": "https://www.ebsco.com/research-starters/dance/nutcracker-ballet/"
+    }
+   ]
+  },
+  {
    "id": "uwe-2026-12-17-2135-adb-bangladesh-795m",
    "type": "NEWS",
    "category": "World",
