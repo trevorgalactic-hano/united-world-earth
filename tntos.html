@@ -563,15 +563,27 @@
     var r = canvas.getBoundingClientRect();
     return { x: (ev.clientX - r.left) * canvas.width / r.width, y: (ev.clientY - r.top) * canvas.height / r.height };
   }
-  canvas.addEventListener("pointerdown", function (ev) { drawing = true; var p = pos(ev); lastX = p.x; lastY = p.y; try { canvas.setPointerCapture(ev.pointerId); } catch (e) {} ctx.strokeStyle = color; ctx.lineWidth = parseInt($("dw-size").value, 10) || 5; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + 0.01, p.y + 0.01); ctx.stroke(); });
-  canvas.addEventListener("pointermove", function (ev) {
+  function dwStart(p) {
+    drawing = true; lastX = p.x; lastY = p.y;
+    ctx.strokeStyle = color; ctx.lineWidth = parseInt($("dw-size").value, 10) || 5;
+    ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + 0.01, p.y + 0.01); ctx.stroke();
+  }
+  function dwMove(p) {
     if (!drawing) { return; }
-    var p = pos(ev);
     ctx.strokeStyle = color; ctx.lineWidth = parseInt($("dw-size").value, 10) || 5;
     ctx.beginPath(); ctx.moveTo(lastX, lastY); ctx.lineTo(p.x, p.y); ctx.stroke();
     lastX = p.x; lastY = p.y;
-  });
-  ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { canvas.addEventListener(t, function () { drawing = false; }); });
+  }
+  function dwEnd() { drawing = false; }
+  canvas.addEventListener("pointerdown", function (ev) { try { canvas.setPointerCapture(ev.pointerId); } catch (e) {} dwStart(pos(ev)); });
+  canvas.addEventListener("pointermove", function (ev) { dwMove(pos(ev)); });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(function (t) { canvas.addEventListener(t, dwEnd); });
+  canvas.addEventListener("mousedown", function (ev) { dwStart(pos(ev)); });
+  canvas.addEventListener("mousemove", function (ev) { dwMove(pos(ev)); });
+  document.addEventListener("mouseup", dwEnd);
+  canvas.addEventListener("touchstart", function (ev) { ev.preventDefault(); var t = ev.changedTouches[0]; dwStart(pos(t)); }, { passive: false });
+  canvas.addEventListener("touchmove", function (ev) { ev.preventDefault(); var t = ev.changedTouches[0]; dwMove(pos(t)); }, { passive: false });
+  ["touchend", "touchcancel"].forEach(function (t) { canvas.addEventListener(t, dwEnd); });
   function dwSelect(b) {
     color = b.getAttribute("data-color");
     document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); });
@@ -581,6 +593,7 @@
   }
   document.querySelectorAll("[data-color]").forEach(function (b) {
     b.addEventListener("pointerup", function (ev) { ev.preventDefault(); dwSelect(b); });
+    b.addEventListener("touchend", function (ev) { ev.preventDefault(); dwSelect(b); });
     b.addEventListener("click", function () { dwSelect(b); });
   });
   $("dw-erase").addEventListener("click", function () { color = "#ffffff"; document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.remove("is-on"); }); var nm = $("dw-colorname"); if (nm) { nm.textContent = "Eraser (paints the paper back)"; } });
