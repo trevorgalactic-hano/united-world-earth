@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:36:14.215757+00:00",
+ "updated": "2026-12-18T15:36:07.492387+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -57,14 +57,6 @@
    "summary": "Michael Jordan has donated $20 million to the NBA Players Legacy Fund to help former players transition to new careers and get support if they face medical or financial difficulties. The fund has existed for more than 40 years and is jointl",
    "category": "Health",
    "date": "2026-12-10T14:07:09+00:00"
-  },
-  {
-   "title": "A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States' First Brand-New Land Mammal Species in 88 Years",
-   "source": "Smithsonian Magazine",
-   "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
-   "summary": "The fuzzy creatures were discovered living high in the San Juan Mountains of Colorado. Their name means \"tiny\" in the language spoken by the Ute, an Indigenous people in the state",
-   "category": "Science & Space",
-   "date": "2026-12-17T16:23:21+00:00"
   },
   {
    "title": "Ancient cave walls have been hiding human DNA for thousands of years",
@@ -147,6 +139,14 @@
    "date": "2026-12-16T11:41:05+00:00"
   },
   {
+   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study t",
+   "category": "Science & Space",
+   "date": "2026-12-18T15:23:15+00:00"
+  },
+  {
    "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
@@ -163,28 +163,12 @@
    "date": "2026-12-17T11:24:06+00:00"
   },
   {
-   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
-   "category": "Science & Space",
-   "date": "2026-12-17T05:05:00+00:00"
-  },
-  {
    "title": "Israel approves new settlement expansion in occupied West Bank",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
    "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official statu",
    "category": "World",
    "date": "2026-12-16T19:45:50+00:00"
-  },
-  {
-   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-   "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
-   "category": "Science & Space",
-   "date": "2026-12-18T05:05:00+00:00"
   },
   {
    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -241,14 +225,6 @@
    "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
    "category": "World",
    "date": "2026-12-18T09:15:33+00:00"
-  },
-  {
-   "title": "Purdy powers 49ers past Chargers for seventh straight win",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss",
-   "summary": "Brock Purdy throws three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers.",
-   "category": "World",
-   "date": "2026-12-18T11:21:04+00:00"
   },
   {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
@@ -321,6 +297,30 @@
    "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
    "category": "World",
    "date": "2026-12-11T23:18:20+00:00"
+  },
+  {
+   "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological rec",
+   "category": "Science & Space",
+   "date": "2026-12-18T15:22:33+00:00"
+  },
+  {
+   "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
+   "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+   "category": "World",
+   "date": "2026-12-17T18:27:05+00:00"
+  },
+  {
+   "title": "What We’re Reading: Fog to the Rescue",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
+   "category": "World",
+   "date": "2026-12-16T14:47:20+00:00"
   }
  ]
 }
