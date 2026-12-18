@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:36:09.915613+00:00",
+ "updated": "2026-12-18T11:36:10.753930+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -203,12 +203,28 @@
    "date": "2026-12-18T05:05:00+00:00"
   },
   {
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, wi",
+   "category": "Arts & Culture",
+   "date": "2026-12-18T11:17:06+00:00"
+  },
+  {
    "title": "Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/",
    "summary": "Described as a \"gift from the universe,\" the black hole pair—which existed merely two billion years after the Big Bang—can help researchers better understand how these mysterious objects grow",
    "category": "Science & Space",
    "date": "2026-12-17T19:51:32+00:00"
+  },
+  {
+   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders",
+   "category": "Arts & Culture",
+   "date": "2026-12-15T12:00:00+00:00"
   },
   {
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -225,6 +241,14 @@
    "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages",
    "category": "World",
    "date": "2026-12-17T05:00:05+00:00"
+  },
+  {
+   "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
+   "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
+   "category": "Health",
+   "date": "2026-12-18T05:58:59+00:00"
   },
   {
    "title": "Brazil striker Endrick wants to leave Real Madrid",
@@ -275,6 +299,14 @@
    "date": "2026-12-04T08:00:11+00:00"
   },
   {
+   "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+   "category": "World",
+   "date": "2026-12-18T10:22:59+00:00"
+  },
+  {
    "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
@@ -289,38 +321,6 @@
    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
    "category": "Arts & Culture",
    "date": "2026-12-18T00:42:47+00:00"
-  },
-  {
-   "title": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
-   "source": "Smithsonian Magazine",
-   "url": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
-   "summary": "The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s",
-   "category": "World",
-   "date": "2026-12-17T18:13:38+00:00"
-  },
-  {
-   "title": "Celebrating Chris Rea and his greatest hits",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035mky?at_mid=oPm8nUeBBY&at_campaign=Chris_Rea_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035mky&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Chris_Rea_at_the_BBC&at_bbc_team=BBC",
-   "summary": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
-   "category": "World",
-   "date": "2026-12-12T21:24:59+00:00"
-  },
-  {
-   "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
-   "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-   "category": "World",
-   "date": "2026-12-17T18:27:05+00:00"
-  },
-  {
-   "title": "What We’re Reading: Fog to the Rescue",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
-   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
-   "category": "World",
-   "date": "2026-12-16T14:47:20+00:00"
   }
  ]
 }
