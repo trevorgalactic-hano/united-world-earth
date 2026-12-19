@@ -3,6 +3,60 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-19-0735-hibsago-hepatitis-b-cure",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-19",
+      "headline": "For the first time, a medicine for chronic hepatitis B can finish its course in six months and leave the virus under control with no drugs at all.",
+      "dek": "Enchanted News Network: Regulators in Japan, the United States, and China have now approved GSK's Hibsago, whose scientific name is bepirovirsen, after two large trials found that about one patient in five stayed free of detectable virus for at least six months after every treatment stopped, against none on placebo (GSK).",
+      "body": [
+        "Most chronic illnesses ask for patience measured in decades. Chronic hepatitis B has usually asked for patience with no end date at all: a daily antiviral tablet, taken for life, that holds the virus down but rarely clears it. That is why a six-month course of weekly injections now matters so much. The drug is called bepirovirsen, sold as Hibsago, and it works in a new way. It is a short strand of engineered genetic material built to find the virus's own instructions inside infected cells and stop those instructions from being carried out, which lowers the flood of viral protein in the blood and gives the patient's own defences a chance to take charge again.",
+        "The evidence comes from two matching global trials, named B-Well 1 and B-Well 2, run across twenty-nine countries and published this year in a leading medical journal. Together they enrolled more than eighteen hundred adults whose infection had not advanced to cirrhosis, who had already spent at least six months on standard antiviral tablets, and whose blood carried only modest amounts of a key viral marker. Halfway through a year of combined treatment, those who qualified could stop every medicine. Six months later, researchers checked who was still clear. In the bepirovirsen groups, roughly one person in five was: twenty percent in the first trial and nineteen percent in the second. In the placebo groups, the figure was zero. Among participants who began with the lowest marker levels, about one in four reached the same result.",
+        "Doctors call that outcome a functional cure, and the phrase deserves a plain explanation. It does not mean every trace of the virus has been hunted down and destroyed. It means that, after treatment ends, the virus and its surface protein stay undetectable for at least twenty-four weeks, because the immune system itself is keeping the infection in check. For a condition that claims around 1.1 million lives a year and stands behind most liver cancer worldwide, even a one-in-five chance of reaching that state is a change in kind, not just in degree. Standard tablets alone reach it in fewer than one patient in a hundred after a year.",
+        "The approvals have arrived in sequence this year. Japan acted first in August, the United States followed on October 20, and China gave its approval on November 26, each time for the same defined group of adults without cirrhosis. That last decision reaches the largest single population living with this infection, an estimated seventy-five million people in China alone, where the disease is the chief driver of liver cancer. Honest limits belong in the record: the treatment is not for everyone with hepatitis B, its common side effects include sore injection sites, fever, and tiredness, and regulators require careful monitoring. A fifth is not everyone. It is, however, a door that did not exist before, opening onto a life no longer organised around a daily pill.",
+        "Here is the lesson this hour leaves with us. Progress in medicine often looks like this: not a sudden miracle for all, but a carefully proven first group of people who can stop treatment and stay well, and a method other researchers can now improve. Behind those trial percentages are laboratories, nurses, and volunteers in twenty-nine countries who corresponded, compared notes, and refused to accept that lifelong suppression was the best humanity could do. Strength through peace, in a clinic, is a virus quieted and a family given back its future. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/hibsago-hepatitis-b-cure.webp",
+      "sources": [
+        {
+          "name": "GSK — Hibsago (bepirovirsen) approved in China as a first-in-class functional cure for chronic hepatitis B, November 26, 2026",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/hibsago-bepirovirsen-approved-in-china-as-a-first-in-class-functional-cure-for-chronic-hepatitis-b-chb/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-19-0735-nengchu-compressed-air",
+      "type": "NEWS",
+      "category": "Environment",
+      "column": "What I'm Seeing",
+      "date": "2026-12-19",
+      "headline": "Air squeezed into a salt cave a kilometre underground can now light two hundred thousand homes when the evening peak arrives.",
+      "dek": "Enchanted News Network: A storage plant in China's Shandong province, called Nengchu No. 1, linked to the national grid for the first time on December 10, 2026; its single 350-megawatt unit stores power as pressurised air in deep salt caverns and is expected to supply about 464 million kilowatt-hours a year (Global Energy Prize; People's Daily via DG City).",
+      "body": [
+        "Every electricity grid has the same daily puzzle. Wind and sunshine arrive on their own schedule, while families switch on lights, cookers, and heaters on theirs, and the two schedules rarely match. The missing piece is a way to save surplus power for a few hours and hand it back exactly when it is wanted. In Feicheng, in China's Shandong province, engineers have just connected the largest single machine of one promising kind: a plant that saves electricity by squeezing air into caverns hollowed in salt rock more than a thousand metres below the surface.",
+        "The plant's name is Nengchu No. 1, and its builder is China Energy Engineering Corporation. Its first connection to the grid came on December 10, after an investment of 2.1 billion yuan. The design is elegant in its plainness. When power is plentiful and cheap, compressors push air underground and the warmth created by squeezing it is captured and held in a separate store instead of being thrown away. When demand peaks, the air is released, warmed again with that saved heat, and sent through a turbine that spins a generator. No fuel is burned to reheat the air, and the system needs none of the scarce metals that conventional batteries depend on.",
+        "The numbers give the scale. One full charge holds about 1.4 million kilowatt-hours, gathered over roughly eight hours, and the plant can then deliver its full 350 megawatts for about four hours, returning more than seventy percent of the energy it took in. Across a year of ordinary work, the builder expects output near 464 million kilowatt-hours, roughly what two hundred thousand households use, alongside savings estimated at about 150,000 tonnes of standard coal and close to 390,000 tonnes of avoided carbon dioxide. Those yearly figures are expectations for a plant that has only just made its first grid connection, not yet a record of full commercial running, and this desk reports them as such.",
+        "Why does one plant in Shandong matter to a reader in Wisconsin? Because long-duration storage is the bottleneck everywhere the wind and sun are being built out, and every proven design widens the choices for every grid planner on Earth. Pumped water storage has carried this role for a century, but it needs mountains and reservoirs. A salt cavern needs only the right geology and patient engineering. A working 350-megawatt unit is a reference design other countries can study, cost, and adapt, which is how a local first becomes a global option.",
+        "Here is the lesson this hour leaves with us. The cave was there all along, empty and waiting. What changed was that people learned to see stored air as stored daylight: sunshine captured at noon, returned as lamplight after dark. Knowledge, patiently applied, turns even a hole in the ground into a battery for two hundred thousand homes. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/nengchu-compressed-air.webp",
+      "sources": [
+        {
+          "name": "Global Energy Prize — China connects world's largest compressed-air energy storage system to grid, December 15, 2026",
+          "url": "https://globalenergyprize.org/en/2026/12/15/china-connects-worlds-largest-compressed-air-energy-storage-system-to-grid/?amp=1"
+        },
+        {
+          "name": "People's Daily via DG City — World's first 350 MW compressed-air storage plant connects to grid, December 11, 2026",
+          "url": "https://dgcity.com/2897.html"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "id": "uwe-2026-12-19-0635-guyana-maternal-record-low",
       "type": "NEWS",
       "category": "Health",
