@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:36:06.137225+00:00",
+ "updated": "2026-12-19T02:36:14.158775+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -275,14 +275,6 @@
    "date": "2026-12-19T01:28:59+00:00"
   },
   {
-   "title": "The 999 calls police say they shouldn't be answering",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
-   "category": "Health",
-   "date": "2026-12-18T05:58:59+00:00"
-  },
-  {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
@@ -321,6 +313,14 @@
    "summary": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful’s weekly newslett",
    "category": "World",
    "date": "2026-12-04T08:00:11+00:00"
+  },
+  {
+   "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+   "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in",
+   "category": "Community",
+   "date": "2026-12-18T05:00:03+00:00"
   }
  ]
 }
