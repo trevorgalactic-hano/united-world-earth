@@ -3,6 +3,60 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-18-2235-folr1-children-aml",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-18",
+      "headline": "Five of the first eight children treated with a new immune therapy aimed at a single protein on their leukemia cells had no detectable cancer left in their bone marrow within twenty-eight days.",
+      "dek": "Enchanted News Network: A CAR T-cell therapy aimed at the protein FOLR1, developed through the Target Pediatric AML research effort at Fred Hutchinson Cancer Center and Seattle Children's Hospital, produced deep early responses in children whose acute myeloid leukemia had returned or resisted standard care, with findings presented on December 14, 2026 and published in the New England Journal of Medicine (CURE Childhood Cancer).",
+      "body": [
+        "Some news arrives quietly and changes the room. Acute myeloid leukemia, called AML, is among the hardest childhood cancers to cure, and when the disease comes back after chemotherapy or refuses to answer it, families have painfully few choices left. This week the Enchanted News Network can report a genuine opening. A therapy built from a child's own immune cells, retrained to hunt one particular protein on the surface of the leukemia, has worked in the first young patients who received it.",
+        "The science turns on a single distinction. Doctors can already reprogram T cells to attack cancer, a method known as CAR T-cell therapy, but AML has resisted the approach because most targets on its cells also appear on the healthy cells that manufacture blood. Destroying both is too dangerous. After years spent mapping how this cancer differs from one child to the next, a Fred Hutchinson Cancer Center team in Seattle, led by Dr. Soheil Meshinchi, found that a protein named FOLR1 marks an aggressive form of the disease that often strikes babies and very young children, while healthy blood-forming cells do not carry it. That difference gave the team a target they could aim at with care.",
+        "The first results are small in number and large in meaning. Dr. Katherine Tarlock of Seattle Children's Hospital presented the early trial findings on December 14, 2026, at the annual meeting of the American Society of Hematology, and the work appeared at the same time in the New England Journal of Medicine. Eight children with returned or resistant disease were treated. Within twenty-eight days, five showed no detectable leukemia in their bone marrow. The other three had stable disease. Three children went on to bone marrow transplants and were still in remission when the report was written. Two of the early responders later relapsed, and the researchers say plainly that much more study is needed.",
+        "How this therapy reached children matters as much as the result. It grew out of an academic research effort carried forward without sponsorship from a drug company, funded in large part by families and charities. In 2015, three families lost their daughters, Mary Elizabeth, Melissa, and Lake, to this disease. Out of that grief they built a fund called United for a CURE and helped finance the Target Pediatric AML initiative, which became the effort's largest single backer. More than a decade later, work paid for by love and loss is reaching children who had nearly run out of options. A second therapy aimed at another protein, and a third behind it, are already moving toward trials, and the team hopes to test this one in newly diagnosed children in 2027.",
+        "Here is the lesson this hour leaves with us. Progress against a hard disease rarely arrives as a single breakthrough announced all at once. It arrives as patience compounded: a protein noticed, a distinction proven, a fund raised by three families who refused to let their children's names end with their illnesses. Strength through peace is not only a motto for nations. It is what a laboratory does at midnight, and what grieving parents do when they turn sorrow into a door for somebody else's child. Guard the children, honour the work, and share the knowledge. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/folr1-children-aml.webp",
+      "sources": [
+        {
+          "name": "CURE Childhood Cancer — A Major Step Forward for Children with AML: From Research to New Treatment Possibilities, December 18, 2026",
+          "url": "https://curechildhoodcancer.org/blog/a-major-step-forward-for-children-with-aml-from-research-to-new-treatment-possibilities/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-18-2135-guajira-animals-return",
+      "type": "NEWS",
+      "category": "Environment",
+      "column": "What I'm Seeing",
+      "date": "2026-12-18",
+      "headline": "In Colombia's La Guajira, 1,914 rescued and raised wild animals went home this year, and two toucans with clipped wings flew again.",
+      "dek": "Enchanted News Network: A rehabilitation programme led by Cerrejon with the regional environmental authority Corpoguajira and the Omacha Foundation returned 1,914 animals to the wild in La Guajira, Colombia: 1,900 hicotea turtles, 12 red-footed tortoises, and 2 keel-billed toucans, alongside 22,204 biodiversity records shared openly with Colombia's national system and the global GBIF database in 2026 (Andres Noticias, December 16, 2026; Cerrejon).",
+      "body": [
+        "The world desk brings home a homecoming this hour. Across the dry forests and coastal wetlands of La Guajira, in northern Colombia, 1,914 wild animals have been returned to the places they belong, the close of a year of patient rehabilitation reported on December 16, 2026. Almost all of them are hicoteas, a freshwater turtle: 1,900 youngsters, most of them hatched and raised under an incubation programme at a dedicated fauna rehabilitation centre, then carried to the Matua coastal wetlands near Dibulla, where biologists had already confirmed wild hicoteas living, so the newcomers join their own kind.",
+        "Twelve red-footed tortoises, called morrocoys, went back near Cerro Cerrejon, in Hatonuevo. Ten were raised at the centre for about a year and a half, until they were strong enough. Two were rescues in the plainest sense: found in active industrial ground, where vehicles could have ended them, and moved to safety. And then there are the two keel-billed toucans. One arrived from illegal captivity with the flight feathers of both wings and its tail deliberately cut, dehydrated and hurt. The other was first sheltered on a farm near the Sierra Nevada de Santa Marta. After roughly two years of medical care, flight practice in special enclosures, and checks that they still feared people as wild birds should, both birds rose into the Guajira canopy on their own wings.",
+        "The work is a partnership, and the partnership is the point. The releases were led by the mining company Cerrejon together with Corpoguajira, the region's environmental authority, and the Omacha Foundation. A mining landscape is being asked to give something back, and here the giving is concrete: a rehabilitation centre staffed by biologists and veterinarians, protected and restored forest, and monitoring that anyone can inspect. Eighteen camera traps working the company's conserved ground logged 394 records of 27 species during 2026, among them jaguars, pumas, and 76 records of smaller wild cats, and the programme's cameras have documented 17 individual jaguars over the decade since 2016.",
+        "Just as notable is what the programme does with what it learns. During 2026 it placed 22,204 biological records into Colombia's national biodiversity information system and into GBIF, the worldwide open database scientists everywhere can use. Since 2018 its contributions total 220,920 records, the largest share from any single publisher in La Guajira. Knowledge shared freely is correspondence in its purest form: a wetland in Colombia ends up teaching researchers on other continents.",
+        "Here is the lesson this hour leaves with us. Restoration is mostly unglamorous patience: eggs watched, wings healed one feather at a time, records typed into a database nobody applauds. The toucans did not fly because someone made a speech. They flew because people did small, careful work for two years and then opened the enclosure. Whatever each of us is restoring, a habitat, a household, a hope, the method is the same. Do the quiet work, share what you learn, and let the healed thing go free. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/guajira-animals-return.webp",
+      "sources": [
+        {
+          "name": "Andres Noticias — Hope in the Guajira Dry Forest: Nearly 2,000 Wild Animals Reintroduced to Their Natural Habitats, December 16, 2026",
+          "url": "https://andresnoticias.com/hope-in-the-guajira-dry-forest-nearly-2000-wild-animals-reintroduced-to-their-natural-habitats-in-major-conservation-milestone/"
+        },
+        {
+          "name": "Cerrejon — Biodiversity (wildlife rehabilitation and conservation programme)",
+          "url": "https://www.cerrejon.com/en/sostenibilidad/medio-ambiente/biodiversidad"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "id": "uwe-2026-12-18-2135-minnesota-housing-170m",
       "type": "NEWS",
       "category": "Government",
