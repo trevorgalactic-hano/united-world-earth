@@ -1,12 +1,12 @@
 {
- "baked_label": "Thursday, December 17, 2026 · 7:49 PM CT",
+ "baked_label": "Friday, December 18, 2026 · 8:52 PM CT",
  "source": "National Weather Service (api.weather.gov)",
- "essay_title": "Sunshine Rules the West, Winter Holds the North, and Friday Splits the Country in Two",
+ "essay_title": "Snow Showers in the North, Sunshine in the South: Saturday Splits the Country in Two",
  "essay": [
-  "Friday finds America wearing two seasons at once. The northern tier is in winter's firm grip: Minneapolis reaches only 28 degrees, Green Bay 30 under mostly sunny skies, and Chicago and Milwaukee 32, while Anchorage, Alaska, tops out at 21 with light snow likely. Indianapolis may see isolated snow showers before its clouds thin, a reminder that December still owns the top of the map.",
-  "The West is living in a different month entirely. Los Angeles is sunny at 78 degrees, San Diego 75, Phoenix 71, and Las Vegas 64 — a long wall of sunshine running down the coast and across the desert Southwest. Only the Pacific Northwest sits out the bright weather, with light rain likely in Seattle at 50 degrees and light rain in Portland at 52.",
-  "Between those two Americas, the middle of the country is mild and mostly kind. Denver is sunny at 51, Kansas City partly sunny at 46, and the fog that opens the day in St. Louis, Nashville, and Memphis gives way to sunshine by afternoon. Dallas starts with areas of frost and still climbs to 59 under sunny skies.",
-  "The East closes the week on a bright note: New York is sunny at 49, Boston sunny at 45, Washington mostly sunny at 50, and Atlanta and Charlotte both reach 53. The warm corners stay warm — Miami at 77 with a chance of rain showers, New Orleans at 60, and Honolulu first among all the cities at 82. Wherever Friday finds you, the pattern is the same one this paper keeps reporting: a big country, honestly told, one sky at a time."
+  "Saturday divides the country cleanly in two. Across the Great Lakes, winter is doing the talking: Green Bay reaches only 35 degrees with a chance of snow showers turning to light snow, Milwaukee manages 37, Detroit 34, and Chicago 40, while Minneapolis tops out at 41 with a slight chance of light snow early. Anchorage is the coldest city on the map at 21 with scattered snow showers, and the night lows agree — 17 in Green Bay and 19 in Milwaukee and Minneapolis.",
+  "The Pacific Northwest stays wet and cool: Seattle reaches 44 with light rain likely, and Portland is a little milder at 48, also in light rain. Sacramento starts with areas of fog before turning partly sunny at 56, and San Francisco reaches 63 — a gray, quiet day on the northern California coast while the south of the state basks.",
+  "For sunshine, look south and southwest. Los Angeles is the warmest city on the mainland at 79 and sunny, San Diego follows at 74, Phoenix posts 73, and Las Vegas reaches 66, all under sunny skies. Dallas is sunny at 60, Oklahoma City at 58, Kansas City at 53, and Denver mostly cloudy but mild at 61. Houston reaches 61, mostly sunny, before showers and thunderstorms become likely on Sunday.",
+  "The Southeast and East sit between the two halves. Miami reaches 73 after a mild 66-degree night; Atlanta is sunny at 47, Nashville clears from patchy fog to sun at 47, and Charlotte is partly sunny at 47. New York climbs all weekend — 41 on Saturday, 47 and sunny on Sunday, 50 and sunny on Monday. Honolulu stands apart at 82 with isolated rain showers, the warmest reading in the nation. Snow where winter holds, sun where it has let go, and rain keeping its appointment in the Northwest — that is Saturday."
  ],
  "cities": [
   {
@@ -19,25 +19,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 23,
-     "word": "Chance Snow Showers then Mostly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 30,
-     "lo": 20,
-     "word": "Mostly Sunny"
+     "lo": 17,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 37,
-     "lo": 31,
-     "word": "Mostly Cloudy then Chance Light Snow"
+     "hi": 35,
+     "lo": 30,
+     "word": "Chance Snow Showers then Chance Light Snow"
     },
     {
      "label": "Sunday",
-     "hi": 40,
-     "lo": 28,
+     "hi": 39,
+     "lo": 25,
+     "word": "Chance Light Snow"
+    },
+    {
+     "label": "Monday",
+     "hi": 43,
+     "lo": 39,
      "word": "Partly Sunny"
     }
    ]
@@ -52,25 +52,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 35,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 49,
-     "lo": 36,
-     "word": "Sunny"
+     "lo": 38,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 42,
-     "lo": 33,
-     "word": "Mostly Sunny"
+     "hi": 41,
+     "lo": 32,
+     "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 46,
-     "lo": 39,
+     "hi": 47,
+     "lo": 42,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 50,
+     "lo": 37,
      "word": "Sunny"
     }
    ]
@@ -85,25 +85,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 29,
-     "word": "Isolated Snow Showers"
-    },
-    {
-     "label": "Friday",
-     "hi": 32,
-     "lo": 22,
-     "word": "Mostly Sunny"
+     "lo": 25,
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 39,
-     "lo": 34,
+     "hi": 40,
+     "lo": 33,
      "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 44,
-     "lo": 36,
+     "hi": 43,
+     "lo": 32,
+     "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 45,
+     "lo": 44,
      "word": "Mostly Sunny"
     }
    ]
@@ -119,25 +119,25 @@
      "label": "Tonight",
      "hi": null,
      "lo": 43,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 59,
-     "lo": 43,
-     "word": "Partly Sunny"
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 60,
-     "lo": 47,
+     "hi": 61,
+     "lo": 49,
      "word": "Mostly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 60,
-     "lo": 56,
+     "hi": 61,
+     "lo": 58,
      "word": "Showers And Thunderstorms Likely"
+    },
+    {
+     "label": "Monday",
+     "hi": 68,
+     "lo": 62,
+     "word": "Chance Rain Showers"
     }
    ]
   },
@@ -149,27 +149,27 @@
    "lon": -104.9903,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 53,
-     "lo": 23,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 51,
+     "label": "Tonight",
+     "hi": null,
      "lo": 33,
-     "word": "Sunny"
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 60,
+     "hi": 61,
      "lo": 34,
-     "word": "Mostly Sunny"
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Sunday",
-     "hi": 61,
-     "lo": 35,
+     "hi": 62,
+     "lo": 36,
+     "word": "Partly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 62,
+     "lo": 25,
      "word": "Mostly Sunny"
     }
    ]
@@ -182,28 +182,28 @@
    "lon": -118.2437,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 76,
-     "lo": 51,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 78,
+     "label": "Tonight",
+     "hi": null,
      "lo": 53,
-     "word": "Sunny"
+     "word": "Mostly Clear"
     },
     {
      "label": "Saturday",
-     "hi": 80,
+     "hi": 79,
      "lo": 54,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 75,
-     "lo": 53,
-     "word": "Sunny"
+     "hi": 74,
+     "lo": 52,
+     "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 63,
+     "lo": 43,
+     "word": "Chance Light Rain"
     }
    ]
   },
@@ -215,28 +215,28 @@
    "lon": -122.3321,
    "days": [
     {
-     "label": "Today",
-     "hi": 50,
-     "lo": 47,
-     "word": "Light Rain"
-    },
-    {
-     "label": "Friday",
-     "hi": 50,
+     "label": "Tonight",
+     "hi": null,
      "lo": 41,
-     "word": "Light Rain Likely"
+     "word": "Light Rain"
     },
     {
      "label": "Saturday",
      "hi": 44,
      "lo": 37,
-     "word": "Light Rain"
+     "word": "Light Rain Likely"
     },
     {
      "label": "Sunday",
-     "hi": 42,
-     "lo": 36,
-     "word": "Light Rain then Rain And Snow"
+     "hi": 41,
+     "lo": 35,
+     "word": "Light Rain Likely then Rain And Snow Likely"
+    },
+    {
+     "label": "Monday",
+     "hi": 41,
+     "lo": 33,
+     "word": "Slight Chance Rain And Snow"
     }
    ]
   },
@@ -250,26 +250,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 72,
-     "word": "Rain Showers Likely"
-    },
-    {
-     "label": "Friday",
-     "hi": 77,
-     "lo": 68,
+     "lo": 66,
      "word": "Chance Rain Showers"
     },
     {
      "label": "Saturday",
-     "hi": 71,
-     "lo": 58,
+     "hi": 73,
+     "lo": 59,
      "word": "Mostly Cloudy"
     },
     {
      "label": "Sunday",
-     "hi": 74,
-     "lo": 66,
+     "hi": 76,
+     "lo": 71,
      "word": "Partly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 78,
+     "lo": 72,
+     "word": "Mostly Cloudy"
     }
    ]
   },
@@ -283,25 +283,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 32,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 45,
-     "lo": 30,
-     "word": "Sunny"
+     "lo": 31,
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 39,
-     "lo": 25,
-     "word": "Sunny"
+     "hi": 40,
+     "lo": 27,
+     "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 40,
-     "lo": 33,
+     "hi": 37,
+     "lo": 31,
+     "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 47,
+     "lo": 30,
      "word": "Mostly Sunny"
     }
    ]
@@ -316,25 +316,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 29,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 47,
-     "lo": 29,
-     "word": "Mostly Sunny"
+     "lo": 30,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 41,
+     "hi": 42,
      "lo": 25,
-     "word": "Mostly Sunny"
+     "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 44,
-     "lo": 34,
+     "hi": 46,
+     "lo": 37,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 52,
+     "lo": 31,
      "word": "Sunny"
     }
    ]
@@ -349,14 +349,8 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 31,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 50,
-     "lo": 30,
-     "word": "Mostly Sunny"
+     "lo": 32,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
@@ -367,6 +361,12 @@
     {
      "label": "Sunday",
      "hi": 49,
+     "lo": 36,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 55,
      "lo": 34,
      "word": "Sunny"
     }
@@ -382,25 +382,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 35,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 53,
-     "lo": 33,
-     "word": "Mostly Sunny"
+     "lo": 32,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 50,
-     "lo": 32,
+     "hi": 47,
+     "lo": 30,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 57,
+     "hi": 55,
      "lo": 36,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 59,
+     "lo": 40,
      "word": "Sunny"
     }
    ]
@@ -415,14 +415,8 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 29,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Friday",
-     "hi": 53,
-     "lo": 30,
-     "word": "Sunny"
+     "lo": 32,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
@@ -432,8 +426,14 @@
     },
     {
      "label": "Sunday",
-     "hi": 54,
-     "lo": 33,
+     "hi": 53,
+     "lo": 32,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 59,
+     "lo": 34,
      "word": "Sunny"
     }
    ]
@@ -448,26 +448,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 31,
-     "word": "Chance Rain And Snow then Mostly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 34,
-     "lo": 22,
-     "word": "Partly Sunny"
+     "lo": 21,
+     "word": "Chance Snow Showers then Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 33,
-     "lo": 30,
-     "word": "Mostly Cloudy"
+     "hi": 34,
+     "lo": 32,
+     "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
      "hi": 40,
-     "lo": 31,
-     "word": "Slight Chance Light Snow then Mostly Cloudy"
+     "lo": 29,
+     "word": "Partly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 41,
+     "lo": 36,
+     "word": "Mostly Sunny"
     }
    ]
   },
@@ -481,26 +481,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 26,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 32,
-     "lo": 22,
-     "word": "Mostly Sunny"
+     "lo": 19,
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 39,
-     "lo": 33,
-     "word": "Partly Sunny then Slight Chance Rain And Snow"
+     "hi": 37,
+     "lo": 31,
+     "word": "Mostly Cloudy then Slight Chance Snow Showers"
     },
     {
      "label": "Sunday",
-     "hi": 43,
-     "lo": 32,
+     "hi": 42,
+     "lo": 30,
      "word": "Partly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 45,
+     "lo": 42,
+     "word": "Mostly Sunny"
     }
    ]
   },
@@ -514,25 +514,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 13,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 28,
-     "lo": 22,
-     "word": "Mostly Sunny"
+     "lo": 19,
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 42,
-     "lo": 30,
-     "word": "Partly Sunny"
+     "hi": 41,
+     "lo": 31,
+     "word": "Slight Chance Light Snow then Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 39,
-     "lo": 27,
+     "hi": 38,
+     "lo": 26,
+     "word": "Partly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 42,
+     "lo": 35,
      "word": "Partly Sunny"
     }
    ]
@@ -547,25 +547,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 29,
-     "word": "Isolated Snow Showers"
-    },
-    {
-     "label": "Friday",
-     "hi": 34,
-     "lo": 23,
-     "word": "Isolated Snow Showers then Mostly Cloudy"
+     "lo": 24,
+     "word": "Slight Chance Snow Showers then Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 39,
-     "lo": 32,
+     "hi": 40,
+     "lo": 33,
      "word": "Mostly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 46,
-     "lo": 34,
+     "hi": 48,
+     "lo": 32,
+     "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 52,
+     "lo": 42,
      "word": "Sunny"
     }
    ]
@@ -580,25 +580,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 28,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Friday",
-     "hi": 41,
      "lo": 27,
-     "word": "Patchy Fog then Mostly Cloudy"
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 50,
-     "lo": 35,
+     "hi": 51,
+     "lo": 36,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 56,
-     "lo": 37,
+     "hi": 58,
+     "lo": 35,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 59,
+     "lo": 49,
      "word": "Sunny"
     }
    ]
@@ -614,25 +614,25 @@
      "label": "Tonight",
      "hi": null,
      "lo": 30,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 46,
-     "lo": 30,
-     "word": "Partly Sunny"
+     "word": "Mostly Clear"
     },
     {
      "label": "Saturday",
      "hi": 53,
-     "lo": 37,
+     "lo": 39,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 57,
-     "lo": 42,
+     "hi": 58,
+     "lo": 40,
      "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 62,
+     "lo": 55,
+     "word": "Mostly Sunny"
     }
    ]
   },
@@ -646,25 +646,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 30,
+     "lo": 27,
      "word": "Mostly Cloudy then Patchy Fog"
     },
     {
-     "label": "Friday",
-     "hi": 47,
-     "lo": 27,
-     "word": "Patchy Fog then Mostly Sunny"
-    },
-    {
      "label": "Saturday",
-     "hi": 49,
+     "hi": 47,
      "lo": 30,
-     "word": "Areas Of Fog then Sunny"
+     "word": "Patchy Fog then Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 58,
-     "lo": 36,
+     "hi": 57,
+     "lo": 34,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 59,
+     "lo": 42,
      "word": "Sunny"
     }
    ]
@@ -679,25 +679,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 30,
-     "word": "Areas Of Fog"
-    },
-    {
-     "label": "Friday",
-     "hi": 48,
-     "lo": 30,
-     "word": "Areas Of Fog then Sunny"
+     "lo": 28,
+     "word": "Patchy Fog"
     },
     {
      "label": "Saturday",
-     "hi": 50,
+     "hi": 52,
      "lo": 36,
-     "word": "Areas Of Fog then Sunny"
+     "word": "Patchy Fog then Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 56,
+     "hi": 58,
      "lo": 39,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 60,
+     "lo": 50,
      "word": "Sunny"
     }
    ]
@@ -712,26 +712,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 45,
+     "lo": 40,
      "word": "Partly Cloudy"
     },
     {
-     "label": "Friday",
-     "hi": 60,
-     "lo": 42,
-     "word": "Mostly Sunny"
-    },
-    {
      "label": "Saturday",
-     "hi": 56,
-     "lo": 42,
+     "hi": 54,
+     "lo": 43,
      "word": "Mostly Sunny"
     },
     {
      "label": "Sunday",
      "hi": 59,
-     "lo": 50,
-     "word": "Partly Sunny"
+     "lo": 52,
+     "word": "Mostly Cloudy"
+    },
+    {
+     "label": "Monday",
+     "hi": 65,
+     "lo": 59,
+     "word": "Partly Sunny then Slight Chance Rain Showers"
     }
    ]
   },
@@ -745,26 +745,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 35,
-     "word": "Areas Of Frost"
-    },
-    {
-     "label": "Friday",
-     "hi": 59,
-     "lo": 35,
-     "word": "Areas Of Frost then Sunny"
+     "lo": 34,
+     "word": "Clear"
     },
     {
      "label": "Saturday",
      "hi": 60,
-     "lo": 40,
+     "lo": 41,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 65,
-     "lo": 50,
+     "hi": 68,
+     "lo": 53,
      "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 70,
+     "lo": 58,
+     "word": "Mostly Cloudy"
     }
    ]
   },
@@ -778,19 +778,13 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 32,
-     "word": "Clear"
-    },
-    {
-     "label": "Friday",
-     "hi": 49,
      "lo": 31,
-     "word": "Sunny"
+     "word": "Clear"
     },
     {
      "label": "Saturday",
      "hi": 58,
-     "lo": 38,
+     "lo": 39,
      "word": "Sunny"
     },
     {
@@ -798,6 +792,12 @@
      "hi": 61,
      "lo": 45,
      "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 66,
+     "lo": 53,
+     "word": "Mostly Sunny"
     }
    ]
   },
@@ -809,16 +809,10 @@
    "lon": -106.6504,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 48,
-     "lo": 20,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 50,
+     "label": "Tonight",
+     "hi": null,
      "lo": 24,
-     "word": "Sunny"
+     "word": "Mostly Clear"
     },
     {
      "label": "Saturday",
@@ -831,6 +825,12 @@
      "hi": 58,
      "lo": 32,
      "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 58,
+     "lo": 31,
+     "word": "Mostly Sunny"
     }
    ]
   },
@@ -844,25 +844,25 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 42,
-     "word": "Clear"
-    },
-    {
-     "label": "Friday",
-     "hi": 71,
      "lo": 45,
-     "word": "Sunny"
+     "word": "Clear"
     },
     {
      "label": "Saturday",
      "hi": 73,
-     "lo": 46,
+     "lo": 47,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 74,
+     "hi": 75,
      "lo": 47,
+     "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 71,
+     "lo": 42,
      "word": "Sunny"
     }
    ]
@@ -875,27 +875,27 @@
    "lon": -115.1398,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 59,
-     "lo": 42,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 64,
-     "lo": 44,
-     "word": "Sunny"
+     "label": "Tonight",
+     "hi": null,
+     "lo": 45,
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
      "hi": 66,
-     "lo": 45,
+     "lo": 44,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 66,
+     "hi": 65,
      "lo": 47,
+     "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 61,
+     "lo": 37,
      "word": "Mostly Sunny"
     }
    ]
@@ -910,26 +910,26 @@
     {
      "label": "Tonight",
      "hi": null,
-     "lo": 28,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Friday",
-     "hi": 44,
      "lo": 34,
-     "word": "Mostly Sunny"
+     "word": "Mostly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 50,
+     "hi": 51,
      "lo": 39,
      "word": "Mostly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 55,
-     "lo": 37,
+     "hi": 56,
+     "lo": 35,
      "word": "Mostly Cloudy"
+    },
+    {
+     "label": "Monday",
+     "hi": 42,
+     "lo": 22,
+     "word": "Rain And Snow"
     }
    ]
   },
@@ -941,28 +941,28 @@
    "lon": -117.1611,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 73,
-     "lo": 51,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 75,
-     "lo": 53,
-     "word": "Sunny"
+     "label": "Tonight",
+     "hi": null,
+     "lo": 52,
+     "word": "Mostly Clear"
     },
     {
      "label": "Saturday",
-     "hi": 75,
-     "lo": 55,
+     "hi": 74,
+     "lo": 54,
      "word": "Sunny"
     },
     {
      "label": "Sunday",
      "hi": 72,
-     "lo": 57,
+     "lo": 54,
      "word": "Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 65,
+     "lo": 45,
+     "word": "Rain Showers Likely"
     }
    ]
   },
@@ -974,28 +974,28 @@
    "lon": -122.4194,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 59,
-     "lo": 47,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 61,
+     "label": "Tonight",
+     "hi": null,
      "lo": 46,
-     "word": "Mostly Sunny"
+     "word": "Partly Cloudy"
     },
     {
      "label": "Saturday",
-     "hi": 62,
+     "hi": 63,
      "lo": 49,
-     "word": "Mostly Sunny"
+     "word": "Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 61,
-     "lo": 46,
+     "hi": 62,
+     "lo": 44,
      "word": "Light Rain"
+    },
+    {
+     "label": "Monday",
+     "hi": 53,
+     "lo": 42,
+     "word": "Light Rain Likely"
     }
    ]
   },
@@ -1007,28 +1007,28 @@
    "lon": -121.4944,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 55,
-     "lo": 33,
-     "word": "Sunny"
-    },
-    {
-     "label": "Friday",
-     "hi": 54,
-     "lo": 34,
-     "word": "Areas Of Frost then Mostly Sunny"
+     "label": "Tonight",
+     "hi": null,
+     "lo": 37,
+     "word": "Mostly Cloudy then Patchy Fog"
     },
     {
      "label": "Saturday",
-     "hi": 55,
-     "lo": 41,
+     "hi": 56,
+     "lo": 42,
      "word": "Areas Of Fog then Partly Sunny"
     },
     {
      "label": "Sunday",
-     "hi": 57,
-     "lo": 38,
-     "word": "Light Rain"
+     "hi": 58,
+     "lo": 37,
+     "word": "Light Rain Likely"
+    },
+    {
+     "label": "Monday",
+     "hi": 50,
+     "lo": 32,
+     "word": "Patchy Frost then Mostly Sunny"
     }
    ]
   },
@@ -1040,26 +1040,26 @@
    "lon": -122.6784,
    "days": [
     {
-     "label": "This Afternoon",
-     "hi": 51,
-     "lo": 48,
-     "word": "Chance Light Rain"
-    },
-    {
-     "label": "Friday",
-     "hi": 52,
+     "label": "Tonight",
+     "hi": null,
      "lo": 45,
      "word": "Light Rain"
     },
     {
      "label": "Saturday",
-     "hi": 50,
+     "hi": 48,
      "lo": 39,
      "word": "Light Rain"
     },
     {
      "label": "Sunday",
      "hi": 45,
+     "lo": 35,
+     "word": "Rain And Snow"
+    },
+    {
+     "label": "Monday",
+     "hi": 42,
      "lo": 34,
      "word": "Rain And Snow"
     }
@@ -1074,27 +1074,27 @@
    "days": [
     {
      "label": "This Afternoon",
-     "hi": 26,
-     "lo": 16,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Friday",
      "hi": 21,
      "lo": 12,
-     "word": "Light Snow Likely then Isolated Snow Showers"
+     "word": "Scattered Snow Showers"
     },
     {
      "label": "Saturday",
      "hi": 15,
      "lo": 1,
-     "word": "Mostly Cloudy"
+     "word": "Chance Light Snow"
     },
     {
      "label": "Sunday",
      "hi": 5,
      "lo": -5,
      "word": "Mostly Sunny"
+    },
+    {
+     "label": "Monday",
+     "hi": 16,
+     "lo": 13,
+     "word": "Mostly Cloudy"
     }
    ]
   },
@@ -1107,12 +1107,6 @@
    "days": [
     {
      "label": "This Afternoon",
-     "hi": 81,
-     "lo": 73,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Friday",
      "hi": 82,
      "lo": 72,
      "word": "Isolated Rain Showers"
@@ -1121,13 +1115,19 @@
      "label": "Saturday",
      "hi": 81,
      "lo": 72,
-     "word": "Isolated Rain Showers then Mostly Sunny"
+     "word": "Sunny"
     },
     {
      "label": "Sunday",
      "hi": 80,
      "lo": 71,
      "word": "Scattered Rain Showers"
+    },
+    {
+     "label": "Monday",
+     "hi": 80,
+     "lo": 71,
+     "word": "Isolated Rain Showers"
     }
    ]
   }
