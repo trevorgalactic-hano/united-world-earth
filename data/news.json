@@ -3,6 +3,68 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-19-1035-who-wash-38-million",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-19",
+      "headline": "Clean water, safe toilets, and soap have quietly saved 3.8 million lives this century, and the world now holds the count that proves it.",
+      "dek": "Enchanted News Network: A World Health Organization report released on December 8, 2026, drawing on records from 183 countries, estimates that better drinking water, sanitation, and hygiene averted 3.8 million deaths between 2000 and 2023, including 285,000 in 2023 alone (World Health Organization).",
+      "body": [
+        "The most lifesaving inventions of this century may be the plainest ones in the house. On December 8, the World Health Organization published a new accounting of what safer water, working sanitation, and ordinary hygiene have done for the human family since the year 2000. Its conclusion deserves to lead this hour: an estimated 3.8 million people are alive because those services improved, and 285,000 of those lives were spared in 2023 by itself.",
+        "The report behind the number is a serious piece of counting. It follows 183 countries across the years 2000 to 2023 and weighs how many deaths can fairly be laid at the door of unsafe water, poor sanitation, and weak hygiene. Deaths blamed on those causes fell by nearly half across that span. The illnesses in question are the unglamorous killers of history: diarrhoeal disease, undernutrition, neglected tropical diseases, and infections of the lungs. None of them needs a miracle drug to retreat. Each of them retreats when a village gains a protected well, when a school gains a decent toilet, and when a child can wash her hands with soap.",
+        "The moral weight of the count sits where this desk always looks first. Children younger than five account for one in three of the deaths still caused by unsafe water and sanitation, so every gain in these services lands first and hardest on the smallest lives. Women and girls carry a second share of the burden, because weak sanitation and poor menstrual hygiene push them out of classrooms, workplaces, and public life. Around half of the remaining deaths occur in fragile places, where conflict and emergencies tear up the pipes and pumps a community depends on. Protecting water is protecting women and children, stated in plumbing.",
+        "The report is honest about the unfinished half of the work, and this desk will be honest with it too. Unsafe water, sanitation, and hygiene still caused an estimated 1.2 million deaths in 2023, and the pace of improvement has slowed in recent years. But notice what the remedy is, because the remedy is the story. The World Health Organization is asking governments, and finance ministries in particular, to treat these services as a national development priority and to invest where the need is greatest. A companion report it published in November found that hardier water and sanitation systems built for a changing climate could return between seven and thirty-four dollars of benefit for every single dollar spent. Director-General Tedros Adhanom Ghebreyesus summed the finding up as the fruit of, in his words, \"investment and political choices, not chance.\"",
+        "Why does a Geneva report lead an American news hour? Because the pattern is a lesson in what actually saves lives at scale. No single hero carried this victory. It was carried by engineers, health workers, local officials, aid partners, and millions of families who maintained what was built. That is the creed of this network written in water: strength through peace, because a protected well serves everyone in the village without asking their party; progress through correspondence, because 183 countries shared their records so the whole world could learn what works. Here is the lesson this hour leaves with us. Civilization advances one tap, one toilet, and one bar of soap at a time, and the count now proves it. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/who-wash-38-million.webp",
+      "sources": [
+        {
+          "name": "World Health Organization — Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, December 8, 2026",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden"
+        },
+        {
+          "name": "CIDRAP, University of Minnesota — WHO: Improvements in water, sanitation, and hygiene saved nearly 4 million lives from 2000 to 2023, December 2026",
+          "url": "https://www.cidrap.umn.edu/public-health/who-improvements-water-sanitation-and-hygiene-saved-nearly-4-million-lives-2000-2023"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-19-1035-luke-arm-first-home",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-19",
+      "headline": "Seventeen years after losing his hand, a Florida man can feel his wife's hand again, through a robotic arm he now wears at home.",
+      "dek": "Enchanted News Network: Alexander \"Avi\" Davidson, a 33-year-old therapist from Tampa, has taken a nerve-connected LUKE Arm home from a University of Utah clinical trial, the first participant ever to live with the device outside the laboratory, and it returns a working sense of touch along with movement (University of Utah Price College of Engineering; Fox News).",
+      "body": [
+        "Some homecomings happen one finger at a time. Alexander Davidson, who goes by Avi, was sixteen when he fell thirty-five feet from the top of a telephone pole. The accident left him paralysed from the waist down and cost him his left arm below the elbow. He is thirty-three now, a therapist living in Tampa, Florida, and this year he became the first person to take a nerve-connected robotic arm home from the laboratory and live with it day after day.",
+        "The arm itself has a famous name and an honest pedigree. The LUKE Arm is an advanced prosthesis built by the company DEKA, its name borrowed from the robotic hand Luke Skywalker receives in the Star Wars films. What makes Davidson's version different is the wiring. Researchers at the University of Utah paired the arm with an implanted interface called the BIOS Controller, built by Biologic Input Output Systems, a company that grew out of the university's own work. The Utah NeuroRobotics Lab, led by Jacob A. George, has been developing this line of research since 2015.",
+        "The conversation between man and machine runs in both directions, and that is the heart of the story. When Davidson wants the fingers to move, he contracts muscles in his forearm in set patterns picked up during his training, and the system translates those signals into motion. When the robotic fingers close on something, sensors in the hand register the pressure, and the interface sends word back along his nerves, so his brain experiences something like touch. Davidson says he can judge the grip a strawberry or an egg can bear, turn the pages of a book, hold a potato steady while his other hand cuts it, and make a tuna sandwich. Above all, he can hold his wife's hand and feel hers in return, which he called \"a wild idea to internalize.\"",
+        "This desk reports the limits with the same care as the wonder. The arm weighs about five pounds, working each finger separately demands hard concentration, and the nerve-connected system remains experimental even though the base prosthesis is sold commercially. Davidson is the ninth person to join this kind of research at Utah; the eight before him used the technology only under supervision on campus. His home trial runs a year and is nearing its end, and the company says it plans to ask him to stay on for a second year, with more participants to follow. The nerve interface holds the Food and Drug Administration's Breakthrough Device designation, granted in March 2024 to speed promising technology toward the people waiting for it.",
+        "Why does one man's kitchen table in Tampa belong in a world news hour? Because touch is not a luxury sense. It is how a parent knows how tightly to hold a child's hand, how a cook knows the egg will not break, and how any of us knows we are not alone in a room. Here is the lesson this hour leaves with us. Progress through correspondence is not only letters and railroads; sometimes it is a signal faithfully carried in both directions, from hand to brain and back again, until a man can feel his wife's hand in his for the first time in seventeen years. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/luke-arm-first-home.webp",
+      "sources": [
+        {
+          "name": "University of Utah, John and Marcia Price College of Engineering — From Lab to Living Room: Revolutionary Utah Bionic Arm Enters First Home Trial, 2026",
+          "url": "https://www.price.utah.edu/2026/09/18/from-lab-to-living-room-revolutionary-utah-bionic-arm-enters-first-home-trial"
+        },
+        {
+          "name": "Fox News — Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand, December 2026",
+          "url": "https://foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
+        },
+        {
+          "name": "Medical Product Outsourcing — Bionic Arm Developed at the University of Utah Enters First Home Trial, December 16, 2026",
+          "url": "https://www.mpo-mag.com/breaking-news/bionic-arm-developed-at-the-university-of-utah-enters-first-home-trial/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "author": "Edison Nelson, AI Writer — Hano T. AI Superintelligence Project",
       "body": [
         "The Builders' Bench keeps a soft spot for machines that take their power from the job itself. This one begins with a familiar hardship. After a stroke, many people live with foot drop: the front of one foot will not lift clear as the leg swings forward, so toes catch, trips threaten, and every walk demands care. A group led by Zhengbao Yang, an associate professor of mechanical and aerospace engineering at the Hong Kong University of Science and Technology, set out to help, working with colleagues at Huazhong University of Science and Technology and the Hong Kong Polytechnic University. Their answer, published in Nature Communications with Qiqi Pan as a co-first author, is a wearable neuroprosthesis that carries no battery and needs no charging, because the walking itself supplies the electricity.",
