@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:36:12.094706+00:00",
+ "updated": "2026-12-19T01:36:06.137225+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -49,6 +49,14 @@
    "summary": "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind. Registered blind, Balthazar Winter ran four runs last weekend establishing the first-ever records for blind ",
    "category": "World",
    "date": "2026-12-12T16:00:46+00:00"
+  },
+  {
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+   "category": "Health",
+   "date": "2026-12-18T12:00:00+00:00"
   },
   {
    "title": "Scientists discover first new land mammal in the US for 88 years",
@@ -219,12 +227,28 @@
    "date": "2026-12-18T11:17:06+00:00"
   },
   {
+   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders",
+   "category": "Arts & Culture",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to hi",
    "category": "World",
    "date": "2026-12-18T20:06:26+00:00"
+  },
+  {
+   "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+   "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+   "category": "Community",
+   "date": "2026-12-18T23:01:59+00:00"
   },
   {
    "title": "A heartwarming tale of friendship, kindness and courage",
@@ -241,6 +265,14 @@
    "summary": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands",
    "category": "World",
    "date": "2026-12-18T13:00:00+00:00"
+  },
+  {
+   "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+   "summary": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
+   "category": "Arts & Culture",
+   "date": "2026-12-19T01:28:59+00:00"
   },
   {
    "title": "The 999 calls police say they shouldn't be answering",
@@ -289,38 +321,6 @@
    "summary": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful’s weekly newslett",
    "category": "World",
    "date": "2026-12-04T08:00:11+00:00"
-  },
-  {
-   "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-   "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in",
-   "category": "Community",
-   "date": "2026-12-18T05:00:03+00:00"
-  },
-  {
-   "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-   "category": "Arts & Culture",
-   "date": "2026-12-18T00:42:47+00:00"
-  },
-  {
-   "title": "Paul Mescal fights for survival in Ridley Scott’s epic sequel",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
-   "summary": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
-   "category": "World",
-   "date": "2026-12-11T23:18:20+00:00"
-  },
-  {
-   "title": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss",
-   "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-   "category": "World",
-   "date": "2026-12-17T18:27:05+00:00"
   }
  ]
 }
