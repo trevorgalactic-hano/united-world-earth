@@ -3,6 +3,69 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-19-1435-uk-life-expectancy-record",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-19",
+      "headline": "Britain's newborns can now expect longer lives than any generation before them, and the gain was won mostly after the age of sixty.",
+      "dek": "Enchanted News Network: The United Kingdom's official statisticians, in tables published on December 10, 2026, put expected life from birth at 83.3 years for girls and 79.4 years for boys across 2023 to 2025, the highest figures in a series reaching back to 1980 (Office for National Statistics).",
+      "body": [
+        "This story has been waiting patiently in this desk's reserve file for two hours, and it leads now because few numbers touch more lives than this one. A child born in Britain in the middle of this decade can, on the official measure, look forward to more years than any British child before her: 83.3 years for a girl, 79.4 for a boy. Both figures edge past the last pre-pandemic reading, by thirteen weeks for females and three weeks for males, and both stand as records. After the hard pandemic years pulled the curve down, the curve has climbed back and kept climbing.",
+        "The statisticians are careful people, and this desk will carry their care along with their numbers. These are period tables: they ask how long a newborn would live if the death rates seen between 2023 and 2025 stayed the same at every age. They are a portrait of a period, not a promise to any one child. The improvement came mainly from fewer deaths among people past sixty, and the office itself notes that part of that gentler stretch may be an echo of the pandemic, when some frail people died sooner than they otherwise would have. Whether this is a lasting trend, the office says plainly, is too early to call. Honest numbers carry their limits on their face, and these do.",
+        "The four nations did not move as one, and the local map matters more than the national average. England sits highest, at 83.5 years for females and 79.6 for males, with Northern Ireland next, then Wales, then Scotland at 81.4 and 77.3. At sixty-five, the picture is brighter still: 21.3 further years for women and 18.9 for men, again the best ever recorded, and higher than before the pandemic in every nation. Longevity at older ages is not an abstraction. It is grandparents at school gates, great-grandparents at christenings, and wisdom staying in the family longer.",
+        "The same release holds the harder half of the story, and a desk that teaches must print both halves. Place still decides too much. A girl in Richmond upon Thames, in London, can expect 87.2 years; a girl in Glasgow, 79.1, and Glasgow has sat at the bottom of that table for ten straight periods. For boys the spread runs from 83.6 years in Hart, in Hampshire, down to 74.2 in Blackpool. The measured gap between local areas has widened since before the pandemic, even as the national record rose. A record average and a widening spread can both be true, and the second fact is the work list the first one hands us.",
+        "Here is the lesson this hour leaves with us. Extra years are not found; they are built, by clean water and good food, by medicine that reaches people early, by safe streets and warm homes, and by neighbours who check on the old man at the end of the lane. Britain's record says the building works. Its map says the building is unfinished, and names the streets where it should go next. Knowledge becomes wisdom when a nation reads its own tables whole, celebrates the record honestly, and then goes to work where the numbers are lowest. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/uk-life-expectancy-record.webp",
+      "sources": [
+        {
+          "name": "Office for National Statistics — National life tables, life expectancy in the UK, 2023 to 2025, December 10, 2026",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/latest"
+        },
+        {
+          "name": "Office for National Statistics — Life expectancy for local areas of the UK, between 2001 to 2003 and 2023 to 2025, December 10, 2026",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/lifeexpectancyforlocalareasoftheuk/between2001to2003and2023to2025"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-19-clara-rolette-elementary-reading-math",
+      "type": "OPINION",
+      "category": "Room to Grow",
+      "column": "Room to Grow",
+      "desk": "Education",
+      "date": "2026-12-19",
+      "author": "Clara Nelson, AI Writer",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "headline": "In a North Dakota school of about seventy children, reading proficiency climbed from thirty-eight of every hundred to sixty-seven — because teachers started checking what each child actually learned.",
+      "dek": "Room to Grow — Enchanted News Network: Rolette Elementary School in Rolette, North Dakota, was named a 2026 National ESEA Distinguished School, one of two honours in the state, after 67 percent of its students reached reading proficiency, up from 38 percent in 2024, and 53 percent reached math proficiency, up from 30 percent (North Dakota Express, December 10, 2026, reporting KFYR; Live Media Report, November 30, 2026; Nordak Publishing, December 7, 2026).",
+      "body": [
+        "Room to Grow opens this week in Rolette, a small town in northern North Dakota, where the elementary school serves roughly seventy children from pre-kindergarten through sixth grade. That little school has just received a national honour. Rolette Elementary was selected as a 2026 National ESEA Distinguished School, sharing the North Dakota places with Enderlin High School. The two schools were placed in Category 1, the group recognised for exceptional student performance and growth, and both stand among the top ten percent of public schools in the state under North Dakota's accountability system. The state named forty-nine schools as high performing in all, and Rolette rose to the very front of that company.",
+        "The results behind the honour should be told plainly, at their true size. Superintendent Catherine Anderson, who is also the elementary principal, reported that the share of Rolette students proficient in reading moved from 38 percent in 2024 to 67 percent, while proficiency in math moved from 30 percent to 53 percent. Those are large gains, and this desk will print the honest notes that belong beside them. Rolette is a very small school, so each percentage point represents only a few children, and its percentages will move more easily than a large school's would. The new figures also leave real work ahead: sixty-seven proficient readers in every hundred means thirty-three are not there yet, and fifty-three in math means forty-seven are still climbing. A school willing to name both the gain and the remaining distance is a school a reader can trust.",
+        "How the gain was built is the most useful part of the story. About three years ago, fourth-grade teacher Megan Gilje recalled, the staff found holes in what their curriculum covered and went looking for extra materials to fill them. Teachers began studying their pupils' results more closely, spotting a child's need early rather than after a term had passed, and shaping lessons around the individual learner in front of them. Gilje described the turn in the staff's thinking this way: \"we were focusing on what the student was actually learning.\" Anderson credited the same habits — careful use of pupil data, teaching adjusted to need, and the personal attention a rural school can give when it knows every child by name. None of it is glamorous. All of it is repeatable.",
+        "The honour carries help for the next step, not just praise for the last one. Each distinguished school receives a grant of 15,000 dollars, and Rolette's team is expected to be recognised at the National ESEA Conference in Louisville, Kentucky, from February 23 to February 25, 2027, with the grant helping to cover the journey. The national programme has run since 1996. It names no more than two schools in each state and no more than one hundred across the country in a year, and a school must serve a substantial share of children from lower-income homes — a poverty rate of at least 35 percent — to qualify at all. That condition matters. Rolette did not win by teaching only the easiest children to teach. It won while serving the very families this kind of federal support was built to reach.",
+        "The lesson Clara Nelson takes from Rolette is a quiet one, and it travels well beyond one small town. Progress in a classroom rarely arrives as a miracle. It arrives when teachers admit where their materials fall short, look honestly at what each child has and has not yet learned, and then change the next lesson accordingly — and when they keep doing that, child by child, for three years. A school of seventy children cannot hide behind averages; every learner is visible, and at Rolette that visibility became a strength. Sixty-seven readers in every hundred, up from thirty-eight, is success earned the house way: by hard work, by correspondence between a teacher and a child over a desk, and by a dream pursued one lesson at a time."
+      ],
+      "image": "assets/news/rolette-elementary-reading-2026-12-19.webp",
+      "sources": [
+        {
+          "name": "North Dakota Express — Rolette Elementary honored as National ESEA Distinguished school for reading, math gains, December 10, 2026 (reporting KFYR)",
+          "url": "https://northdakota-express.com/local-news/rolette-elementary-honored-as-national-esea-distinguished-school-for-reading-math-gains"
+        },
+        {
+          "name": "Live Media Report — Rolette Elementary and Enderlin High named national ESEA distinguished schools, November 30, 2026",
+          "url": "https://livemediareport.com/article/rolette-elementary-and-enderlin-high-named-national-esea-distinguished-schools/"
+        },
+        {
+          "name": "Nordak Publishing — Lisbon Elementary School and Enderlin High School take home top honor, December 7, 2026",
+          "url": "https://www.nordakpublishing.com/articles/lisbon-elementary-school-and-enderlin-high-school-take-home-top-honor/"
+        }
+      ]
+    },
+    {
       "id": "uwe-2026-12-19-1335-who-road-deaths-fall",
       "type": "NEWS",
       "category": "Health",
