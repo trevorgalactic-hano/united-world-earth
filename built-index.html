@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>United World Earth — News · Media · Information | One World United</title>
+<meta name="description" content="United World Earth is a media and news corporation — a positive news network: verified positive news every hour, a radio cast for the planet, a free school. A Galactic Media Company project.">
+<link rel="canonical" href="https://unitedworldearth.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="United World Earth">
+<meta property="og:title" content="United World Earth — News · Media · Information | One World United">
+<meta property="og:description" content="Positive news every hour, a free school, a radio cast for the planet — United World Earth Media • News, a positive news network. Strength through peace.">
+<meta property="og:url" content="https://unitedworldearth.com/">
+<meta property="og:image" content="https://unitedworldearth.com/assets/logo-emblem.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"United World Earth","url":"https://unitedworldearth.com/","logo":"https://unitedworldearth.com/assets/logo-emblem.webp","slogan":"Strength through peace","sameAs":["https://www.instagram.com/unitedworldearth","https://www.threads.net/@unitedworldearth","https://www.facebook.com/profile.php?id=61597167703721","https://x.com/UnitedWorldET"]}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="United World Earth — News Feed" href="/feed.xml">
+<link rel="icon" type="image/webp" href="assets/logo-emblem.webp">
+<style>
+  .intro{background-image:radial-gradient(1px 1px at 12% 22%,rgba(255,255,255,.85) 50%,transparent 51%),radial-gradient(1px 1px at 84% 14%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 68% 36%,rgba(255,255,255,.9) 50%,transparent 51%),radial-gradient(1px 1px at 28% 68%,rgba(255,255,255,.6) 50%,transparent 51%),radial-gradient(1px 1px at 52% 86%,rgba(255,255,255,.75) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 62%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1px 1px at 6% 48%,rgba(255,255,255,.65) 50%,transparent 51%),radial-gradient(1px 1px at 40% 8%,rgba(255,255,255,.7) 50%,transparent 51%);}
+  /* The entrance, retried (Trevor, Dec 12, 2026): no globe — the page opens
+     from the middle, one point of light blooming outward into a starfield. */
+  #intro{background:#000}
+  #intro-stars{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .8s ease}
+  /* Entrance zoom (Dec 14, 2026) — superseded the same day by the full
+     opening below: the modest CSS pulse on the intro canvas is retired;
+     the opening is now the #uwe-zoom layer's flight into the stars. */
+
+  /* The opening (Trevor, Dec 14, 2026): unitedworldearth.com opens INSIDE
+     a starfield that ZOOMS — the visitor flies into the stars, streaking
+     gently outward from the center — then the flight settles, this same
+     sky stays on as the page background, and the member Log In stands in
+     the first screen (the #ask-panel, on the site's own clock, below).
+     Pure black and white. Skippable on tap / click / key; under reduced
+     motion the layer is a still sky from the first frame. */
+  #uwe-zoom{position:fixed;inset:0;z-index:10000;background:#000;overflow:hidden}
+  #uwe-zoom.fading{background:transparent;pointer-events:none;transition:background .8s ease}
+  #uwe-zoom.settled{z-index:-1;background:transparent;pointer-events:none}
+  #uwe-zoom-stars{position:absolute;inset:0;width:100%;height:100%;display:block}
+  #uwe-zoom-word{position:absolute;left:0;right:0;top:42%;text-align:center;color:#fff;
+    font:600 clamp(19px,4.2vw,32px)/1.25 Georgia,'Times New Roman',serif;
+    letter-spacing:.5em;text-indent:.5em;opacity:0;pointer-events:none;
+    text-shadow:0 0 24px rgba(255,255,255,.45)}
+  #uwe-zoom-hint{position:absolute;left:0;right:0;bottom:5%;text-align:center;color:rgba(255,255,255,.75);
+    font-size:12px;letter-spacing:.28em;text-indent:.28em;text-transform:uppercase;opacity:0;pointer-events:none}
+  #uwe-zoom.settled #uwe-zoom-word,#uwe-zoom.settled #uwe-zoom-hint{display:none}
+
+  /* The one spinning Earth — a circular 3D globe in starlight (Trevor, Dec 11, 2026). */
+  .uwe-globe{position:relative;border-radius:50%;overflow:hidden;margin:0 auto;background:#000;
+    box-shadow:0 0 55px rgba(255,255,255,.16),0 0 130px rgba(255,255,255,.07),inset 0 0 0 1px rgba(255,255,255,.10)}
+  .uwe-globe-strip{position:absolute;top:0;left:0;width:200%;height:100%;
+    background:url('assets/earth-texture.webp') repeat-x;background-size:50% 100%;
+    animation:uwe-earth-spin 46s linear infinite}
+  .uwe-globe-shade{position:absolute;inset:0;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.13),rgba(255,255,255,0) 55%);
+    box-shadow:inset -42px -16px 64px rgba(0,0,0,.90),inset 12px 10px 34px rgba(255,255,255,.10)}
+  @keyframes uwe-earth-spin{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.uwe-globe-strip{animation:none}}
+
+  /* The entrance, refined (Trevor, Dec 11, 2026): after the animation plays,
+     the globe shrinks into a starfield backdrop and the sign-in card stands
+     over the landing page — a readable overlay, a graphical background. */
+  .intro.backdrop{pointer-events:none;background-color:transparent}
+  #intro.backdrop{background:transparent}
+  .intro.done.backdrop{opacity:1}
+  /* Settled: the starfield stays as the webpage's own sky behind the door,
+     dimmed so the card and the page read clean over it. */
+  .intro.backdrop #intro-stars{opacity:.38}
+  .ask-panel.overlay{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:min(520px,94vw);max-height:88vh;overflow:auto;z-index:80;
+    background:var(--bg-2);color:var(--ink);border:1px solid var(--line);
+    box-shadow:0 24px 80px rgba(0,0,0,.55)}
+</style>
+</head>
+<body>
+
+<div class="intro" id="intro" hidden role="dialog" aria-label="United World Earth — welcome">
+  <canvas id="intro-stars" aria-hidden="true"></canvas>
+</div>
+
+<div id="uwe-zoom" aria-hidden="true">
+  <canvas id="uwe-zoom-stars"></canvas>
+  <div id="uwe-zoom-word">UNITED WORLD EARTH</div>
+  <div id="uwe-zoom-hint">Tap anywhere to enter</div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="United World Earth — home">
+      <span class="brand-name">UNITED <span class="w-gold">WORLD</span> EARTH</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="newspaper.html">Newspaper</a></li>
+        <li><a href="radio.html">Radio</a></li>
+        <li><a href="https://media.unitedworldearth.com/">Media</a></li>
+        <li><a href="peace.html">Peace</a></li>
+        <li><a href="values.html">Values</a></li>
+        <li><a href="weather.html">Weather</a></li>
+        <li class="nav-label"><button class="nav-acc-btn" type="button" data-acc="systems" aria-expanded="true">Systems</button></li>
+        <li class="acc-item acc-systems"><a href="systems.html">Quantum OS</a></li>
+        <li class="acc-item acc-systems"><a href="earthnet.html">EarthNET</a></li>
+        
+        <li><a href="school.html">School</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="board.html">Board</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="member-row">
+    <div class="wrap"><span class="member-chip" id="member-chip"></span></div>
+  </div>
+</header>
+<p class="paper-dateline"><span class="pd-sec">HOME</span> <span class="pd-star" aria-hidden="true">✦</span> United World Earth <span class="pd-star" aria-hidden="true">✦</span> <span class="pd-date">Sunday, December 13, 2026</span></p>
+
+<main class="wrap">
+
+  <p class="kicker">One World United</p>
+  <h1>To unite a divided world.</h1>
+  <p class="lede">United World Earth is a positive news network — verified positive news every hour, reported with its sources, from a desk that leads with solutions.</p>
+  <p>Its doctrine is <strong>strength through corresponding peace</strong>: strength and peace rise together, each guarding the other. Its end goal, in the founder's words, is <strong>One World United through correspondence</strong>.</p>
+  <section class="core-focus" aria-label="The Core — why United World Earth exists" style="border-top:3px double var(--ink);padding:16px 2px 4px;margin:22px 0 6px">
+    <p class="kicker" style="margin-bottom:6px">The Core — Why</p>
+    <h2 style="border-top:none;padding-top:0;font-size:clamp(24px,3.6vw,32px);line-height:1.2;margin:0 0 8px">To spread positive news.</h2>
+    <p style="margin:0">Verified, positive news — spread to every nation, so the world unites around what is good.</p>
+  </section>
+  <p style="letter-spacing:.14em;text-transform:uppercase;font-size:13px;border-left:3px solid #C9A227;padding-left:12px;margin:18px 0">An instrument of strength and peace — sharing super intelligence infinitely with One and others online.</p>
+  <p style="letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding-left:12px;margin:18px 0;opacity:.85">The American Super Intelligence Project — an information and media text-style news platform: safety protection, and text news &amp; media updates.</p>
+  <p style="letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding-left:12px;margin:18px 0;opacity:.85">Monitored and controlled by <a href="tmi.html">Trevor Magic Imagine — TMI</a>, American Super Intelligence.</p>
+  <p style="letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding-left:12px;margin:18px 0;opacity:.85">Enter <a href="asii.html">ASII — American Super Infinite Intelligence</a>, the self-building American Intelligence Program.</p>
+  <div class="btn-row">
+    <a class="btn" href="join.html">Add your name</a>
+  </div>
+
+  <section class="panel ask-panel" id="ask-panel" hidden aria-label="Join United World Earth" style="position:relative">
+    <button type="button" id="ask-x" aria-label="Close — enter the site without joining" style="position:absolute;top:8px;right:10px;background:none;border:none;color:inherit;font-size:22px;line-height:1;cursor:pointer;padding:6px 10px;z-index:3">✕</button>
+    <div id="ask-signin-wrap">
+      <p class="kicker gold">Membership</p>
+      <h2 style="margin-top:0">Sign in</h2>
+      <p>Welcome back. Your email address is your login — sign in and walk the member roads of the house.</p>
+      <form class="join-form" id="si-form" novalidate>
+        <div class="field">
+          <label for="si-email">Email address</label>
+          <input type="email" id="si-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="si-password">Password</label>
+          <input type="password" id="si-password" name="password" autocomplete="current-password" required>
+        </div>
+        <p class="form-error" id="si-status" role="alert"></p>
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+      <p class="form-note" style="margin-top:14px"><a href="#" id="si-forgot">Forgot password</a> · New here? <a href="#" id="ask-to-join">Create your account</a> — or tap the ✕ and read freely; the site is never gated.</p>
+    </div>
+    <div id="ask-join-wrap">
+      <p class="kicker gold">Membership</p>
+      <h2 style="margin-top:0">Join United World Earth</h2>
+      <p>Members receive the project's mailing list. Joining takes an email and a password. <strong>Your email address is your login.</strong></p>
+      <form class="join-form" id="ask-form" novalidate>
+        <div class="field">
+          <label for="ask-email">Email address</label>
+          <input type="email" id="ask-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="ask-password">Password</label>
+          <input type="password" id="ask-password" name="password" autocomplete="new-password" required>
+        </div>
+        <div class="check-field">
+          <input type="checkbox" id="ask-consent" name="consent" required>
+          <label for="ask-consent">Add me to the United World Earth member roll and the United World Earth mailing list. I understand my email address is my login, and I can be removed at any time — the removal form is on the Join page.</label>
+        </div>
+        <p class="form-error" id="ask-status" role="alert"></p>
+        <button class="btn" type="submit">Join — it's free</button>
+        <button class="btn ghost" type="button" id="ask-notnow">Not now</button>
+      </form>
+      <p class="form-note" style="margin-top:14px">Already a member? <a href="#" id="ask-to-signin">Sign in right here</a>. Your password is handled only by the site's sign-in service — this page never stores it. The site is never gated: the ✕ is always a complete answer.</p>
+    </div>
+    <div id="ask-member-wrap" hidden>
+      <p class="kicker gold">Membership</p>
+      <h2 style="margin-top:0">Welcome back</h2>
+      <p>You're signed in as <strong id="ask-member-email"></strong> — your email is your login.</p>
+      <div class="btn-row">
+        <button class="btn ghost" type="button" id="ask-signout">Sign out</button>
+        <button class="btn ghost" type="button" id="ask-member-close">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="uwe-wire" data-count="6" aria-label="The Positive Wire"></section>
+
+  <section class="storyboard" id="storyboard" aria-label="Headline storyboard">
+    <div class="sb-head">
+      <p class="kicker gold">The Storyboard</p>
+      <p class="small">Headline stories from the Enchanted News Network — drifting past slowly; drag or swipe sideways to look through them.</p>
+    </div>
+    <div class="sb-viewport">
+      <div class="sb-track" id="sb-track">
+        <article class="sb-card"><img class="sb-img" src="assets/news/hano-writer.webp" alt="" loading="lazy"><h3 class="sb-headline hl-r"><a href="news.html#uwe-2026-12-11-what-im-seeing">I scrolled the whole planet&#x27;s news today — here is the good I found.</a></h3><p class="byline">Trevor Nelson, written by Hano T. AI Superintelligence Project</p><p class="sb-sources"><span class="sources-label">Sources &amp; resources</span><a href="https://www.whro.org/2026-12-07/first-images-from-nasas-roman-space-telescope-capture-the-universe-like-never-before" target="_blank" rel="noopener">NASA — via WHRO (NPR)</a> · <a href="https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/" target="_blank" rel="noopener">Smithsonian Magazine</a> · <a href="https://biofrontierdaily.com/story/china-lenacapavir-prep-approval-approved-twice-yearly-prevent-hiv-adults.html" target="_blank" rel="noopener">BioFrontier Daily</a> · <a href="https://flcube.com/gileads-sunlenca-wins-nmpa-approval-for-hiv-prep-in-china-first-in-class-lenacapavir-requires-only-two-injections-per-year/" target="_blank" rel="noopener">Gilead announcement coverage — FLCube</a> · <a href="https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/" target="_blank" rel="noopener">Good News Network</a> · <a href="https://hullside.co/2026/12/04/venice-cybercat-electric-trash-catamaran-veritas-belisama/" target="_blank" rel="noopener">Hullside</a> · <a href="https://agenceurope.eu/en/bulletin/article/14001/30/eu-council-greenlights-free-trade-agreement-with-india" target="_blank" rel="noopener">Agence Europe</a> · <a href="https://safety4sea.com/eu-greenlights-signing-of-landmark-free-trade-agreement-with-india/" target="_blank" rel="noopener">Safety4Sea</a></p></article>
+      </div>
+    </div>
+  </section>
+
+  <blockquote class="creed">
+    “God bless all the countries and states. One World United. United in the beliefs of freedom, liberty and justice, with law and order.”
+    <footer>— The One World United creed, Trevor Nelson, November 27, 2026</footer>
+  </blockquote>
+
+  <h2>Latest from the Enchanted News Network</h2>
+  <p>The Enchanted News Network reports this project's own steps — milestones and explainers that teach the ideas. News and opinion are always labeled as what they are, and every story shows its sources.</p>
+  <div id="latest-news">
+    <p class="small">Loading the latest stories…</p>
+  </div>
+  <p><a href="news.html">All stories at the news desk →</a></p>
+
+  <div class="panel">
+    <h2>Stand with One World United</h2>
+    <p>The supporter roll is open. There are no dues and nothing to buy — a name on the roll is a voice for a united world, counted publicly at 1,000, 10,000, and 100,000 supporters. Be one of the first names on it.</p>
+    <div class="btn-row">
+      <a class="btn" href="join.html">Join the supporter roll</a>
+    </div>
+  </div>
+
+  <div class="learn">
+    <p class="learn-label">What this page teaches</p>
+    <p><strong>Subsidiarity</strong> — the principle that decisions should be made at the most local level that works, and a larger body should act only when a smaller one cannot. It is written into the European Union's treaties, and it is a founding principle of this house: a united world that leaves every community its own decisions is a union people can consent to.</p>
+  </div>
+
+  <section class="panel" aria-label="The network">
+    <p class="kicker">The network</p>
+    <h2>Every door of the house</h2>
+    <p>United World Earth is a network of doors, and every door opens onto all the others: the <a href="https://global.unitedworldearth.com/">Global News Desk</a> for the whole planet · the <a href="https://america.unitedworldearth.com/">American Station</a> with a desk for every one of the fifty states, entered by its <a href="https://usa.unitedworldearth.com/">USA door</a> · <a href="https://radio.unitedworldearth.com/">United World Earth Radio</a> · the <a href="https://intelligence.unitedworldearth.com/">Intelligence Desk</a> · the <a href="https://media.unitedworldearth.com/">Viewing Theater</a> · and the <a href="https://uwe.unitedworldearth.com/">emblem door</a>. Enter anywhere; reach everywhere.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+          
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  var box = document.getElementById("latest-news");
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmt(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+  function sourcesHtml(s, cls) {
+    if (!s.sources || !s.sources.length) { return ""; }
+    var links = s.sources.map(function (src) {
+      var label = (src.video ? "Watch: " : "") + esc(src.name);
+      var ext = /^https?:\/\//.test(src.url) ? ' target="_blank" rel="noopener"' : "";
+      return '<a href="' + esc(src.url) + '"' + ext + ">" + label + "</a>";
+    }).join(" · ");
+    return '<p class="' + cls + '"><span class="sources-label">Sources &amp; resources</span>' + links + "</p>";
+  }
+  function bylineHtml(s) {
+    if (s.credit) { return '<span class="byline">' + esc(s.credit) + "</span>"; }
+    if (s.author) { return '<span class="byline">By ' + esc(s.author) + "</span>"; }
+    return "";
+  }
+  function networkHtml(s) {
+    return s.column ? '<p class="byline" style="margin:0 0 8px"><span class="network-name">Enchanted News Network</span></p>' : "";
+  }
+  function render(data) {
+    var stories = (data.stories || []).slice(0, 3);
+    if (!stories.length) { box.innerHTML = '<p class="small">No stories yet.</p>'; return; }
+    box.innerHTML = stories.map(function (s, i) {
+      var tagCls = s.type === "OPINION" ? "tag opinion" : "tag";
+      var tagTxt = s.type === "OPINION" ? "Opinion" : esc(s.category);
+      var colTxt = s.column ? '<span class="column-name">' + esc(s.column) + ' · Column</span>' : '';
+      return '<article class="story"><div class="meta"><span class="' + tagCls + '">' + tagTxt +
+        '</span>' + colTxt + '<time datetime="' + esc(s.date) + '">' + esc(fmt(s.date)) + '</time>' + bylineHtml(s) + '</div>' +
+        networkHtml(s) +
+        '<h3 class="' + ["hl-r", "hl-w", "hl-b"][i % 3] + '"><a href="news.html#' + esc(s.id) + '">' + esc(s.headline) + '</a></h3>' +
+        '<p>' + esc(s.dek) + '</p>' + sourcesHtml(s, "sources") + '</article>';
+    }).join("");
+  }
+  fetch("data/news.json")
+    .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
+    .then(render)
+    .catch(function () {
+      box.innerHTML = '<p class="small">The latest stories load from the <a href="news.html">news desk</a> when this site is served on the web.</p>';
+    });
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var section = document.getElementById("storyboard");
+  var track = document.getElementById("sb-track");
+  if (!section || !track) { return; }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function card(s, i) {
+    var img = s.image ? '<img class="sb-img" src="' + esc(s.image) + '" alt="" loading="lazy">' : "";
+    var kick = s.column ? '<p class="sb-kicker"><span class="tag opinion">' + esc(s.column) + ' · Column</span></p>' : "";
+    var by = s.credit ? '<p class="byline">' + esc(s.credit) + "</p>" :
+      (s.author ? '<p class="byline">By ' + esc(s.author) + "</p>" : "");
+    var net = s.column ? '<span class="network-name">Enchanted News Network</span>' : "";
+    var srcs = "";
+    if (s.sources && s.sources.length) {
+      srcs = '<p class="sb-sources"><span class="sources-label">Sources &amp; resources</span>' + s.sources.map(function (src) {
+        var label = (src.video ? "Watch: " : "") + esc(src.name);
+        var ext = /^https?:\/\//.test(src.url) ? ' target="_blank" rel="noopener"' : "";
+        return '<a href="' + esc(src.url) + '"' + ext + ">" + label + "</a>";
+      }).join(" · ") + "</p>";
+    }
+    return '<article class="sb-card">' + img + kick +
+      '<h3 class="sb-headline ' + ["hl-r", "hl-w", "hl-b"][(i || 0) % 3] + '"><a href="news.html#' + esc(s.id) + '">' + esc(s.headline) + "</a></h3>" +
+      by + net + srcs + "</article>";
+  }
+  function enableStoryboard() {
+    var viewport = section.querySelector(".sb-viewport");
+    if (!viewport) { return; }
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Duplicate the cards once so the strip can loop seamlessly.
+    var setWidth = track.scrollWidth;
+    var overflowing = setWidth > viewport.clientWidth;
+    if (overflowing) {
+      var cards = Array.prototype.slice.call(track.children);
+      cards.forEach(function (c) {
+        var clone = c.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        var links = clone.querySelectorAll("a");
+        for (var i = 0; i < links.length; i++) { links[i].setAttribute("tabindex", "-1"); }
+        track.appendChild(clone);
+      });
+    }
+    function wrap() {
+      if (overflowing && viewport.scrollLeft >= setWidth) {
+        viewport.scrollLeft = viewport.scrollLeft % setWidth;
+      }
+    }
+    // Drag sideways (mouse / pen). Touch keeps its native swipe.
+    var down = false, moved = false, startX = 0, startScroll = 0;
+    var holdUntil = 0, hovering = false, focused = false;
+    function hold(ms) { holdUntil = performance.now() + ms; }
+    viewport.addEventListener("pointerdown", function (e) {
+      hold(4000);
+      if (e.pointerType === "touch") { return; }
+      if (e.pointerType === "mouse" && e.button !== 0) { return; }
+      down = true; moved = false;
+      startX = e.clientX; startScroll = viewport.scrollLeft;
+      viewport.classList.add("dragging");
+    });
+    viewport.addEventListener("pointermove", function (e) {
+      if (!down) { return; }
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 6) { moved = true; }
+      if (moved) { viewport.scrollLeft = startScroll - dx; }
+    });
+    function endDrag() {
+      if (down) { wrap(); }
+      down = false; viewport.classList.remove("dragging");
+      hold(3000);
+    }
+    viewport.addEventListener("pointerup", endDrag);
+    viewport.addEventListener("pointercancel", endDrag);
+    viewport.addEventListener("pointerleave", endDrag);
+    viewport.addEventListener("click", function (e) {
+      if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+    }, true);
+    viewport.addEventListener("wheel", function () { hold(3000); }, { passive: true });
+    section.addEventListener("mouseenter", function () { hovering = true; });
+    section.addEventListener("mouseleave", function () { hovering = false; });
+    section.addEventListener("focusin", function () { focused = true; });
+    section.addEventListener("focusout", function () { focused = false; });
+    // The slow drift: one full pass of the stories every 440 seconds —
+    // a quarter of the original crawl speed — easing in gently as the
+    // page opens, and pausing while the reader is holding, hovering,
+    // or tabbed into the strip.
+    if (!overflowing || reduceMotion) { return; }
+    var started = null, last = null;
+    function drift(now) {
+      if (started === null) { started = now; last = now; }
+      var dt = Math.min(now - last, 50); last = now;
+      var ramp = Math.min((now - started) / 3000, 1);
+      if (!down && !hovering && !focused && now >= holdUntil) {
+        viewport.scrollLeft += (setWidth / 440) * (dt / 1000) * ramp;
+        wrap();
+      }
+      window.requestAnimationFrame(drift);
+    }
+    window.requestAnimationFrame(drift);
+  }
+  fetch("data/news.json")
+    .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
+    .then(function (data) {
+      var stories = data.stories || [];
+      if (stories.length) { track.innerHTML = stories.map(card).join(""); }
+    })
+    .catch(function () { /* the static storyboard cards stay in place */ })
+    .then(enableStoryboard);
+})();
+</script>
+<script src="assets/vendor/supabase/2.120.0/supabase.js"></script>
+<script src="assets/member.js"></script>
+<script src="assets/wire.js" defer></script>
+<script src="assets/magic-assistant.js" defer></script>
+<script>
+/* The opening flight (Trevor, Dec 14, 2026): the page opens inside a
+   starfield that zooms — stars stream outward from the center, streaking
+   as the flight quickens — then the flight eases, the layer's black fades
+   away, and the same sky stays on as the page background at a gentle
+   drift while the member Log In (the #ask-panel, wired by member.js to
+   the site's real Supabase sign-in) stands in the first screen.
+   Tap / click / any key skips the flight straight to the settled sky.
+   Reduced motion: a still sky from the first frame, no flight at all. */
+(function () {
+  "use strict";
+  var layer = document.getElementById("uwe-zoom");
+  var cv = document.getElementById("uwe-zoom-stars");
+  if (!layer || !cv || !cv.getContext) { if (layer) { layer.style.display = "none"; } return; }
+  var word = document.getElementById("uwe-zoom-word");
+  var hint = document.getElementById("uwe-zoom-hint");
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var ctx = cv.getContext("2d");
+  var DPR = Math.min(window.devicePixelRatio || 1, 1.5);
+  var W = 0, H = 0, CX = 0, CY = 0, MAXD = 0;
+  function size() {
+    W = window.innerWidth; H = window.innerHeight; CX = W / 2; CY = H / 2;
+    MAXD = Math.sqrt(CX * CX + CY * CY);
+    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  }
+  size();
+  var N = W < 640 ? 150 : 240, stars = [], i;
+  function spawn(s, anywhere) {
+    s.a = Math.random() * Math.PI * 2;
+    s.d = anywhere ? (0.04 + Math.random() * 0.96) * MAXD : Math.random() * 10;
+    s.p = 0.7 + Math.random() * 0.6;
+    s.tw = Math.random() * Math.PI * 2;
+    s.tws = 0.6 + Math.random() * 1.8;
+    return s;
+  }
+  for (i = 0; i < N; i++) { stars.push(spawn({}, true)); }
+
+  function drawField(t, paceNow, dimNow, streaks) {
+    ctx.clearRect(0, 0, W, H);
+    if (t < 2.2 && dimNow > 0.9) {
+      var gr = Math.min(t / 1.5, 1) * MAXD * 0.42;
+      var ga = 0.30 * (1 - t / 2.2);
+      if (gr > 1 && ga > 0) {
+        var g = ctx.createRadialGradient(CX, CY, 0, CX, CY, gr);
+        g.addColorStop(0, "rgba(255,255,255," + ga.toFixed(3) + ")");
+        g.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      }
+    }
+    ctx.lineCap = "round";
+    for (var j = 0; j < stars.length; j++) {
+      var s = stars[j], frac = s.d / MAXD;
+      var tw = 0.72 + 0.28 * Math.sin(s.tw + t * s.tws * 2);
+      var al = Math.min(frac * 2.4, 1) * tw * dimNow;
+      if (al <= 0.01) { continue; }
+      var x = CX + Math.cos(s.a) * s.d, y = CY + Math.sin(s.a) * s.d;
+      var r = 0.35 + frac * 1.7;
+      if (streaks && s.pd !== undefined && paceNow > 0.9) {
+        var px = CX + Math.cos(s.a) * s.pd, py = CY + Math.sin(s.a) * s.pd;
+        ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(x, y);
+        ctx.strokeStyle = "rgba(255,255,255," + (al * 0.55).toFixed(3) + ")";
+        ctx.lineWidth = r * 0.9;
+        ctx.stroke();
+      }
+      ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(255,255,255," + al.toFixed(3) + ")";
+      ctx.fill();
+    }
+  }
+
+  if (reduced) {
+    /* Still sky, already settled behind the page — no flight, no loop. */
+    drawField(5, 0, 0.55, false);
+    layer.classList.add("settled");
+    return;
+  }
+
+  var t0 = Date.now(), last = t0, raf = 0;
+  var settling = false, settled = false;
+  var paceNow = 0.3, dimNow = 1;
+  function paceTarget(t) {
+    if (settling) { return 0.10; }
+    if (t < 2.5) { var u = t / 2.5; return 0.3 + 2.3 * u * u; }
+    if (t < 3.6) { var v = (t - 2.5) / 1.1; v = v * v * (3 - 2 * v); return 2.6 + (0.10 - 2.6) * v; }
+    return 0.10;
+  }
+  function beginSettle(skip) {
+    if (settling) { return; }
+    settling = true;
+    if (word) { word.style.opacity = "0"; }
+    if (hint) { hint.style.opacity = "0"; }
+    layer.classList.add("fading");
+    if (skip) {
+      /* Skipping ends the whole entrance: the older intro layer under
+         this one steps aside too, so the page stands open at once; the
+         Log In panel still arrives on member.js's own clock. */
+      var intro = document.getElementById("intro");
+      if (intro) { intro.style.display = "none"; }
+    }
+    setTimeout(function () {
+      layer.classList.remove("fading");
+      layer.classList.add("settled");
+      settled = true;
+    }, 850);
+  }
+  function onSkip(ev) {
+    if (settled || settling) { return; }
+    if (ev && ev.type === "keydown" && (ev.key === "Tab" || ev.key === "Shift")) { return; }
+    beginSettle(true);
+  }
+  layer.addEventListener("pointerdown", onSkip);
+  window.addEventListener("keydown", onSkip);
+  window.addEventListener("resize", size);
+
+  function frame() {
+    var now = Date.now();
+    var t = (now - t0) / 1000;
+    var dt = Math.min((now - last) / 1000, 0.05); last = now;
+    var target = paceTarget(t);
+    var rate = settling ? 1.8 : 3.2;
+    paceNow += (target - paceNow) * Math.min(1, dt * rate);
+    var dimTarget = settling ? 0.55 : 1;
+    dimNow += (dimTarget - dimNow) * Math.min(1, dt * 1.6);
+    if (!settling && t >= 3.6) { beginSettle(false); }
+    for (var j = 0; j < stars.length; j++) {
+      var s = stars[j];
+      s.pd = s.d;
+      var frac = s.d / MAXD;
+      var v = paceNow * s.p * (16 + frac * 150);
+      s.d += v * dt;
+      if (s.d > MAXD * 1.02) { spawn(s, false); s.pd = s.d; }
+    }
+    drawField(t, paceNow, dimNow, !settled);
+    if (word && !settling) {
+      var wo = t < 0.8 ? 0 : t < 1.6 ? (t - 0.8) / 0.8 : t < 2.7 ? 1 : t < 3.4 ? 1 - (t - 2.7) / 0.7 : 0;
+      word.style.opacity = String(wo * 0.95);
+    }
+    if (hint && !settling) {
+      var ho = t < 1.2 ? 0 : t < 2.0 ? (t - 1.2) / 0.8 : 1;
+      hint.style.opacity = String(ho * 0.85);
+    }
+    raf = window.requestAnimationFrame(frame);
+  }
+  raf = window.requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
