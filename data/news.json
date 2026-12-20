@@ -3,6 +3,72 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-20-0435-azalea-atlanta-grocery",
+      "type": "NEWS",
+      "category": "Government",
+      "column": "What I'm Seeing",
+      "date": "2026-12-20",
+      "headline": "A vacant store on Campbellton Road is a grocery again, and southwest Atlanta families can finally buy fresh food close to home.",
+      "dek": "Enchanted News Network: Atlanta opened its second Azalea Fresh Market on December 18, 2026, at Campbellton Plaza in southwest Atlanta, a full-service grocery built with 6 million dollars in Campbellton Road tax district funds, with its free opening celebration running through Family Day today, December 20 (City of Atlanta; Invest Atlanta).",
+      "body": [
+        "Our government desk leads this hour, because this is public service measured in something a family can carry home in a bag. On Friday, December 18, the doors opened at Azalea Fresh Market in Campbellton Plaza, at 2080 Campbellton Road in southwest Atlanta. The building had stood as a former Super Giant supermarket, empty while the surrounding neighbourhoods managed without a full grocery nearby. Now the shelves are stocked again, and the opening celebration runs all weekend, closing with Family Day today, Sunday, December 20, from noon until five.",
+        "The facts show a city that asked residents what they wanted before it spent their money. In the community survey the city cites, neighbours asked for fresh produce, good meat, fair prices, and a store that felt clean and safe. The market answers with a promise to hold steady, low prices on everyday staples such as milk, eggs, bread, bananas, and chicken, with locally sourced food where it can, and it accepts SNAP and EBT benefits. Three MARTA bus routes, numbers 80, 81, and 83, stop for the store, so a family without a car is not shut out of fresh food by distance.",
+        "The partnership behind it deserves naming, because earned praise is this desk's rule on the government beat. Mayor Andre Dickens and Invest Atlanta led the effort, Savi Provisions and the Independent Grocers Alliance run the store day to day, and Atlanta Gas Light presented the opening weekend. The 6 million dollars came from the Campbellton Road Tax Allocation District, which means tax value raised in the neighbourhood was put back to work in the same neighbourhood. The city says the money covers building work and early operating support while the store grows toward standing on its own, so the grocery is planned to last, not just to open.",
+        "The need underneath the celebration is plain, and this desk reports it with the solution in front. Atlanta's own figures say the share of residents with fresh, affordable food within half a mile of home rose from 52 percent in 2015 to 75 percent in 2020, and the city's stated goal is every resident by 2030. Southwest Atlanta, where incomes and mobility lag and full-service stores have been scarce, is a large part of the distance still to close. This is the city's second Azalea market; the first, downtown, has drawn national attention as a model other cities study. One store does not finish that work, and honesty requires saying so. It does prove the model can travel from downtown to the neighbourhoods that waited longest.",
+        "Here is the lesson this hour leaves with us. A grocery store sounds ordinary until a family has lived without one, and then it becomes what it always was: health, time, and dignity bought at fair prices near home. Strength through peace is not only treaties and speeches. Sometimes it is a city keeping faith with a street it could have forgotten, and neighbours walking out with fresh food for their children. The celebration ends today. The store, if the partners keep their promise, stays. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/azalea-atlanta-grocery.webp",
+      "sources": [
+        {
+          "name": "City of Atlanta — Azalea Fresh Market Opens on Campbellton Road Dec. 18 with Three-Day Community Celebration, December 17, 2026",
+          "url": "https://www.atlantaga.gov/Home/Components/News/News/16858/1338"
+        },
+        {
+          "name": "Invest Atlanta — Azalea Fresh Market: Grand Opening Weekend, December 18-20, 2026",
+          "url": "https://www.investatlanta.com/about-us/events/azalea-fresh-market-grand-opening-weekend"
+        },
+        {
+          "name": "Forward Clayton — Azalea Fresh Market opens on Campbellton Road in Atlanta, December 18, 2026",
+          "url": "https://forwardclayton.com/2026/12/18/azalea-fresh-market-campbellton-road-atlanta-open-december-18/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-20-0435-veterans-vanness-124",
+      "type": "NEWS",
+      "category": "Community",
+      "column": "What I'm Seeing",
+      "date": "2026-12-20",
+      "headline": "One hundred and twenty-four veterans in San Francisco now hold leases to homes of their own, in a building that stood empty less than eighteen months ago.",
+      "dek": "Enchanted News Network: San Francisco opened 124 permanently affordable studio homes for veterans on December 4, 2026, at 1035 Van Ness, in a community named for Nancy Pelosi and run by the nonprofit Swords to Plowshares, for veterans who had been homeless or living on low incomes (City and County of San Francisco, SF.gov; GlobeNewswire).",
+      "body": [
+        "Our community desk reports a building given a second life, and 124 lives given a steadier ground to stand on. On Van Ness Avenue in San Francisco, at number 1035, a former assisted living building that had sat vacant has become the Nancy Pelosi Veterans Community. Its grand opening was celebrated on December 4, and inside are 124 studio apartments, each private, each with its own bathroom and small kitchen, each held on a real lease signed by the veteran who lives there.",
+        "The terms matter, because permanence is the whole point. Rent is capped at no more than three tenths of a resident's income. Referrals arrive through the federal housing programme that joins the Department of Housing and Urban Development with the Department of Veterans Affairs, and through San Francisco's own Coordinated Entry system. The operator is Swords to Plowshares, a nonprofit that has served veterans for decades, and the support is built into the address itself: case management, mental health care, peer support, help finding medical care, community rooms, and help with transportation.",
+        "The money tells a story of levels of government pulling in the same direction, which this desk is glad to record. The project cost roughly 50 million dollars in the city's accounting, drawn from local, state, and charitable sources together. California's Homekey+ programme supplied more than 39 million of it, voter-approved city bond money and the Our City, Our Home fund supplied more than 8 million, and the city committed up to 15.9 million dollars more in operating support spread across fifteen years. Mayor Daniel Lurie cut the ribbon alongside Speaker Emerita Nancy Pelosi, for whom the community is named, honouring her long record of work on housing for veterans.",
+        "Honesty belongs here too. An opening ceremony is a beginning, not a result. The first residents were scheduled to move in during December, with the operator's fuller timetable running into early 2027, and the worth of the building will be proved over years, in leases kept and health steadied, not in speeches given. The speed is still worth learning from: by converting a sound existing building instead of starting from bare ground, the partners delivered permanent homes in under eighteen months, a fraction of the usual building timeline.",
+        "Here is the lesson this hour leaves with us. A country makes promises to the people it sends into danger, and those promises come due at home, in ordinary things: a door that locks, a kitchen of one's own, a neighbour who understands the service because he lived it too. Keeping faith with veterans is moral weight in its plainest form, and a lease signed in one's own name is what that faith looks like on paper. Tomorrow, we scroll again."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/veterans-vanness-124.webp",
+      "sources": [
+        {
+          "name": "City and County of San Francisco (SF.gov) — Mayor Lurie Opens 124 New Affordable Homes for Veterans at 1035 Van Ness Avenue, December 4, 2026",
+          "url": "https://www.sf.gov/news-mayor-lurie-opens-124-new-affordable-homes-for-veterans-at-1035-van-ness-avenue"
+        },
+        {
+          "name": "GlobeNewswire — Swords to Plowshares Celebrates Grand Opening of the Nancy Pelosi Veterans Community at 1035 Van Ness, December 4, 2026",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415622/0/en/swords-to-plowshares-celebrates-grand-opening-of-the-nancy-pelosi-veterans-community-at-1035-van-ness.html"
+        },
+        {
+          "name": "Swords to Plowshares — Introducing Nancy Pelosi Veterans Community, 1035 Van Ness Avenue",
+          "url": "https://www.swords-to-plowshares.org/npvc"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "id": "uwe-2026-12-20-0335-operation-care-dallas-5000",
       "type": "NEWS",
       "category": "Community",
