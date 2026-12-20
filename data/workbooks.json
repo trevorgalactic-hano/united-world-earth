@@ -1025,6 +1025,622 @@
      }
     }
    }
+  },
+  {
+   "id": "2026-12-20",
+   "books": {
+    "english": {
+     "beginner": {
+      "title": "Naming Words: People, Places, and Things",
+      "intro": "This book teaches you naming words, called nouns. A noun names a person, a place, or a thing. By the end, you will be able to find nouns in sentences and use nouns to write clear sentences of your own.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "noun — a word that names a person, a place, or a thing.",
+         "person — someone such as a teacher, a farmer, or a sister.",
+         "place — somewhere such as a school, a park, or a kitchen.",
+         "thing — something such as a book, a chair, or an apple."
+        ]
+       },
+       {
+        "h": "Find the nouns",
+        "items": [
+         "The teacher reads a book. Which word names a person, and which word names a thing?",
+         "The dog sleeps in the garden. Which word names a thing that grows, and which word names a place?",
+         "Mother bakes bread in the kitchen. Name the person, the thing, and the place.",
+         "The farmer carries a basket to the market. Name one person, one thing, and one place."
+        ]
+       },
+       {
+        "h": "Sort the nouns",
+        "items": [
+         "Sort these words into people, places, and things: sister, library, pencil, doctor, farm, chair.",
+         "Sort these words into people, places, and things: baker, beach, cake, child, school, ball.",
+         "Write one noun of your own for a person, one for a place, and one for a thing."
+        ]
+       },
+       {
+        "h": "Use nouns to write",
+        "items": [
+         "Write a sentence about a person at a place, and underline the noun that names the thing they use.",
+         "Write two sentences about your classroom. Use at least three nouns in each sentence.",
+         "In your own words, what is a noun? Give one example of each kind."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Pronouns That Keep Sentences Clear",
+      "intro": "This book teaches you pronouns, the words that stand in for nouns so sentences do not repeat the same name again and again. By the end, you will be able to choose the right pronoun, match it to the noun it replaces, and fix sentences where a pronoun is unclear.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "pronoun — a word that stands in for a noun, such as he, she, it, they, or we.",
+         "antecedent — the noun a pronoun stands for, named earlier in the sentence or nearby.",
+         "subject pronoun — a pronoun that does the action, such as I, you, he, she, we, or they.",
+         "object pronoun — a pronoun that receives the action, such as me, you, him, her, us, or them."
+        ]
+       },
+       {
+        "h": "Choose the right pronoun",
+        "items": [
+         "Maya read the letter twice because ___ wanted to remember every word. (she / her)",
+         "The teacher gave the pencils to Sam and ___. (I / me)",
+         "The birds built a nest, and then ___ rested in it. (they / them)",
+         "Jonah called his sister, and ___ answered at once. (she / her)",
+         "Please hand the map to ___. (we / us)"
+        ]
+       },
+       {
+        "h": "Fix the unclear pronoun",
+        "items": [
+         "This sentence is unclear: Tom told Ben that he had won. Rewrite it so the reader knows who won.",
+         "This sentence repeats too much: Ana picked up Ana's bag and Ana left. Rewrite it with pronouns.",
+         "This sentence is unclear: The dog chased the cat until it was tired. Rewrite it in two clear sentences.",
+         "Why must a pronoun have a clear antecedent? Answer in one full sentence."
+        ]
+       },
+       {
+        "h": "Write with pronouns",
+        "items": [
+         "Write three sentences about a friend. Name your friend in the first sentence, then use pronouns in the next two.",
+         "Write a short paragraph about your family or team. Use at least one subject pronoun and one object pronoun, and underline each antecedent."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Parallel Structure: Balance in a Sentence",
+      "intro": "This book teaches you parallel structure, the habit of giving items in a list or a pair the same grammatical form. By the end, you will be able to spot an unbalanced sentence, revise it so its parts match, and write balanced sentences of your own.",
+      "sections": [
+       {
+        "h": "The lesson",
+        "items": [
+         "Parallel structure means that words joined in a list or a pair share the same form. We say she likes reading, writing, and drawing, because all three items end in the same form. We do not say she likes reading, writing, and to draw, because the third item breaks the pattern.",
+         "Balance makes a sentence easier to read and easier to remember. When the parts match, the reader can follow the writer's thought without stopping to work out a new pattern for each item."
+        ]
+       },
+       {
+        "h": "Spot the imbalance",
+        "items": [
+         "Which item breaks the pattern, and why? He enjoys swimming, cycling, and to run.",
+         "Which item breaks the pattern, and why? The job needs someone who is careful, patient, and a hard worker.",
+         "Which item breaks the pattern, and why? She came home, cooked dinner, and was setting the table."
+        ]
+       },
+       {
+        "h": "Revise for balance",
+        "items": [
+         "Rewrite this sentence with parallel structure: The garden is a place for resting, for learning, and where neighbours meet.",
+         "Rewrite this sentence with parallel structure: To save money, to plan ahead, and budgeting each week are wise habits.",
+         "Rewrite this sentence with parallel structure: He promised that he would study, that he would practise, and to rest."
+        ]
+       },
+       {
+        "h": "Write with balance",
+        "items": [
+         "Write a balanced sentence that lists three things you do well, using the same form for all three.",
+         "Write a balanced sentence that pairs two ideas with both/and or either/or, and explain in one sentence why its parts match."
+        ]
+       }
+      ]
+     }
+    },
+    "reading": {
+     "beginner": {
+      "title": "The Snowy Owl's Winter Visit",
+      "intro": "This book teaches you about snowy owls, large white owls that nest in the cold Arctic and visit places farther south in some winters. By the end, you will be able to tell where snowy owls live, what they hunt, and how their feathers help them in the cold.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "Snowy owls live in the far north, on the wide, flat land called the tundra. In summer they nest right on the ground there, where there are no trees. The mother owl sits on her eggs while the father brings her food.",
+         "A snowy owl hunts small animals, especially lemmings. Its thick white feathers cover its body and even its legs and feet, like warm boots. The feathers keep the owl warm and help it hide against the snow.",
+         "In some winters, when food is hard to find in the north, many snowy owls travel south. People in towns and on farms may then see one sitting on a fence post, watching the fields with bright yellow eyes."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "Arctic — the cold region around the North Pole.",
+         "tundra — wide, flat land in the far north where the ground stays cold and trees do not grow.",
+         "prey — an animal that another animal hunts for food.",
+         "lemming — a small animal that lives in the far north and is a main food for snowy owls."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Where do snowy owls nest in summer?",
+         "What small animal do snowy owls hunt most often?",
+         "How do a snowy owl's feathers help it in two ways?",
+         "Why do many snowy owls travel south in some winters?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Monarch's Long Journey",
+      "intro": "This book teaches you about the migration of monarch butterflies, one of the longest journeys made by any insect. By the end, you will be able to explain where monarchs travel, why no single butterfly makes the whole round trip, and what these butterflies need along the way.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "Every autumn, monarch butterflies from the eastern part of North America fly south for as much as three thousand miles. They gather for the winter in a small number of mountain forests in central Mexico, where they rest on oyamel fir trees in great orange clusters.",
+         "Monarchs from the west travel a shorter way, to groves along the coast of California. In spring, the butterflies that survived the winter fly north again and lay eggs on milkweed plants, the only food their caterpillars can eat.",
+         "No single monarch makes the whole round trip. The journey is finished by several generations: the butterflies that fly north in spring are the children and grandchildren of the ones that flew south, yet each new generation still finds the way."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "migration — a regular journey animals make from one place to another as the seasons change.",
+         "generation — all the living things of one kind born around the same time.",
+         "habitat — the place where a living thing can find the food and shelter it needs.",
+         "milkweed — the plant that monarch caterpillars must eat to grow."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Where do monarchs from the eastern part of North America spend the winter?",
+         "Why is milkweed so important to monarch butterflies?",
+         "How can the round trip be finished if no single butterfly makes it all?",
+         "Name one thing people can do to help monarchs, and explain why it helps."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "How the Printing Press Changed Reading",
+      "intro": "This book teaches you how the printing press with movable type, developed in Europe in the 1400s, changed who could read and learn. By the end, you will be able to explain how the press worked, why it made books cheaper, and what changed because books spread.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "Before the 1400s, nearly every book in Europe was copied by hand. A single book could take months to make, so books were rare and costly, and most people never owned one. Learning lived mainly in churches, courts, and a few universities.",
+         "Around 1440, in the German city of Mainz, Johannes Gutenberg built a printing system that used movable metal type. Each letter was a separate small piece of metal that could be set into lines, inked, pressed onto paper, and then taken apart and used again. One press could print many copies of a page in a single day.",
+         "Because copies became faster and cheaper to make, books spread to towns and readers who had never had them. Schools, scientists, and mapmakers could share the same text with many people at once, check one another's work, and build on it. Reading slowly stopped being a rare privilege and became a skill whole communities expected their children to learn."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "movable type — separate pieces, each carrying one letter or mark, that can be arranged to print a page and then reused.",
+         "press — a machine that pushes an inked surface firmly onto paper to make a copy.",
+         "edition — all the copies of a book printed in one run."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Why were books rare and costly before the printing press?",
+         "Explain in your own words how movable type works, step by step.",
+         "Give two ways that cheaper books changed learning, and support each with a detail from the passage.",
+         "The passage says reading became a skill whole communities expected children to learn. What evidence in the passage supports that change?"
+        ]
+       }
+      ]
+     }
+    },
+    "writing": {
+     "beginner": {
+      "title": "Write a Friendly Postcard",
+      "intro": "This book teaches you how to write a friendly postcard, step by step. A postcard has a date, a greeting, a short message, a closing, and your name. By the end, you will be able to write a complete postcard that tells a friend about one real day or place.",
+      "sections": [
+       {
+        "h": "The parts of a postcard",
+        "items": [
+         "Date: write the day you are writing, such as December 20, 2026.",
+         "Greeting: say hello to the person, such as Dear Sam,",
+         "Message: write two or three sentences about what you saw, did, or liked.",
+         "Closing and name: end warmly, such as Your friend, and then write your name."
+        ]
+       },
+       {
+        "h": "Put them in order",
+        "items": [
+         "Number these parts in the order they belong on a postcard: your name, the greeting, the message, the date.",
+         "Read this message and fix it: we went to the lake it was sunny we swam all morning. Rewrite it as two clear sentences."
+        ]
+       },
+       {
+        "h": "Write your postcard",
+        "items": [
+         "Choose a person and a real day or place to write about. Write the date and the greeting first.",
+         "Write two or three sentences for your message. Tell one thing you saw and one thing you did.",
+         "Add your closing and your name, then read your postcard aloud and fix any sentence that is not clear."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Describing a Place with Your Five Senses",
+      "intro": "This book teaches you sensory description, the skill of describing a place with sight, sound, smell, touch, and taste so a reader can feel that they are standing there. By the end, you will be able to turn a plain sentence about a place into a clear, vivid paragraph.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "sensory detail — a detail that tells the reader what something looks, sounds, smells, feels, or tastes like.",
+         "specific — exact and clear, not general. A red barn is specific; a building is general.",
+         "draft — a first version of a piece of writing, made to be improved."
+        ]
+       },
+       {
+        "h": "Learn the method",
+        "items": [
+         "A plain sentence names a place: The kitchen was busy. A sensory sentence shows it: Pots clattered, bread smelled warm and sweet, and flour dusted the counters like snow. The second sentence gives the reader something to hear, smell, and see.",
+         "Work sense by sense. First list what you can see, then what you can hear, then what you can smell and feel. Choose only the strongest details for your paragraph, so it stays clear and does not become a long list."
+        ]
+       },
+       {
+        "h": "Practise adding senses",
+        "items": [
+         "Rewrite this plain sentence with one sound and one smell: The garden was nice in the morning.",
+         "Rewrite this plain sentence with one sight and one touch detail: The beach was fun.",
+         "Which sentence is more specific, and why? A: The market was full of things to buy. B: Stalls held red peppers, woven baskets, and jars of honey that caught the light."
+        ]
+       },
+       {
+        "h": "Write your description",
+        "items": [
+         "Choose a real place you know well. List two details for sight and one detail each for sound, smell, and touch.",
+         "Write a paragraph of five to seven sentences that describes your place. Begin with the strongest detail, and end with a sentence that says what the place means to you."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Writing a Short Biography",
+      "intro": "This book teaches you how to write a short biography, a true account of a person's life. By the end, you will be able to choose facts that matter, place them in the order they happened, and write a biography that is accurate, clear, and fair to its subject.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "A biography is built from facts that can be checked: when and where a person was born, what they did, and what changed because of their work. A good biographer does not invent thoughts, words, or events. If a detail cannot be checked, it is left out or named honestly as uncertain.",
+         "Order matters. Most short biographies move in the order events happened, from early life to later work, so the reader can see how one step led to the next. The closing then says, in the writer's own words, why this life matters."
+        ]
+       },
+       {
+        "h": "Choose and order facts",
+        "items": [
+         "A subject was born in 1990, opened a bakery in 2015, taught her first baking class in 2018, and won a town award in 2022. List these facts in the order a biography should tell them.",
+         "Which of these does not belong in a factual biography, and why? A: She was born in a small town. B: She probably dreamed of ovens as a child. C: She opened her bakery at the age of twenty-five.",
+         "Write one sentence that a biographer would need to check before printing, and name where the writer could check it."
+        ]
+       },
+       {
+        "h": "Draft and revise",
+        "items": [
+         "Write an opening of two sentences for a biography of someone you admire. Give the person's name, and say plainly what they are known for.",
+         "Write the closing sentence of that biography, saying why this person's life matters, without repeating your opening word for word.",
+         "Read your opening and closing together. Revise one sentence so that a fact, a date, or a word choice is more exact."
+        ]
+       }
+      ]
+     }
+    },
+    "math": {
+     "beginner": {
+      "title": "Place Value: Tens and Ones",
+      "intro": "This book teaches you place value for two-digit numbers. Each number is made of tens and ones: in 47, the 4 means four tens and the 7 means seven ones. By the end, you will be able to build numbers from tens and ones, break numbers apart, and use place value with real bundles of ten.",
+      "sections": [
+       {
+        "h": "Build numbers from tens and ones",
+        "items": [
+         "20 + 4 = ?",
+         "50 + 9 = ?",
+         "70 + 3 = ?",
+         "90 + 6 = ?",
+         "40 + 7 = ?"
+        ]
+       },
+       {
+        "h": "Break numbers apart",
+        "items": [
+         "In the number 47, how many tens are there, and how many ones?",
+         "In the number 85, how many tens are there, and how many ones?",
+         "Write the number that has six tens and two ones.",
+         "Write the number that has three tens and nine ones."
+        ]
+       },
+       {
+        "h": "Real-life tens",
+        "items": [
+         "A teacher bundles pencils in tens. She has 3 bundles and 8 single pencils. How many pencils does she have in all?",
+         "You have 5 bundles of ten sticks and 2 single sticks. How many sticks do you have in all?",
+         "A shop packs eggs in boxes of ten. It fills 4 boxes and has 1 egg left over. How many eggs is that in all?",
+         "Which is greater, 67 or 76? Use tens and ones to explain your answer."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Measuring Length and Perimeter",
+      "intro": "This book teaches you how to measure length in centimetres and metres, and how to find the perimeter of a shape by adding the lengths of all its sides. By the end, you will be able to measure real objects and work out the distance all the way around gardens, frames, and rooms.",
+      "sections": [
+       {
+        "h": "Measure and convert",
+        "items": [
+         "45 cm + 25 cm = ?",
+         "100 cm + 50 cm = ?",
+         "100 cm - 35 cm = ?",
+         "One metre is 100 centimetres. How many centimetres are there in 3 metres?",
+         "A ribbon is 80 cm long. You cut off 30 cm. How much ribbon is left?"
+        ]
+       },
+       {
+        "h": "Perimeter, step by step",
+        "items": [
+         "Perimeter means the distance all the way around a shape. To find it, add the length of every side. A square with sides of 6 cm has a perimeter of 6 + 6 + 6 + 6, which is 24 cm.",
+         "8 + 5 + 8 + 5 = ?",
+         "12 + 4 + 12 + 4 = ?",
+         "A rectangle is 8 cm long and 5 cm wide. What is its perimeter?",
+         "A rectangle is 12 cm long and 4 cm wide. What is its perimeter?"
+        ]
+       },
+       {
+        "h": "Word problems",
+        "items": [
+         "A garden is 9 metres long and 6 metres wide. A fence will go all the way around it. How many metres of fence are needed?",
+         "A picture frame is 30 cm long and 20 cm wide. What is the perimeter of the frame?",
+         "A classroom rug is 4 metres long and 3 metres wide. What is the distance all the way around the rug?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Integers in Real Life: Above and Below Zero",
+      "intro": "This book teaches you integers, the whole numbers that include numbers below zero. By the end, you will be able to read integers on a number line, add and subtract them, and use them for real situations such as temperature, height above sea level, and floors below the ground.",
+      "sections": [
+       {
+        "h": "The number line",
+        "items": [
+         "Integers are the numbers ..., -3, -2, -1, 0, 1, 2, 3, ... A negative number sits to the left of zero on a number line, and a positive number sits to the right. The farther a number is from zero, the greater its distance, but -2 is greater than -5 because -2 is closer to zero on the right.",
+         "Which is greater, -3 or -7? Explain your answer with the number line.",
+         "Write the integer that means twelve metres below sea level.",
+         "Write the integer that means five degrees above zero."
+        ]
+       },
+       {
+        "h": "Practise",
+        "items": [
+         "Work out the answer: negative four plus seven.",
+         "10 - 14 = ?",
+         "Work out the answer: negative six plus negative five.",
+         "Work out the answer: negative three plus twelve.",
+         "5 - 9 = ?"
+        ]
+       },
+       {
+        "h": "Real-life problems",
+        "items": [
+         "At dawn the temperature was -2 degrees. By noon it had risen by 6 degrees. What was the temperature at noon?",
+         "A diver is 12 metres below the surface, at -12. She rises 5 metres. What is her new position as an integer?",
+         "The temperature was -5 degrees in the morning and 3 degrees in the afternoon. By how many degrees did it rise?",
+         "A lift starts at the ground floor, level 0. It goes down 3 floors, then up 5 floors. At which level does it stop?"
+        ]
+       }
+      ]
+     }
+    },
+    "science": {
+     "beginner": {
+      "title": "Animals in Winter: Staying Warm and Fed",
+      "intro": "This book teaches you three ways animals meet winter: some travel to a warmer place, some sleep through the cold, and some stay and change with the season. By the end, you will be able to name each way and give a real animal example for it.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "When winter comes, food grows scarce and the air turns cold. Many birds, such as geese, fly south to places where food is easier to find. Travelling to a warmer place for the season is called migrating.",
+         "Some animals sleep through most of winter. A black bear spends the cold months in a den, living on fat stored in its body, and its heart beats much more slowly than usual. Sleeping through winter in this way is called hibernating.",
+         "Other animals stay awake and change. The snowshoe hare grows a white coat in winter, which helps it hide in the snow, and many animals grow thicker fur. Changing to meet the season is called adapting."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "migrate — to travel from one place to another as the seasons change.",
+         "hibernate — to sleep through winter in a deep rest, living on stored body fat.",
+         "adapt — to change in a way that helps a living thing survive where it lives.",
+         "camouflage — colours or patterns that help an animal hide in its surroundings."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What are the three ways animals meet winter in this book?",
+         "Why do geese fly south in winter?",
+         "How does a black bear live through winter without eating?",
+         "How does a white winter coat help a snowshoe hare?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Rocks: Three Kinds and How They Form",
+      "intro": "This book teaches you the three kinds of rock and how each one forms. By the end, you will be able to tell how igneous, sedimentary, and metamorphic rocks are made, and name a real example of each kind.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "Igneous rock forms when hot, melted rock cools and hardens. Melted rock below the ground is called magma, and melted rock that flows onto the surface is called lava. Granite forms slowly from magma underground, while basalt forms when lava cools quickly at the surface.",
+         "Sedimentary rock forms when layers of sand, mud, shells, or other small pieces settle, pile up, and are pressed together over a long time. Sandstone is made from pressed sand, and limestone is often made from the shells of sea animals that lived long ago.",
+         "Metamorphic rock forms when a rock that already exists is changed by great heat and pressure deep in the ground. Limestone changed by heat and pressure becomes marble, and shale changed in the same way becomes slate."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "igneous — rock formed when melted rock cools and hardens.",
+         "sedimentary — rock formed when layers of small pieces are pressed together over time.",
+         "metamorphic — rock formed when an existing rock is changed by heat and pressure.",
+         "magma — hot, melted rock below the ground."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "How does igneous rock form, and what are two examples of it?",
+         "How is sedimentary rock different from igneous rock in the way it forms?",
+         "Marble begins as which rock, and what changes it into marble?",
+         "A scientist finds a rock made of pressed layers of sand. Which kind of rock is it most likely to be, and why?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "The Heart: A Pump That Never Rests",
+      "intro": "This book teaches you how the human heart works as a pump. By the end, you will be able to name the heart's four chambers, trace the path blood takes through the lungs and the body, and explain why your pulse rises when you exercise.",
+      "sections": [
+       {
+        "h": "Read",
+        "items": [
+         "The heart is a muscular organ about the size of your fist, and it beats about one hundred thousand times a day. It has four chambers: two upper chambers called atria, which receive blood, and two lower chambers called ventricles, which pump blood out with force. Valves between the chambers open and close so blood flows in one direction only.",
+         "The right side of the heart sends blood that is low in oxygen to the lungs, where the blood picks up oxygen and gives off carbon dioxide. That fresh blood returns to the left side of the heart, which pumps it out to the rest of the body. The body uses the oxygen, and the blood travels back to the right side to begin the circuit again.",
+         "Your pulse is the ripple you can feel each time the heart pumps. When you exercise, your muscles need more oxygen, so the heart beats faster and more strongly to deliver it. That is why your pulse rises when you run and slows again as you rest."
+        ]
+       },
+       {
+        "h": "Words to know",
+        "items": [
+         "atrium — one of the two upper chambers of the heart, which receive blood. The plural is atria.",
+         "ventricle — one of the two lower chambers of the heart, which pump blood out.",
+         "valve — a flap that lets something flow in one direction and stops it flowing back.",
+         "oxygen — the gas in air that the body needs to release energy from food."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Name the four chambers of the heart, and say what the upper and lower chambers each do.",
+         "Trace the path of blood from the right side of the heart, through the lungs, and out to the body.",
+         "What do valves do, and why does the heart need them?",
+         "Explain, using oxygen, why your pulse rises when you exercise and falls when you rest."
+        ]
+       }
+      ]
+     }
+    },
+    "creativity": {
+     "beginner": {
+      "title": "Build a Picture from Shapes",
+      "intro": "This book teaches you a drawing technique: building a picture from simple shapes. Almost anything you draw can be started as a circle, a rectangle, a triangle, or an oval. By the end, you will be able to look for the shapes inside an object and use them to draw a picture of your own.",
+      "sections": [
+       {
+        "h": "See the shapes",
+        "items": [
+         "A house can start as a square for the walls and a triangle for the roof. A cat can start as a big oval for the body, a circle for the head, and triangles for the ears. Artists often draw these light shapes first, then add the details on top.",
+         "Look at a cup. What shapes do you see in it? Look at a tree. What shapes do you see in it?",
+         "Look at a bicycle. Name at least two shapes you can find in it."
+        ]
+       },
+       {
+        "h": "Practise the technique",
+        "items": [
+         "Draw a fish using an oval for the body and a triangle for the tail. Add one circle for the eye.",
+         "Draw a rocket using a long oval for the body, a triangle for the top, and rectangles for the fins.",
+         "Draw a flower using a circle for the middle, ovals for the petals, and a long rectangle for the stem."
+        ]
+       },
+       {
+        "h": "Make your picture",
+        "items": [
+         "Choose something you like, such as an animal, a vehicle, or a building. Name the shapes you will use before you begin.",
+         "Draw the big shapes first, lightly. Then add the smaller shapes, and last of all add the details and colours.",
+         "Show your picture to someone and ask them to find the shapes you started with. In one sentence, say which shape was the most useful."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Make a Comic Strip in Four Panels",
+      "intro": "This book teaches you how to make a comic strip: a short story told in a row of panels, one moment at a time, with speech bubbles for what the characters say. By the end, you will be able to plan four panels that tell a clear, kind, and funny or helpful story of your own.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "A panel is one box in a comic strip, and it holds one moment. Four panels can carry a whole short story: the first panel sets the scene, the second brings a problem or a surprise, the third shows what the character does, and the fourth shows how it ends.",
+         "Speech bubbles hold the words a character says, and their tails point to the speaker. Keep the words in each bubble short, so the picture can do most of the telling. A caption, a small line of writing at the top or bottom of a panel, can tell the reader where or when the moment happens."
+        ]
+       },
+       {
+        "h": "Plan your panels",
+        "items": [
+         "Choose a simple story, such as helping a neighbour, finding a lost item, or learning a new skill. Write one sentence for what happens in each of your four panels.",
+         "For panel two, write the exact words your character will say, in no more than eight words.",
+         "Which moment in your story will be the funniest or most surprising? Say why that panel will work."
+        ]
+       },
+       {
+        "h": "Draw and letter your comic",
+        "items": [
+         "Draw your four panels in a row. Draw the pictures first, leaving room above the characters for the speech bubbles.",
+         "Add the speech bubbles and any captions, writing the words neatly so they are easy to read.",
+         "Read your comic to someone, or have them read it alone. Ask them to tell the story back to you, and fix any panel they could not follow."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Design a Poster That Teaches One Thing",
+      "intro": "This book teaches you poster design through hierarchy, the art of making the most important thing the easiest thing to see. By the end, you will be able to plan a poster with one clear message, a headline that can be read from a distance, and space that helps the reader instead of crowding them.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "A teaching poster does one job: it gives a passer-by one true thing to learn and remember. That means one message, stated in a headline of a few words, one strong picture or diagram that explains the message, and only the few supporting words the reader truly needs.",
+         "Hierarchy means arranging the parts by importance. The headline is the largest thing on the page, the picture is next, and the supporting words are smallest. Empty space, called white space, is part of the design: it separates the parts and rests the reader's eyes, so a poster with room to breathe is read more often than a crowded one."
+        ]
+       },
+       {
+        "h": "Plan the hierarchy",
+        "items": [
+         "Choose one true thing your poster will teach, such as how to save water or why bees matter. State it in one sentence.",
+         "Turn that sentence into a headline of no more than six words, without changing its meaning.",
+         "List the parts of your poster in order of size, from largest to smallest, and say why the headline must come first."
+        ]
+       },
+       {
+        "h": "Judge and improve",
+        "items": [
+         "Here is a crowded idea: a poster with nine pictures, four long paragraphs, and a small title at the bottom. Name three changes that would make it teach better, and say what each change fixes.",
+         "A poster can be read from across a room only if its headline is large and its words are few. How could you test your poster fairly before you call it finished?"
+        ]
+       },
+       {
+        "h": "Make your poster",
+        "items": [
+         "Make your poster now, using your headline, one picture or diagram, and your supporting words. Leave clear white space around each part.",
+         "Stand back and read your poster from a distance. Write down one thing that worked and one thing you changed after testing it, and make that change."
+        ]
+       }
+      ]
+     }
+    }
+   }
   }
  ]
 }
