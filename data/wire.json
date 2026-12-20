@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:36:21.930539+00:00",
+ "updated": "2026-12-20T10:36:14.410345+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -33,14 +33,6 @@
    "summary": "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind. Registered blind, Balthazar Winter ran four runs last weekend establishing the first-ever records for blind ",
    "category": "World",
    "date": "2026-12-12T16:00:46+00:00"
-  },
-  {
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-   "category": "Health",
-   "date": "2026-12-18T12:00:00+00:00"
   },
   {
    "title": "NC Teacher Wins $309k in Historic 7-Night Win Streak on Wheel of Fortune–And Viewer at Home is Set to Win the Same",
@@ -155,6 +147,14 @@
    "date": "2026-12-18T05:59:45+00:00"
   },
   {
+   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "category": "World",
+   "date": "2026-12-20T10:00:00+00:00"
+  },
+  {
    "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
@@ -217,14 +217,6 @@
    "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, wi",
    "category": "Arts & Culture",
    "date": "2026-12-18T11:17:06+00:00"
-  },
-  {
-   "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-   "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders",
-   "category": "Arts & Culture",
-   "date": "2026-12-15T12:00:00+00:00"
   },
   {
    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -321,6 +313,14 @@
    "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer",
    "category": "Environment",
    "date": "2026-12-18T08:00:27+00:00"
+  },
+  {
+   "title": "New Zealand declare to set up thrilling finish v Australia",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+   "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+   "category": "World",
+   "date": "2026-12-20T09:05:24+00:00"
   }
  ]
 }
