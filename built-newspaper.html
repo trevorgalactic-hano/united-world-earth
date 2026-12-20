@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Paper — United World Earth</title>
+<meta name="description" content="The Daily Paper: United World Earth's front page — a classic newspaper in black and white with a sci-fi hand, printed fresh from the same record as the Enchanted News Network. Truthful media and news — we are after the truth.">
+<link rel="canonical" href="https://unitedworldearth.com/newspaper.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="United World Earth">
+<meta property="og:title" content="The Daily Paper — United World Earth">
+<meta property="og:description" content="The front page of United World Earth: the day's positive news as a black-and-white daily paper. Truthful media and news — we are after the truth.">
+<meta property="og:url" content="https://unitedworldearth.com/newspaper.html">
+<meta property="og:image" content="https://unitedworldearth.com/assets/logo-emblem.webp">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  /* ============================================================
+     THE DAILY PAPER (Trevor's order, Dec 16, 2026): a classic
+     newspaper front page fused with sci-fi form — BLACK AND
+     WHITE ONLY. Every color in this page's own design is a
+     literal black, white, or gray; the future is carried by
+     form — double rules, letterspaced labels, mono datelines,
+     outlined badges — never by color. All story text and images
+     come from data/news.json, the same record the News Desk
+     reads; photographs are shown in grayscale, as a paper
+     prints them.
+     ============================================================ */
+  .paper{
+    background:#fff;color:#111;
+    max-width:1120px;margin:30px auto 8px;
+    padding:40px 46px 34px;
+    box-shadow:0 0 0 1px #2b2b2b,0 26px 70px rgba(0,0,0,.65);
+    font-family:Georgia,"Times New Roman",Times,serif;
+  }
+  @media (max-width:640px){ .paper{padding:26px 18px 24px;margin:14px auto 4px} }
+  .paper a{color:#111}
+  .paper img{filter:grayscale(1) contrast(1.06)}
+  /* The shared sheet paints headings and body text for a dark page;
+     on the white sheet every word prints in ink. */
+  .paper h1,.paper h2,.paper h3,.paper h4{color:#111}
+  .paper p{color:#1c1c1c}
+
+  /* Slim wayfinding strip above the sheet's top rule */
+  .paper-nav{
+    display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.24em;text-transform:uppercase;
+    padding-bottom:12px;
+  }
+  .paper-nav a{text-decoration:none;color:#333}
+  .paper-nav a:hover{text-decoration:underline;color:#000}
+
+  /* Masthead */
+  .rule-heavy{border-top:5px solid #000}
+  .rule-thin{border-top:1px solid #000;margin-top:3px}
+  .masthead{text-align:center;padding:18px 0 14px}
+  .masthead .mh-emblem{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 8px}
+  .masthead .mh-name{
+    font-size:clamp(34px,6.4vw,62px);font-weight:900;line-height:1.02;
+    letter-spacing:.1em;text-transform:uppercase;margin:0;color:#000;
+  }
+  .masthead .mh-paper{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:clamp(13px,2.4vw,17px);font-weight:700;color:#000;
+    letter-spacing:.52em;text-transform:uppercase;margin:10px 0 0;text-indent:.52em;
+  }
+  .masthead .mh-promise{font-style:italic;font-size:14.5px;color:#444;margin:9px 0 0}
+
+  /* Edition line */
+  .edition{
+    border-top:2px solid #000;border-bottom:1px solid #000;
+    margin-top:4px;padding:7px 2px;
+    display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#222;
+  }
+  .badge{
+    display:inline-block;border:1px solid #000;padding:2px 9px;
+    font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#000;
+  }
+  .badge.ghost{border-color:#8a8a8a;color:#555}
+
+  /* Lead story */
+  .lead{padding:22px 0 6px;border-bottom:3px solid #000}
+  .lead .ld-kicker{
+    display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#333;margin:0 0 10px;
+  }
+  .lead h2{
+    font-size:clamp(30px,4.8vw,47px);line-height:1.07;font-weight:900;margin:0 0 10px;
+  }
+  .lead h2 a{text-decoration:none}
+  .lead h2 a:hover{text-decoration:underline}
+  .lead .ld-standfirst{font-size:17.5px;line-height:1.5;font-weight:700;margin:0 0 8px;color:#111}
+  .lead .ld-meta{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#666;margin:0 0 14px;
+  }
+  .lead .ld-img{width:100%;max-height:460px;object-fit:cover;display:block;border:1px solid #000}
+  .lead .ld-imgcap{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.1em;color:#666;margin:6px 0 14px;text-transform:uppercase;
+  }
+  .lead .ld-cols{column-count:3;column-gap:28px;column-rule:1px solid #c9c9c9}
+  @media (max-width:900px){ .lead .ld-cols{column-count:2} }
+  @media (max-width:560px){ .lead .ld-cols{column-count:1} }
+  .lead .ld-cols p{font-size:15.5px;line-height:1.58;margin:0 0 12px;color:#1c1c1c}
+  .continue{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  }
+  .continue a{text-decoration:none;border-bottom:1px solid #000}
+  .continue a:hover{background:#000;color:#fff}
+
+  /* Secondary headlines */
+  .secondary{
+    display:grid;grid-template-columns:1fr;gap:0 30px;
+    border-bottom:3px solid #000;padding:6px 0 10px;
+  }
+  @media (min-width:760px){ .secondary{grid-template-columns:1fr 1fr} }
+  .sec-item{border-top:2px solid #000;padding:14px 0 12px}
+  .sec-item h3{font-size:20.5px;line-height:1.22;font-weight:900;margin:0 0 6px}
+  .sec-item h3 a{text-decoration:none}
+  .sec-item h3 a:hover{text-decoration:underline}
+  .sec-item .sec-meta,.item .it-meta{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#666;margin:0 0 6px;
+  }
+  .sec-item p{font-size:14.5px;line-height:1.5;color:#2c2c2c;margin:0}
+
+  /* Sections */
+  .desk{margin-top:26px}
+  .desk-head{
+    border-top:4px solid #000;border-bottom:1px solid #000;
+    padding:7px 0 6px;display:flex;align-items:baseline;justify-content:space-between;gap:14px;
+  }
+  .desk-head h3{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:13.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;margin:0;color:#000;
+  }
+  .desk-head .dh-note{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#777;
+  }
+  .desk-grid{display:grid;grid-template-columns:1fr;gap:0 30px}
+  @media (min-width:760px){ .desk-grid{grid-template-columns:1fr 1fr} }
+  .item{border-bottom:1px solid #d5d5d5;padding:12px 0 10px}
+  .item h4{font-size:17.5px;line-height:1.25;font-weight:900;margin:0 0 5px}
+  .item h4 a{text-decoration:none}
+  .item h4 a:hover{text-decoration:underline}
+  .item p{font-size:13.5px;line-height:1.5;color:#2c2c2c;margin:0}
+  .item .it-byline{font-style:italic;font-size:12.5px;color:#555;margin:0 0 4px}
+  .item .it-more{margin-top:7px}
+
+  /* Section main article — one per desk, set like a story in the paper */
+  .desk-main{border-bottom:2px solid #000;padding:16px 0 14px}
+  .desk-main .dm-kicker{
+    display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#333;margin:0 0 8px;
+  }
+  .desk-main h4{font-size:clamp(24px,3.4vw,34px);line-height:1.12;font-weight:900;margin:0 0 8px}
+  .desk-main h4 a{text-decoration:none}
+  .desk-main h4 a:hover{text-decoration:underline}
+  .desk-main .dm-standfirst{font-size:16px;line-height:1.5;font-weight:700;margin:0 0 8px;color:#111}
+  .desk-main .dm-meta{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#666;margin:0 0 12px;
+  }
+  .desk-main .dm-img{width:100%;max-height:340px;object-fit:cover;display:block;border:1px solid #000}
+  .desk-main .dm-imgcap{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.1em;color:#666;margin:6px 0 12px;text-transform:uppercase;
+  }
+  .desk-main .dm-cols{column-count:2;column-gap:28px;column-rule:1px solid #c9c9c9}
+  @media (max-width:560px){ .desk-main .dm-cols{column-count:1} }
+  .desk-main .dm-cols p{font-size:15px;line-height:1.58;margin:0 0 12px;color:#1c1c1c}
+  .desk-empty{font-size:14.5px;line-height:1.55;color:#333;padding:12px 0 4px;margin:0}
+
+  /* Weather — the American forecast, a ruled table in the paper's hand */
+  .wx-table{width:100%;border-collapse:collapse;margin-top:12px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+  .wx-table th{
+    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#000;
+    border-top:2px solid #000;border-bottom:1px solid #000;padding:6px 8px;text-align:left;
+  }
+  .wx-table td{font-size:13.5px;color:#1c1c1c;border-bottom:1px solid #d5d5d5;padding:7px 8px}
+  .wx-table td.wx-city{font-weight:700;color:#000}
+  .wx-table td.wx-num{text-align:right;white-space:nowrap}
+  .wx-table th.wx-num{text-align:right}
+  .wx-source{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#666;margin:10px 0 0;
+  }
+
+  /* Media — comics corner and the puzzles */
+  .comics{
+    border:3px double #000;padding:16px 18px 14px;margin-top:14px;text-align:center;
+  }
+  .comics .cm-kicker{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:#333;margin:0 0 6px;
+  }
+  .comics h4{font-size:23px;font-weight:900;margin:0 0 8px}
+  .comics p{font-size:14.5px;line-height:1.55;color:#2c2c2c;margin:0 auto 10px;max-width:560px}
+  .media-grid{display:grid;grid-template-columns:1fr;gap:0 34px}
+  @media (min-width:820px){ .media-grid{grid-template-columns:1fr 1fr} }
+  .puzzle{padding:14px 0 6px}
+  .puzzle h4{
+    font-size:16px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px;
+  }
+  .puzzle .pz-note{font-size:13px;line-height:1.5;color:#444;margin:0 0 10px}
+  .pz-btn{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+    background:#fff;color:#000;border:1px solid #000;padding:5px 12px;cursor:pointer;
+  }
+  .pz-btn:hover{background:#000;color:#fff}
+  .pz-status{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#333;margin:8px 0 0;min-height:14px;
+  }
+  /* Crossword */
+  .xw-table{border-collapse:collapse;margin:4px 0 10px}
+  .xw-table td{
+    width:34px;height:34px;border:1px solid #000;padding:0;position:relative;background:#fff;
+  }
+  .xw-table td.xw-black{background:#000}
+  .xw-num{
+    position:absolute;top:1px;left:3px;font-size:9px;line-height:1;color:#000;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  .xw-table input{
+    width:100%;height:100%;border:0;background:transparent;text-align:center;
+    font-family:Georgia,"Times New Roman",Times,serif;font-size:17px;font-weight:700;
+    text-transform:uppercase;color:#000;padding:0;
+  }
+  .xw-table input:focus{outline:2px solid #000;outline-offset:-2px;background:#eee}
+  .xw-table td.xw-wrong{background:#c9c9c9}
+  .xw-clues{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+  @media (max-width:560px){ .xw-clues{grid-template-columns:1fr} }
+  .xw-clues h5{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin:6px 0 4px;color:#000;
+  }
+  .xw-clues ul{list-style:none;margin:0;padding:0}
+  .xw-clues li{font-size:13px;line-height:1.45;color:#2c2c2c;margin:0 0 4px}
+  .xw-clues li strong{color:#000}
+  /* Maze */
+  .maze-wrap{border:2px solid #000;padding:10px;display:inline-block;background:#fff}
+  .maze-wrap svg{display:block;max-width:100%;height:auto}
+  /* Word search */
+  .ws-table{border-collapse:collapse;margin:4px 0 8px}
+  .ws-table td{
+    width:30px;height:30px;border:1px solid #bbb;text-align:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:15px;font-weight:700;color:#111;padding:0;
+  }
+  .ws-words{font-size:13.5px;line-height:1.6;color:#2c2c2c;margin:0}
+  .paper .loading{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#555;padding:26px 0;
+  }
+  .colophon{
+    border-top:2px solid #000;margin-top:30px;padding-top:10px;text-align:center;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#555;line-height:2;
+  }
+</style>
+</head>
+<body>
+
+<div class="paper">
+  <nav class="paper-nav" aria-label="United World Earth">
+    <a href="index.html">Home</a>
+    <a href="news.html">News Desk</a>
+    <a href="radio.html">Radio</a>
+    <a href="peace.html">Peace</a>
+    <a href="learn.html">Learn</a>
+    <a href="academy.html">Academy</a>
+  </nav>
+
+  <div class="rule-heavy"></div>
+  <div class="rule-thin"></div>
+
+  <header class="masthead">
+    <img class="mh-emblem" src="assets/logo-emblem.webp" alt="United World Earth emblem" width="56" height="56">
+    <h1 class="mh-name">United World Earth</h1>
+    <p class="mh-paper">The Daily Paper</p>
+    <p class="mh-promise">Truthful media and news — we are after the truth.</p>
+  </header>
+
+  <div class="rule-thin" style="margin-top:0"></div>
+  <div class="rule-heavy" style="border-top-width:2px"></div>
+
+  <div class="edition" aria-label="Edition information">
+    <span id="ed-date">Daily Edition</span>
+    <span><span class="badge">Edition</span> <span class="badge ghost">Wire</span> <span class="badge ghost">Field</span></span>
+    <span id="ed-count">The day's record, in print</span>
+    <span>Green Bay, Wisconsin, USA</span>
+  </div>
+
+  <div id="front">
+    <p class="loading">Setting the front page…</p>
+  </div>
+
+  <section class="desk" id="weather" aria-label="Weather">
+    <div class="desk-head"><h3>Weather</h3><span class="dh-note">The American Forecast</span></div>
+    <div id="wx-panel"><p class="loading">Fetching the American forecast…</p></div>
+    <p class="wx-source">Source: Open-Meteo — live forecast data · United States data from National Weather Service models · Fetched as you read</p>
+  </section>
+
+  <section class="desk" id="media" aria-label="Media">
+    <div class="desk-head"><h3>Media</h3><span class="dh-note">Crosswords · Puzzles</span></div>
+
+    <div class="media-grid">
+      <div class="puzzle" aria-label="Mini crossword">
+        <h4>The Mini Crossword</h4>
+        <p class="pz-note">Ten words from the house record — the paper, the creed, and the Academy path. Fill it in on screen, or print the page and take a pencil to it.</p>
+        <div id="xw-wrap"><p class="loading">Setting the crossword…</p></div>
+        <p>
+          <button type="button" class="pz-btn" id="xw-check">Check the grid</button>
+          <button type="button" class="pz-btn" id="xw-clear">Clear</button>
+        </p>
+        <p class="pz-status" id="xw-status"></p>
+        <div class="xw-clues">
+          <div><h5>Across</h5><ul id="xw-across"></ul></div>
+          <div><h5>Down</h5><ul id="xw-down"></ul></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="puzzle" aria-label="Maze">
+          <h4>The Daily Maze</h4>
+          <p class="pz-note">One path runs from START to FINISH — no crossings, no tricks. Print it and trace the road with a pencil.</p>
+          <div class="maze-wrap" id="maze-wrap"><p class="loading">Drawing the maze…</p></div>
+        </div>
+        <div class="puzzle" aria-label="Word search">
+          <h4>Word Search</h4>
+          <p class="pz-note">Eight words from today's paper hide in the grid — across or down, never backwards. Circle each one you find.</p>
+          <div id="ws-wrap"><p class="loading">Hiding the words…</p></div>
+          <p class="ws-words" id="ws-words"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="colophon">
+    The Daily Paper · Printed fresh from the same record as the Enchanted News Network<br>
+    News is labeled news · Opinion is labeled opinion · Every story shows its sources at the News Desk
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>United World Earth</h4>
+        <p>News · Media · Information for One World United.</p>
+        <p>Founded by Trevor Nelson (Trevor Galactic · Trevor Magic Imagine), founder of Totally New Technologies, Green Bay, Wisconsin, USA.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="news.html">News Desk</a></li>
+          <li><a href="weather.html">Weather Desk</a></li>
+
+          <li><a href="join.html">Join</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The fine print, in plain sight</h4>
+        <p>News reports only what the project has actually done; opinion is labeled opinion.</p>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span><a href="news.html">← Back to the News Desk — the Enchanted News Network</a></span>
+      <span class="motto">The Daily Paper — the front page, in black and white.</span>
+    </div>
+    <div class="footer-line">
+      <span>© <span id="footer-year">2026</span> United World Earth</span>
+      <span class="motto">Freedom, Liberty and Justice for all. One World United.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  /* WEATHER — the American forecast, fetched live at read time from
+     the Open-Meteo API (the same source family the Weather Desk
+     uses). Nothing is hardcoded: if the fetch fails, the panel says
+     so plainly and prints no numbers at all. */
+  var wxPanel = document.getElementById("wx-panel");
+  var WX_CITIES = [
+    { name: "Green Bay, Wisconsin", lat: 44.5133, lon: -88.0133, home: true },
+    { name: "New York, New York", lat: 40.7128, lon: -74.006 },
+    { name: "Chicago, Illinois", lat: 41.8781, lon: -87.6298 },
+    { name: "Houston, Texas", lat: 29.7604, lon: -95.3698 },
+    { name: "Denver, Colorado", lat: 39.7392, lon: -104.9903 },
+    { name: "Los Angeles, California", lat: 34.0522, lon: -118.2437 },
+    { name: "Seattle, Washington", lat: 47.6062, lon: -122.3321 },
+    { name: "Miami, Florida", lat: 25.7617, lon: -80.1918 }
+  ];
+  function wxWord(code) {
+    var words = {
+      0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast",
+      45: "Fog", 48: "Fog with frost",
+      51: "Light drizzle", 53: "Drizzle", 55: "Heavy drizzle",
+      56: "Freezing drizzle", 57: "Freezing drizzle",
+      61: "Light rain", 63: "Rain", 65: "Heavy rain",
+      66: "Freezing rain", 67: "Freezing rain",
+      71: "Light snow", 73: "Snow", 75: "Heavy snow", 77: "Snow grains",
+      80: "Light rain showers", 81: "Rain showers", 82: "Heavy rain showers",
+      85: "Light snow showers", 86: "Snow showers",
+      95: "Thunderstorm", 96: "Thunderstorm with hail", 99: "Thunderstorm with hail"
+    };
+    return words[code] || "—";
+  }
+  function wxEsc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function wxFail() {
+    if (wxPanel) {
+      wxPanel.innerHTML = '<p class="desk-empty">The American forecast could not be loaded just now — the wire is quiet. The paper prints no numbers rather than wrong ones; try again in a little while.</p>';
+    }
+  }
+  function wxRender(data) {
+    var list = Array.isArray(data) ? data : [data];
+    var rows = "";
+    for (var i = 0; i < WX_CITIES.length; i++) {
+      var d = list[i];
+      if (!d || !d.current || !d.daily) { continue; }
+      var city = WX_CITIES[i];
+      var now = d.current;
+      var hi = d.daily.temperature_2m_max && d.daily.temperature_2m_max[0];
+      var lo = d.daily.temperature_2m_min && d.daily.temperature_2m_min[0];
+      if (typeof now.temperature_2m !== "number" || typeof hi !== "number" || typeof lo !== "number") { continue; }
+      rows += "<tr>" +
+        '<td class="wx-city">' + wxEsc(city.name) + (city.home ? ' <span class="badge">Home</span>' : "") + "</td>" +
+        "<td>" + wxEsc(wxWord(now.weather_code)) + ", " + Math.round(now.temperature_2m) + "°F</td>" +
+        '<td class="wx-num">' + Math.round(hi) + "°F</td>" +
+        '<td class="wx-num">' + Math.round(lo) + "°F</td></tr>";
+    }
+    if (!rows) { wxFail(); return; }
+    wxPanel.innerHTML = '<table class="wx-table"><thead><tr><th>City</th><th>Now</th><th class="wx-num">High</th><th class="wx-num">Low</th></tr></thead><tbody>' + rows + "</tbody></table>";
+  }
+  if (wxPanel) {
+    var wxUrl = "https://api.open-meteo.com/v1/forecast?latitude=" +
+      WX_CITIES.map(function (c) { return c.lat; }).join(",") +
+      "&longitude=" + WX_CITIES.map(function (c) { return c.lon; }).join(",") +
+      "&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min" +
+      "&temperature_unit=fahrenheit&timezone=auto&forecast_days=1";
+    fetch(wxUrl)
+      .then(function (r) { if (!r.ok) { throw new Error("weather load failed"); } return r.json(); })
+      .then(wxRender)
+      .catch(wxFail);
+  }
+
+  /* PUZZLE-GEN — pure generators (no DOM in this block): the maze and
+     the word search are built from fixed seeds, so the puzzle a reader
+     gets is the same puzzle every visit, and the same one the desk
+     verified before the edition was staged. */
+  function mulberry32(seed) {
+    return function () {
+      seed |= 0;
+      seed = seed + 0x6D2B79F5 | 0;
+      var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  var MAZE_COLS = 15;
+  var MAZE_ROWS = 11;
+  var MAZE_SEED = 20261216;
+  function buildMazeGrid(cols, rows, seed) {
+    var rand = mulberry32(seed);
+    var walls = [];
+    var seen = [];
+    var r, c;
+    for (r = 0; r < rows; r++) {
+      walls.push([]);
+      seen.push([]);
+      for (c = 0; c < cols; c++) {
+        walls[r].push([true, true, true, true]); /* N E S W */
+        seen[r].push(false);
+      }
+    }
+    var stack = [[0, 0]];
+    seen[0][0] = true;
+    var DIRS = [[-1, 0, 0, 2], [0, 1, 1, 3], [1, 0, 2, 0], [0, -1, 3, 1]];
+    while (stack.length) {
+      var cur = stack[stack.length - 1];
+      var cr = cur[0], cc = cur[1];
+      var options = [];
+      for (var k = 0; k < 4; k++) {
+        var nr = cr + DIRS[k][0], nc = cc + DIRS[k][1];
+        if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && !seen[nr][nc]) { options.push(k); }
+      }
+      if (!options.length) { stack.pop(); continue; }
+      var pick = options[Math.floor(rand() * options.length)];
+      var d = DIRS[pick];
+      var tr = cr + d[0], tc = cc + d[1];
+      walls[cr][cc][d[2]] = false;
+      walls[tr][tc][d[3]] = false;
+      seen[tr][tc] = true;
+      stack.push([tr, tc]);
+    }
+    walls[0][0][0] = false;               /* entrance: top of the first cell */
+    walls[rows - 1][cols - 1][2] = false; /* exit: bottom of the last cell */
+    return { cols: cols, rows: rows, walls: walls };
+  }
+  var WS_SIZE = 10;
+  var WS_SEED = 16122026;
+  var WS_WORDS = ["TRUTH", "PEACE", "EARTH", "PRESS", "RADIO", "STORY", "LEARN", "NEWS"];
+  function buildSearchGrid(size, words, seed) {
+    var rand = mulberry32(seed);
+    var grid = [];
+    var r, c, i;
+    for (r = 0; r < size; r++) {
+      grid.push([]);
+      for (c = 0; c < size; c++) { grid[r].push(null); }
+    }
+    var placed = [];
+    words.forEach(function (word) {
+      for (var attempt = 0; attempt < 300; attempt++) {
+        var down = rand() < 0.5;
+        var maxR = down ? size - word.length : size - 1;
+        var maxC = down ? size - 1 : size - word.length;
+        var sr = Math.floor(rand() * (maxR + 1));
+        var sc = Math.floor(rand() * (maxC + 1));
+        var ok = true;
+        for (i = 0; i < word.length; i++) {
+          var cell = down ? grid[sr + i][sc] : grid[sr][sc + i];
+          if (cell !== null && cell !== word.charAt(i)) { ok = false; break; }
+        }
+        if (!ok) { continue; }
+        for (i = 0; i < word.length; i++) {
+          if (down) { grid[sr + i][sc] = word.charAt(i); } else { grid[sr][sc + i] = word.charAt(i); }
+        }
+        placed.push({ word: word, row: sr, col: sc, down: down });
+        return;
+      }
+    });
+    var letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    for (r = 0; r < size; r++) {
+      for (c = 0; c < size; c++) {
+        if (grid[r][c] === null) { grid[r][c] = letters.charAt(Math.floor(rand() * 26)); }
+      }
+    }
+    return {
+      size: size,
+      rows: grid.map(function (row) { return row.join(""); }),
+      placed: placed
+    };
+  }
+  /* /PUZZLE-GEN */
+
+  /* THE MINI CROSSWORD — a fixed, desk-verified grid: ten house words
+     interlocked, every crossing letter checked against the solution
+     before the edition was staged. Clues are keyed by the word itself,
+     so the lists below can never disagree with the grid. */
+  var XW_SOLUTION = [
+    "...M......",
+    "...EARTH..",
+    "...D......",
+    "...I.N....",
+    "..PAPER...",
+    "P.E..W..T.",
+    "R.A..STORY",
+    "EXCEL...U.",
+    "S.E..WRITE",
+    "S.......H."
+  ];
+  var XW_CLUES = {
+    "MEDIA": "News, ___ and information — the middle word of the network's lockup",
+    "EARTH": "United World ___",
+    "PAPER": "The Daily ___",
+    "NEWS": "Truthful media and ___",
+    "PEACE": "Strength through ___ — the house creed",
+    "PRESS": "The newspaper trade — this paper's own family",
+    "STORY": "Every edition leads with a good one",
+    "TRUTH": "What this paper is after, above all else",
+    "EXCEL": "The Academy path's final step: Learn · Write · ___",
+    "WRITE": "The Academy path's middle step"
+  };
+  function xwEsc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+  (function buildCrossword() {
+    var wrap = document.getElementById("xw-wrap");
+    if (!wrap) { return; }
+    var H = XW_SOLUTION.length;
+    var W = XW_SOLUTION[0].length;
+    function letterAt(r, c) {
+      if (r < 0 || r >= H || c < 0 || c >= W) { return "."; }
+      return XW_SOLUTION[r].charAt(c);
+    }
+    function startsAcross(r, c) { return letterAt(r, c) !== "." && letterAt(r, c - 1) === "." && letterAt(r, c + 1) !== "."; }
+    function startsDown(r, c) { return letterAt(r, c) !== "." && letterAt(r - 1, c) === "." && letterAt(r + 1, c) !== "."; }
+    var numbers = {};
+    var n = 0;
+    var r, c;
+    for (r = 0; r < H; r++) {
+      for (c = 0; c < W; c++) {
+        if (startsAcross(r, c) || startsDown(r, c)) { n++; numbers[r + "," + c] = n; }
+      }
+    }
+    var table = '<table class="xw-table" aria-label="Mini crossword grid">';
+    for (r = 0; r < H; r++) {
+      table += "<tr>";
+      for (c = 0; c < W; c++) {
+        if (letterAt(r, c) === ".") {
+          table += '<td class="xw-black"></td>';
+        } else {
+          var num = numbers[r + "," + c];
+          table += '<td data-xw="' + r + "," + c + '">' +
+            (num ? '<span class="xw-num">' + num + "</span>" : "") +
+            '<input type="text" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Crossword square row ' + (r + 1) + " column " + (c + 1) + '" data-xwr="' + r + '" data-xwc="' + c + '"></td>';
+        }
+      }
+      table += "</tr>";
+    }
+    table += "</table>";
+    wrap.innerHTML = table;
+    function runs(down) {
+      var out = [];
+      var i, j;
+      if (!down) {
+        for (i = 0; i < H; i++) {
+          j = 0;
+          while (j < W) {
+            if (letterAt(i, j) !== "." && letterAt(i, j - 1) === ".") {
+              var word = "";
+              var k = j;
+              while (letterAt(i, k) !== ".") { word += letterAt(i, k); k++; }
+              if (word.length >= 2) { out.push({ num: numbers[i + "," + j], word: word }); }
+              j = k;
+            } else { j++; }
+          }
+        }
+      } else {
+        for (j = 0; j < W; j++) {
+          i = 0;
+          while (i < H) {
+            if (letterAt(i, j) !== "." && letterAt(i - 1, j) === ".") {
+              var dWord = "";
+              var m = i;
+              while (letterAt(m, j) !== ".") { dWord += letterAt(m, j); m++; }
+              if (dWord.length >= 2) { out.push({ num: numbers[i + "," + j], word: dWord }); }
+              i = m;
+            } else { i++; }
+          }
+        }
+      }
+      return out.sort(function (a, b) { return a.num - b.num; });
+    }
+    function clueList(el, list) {
+      if (!el) { return; }
+      el.innerHTML = list.map(function (item) {
+        return "<li><strong>" + item.num + ".</strong> " + xwEsc(XW_CLUES[item.word] || "") + "</li>";
+      }).join("");
+    }
+    clueList(document.getElementById("xw-across"), runs(false));
+    clueList(document.getElementById("xw-down"), runs(true));
+    var status = document.getElementById("xw-status");
+    var checkBtn = document.getElementById("xw-check");
+    var clearBtn = document.getElementById("xw-clear");
+    if (checkBtn) {
+      checkBtn.addEventListener("click", function () {
+        var inputs = wrap.querySelectorAll("input");
+        var right = 0;
+        var total = 0;
+        inputs.forEach(function (inp) {
+          var rr = parseInt(inp.getAttribute("data-xwr"), 10);
+          var cc = parseInt(inp.getAttribute("data-xwc"), 10);
+          var td = inp.parentNode;
+          total++;
+          if (inp.value.toUpperCase() === letterAt(rr, cc)) {
+            right++;
+            td.classList.remove("xw-wrong");
+          } else if (inp.value) {
+            td.classList.add("xw-wrong");
+          } else {
+            td.classList.remove("xw-wrong");
+          }
+        });
+        if (status) {
+          status.textContent = right === total
+            ? "The grid is right — every word in its place. Well read."
+            : right + " of " + total + " letters right — the shaded squares want another look.";
+        }
+      });
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        wrap.querySelectorAll("input").forEach(function (inp) {
+          inp.value = "";
+          inp.parentNode.classList.remove("xw-wrong");
+        });
+        if (status) { status.textContent = ""; }
+      });
+    }
+  })();
+
+  /* THE DAILY MAZE — drawn as ruled walls from the verified grid. */
+  (function buildMaze() {
+    var wrap = document.getElementById("maze-wrap");
+    if (!wrap) { return; }
+    var maze = buildMazeGrid(MAZE_COLS, MAZE_ROWS, MAZE_SEED);
+    var cell = 22;
+    var w = maze.cols * cell;
+    var h = maze.rows * cell;
+    var segs = "";
+    function seg(x1, y1, x2, y2) { segs += "M" + x1 + " " + y1 + "L" + x2 + " " + y2; }
+    for (var r = 0; r < maze.rows; r++) {
+      for (var c = 0; c < maze.cols; c++) {
+        var wl = maze.walls[r][c];
+        var x = c * cell, y = r * cell;
+        if (wl[0]) { seg(x, y, x + cell, y); }
+        if (wl[1]) { seg(x + cell, y, x + cell, y + cell); }
+        if (wl[2]) { seg(x, y + cell, x + cell, y + cell); }
+        if (wl[3]) { seg(x, y, x, y + cell); }
+      }
+    }
+    wrap.innerHTML =
+      '<svg viewBox="0 0 ' + w + " " + (h + 34) + '" width="' + w + '" role="img" aria-label="A printed maze: one path runs from start to finish">' +
+      '<text x="2" y="10" font-family="monospace" font-size="9" letter-spacing="2" fill="#000">START ↓</text>' +
+      '<path d="' + segs + '" stroke="#000" stroke-width="2" fill="none" transform="translate(0,14)"/>' +
+      '<text x="' + (w - 58) + '" y="' + (h + 28) + '" font-family="monospace" font-size="9" letter-spacing="2" fill="#000">↓ FINISH</text>' +
+      "</svg>";
+  })();
+
+  /* WORD SEARCH — the hidden words are printed under the grid. */
+  (function buildWordSearch() {
+    var wrap = document.getElementById("ws-wrap");
+    if (!wrap) { return; }
+    var search = buildSearchGrid(WS_SIZE, WS_WORDS, WS_SEED);
+    var table = '<table class="ws-table" aria-label="Word search grid">';
+    search.rows.forEach(function (row) {
+      table += "<tr>";
+      for (var i = 0; i < row.length; i++) { table += "<td>" + xwEsc(row.charAt(i)) + "</td>"; }
+      table += "</tr>";
+    });
+    table += "</table>";
+    wrap.innerHTML = table;
+    var list = document.getElementById("ws-words");
+    if (list) {
+      list.textContent = "Find: " + search.placed.map(function (p) { return p.word; }).join(" · ");
+    }
+  })();
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  /* The Daily Paper loader: reads the SAME data/news.json the News Desk
+     reads, and sets the front page from it — newest story as the lead,
+     the next four as secondary headlines, then each desk with ONE main
+     article (its newest story, body set in columns) and its next
+     stories as smaller essays carrying real excerpts of their own text.
+     Nothing is invented: every headline, line, and picture below
+     comes out of that record. */
+  var front = document.getElementById("front");
+  var edCount = document.getElementById("ed-count");
+  var edDate = document.getElementById("ed-date");
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmt(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+  function fmtShort(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+  }
+  function firstLines(s, n) {
+    var text = "";
+    if (s.body && s.body.length) { text = String(s.body[0]); }
+    else if (s.dek) { text = String(s.dek); }
+    text = text.replace(/\s+/g, " ").trim();
+    if (text.length <= n) { return text; }
+    var cut = text.slice(0, n);
+    var sp = cut.lastIndexOf(" ");
+    if (sp > 60) { cut = cut.slice(0, sp); }
+    return cut + "…";
+  }
+  function storyLink(s) { return "news.html#" + encodeURIComponent(s.id); }
+  function metaLine(s) {
+    var bits = [];
+    if (s.category) { bits.push(s.category); }
+    if (s.type) { bits.push(s.type === "OPINION" ? "Opinion" : "News"); }
+    if (s.date) { bits.push(fmtShort(s.date)); }
+    return bits.join(" · ");
+  }
+  function byline(s) {
+    if (s.credit) { return esc(s.credit); }
+    if (s.author) { return "By " + esc(s.author); }
+    return "";
+  }
+
+  /* Section buckets — matched strictly on the record's own category,
+     column, desk, and state fields, plus headline subjects where a
+     desk files under the general columns (Business, Technology).
+     History lessons belong to the History section first, so the other
+     desks pass them by. Nothing is invented to fill a thin bucket:
+     a section prints what the record honestly holds. */
+  function inCats(s, cats) {
+    return cats.indexOf(s.category) !== -1 || cats.indexOf(s.column) !== -1;
+  }
+  function notHistory(s) { return s.category !== "History"; }
+  var BIZ_RE = /\b(business|businesses|company|companies|jobs|workers|economy|economic|market|factory|factories|entrepreneur|entrepreneurs|startup|startups|industry|industries|employers|employment|investment|invests|invested|bank|banks)\b/i;
+  var TECH_RE = /\b(technology|technologies|computer|computers|robot|robots|robotic|software|internet|artificial intelligence|satellite|satellites|telescope|telescopes|spacecraft|rocket|rockets|engineers|engineering|invention|inventions|inventor|digital|drone|drones|battery|batteries|solar)\b/i;
+  function headlineHas(s, re) { return re.test(s.headline || ""); }
+  var SECTIONS = [
+    { name: "Main", note: "The Day's Record", test: function () { return true; } },
+    { name: "Global", note: "What the World Is Seeing", test: function (s) { return notHistory(s) && !s.state && inCats(s, ["What I'm Seeing", "What Isabella Is Seeing", "Government"]); } },
+    { name: "American", note: "Local News from the States", test: function (s) { return notHistory(s) && (!!s.state || s.category === "What the States Are Building"); } },
+    { name: "Business", note: "Work, Trade and Good Jobs", test: function (s) { return notHistory(s) && headlineHas(s, BIZ_RE); }, emptyHtml: '<p class="desk-empty">The Business Desk is gathering its first stories — the wire carries them here as they file.</p>' },
+    { name: "Technology & Science", note: "What the Sky Is Teaching Us", test: function (s) { return notHistory(s) && (inCats(s, ["What the Sky Is Teaching Us", "Science"]) || s.desk === "Science" || headlineHas(s, TECH_RE)); }, emptyHtml: '<p class="desk-empty">The Technology &amp; Science Desk is gathering its first stories — the wire carries them here as they file.</p>' },
+    { name: "History", note: "The History Lessons", test: function (s) { return s.category === "History" || s.column === "History"; } }
+  ];
+
+  function leadHtml(s) {
+    var paras = (s.body || []).slice(0, 3).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+    var img = s.image ? '<img class="ld-img" src="' + esc(s.image) + '" alt="' + esc(s.headline) + '"><p class="ld-imgcap">Photograph from the story record · Printed in black and white</p>' : "";
+    var bl = byline(s);
+    return '<article class="lead" data-story="' + esc(s.id) + '">' +
+      '<p class="ld-kicker"><span class="badge">Top Story</span><span>' + esc(metaLine(s)) + "</span></p>" +
+      '<h2><a href="' + storyLink(s) + '">' + esc(s.headline) + "</a></h2>" +
+      (s.dek ? '<p class="ld-standfirst">' + esc(s.dek) + "</p>" : "") +
+      (bl ? '<p class="ld-meta">' + bl + "</p>" : "") +
+      img +
+      '<div class="ld-cols">' + paras + "</div>" +
+      '<p class="continue"><a href="' + storyLink(s) + '">Continue at the News Desk →</a></p>' +
+      "</article>";
+  }
+  function secItemHtml(s) {
+    return '<article class="sec-item" data-story="' + esc(s.id) + '">' +
+      '<p class="sec-meta">' + esc(metaLine(s)) + "</p>" +
+      '<h3><a href="' + storyLink(s) + '">' + esc(s.headline) + "</a></h3>" +
+      "<p>" + esc(firstLines(s, 190)) + "</p></article>";
+  }
+  /* Split a story's own text into sentences — a boundary counts only
+     where terminal punctuation is followed by a fresh capital, so
+     decimals and abbreviations stay inside their sentence. */
+  function sentencesOf(text) {
+    var clean = String(text || "").replace(/\s+/g, " ").trim();
+    var out = [];
+    var start = 0;
+    for (var i = 0; i < clean.length; i++) {
+      var c = clean.charAt(i);
+      if (c !== "." && c !== "!" && c !== "?") { continue; }
+      var j = i + 1;
+      while (j < clean.length && "\"'”’)]".indexOf(clean.charAt(j)) !== -1) { j++; }
+      if (j >= clean.length) { out.push(clean.slice(start)); start = clean.length; break; }
+      if (clean.charAt(j) !== " ") { continue; }
+      var k = j;
+      while (k < clean.length && clean.charAt(k) === " ") { k++; }
+      var nx = clean.charAt(k);
+      if (nx && /[A-Z0-9"“‘(]/.test(nx)) {
+        out.push(clean.slice(start, j));
+        start = k;
+        i = k - 1;
+      }
+    }
+    if (start < clean.length) { out.push(clean.slice(start)); }
+    return out.map(function (p) { return p.trim(); }).filter(function (p) { return p.length > 0; });
+  }
+  /* A smaller essay's excerpt: the story's own first two to three
+     sentences, whole — never a mid-sentence cut. */
+  function essayExcerpt(s) {
+    var pool = sentencesOf((s.body || []).join(" "));
+    if (!pool.length) { pool = sentencesOf(s.dek || ""); }
+    var out = "";
+    var n = 0;
+    for (var i = 0; i < pool.length && n < 3; i++) {
+      var cand = out ? out + " " + pool[i] : pool[i];
+      if (n >= 2 && cand.length > 480) { break; }
+      out = cand;
+      n++;
+    }
+    return out || firstLines(s, 240);
+  }
+  /* A section's main article prints its whole body when the record's
+     text is reasonably sized; a long record prints its first several
+     paragraphs and continues at the News Desk, like the lead story. */
+  var MAIN_FULL_LIMIT = 4500;
+  function mainBody(s) {
+    var body = (s.body || []).filter(function (p) { return String(p).trim().length > 0; });
+    var total = 0;
+    body.forEach(function (p) { total += String(p).length; });
+    if (total <= MAIN_FULL_LIMIT) { return { paras: body, truncated: false }; }
+    var paras = [];
+    var acc = 0;
+    for (var i = 0; i < body.length; i++) {
+      paras.push(body[i]);
+      acc += String(body[i]).length;
+      if (acc >= 2400 && paras.length >= 3) { break; }
+    }
+    return { paras: paras, truncated: paras.length < body.length };
+  }
+  function sectionMainHtml(s) {
+    var mb = mainBody(s);
+    var paras = mb.paras.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+    var img = s.image ? '<img class="dm-img" src="' + esc(s.image) + '" alt="' + esc(s.headline) + '"><p class="dm-imgcap">Photograph from the story record · Printed in black and white</p>' : "";
+    var bl = byline(s);
+    return '<article class="desk-main" data-story="' + esc(s.id) + '">' +
+      '<p class="dm-kicker"><span class="badge">Main Article</span><span>' + esc(metaLine(s)) + "</span></p>" +
+      '<h4><a href="' + storyLink(s) + '">' + esc(s.headline) + "</a></h4>" +
+      (s.dek ? '<p class="dm-standfirst">' + esc(s.dek) + "</p>" : "") +
+      (bl ? '<p class="dm-meta">' + bl + "</p>" : "") +
+      img +
+      '<div class="dm-cols">' + paras + "</div>" +
+      (mb.truncated ? '<p class="continue"><a href="' + storyLink(s) + '">Continued at the News Desk →</a></p>' : "") +
+      "</article>";
+  }
+  function essayItemHtml(s) {
+    var bl = byline(s);
+    return '<article class="item" data-story="' + esc(s.id) + '">' +
+      '<p class="it-meta">' + esc(metaLine(s)) + "</p>" +
+      '<h4><a href="' + storyLink(s) + '">' + esc(s.headline) + "</a></h4>" +
+      (bl ? '<p class="it-byline">' + bl + "</p>" : "") +
+      "<p>" + esc(essayExcerpt(s)) + "</p>" +
+      '<p class="continue it-more"><a href="' + storyLink(s) + '">Read the full story →</a></p></article>';
+  }
+
+  function render(data) {
+    var stories = data.stories || [];
+    if (!stories.length) {
+      front.innerHTML = '<p class="loading">No stories yet — the desk is young.</p>';
+      return;
+    }
+    if (edCount) {
+      edCount.textContent = stories.length + (stories.length === 1 ? " story" : " stories") + " in the record";
+    }
+    var used = {};
+    var html = "";
+    var lead = stories[0];
+    used[lead.id] = true;
+    html += leadHtml(lead);
+    var secondary = [];
+    for (var i = 1; i < stories.length && secondary.length < 4; i++) {
+      secondary.push(stories[i]);
+      used[stories[i].id] = true;
+    }
+    if (secondary.length) {
+      html += '<div class="secondary">' + secondary.map(secItemHtml).join("") + "</div>";
+    }
+    SECTIONS.forEach(function (sec) {
+      var main = null;
+      var essays = [];
+      for (var j = 0; j < stories.length; j++) {
+        var s = stories[j];
+        if (used[s.id]) { continue; }
+        if (!sec.test(s)) { continue; }
+        if (!main) { main = s; used[s.id] = true; }
+        else if (essays.length < 6) { essays.push(s); used[s.id] = true; }
+        if (main && essays.length >= 6) { break; }
+      }
+      html += '<section class="desk" aria-label="' + esc(sec.name) + '">' +
+        '<div class="desk-head"><h3>' + esc(sec.name) + '</h3><span class="dh-note">' + esc(sec.note) + "</span></div>";
+      if (main) {
+        html += sectionMainHtml(main);
+        if (essays.length) {
+          html += '<div class="desk-grid">' + essays.map(essayItemHtml).join("") + "</div>";
+        }
+      } else if (sec.emptyHtml) {
+        html += sec.emptyHtml;
+      }
+      html += "</section>";
+    });
+    front.innerHTML = html;
+  }
+
+  /* The publisher's gate (Trevor's order, Dec 16, 2026): each edition
+     is drafted the evening before and prints only on the publisher's
+     approval. When data/paper-edition.json is on file and holds story
+     records, the paper prints THAT edition — the edition's own date on
+     the edition line, marked Publisher-approved, the lead and every
+     section set from the edition's embedded records with the same
+     rendering as the record assembly. When no approved edition is on
+     file, the paper falls back to the record assembly below, exactly
+     as it has always run. */
+  var ED_KEYS = ["main", "global", "american", "business", "techscience", "history"];
+  function renderEdition(edition) {
+    var secs = edition.sections || {};
+    var mainSec = secs.main || {};
+    var lead = mainSec.main;
+    if (edDate) {
+      edDate.textContent = (edition.edition_date || "Daily Edition") + " · Publisher-approved edition";
+    }
+    var total = 0;
+    ED_KEYS.forEach(function (k) {
+      var sd = secs[k] || {};
+      if (sd.main) { total += 1; }
+      total += (sd.essays || []).length;
+    });
+    if (edCount) {
+      edCount.textContent = total + (total === 1 ? " story" : " stories") + " in this edition";
+    }
+    var html = leadHtml(lead);
+    var mainEssays = mainSec.essays || [];
+    var secondary = mainEssays.slice(0, 4);
+    if (secondary.length) {
+      html += '<div class="secondary">' + secondary.map(secItemHtml).join("") + "</div>";
+    }
+    SECTIONS.forEach(function (sec, idx) {
+      var sd = secs[ED_KEYS[idx]] || {};
+      html += '<section class="desk" aria-label="' + esc(sec.name) + '">' +
+        '<div class="desk-head"><h3>' + esc(sec.name) + '</h3><span class="dh-note">' + esc(sec.note) + "</span></div>";
+      if (ED_KEYS[idx] === "main") {
+        var rest = mainEssays.slice(4);
+        if (rest.length) {
+          html += '<div class="desk-grid">' + rest.map(essayItemHtml).join("") + "</div>";
+        }
+      } else if (sd.main) {
+        html += sectionMainHtml(sd.main);
+        var essays = sd.essays || [];
+        if (essays.length) {
+          html += '<div class="desk-grid">' + essays.map(essayItemHtml).join("") + "</div>";
+        }
+      } else if (sec.emptyHtml) {
+        html += sec.emptyHtml;
+      }
+      html += "</section>";
+    });
+    front.innerHTML = html;
+  }
+
+  function renderFromRecord() {
+    try {
+      var now = new Date();
+      var datePart = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", weekday: "long", month: "long", day: "numeric", year: "numeric" }).format(now);
+      if (edDate) { edDate.textContent = datePart + " · Daily Edition"; }
+    } catch (e) { /* the strip still reads Daily Edition */ }
+
+    fetch("data/news.json")
+      .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
+      .then(render)
+      .catch(function () {
+        front.innerHTML = '<p class="loading">The story file could not be loaded. The record so far: unitedworldearth.com was secured on December 11, 2026, and the Enchanted News Network has carried verified, positive news — labeled as news or opinion, with sources shown — ever since.</p>';
+      });
+  }
+
+  fetch("data/paper-edition.json")
+    .then(function (r) { if (!r.ok) { throw new Error("no edition on file"); } return r.json(); })
+    .then(function (edition) {
+      var secs = (edition && edition.sections) || {};
+      var mainSec = secs.main || {};
+      if (!mainSec.main || !mainSec.main.headline) { throw new Error("edition holds no story records"); }
+      renderEdition(edition);
+    })
+    .catch(renderFromRecord);
+})();
+</script>
+</body>
+</html>
