@@ -3,6 +3,64 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "id": "uwe-2026-12-20-1235-brazil-malaria-48-year-low",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-20",
+      "headline": "Brazil is closing the year with fewer malaria cases than at any time in forty-eight years, and the Amazon villages hardest hit are leading the fall.",
+      "dek": "Enchanted News Network: Brazil recorded about 95,600 malaria cases through December 8, 2026, putting the country on course to finish below 100,000 for the year, the lowest total since 1978, according to figures from Brazil's Ministry of Health presented in Brasilia on December 17 and 18 and reported by Agencia Brasil on December 19 (Brazil Minute, December 19, 2026).",
+      "body": [
+        "Our world desk leads this hour from Brazil, where a disease that has shadowed the Amazon for generations is retreating in plain, counted numbers. Health officials meeting in Brasilia this week reviewed the national record through early December and found about 95,600 cases so far this year. If the final weeks hold to that pace, the country will end 2026 below 100,000 cases for the first time in nearly half a century.",
+        "The comparison shows how steady the work has been. Last year Brazil recorded 118,037 cases caught inside its own territory, already the smallest count since 1978 at that point. This year's fall continues a run from 2023 through 2026 in which cases, hospital admissions and deaths have all moved down together. A single good season can be weather or chance. Four years in the same direction is a programme working.",
+        "The programme behind it is practical rather than glamorous. Officials credit wider use of rapid tests, faster diagnosis, health workers who go looking for cases in their communities, regular training, and wider access to tafenoquine, a single-dose medicine that can stop one common form of the parasite from returning after it hides in the liver. The same medicine is now available in a form made for children, which matters in villages where whole families live close to the rivers and forests where mosquitoes breed.",
+        "The most encouraging detail is who is benefiting most. Cases among Indigenous people fell by about a third between 2023 and 2026, and deaths in that group fell markedly as well, including in districts such as the Upper Rio Negro and the Yanomami health district that have long carried a heavy burden. Most Brazilian cases still occur in the Amazon states, among them Amazonas, Para, Acre, Rondonia and Roraima, so progress there is progress where it counts.",
+        "The officials presenting these figures did not pretend the work is finished. They named the pressures that remain: gold mining camps cut illegally near Indigenous lands, villages far from any clinic, families travelling for work, and a warming climate. The director of the ministry's communicable diseases department, Francisco Edilson, warned in effect that the guard cannot drop, a thought the Brazil Minute report rendered in six short words attributed to him. The national goal remains elimination by 2035, and the lesson for today is the one this record teaches so clearly: a disease falls when testing is quick, treatment is complete, and trusted workers keep showing up in the places that are hardest to reach."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/brazil-malaria-48-year-low.webp",
+      "sources": [
+        {
+          "name": "Brazil Minute - Malaria cases head for the lowest yearly total in 48 years, December 19, 2026, reporting Agencia Brasil and Brazil's Ministry of Health",
+          "url": "https://www.brazilminute.com/news/malaria-cases-head-for-the-lowest-yearly-total-in-48-years"
+        },
+        {
+          "name": "Outpost Times - Malaria in Brazil falls to its lowest level in 48 years, with elimination targeted for 2035, December 20, 2026",
+          "url": "https://outposttimes.com/en/brazil/brazil-malaria-lowest-cases-48-years-2026-elimination-2035/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+      "id": "uwe-2026-12-20-1235-us-teens-abstinence-record",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-20",
+      "headline": "Three out of four American eighth graders have never used alcohol, cannabis or nicotine at all, and that clean start is holding year after year.",
+      "dek": "Enchanted News Network: the 2026 Monitoring the Future survey, carried out by the University of Michigan for the National Institutes of Health, found lifetime abstinence from alcohol, cannabis and nicotine at 75 percent for eighth graders, 63 percent for tenth graders and 46 percent for twelfth graders, based on 21,368 students in 269 schools (National Institutes of Health, December 11, 2026).",
+      "body": [
+        "Our health desk turns home to the United States, where the best news about teenagers this year is something that did not happen, repeated millions of times. A national survey that has asked American students about substance use every year since 1975 reports that young people are continuing to say no at levels never recorded before, and that the low levels first seen in 2021 have not bounced back as normal school life returned.",
+        "The scale of the survey gives the finding weight. Researchers collected answers in the spring of 2026 from 21,368 students in 269 public and private schools across the country. When the survey counts abstinence from alcohol, cannabis and nicotine together, nine in ten eighth graders reported none of them in the previous month, along with more than eight in ten tenth graders and seven in ten twelfth graders. Counted over their whole lives so far, three quarters of eighth graders had never used any of the three.",
+        "Two movements inside the larger picture deserve notice. Alcohol use fell significantly among tenth graders, with one in five reporting any use in the previous year. Cannabis use fell significantly among twelfth graders, with about one in five reporting use in the previous year. Gambling for money among twelfth graders also fell significantly from the year before, as did regular internet sports betting in that group.",
+        "The survey is honest about a habit moving the other way. Daily use of energy drinks or shots has risen over five years in every grade, reaching roughly one in five students, and the research team says that rise is worth watching. That caveat belongs in the story, because protecting young people means noticing the next pressure early, not only celebrating the pressures that are easing.",
+        "The lesson for today is about the value of a clean start, protected early. The director of the National Institute on Drug Abuse, Nora Volkow, called the continued low levels encouraging in the institute's release, and the Michigan team leader, Richard Miech, made the longer point in his own summary: young people who avoid these substances during their formative years are far better placed to enter adult life free from addiction. Families, schools and communities cannot take credit for every private choice a teenager makes, but they can keep building the conditions, clear expectations, real activities and trusted adults, in which the healthy choice stays the easy choice."
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/us-teens-abstinence-record.webp",
+      "sources": [
+        {
+          "name": "National Institutes of Health - U.S. teens continue to abstain from drug use at historically high levels, annual survey finds, December 11, 2026",
+          "url": "https://www.nih.gov/news-and-media/news/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds"
+        },
+        {
+          "name": "University of Michigan, Institute for Social Research - Record high: More US teens than ever are saying no to drugs, 2026 Monitoring the Future release",
+          "url": "https://isr.umich.edu/news-events/news-releases/record-high-more-us-teens-than-ever-are-saying-no-to-drugs/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "id": "uwe-2026-12-20-1135-yemen-one-health-amr",
       "type": "NEWS",
       "category": "Health",
