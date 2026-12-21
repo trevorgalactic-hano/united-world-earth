@@ -432,7 +432,7 @@
   fetch("data/news.json")
     .then(function (r) { if (!r.ok) { throw new Error("news load failed"); } return r.json(); })
     .then(function (data) {
-      var stories = data.stories || [];
+      var stories = (data.stories || []).slice(0, 12); /* the storyboard carries the 12 newest headline stories only (Trevor, Dec 21, 2026) — the whole feed made the strip scroll forever */
       if (stories.length) { track.innerHTML = stories.map(card).join(""); }
     })
     .catch(function () { /* the static storyboard cards stay in place */ })
