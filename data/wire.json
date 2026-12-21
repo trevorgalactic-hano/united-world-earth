@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:36:09.174879+00:00",
+ "updated": "2026-12-21T12:36:12.795457+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -51,20 +51,20 @@
    "date": "2026-12-17T02:04:31+00:00"
   },
   {
-   "title": "Sicily approves €500 per month grants for young people who stay on the island",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-   "summary": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 per year to help cover rent or education Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to s",
-   "category": "World",
-   "date": "2026-12-21T10:39:38+00:00"
-  },
-  {
    "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
    "summary": "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how they see that ancient civilization’s relationship with the powerful city-state Teotihuacan. Looters seeme",
    "category": "Community",
    "date": "2026-12-15T14:30:33+00:00"
+  },
+  {
+   "title": "Sicily approves €500-a-month grants for young people who stay on the island",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+   "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the ",
+   "category": "World",
+   "date": "2026-12-21T10:39:38+00:00"
   },
   {
    "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
@@ -235,12 +235,12 @@
    "date": "2026-12-18T20:06:26+00:00"
   },
   {
-   "title": "Professional & disciplined England is just what was needed - Agnew",
+   "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
    "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
-   "summary": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
    "category": "World",
-   "date": "2026-12-21T06:23:45+00:00"
+   "date": "2026-12-21T12:00:06+00:00"
   },
   {
    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -265,6 +265,14 @@
    "summary": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands",
    "category": "World",
    "date": "2026-12-18T13:00:00+00:00"
+  },
+  {
+   "title": "Smithsonian Scholars Recommend Their Favorite Books of 2026",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-scholars-recommend-their-favorite-books-of-2026-180990090/",
+   "summary": "Staff picks include the chronicles of a Disney Imagineer, a groundbreaking conservationist and a historian-activist",
+   "category": "Environment",
+   "date": "2026-12-21T12:00:00+00:00"
   },
   {
    "title": "Lack of economic hope in UK puts democracy at risk, study finds",
@@ -307,20 +315,12 @@
    "date": "2026-12-11T08:00:28+00:00"
   },
   {
-   "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-   "source": "NPR News",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-   "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
-   "category": "Health",
-   "date": "2026-12-21T10:00:00+00:00"
-  },
-  {
-   "title": "What We’re Reading: Fog to the Rescue",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
-   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
-   "category": "World",
-   "date": "2026-12-16T14:47:20+00:00"
+   "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+   "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, ",
+   "category": "Environment",
+   "date": "2026-12-21T12:00:00+00:00"
   }
  ]
 }
