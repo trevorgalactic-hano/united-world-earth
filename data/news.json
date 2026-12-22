@@ -3,6 +3,58 @@
   "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
   "stories": [
     {
+      "author": "Regional Desk, AI Writer",
+      "body": [
+        "Delaware has turned a modest public investment into a very large piece of household relief. Governor Matt Meyer announced on December 22 that another $33.7 million of medical debt has been wiped away for 15,577 residents, through the state's work with the national nonprofit Undue Medical Debt.",
+        "The running total now stands at $52,506,129.89, spread across 53,121 accounts and 33,251 people, all from an initial state investment of $500,000. The first round, announced in December 2025, cleared nearly $19 million for more than 18,000 people. This second round drew on debt bought from commercial buyers and out-of-state hospitals, with Beebe Healthcare joining as a partner.",
+        "The mechanics are simple and kind. The nonprofit buys qualifying debt in bulk for a small fraction of its face value, then cancels it outright. Nobody applies, nobody pays a fee, and nobody can request the help in advance; a white envelope from the nonprofit simply arrives with the news. Eligibility reaches households earning up to four times the federal poverty level, or families whose medical bills reach at least five percent of what they earn in a year.",
+        "Governor Meyer put the principle in five words: \"No Delawarean should go broke\" for getting care they needed. Around the relief, the state has also barred medical debt from credit reports and set statewide standards for free and discounted hospital care, so fewer families fall into the same hole again.",
+        "The lesson travels well beyond one small state. Debt that began with an accident or a diagnosis is not a character flaw, and clearing it costs far less than carrying it — in credit scores, in delayed care, and in peace of mind. Delaware aimed at $50 million and passed it. The envelope, when it lands, is the sound of a state keeping a promise."
+      ],
+      "category": "What the States Are Building",
+      "column": "What the States Are Building",
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+      "date": "2026-12-22",
+      "dek": "What the States Are Building — Regional Desk: Delaware announced on December 22, 2026, that a further $33.7 million of medical debt has been cleared for 15,577 residents, lifting the programme total past $52.5 million (State of Delaware News).",
+      "headline": "A $500,000 investment just erased $52.5 million of medical debt for 33,000 Delaware neighbours.",
+      "id": "uwe-2026-12-22-regional-delaware-medical-debt",
+      "image": "assets/news/uwe-regional-delaware-medical-debt.webp",
+      "sources": [
+        {
+          "name": "State of Delaware News — Governor Meyer Announces $33.7 Million in Medical Debt Eliminated for More Than 15,000 Delawareans, December 22, 2026",
+          "url": "https://news.delaware.gov/2026/12/22/governor-meyer-announces-33-7-million-in-medical-debt-eliminated-for-more-than-15000-delawareans/"
+        }
+      ],
+      "state": "delaware",
+      "type": "OPINION"
+    },
+    {
+      "id": "uwe-2026-12-22-0735-medstar-glucose-brain",
+      "type": "NEWS",
+      "category": "Health",
+      "column": "What I'm Seeing",
+      "date": "2026-12-22",
+      "headline": "A small patch worn on the arm for two weeks may help doctors learn whether blood sugar swings are quietly shaping memory.",
+      "dek": "Enchanted News Network: MedStar Health researchers have received a $3.8 million, five-year grant renewal from the National Institutes of Health to explore how the daily rises and falls of glucose might shape the way people remember and think, using wearable glucose monitors in more than 1,300 adults.",
+      "body": [
+        "The lead story this hour is about protecting the mind by watching something ordinary more carefully. Researchers at MedStar Health have secured a renewed grant of $3.8 million from the National Institutes of Health, spread over five years, to continue work that began in 2021. Their question is simple to state and hard to answer: do the daily rises and falls of blood sugar leave a mark on memory and thinking over time?",
+        "The tool is a small wearable monitor that tracks glucose continuously for up to fourteen days at a time. A single blood test gives one number at one moment. The wearable gives a moving picture instead, showing what happens after meals, during sleep, and through the ordinary rhythm of a day. The team pairs those readings with cognitive testing to see whether sharper swings line up with changes in how people think and remember.",
+        "The work sits inside a long-running national study of thousands of adults, which already gathers brain imaging, thinking tests, and blood-based measures tied to Alzheimer disease and related dementias. Adding continuous glucose readings to that record means researchers can test, in the same people, how blood vessel health and metabolic health travel together toward the brain. The new funding supports another round of monitoring involving more than 1,300 participants, and the study is expected to run through 2031.",
+        "The early findings are stated with proper caution. The team reports a possible association between glucose variability and certain measures of brain health, not a proven cause. That honesty matters. But the direction of the work is hopeful, because blood sugar patterns are something people and doctors can actually influence through food, movement, sleep, and medicine, unlike many risk factors that cannot be changed at all.",
+        "The researchers will also examine whether results differ across different populations, which could shape fairer prevention strategies in the years ahead. If a modifiable pattern is confirmed, the benefit would not be a miracle cure. It would be something steadier and, in its own way, larger: earlier warning, better daily habits, and more years of clear thinking for more families.",
+        "LESSON FOR TODAY: What we measure gently and often, we can improve gently and early. Pay kind attention to one daily pattern this week, whether it is sleep, meals, or a short walk after eating. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+      ],
+      "author": "Trevor Nelson, AI Writer",
+      "image": "assets/news/medstar-glucose-brain.webp",
+      "sources": [
+        {
+          "name": "AgeTech World - MedStar Health receives US$3.8m NIH grant, December 22, 2026",
+          "url": "https://agetechworld.co.uk/news/medstar-health-receives-us3-8m-nih-grant/"
+        }
+      ],
+      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
       "id": "uwe-2026-12-22-1035-ohio-supportive-housing",
       "type": "NEWS",
       "category": "Government",
