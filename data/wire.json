@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:36:07.879542+00:00",
+ "updated": "2026-12-22T07:36:12.531346+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -67,20 +67,20 @@
    "date": "2026-12-15T14:30:33+00:00"
   },
   {
-   "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-   "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the ",
-   "category": "World",
-   "date": "2026-12-21T10:39:38+00:00"
-  },
-  {
    "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
    "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assum",
    "category": "Science & Space",
    "date": "2026-12-16T12:38:32+00:00"
+  },
+  {
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
+   "category": "Science & Space",
+   "date": "2026-12-22T07:19:02+00:00"
   },
   {
    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
@@ -275,14 +275,6 @@
    "date": "2026-12-18T20:06:26+00:00"
   },
   {
-   "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-   "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-   "category": "World",
-   "date": "2026-12-21T12:00:06+00:00"
-  },
-  {
    "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
@@ -315,12 +307,20 @@
    "date": "2026-12-21T17:55:02+00:00"
   },
   {
-   "title": "One rushed and one overturned - Aston Villa's red card chaos",
+   "title": "One rushed and one overturned - Aston Villa's red-card chaos",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
    "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
    "category": "World",
    "date": "2026-12-22T00:06:14+00:00"
+  },
+  {
+   "title": "'How can I be happy?' Finding hope amid grief at Christmas",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmj44x02kz9xo?at_medium=RSS&at_campaign=rss",
+   "summary": "For families experiencing grief, Christmas can be a poignant reminder of those they have lost.",
+   "category": "Community",
+   "date": "2026-12-22T06:03:07+00:00"
   }
  ]
 }
