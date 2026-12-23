@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:36:14.061128+00:00",
+ "updated": "2026-12-23T04:36:13.852005+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -27,12 +27,28 @@
    "date": "2026-12-12T16:00:46+00:00"
   },
   {
+   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against imme",
+   "category": "Arts & Culture",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
    "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
    "summary": "The tombs discovered in Saqqara belong to one of the 19th-Dynasty pharaoh's wives and his son, prince Khaemwaset, who is considered to be the world's first Egyptologist for his work restoring older royal monuments",
    "category": "Arts & Culture",
    "date": "2026-12-22T20:55:36+00:00"
+  },
+  {
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+   "category": "Health",
+   "date": "2026-12-18T12:00:00+00:00"
   },
   {
    "title": "NC Teacher Wins $309k in Historic 7-Night Win Streak on Wheel of Fortune–And Viewer at Home is Set to Win the Same",
@@ -203,14 +219,6 @@
    "date": "2026-12-17T05:57:12+00:00"
   },
   {
-   "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-   "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-   "category": "Arts & Culture",
-   "date": "2026-12-22T01:03:42+00:00"
-  },
-  {
    "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
@@ -241,6 +249,14 @@
    "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been is",
    "category": "Community",
    "date": "2026-12-22T15:19:34+00:00"
+  },
+  {
+   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.",
+   "category": "Health",
+   "date": "2026-12-23T02:01:15+00:00"
   },
   {
    "title": "Storm Diane batters Spain with 20-metre waves",
@@ -305,22 +321,6 @@
    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
    "category": "World",
    "date": "2026-12-22T22:59:36+00:00"
-  },
-  {
-   "title": "How Himalayan Homes Stay Toasty Without Heaters",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-   "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce. But what if a house",
-   "category": "World",
-   "date": "2026-12-11T08:00:28+00:00"
-  },
-  {
-   "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
-   "category": "World",
-   "date": "2026-12-23T02:59:01+00:00"
   }
  ]
 }
