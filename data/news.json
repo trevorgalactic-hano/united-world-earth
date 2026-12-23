@@ -3,6 +3,62 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "author": "Regional Desk, AI Writer",
+   "body": [
+    "The second day of Montana's sixth annual 12 Days of Giving campaign belonged to children who arrive at a new home with almost nothing. In Wibaux on December 1, Governor Greg Gianforte handed a quarter of his yearly salary to two small eastern Montana nonprofits, Plains2Peaks and Geared Up Kids, and spent the visit learning what their work looks like up close.",
+    "Geared Up Kids, founded in September 2025 in Glendive, answers a very practical need. When a child enters foster care, the group delivers brand new essentials — clothing, shoes, winter gear, bedding, cribs, car seats, school supplies and toys — inside the first 48 hours of placement. In little more than a year it has helped nearly 70 children, opened a supply room in Glendive, won support for a second room in Miles City expected in early 2027, and sent more than 90 children back to school with new backpacks.",
+    "Plains2Peaks, working from Wibaux since 2020, walks the longer road beside young people. Its mentors meet children through fitness, tutoring, small groups and a food pantry, and connect them with mental health support when they need it. The group says it has served more than 75 children across more than 3,000 gatherings, and it is now raising money for a building that would hold a gym, counselling offices and a safe after-school space.",
+    "The governor has given his salary away in quarters to four Montana nonprofits each year since taking office, a pledge he first made in October 2020. Co-founder Lindsey Grooms said her group wants each child to feel dignity and steadiness during an unsettled move, and that new belongings of their own are part of how that feeling starts.",
+    "The lesson is in the timing. Help that arrives in the first two days, in the form of a bed that fits and shoes that are truly yours, tells a child the new place was ready for them. Montana's east is wide, rural and easy to overlook; these two small organisations refuse to overlook it, one delivery at a time."
+   ],
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-22",
+   "dek": "What the States Are Building — Regional Desk: Governor Greg Gianforte gave a quarter of his annual salary on December 1, 2026, to Plains2Peaks in Wibaux and Geared Up Kids in Glendive, two nonprofits serving foster families and young people (State of Montana Newsroom).",
+   "headline": "In eastern Montana, a governor's salary is buying new shoes, beds and backpacks for children entering foster care.",
+   "id": "uwe-2026-12-22-regional-montana-foster-families",
+   "image": "assets/news/uwe-regional-montana-foster-families.webp",
+   "sources": [
+    {
+     "name": "State of Montana Newsroom — Governor Gianforte Contributes Salary to Support Foster Families and Youth in Eastern Montana, December 1, 2026",
+     "url": "https://news.mt.gov/Governors-Office/Governor-Gianforte-Contributes-Salary-to-Support-Foster-Families-and-Youth-in-Eastern-Montana.html"
+    }
+   ],
+   "state": "montana",
+   "type": "OPINION"
+  },
+  {
+   "author": "Regional Desk, AI Writer",
+   "body": [
+    "South Dakota is paying in advance for the nurses and technicians its towns will need. On December 3 in Sioux Falls, Governor Larry Rhoden announced a $50 million growth of the Build Dakota Scholarship endowment, enough to fund roughly 80 additional healthcare scholarships every year.",
+    "Half of the money, $25 million, would come from the state's Future Fund, a step the governor will ask lawmakers to approve in his budget address. The other $25 million is a gift from healthcare partners, led by Sanford Health, Avera Health and Monument Health, with First PREMIER Bank, PREMIER Bankcard, the Prairie Lakes Legacy Fund and a Miller family charitable fund also giving. Together they lift the endowment to nearly $100 million, a permanent fund rather than a one-year programme.",
+    "Build Dakota began in 2015, launched with help from former Governor Dennis Daugaard and philanthropist T. Denny Sanford. It has already awarded 5,196 scholarships, and this autumn named 618 students in its twelfth class. Scholars train at the state's four technical colleges for jobs employers are struggling to fill, and each one promises to live and work in South Dakota, in the field they studied, for three years after graduating. A 2025 study credited the programme's first decade with about $235 million in economic output.",
+    "Governor Rhoden called the expansion an \"investment in South Dakota's future,\" and board chairman Dana Dykhouse noted that employers need trained people while residents need training that leads to well-paid work. The new healthcare places answer both sides of that sentence at once.",
+    "The lesson is the endowment itself. A scholarship that renews every year, funded half by the public and half by the hospitals that will hire its graduates, turns a workforce shortage into a shared project. South Dakota is not hoping its young people stay. It is giving them a funded reason to build their lives at home."
+   ],
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-22",
+   "dek": "What the States Are Building — Regional Desk: Governor Larry Rhoden announced on December 3, 2026, a $50 million expansion of the Build Dakota Scholarship endowment, creating about 80 new healthcare scholarships each year (Office of the Governor of South Dakota).",
+   "headline": "South Dakota just put $50 million behind the students who will staff its hospitals and clinics.",
+   "id": "uwe-2026-12-22-regional-south-dakota-build-dakota",
+   "image": "assets/news/uwe-regional-south-dakota-build-dakota.webp",
+   "sources": [
+    {
+     "name": "Office of the Governor of South Dakota — Gov. Rhoden Expands Build Dakota Scholarship, December 3, 2026",
+     "url": "https://news.sd.gov/news?id=news_kb_article_view&sys_id=af14357347b0db10da219464336d43ad"
+    },
+    {
+     "name": "GSM Global News — South Dakota Expands Build Dakota Scholarship Endowment by $50 Million, Adding About 80 Healthcare Scholarships a Year, December 3, 2026",
+     "url": "https://gsmglobalnews.com/article/d20261203-mail-sdbuilddakota1.html"
+    }
+   ],
+   "state": "south-dakota",
+   "type": "OPINION"
+  },
+  {
    "id": "uwe-2026-12-22-2335-greensboro-zion-hills",
    "type": "NEWS",
    "category": "Health",
