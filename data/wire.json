@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:36:12.126550+00:00",
+ "updated": "2026-12-23T19:36:19.028058+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -283,6 +283,14 @@
    "date": "2026-12-21T22:01:00+00:00"
   },
   {
+   "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
+   "summary": "Storm spanning more than 1,000 miles expected to gather strength just as people are traveling for the holidays National weather forecasters predict that a winter storm spanning more than 1,000 miles across the US will gather strength Wednes",
+   "category": "World",
+   "date": "2026-12-23T19:13:29+00:00"
+  },
+  {
    "title": "Storm Diane batters Spain with 20-metre waves",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
@@ -313,14 +321,6 @@
    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
    "category": "Health",
    "date": "2026-12-23T11:41:34+00:00"
-  },
-  {
-   "title": "The Traveling Museum of Palestinian Nature",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-   "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer",
-   "category": "Environment",
-   "date": "2026-12-18T08:00:27+00:00"
   }
  ]
 }
