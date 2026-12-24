@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:36:08.442033+00:00",
+ "updated": "2026-12-24T03:36:10.964614+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -19,22 +19,6 @@
    "date": "2026-12-23T12:30:38+00:00"
   },
   {
-   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against imme",
-   "category": "Arts & Culture",
-   "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-   "category": "Health",
-   "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
    "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
@@ -49,14 +33,6 @@
    "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assum",
    "category": "Science & Space",
    "date": "2026-12-16T12:38:32+00:00"
-  },
-  {
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-   "category": "Health",
-   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
@@ -299,14 +275,6 @@
    "date": "2026-12-23T21:57:25+00:00"
   },
   {
-   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-   "category": "World",
-   "date": "2026-12-21T12:00:00+00:00"
-  },
-  {
    "title": "How Himalayan Homes Stay Toasty Without Heaters",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
@@ -321,6 +289,30 @@
    "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
    "category": "Community",
    "date": "2026-12-23T12:48:59+00:00"
+  },
+  {
+   "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+   "summary": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
+   "category": "World",
+   "date": "2026-12-23T13:20:00+00:00"
+  },
+  {
+   "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
+   "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+   "category": "Arts & Culture",
+   "date": "2026-12-23T00:52:55+00:00"
+  },
+  {
+   "title": "What We’re Reading: Fog to the Rescue",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
+   "category": "World",
+   "date": "2026-12-16T14:47:20+00:00"
   }
  ]
 }
