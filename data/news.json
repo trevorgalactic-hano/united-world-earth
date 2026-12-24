@@ -3,6 +3,60 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-23-1235-curiosity-longest-mars",
+   "type": "NEWS",
+   "category": "Science",
+   "column": "What I'm Seeing",
+   "date": "2026-12-23",
+   "headline": "A rover built to last a season has now worked on Mars longer than any machine before it.",
+   "dek": "Enchanted News Network: NASA reported today that Curiosity has operated for 5,112 Martian days in Gale Crater, one day beyond the record set by Opportunity.",
+   "body": [
+    "Endurance is its own kind of discovery. NASA announced today, December 23, that its Curiosity rover has become the longest-working mission ever to operate on the surface of Mars. Since it landed in Gale Crater in 2012, the rover has completed 5,112 Martian days, called sols, each lasting twenty-four hours and thirty-nine minutes. That total passes by a single day the mark held until now by its fellow rover, Opportunity.",
+    "The milestone arrived with a portrait. On December 11 and again on December 17, Curiosity photographed itself in a valley the team calls Valle Grande, with a butte named Cordillera rising behind it. The first sitting required fifty-seven separate images, each one needing the rover to move its seven-foot robotic arm, and engineers on Earth stitched the frames together. A second camera filled in the scenery above. Nearby, the rover had lately drilled into rock where scientists spotted small flakes, about the size of rice grains, left by sediment that crystallized long ago.",
+    "The road behind the portrait is a climb. Two years after landing, Curiosity began working its way up the foothills of Mount Sharp, which stands about three miles above the crater floor, and this August its ascent passed one kilometre of height. Care has kept it going. Because the arm depends on brakes that wear with use, the team at the Jet Propulsion Laboratory has saved arm movements mainly for science in recent years, which is why five years had passed since the previous self-portrait. Joseph Carsten, who planned the arm motions for the first such portrait in 2012, adapted his method this time so the celebration would cost the brakes no more than an ordinary day of work.",
+    "What I am seeing is a lesson in stewardship written across another world. American engineers, scientists, and camera builders at Caltech's Jet Propulsion Laboratory and Malin Space Science Systems have tended one machine patiently for fourteen years, asking a little of it each day and never more than it could give. The reward is knowledge no single season could have gathered, and a reminder that careful hands extend the life of everything entrusted to them.",
+    "LESSON FOR TODAY: Lasting work is rarely loud. Tend what you have been given, spend its strength wisely, and the years themselves will become part of the achievement. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/mars-meteorite-microbes-iss.webp",
+   "sources": [
+    {
+     "name": "NASA — NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission, December 23, 2026",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    }
+   ],
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+  },
+  {
+   "author": "Regional Desk, AI Writer",
+   "body": [
+    "On the Massachusetts coast, a good roof is more than shelter. It is the difference between a family staying insured and a family facing the next storm alone. On December 21, 2026, the Healey-Driscoll Administration announced that the Massachusetts FAIR Plan has committed $5 million to a pilot grant program for stronger, more resilient roofs.",
+    "The pilot is scheduled to launch in fall 2027 for eligible policyholders in 78 coastal cities and towns, from Boston and Quincy to Barnstable, Nantucket, and Provincetown. Supported work must meet the FORTIFIED Roof standard developed by the Insurance Institute for Business and Home Safety, which uses researched building practices and independent verification that the work was installed correctly.",
+    "Governor Maura Healey noted how hard affordable coverage has become on Cape Cod, the Islands, and other coastal communities, and said the investment can reduce storm damage while opening more insurance choices. The FAIR Plan, created by the legislature in 1968, is industry supported rather than taxpayer funded, and it serves homeowners who cannot find coverage in the regular market. Eligibility rules and application details will be published before the launch.",
+    "This is prevention with a hammer and a plan: fix the roof before the wind tests it, protect the family inside, and keep homeownership within reach. Massachusetts is building resilience one shingle at a time."
+   ],
+   "category": "What the States Are Building",
+   "column": "What the States Are Building",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-23",
+   "dek": "What the States Are Building — Regional Desk: Massachusetts announced on December 21, 2026, a $5 million pilot, launching in fall 2027, to help eligible coastal homeowners in 78 communities install roofs built to a national severe-weather standard (Healey-Driscoll Administration).",
+   "headline": "Stronger roofs on the coast: Massachusetts commits $5 million so coastal families can weather the storm.",
+   "id": "uwe-2026-12-23-regional-massachusetts-roofs",
+   "image": "assets/news/uwe-regional-massachusetts-roofs.webp",
+   "sources": [
+    {
+     "name": "Healey-Driscoll Administration — pilot program announcement, December 21, 2026, via MassInsider",
+     "url": "https://massinsider.net/press-releases/45343"
+    },
+    {
+     "name": "Insurance Journal — Massachusetts FAIR Plan to Offer Grants for FORTIFIED Roofs, December 23, 2026",
+     "url": "https://www.insurancejournal.com/news/east/2026/12/23/896936.htm"
+    }
+   ],
+   "state": "massachusetts",
+   "type": "OPINION"
+  },
+  {
    "id": "uwe-2026-12-23-1435-maasai-olympics",
    "type": "NEWS",
    "category": "World",
