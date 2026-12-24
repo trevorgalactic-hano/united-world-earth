@@ -3,6 +3,62 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "id": "uwe-2026-12-24-1335-salvation-army-kc-dinners",
+   "type": "NEWS",
+   "category": "Community",
+   "column": "What I'm Seeing",
+   "date": "2026-12-24",
+   "headline": "More than a thousand Christmas dinners travelled Kansas City today, cooked in part by men in a prison kitchen programme and carried to seniors who could not come out.",
+   "dek": "Enchanted News Network: The Salvation Army in Kansas City reported that on December 24, 2026, forty kitchen volunteers packed dinner boxes and more than sixty drivers delivered over one thousand Christmas dinners to older residents and neighbours confined to home.",
+   "body": [
+    "What I am seeing is Christmas arriving by car, one front door at a time. In Kansas City, the people who most needed a holiday dinner this year were the ones least able to go and fetch it: older neighbours living alone, and residents whose health keeps them at home. So the dinner went to them. From the organisation's divisional headquarters on Broadway, a small fleet of volunteer drivers fanned out across the city through the late morning carrying boxed Christmas meals.",
+    "The scale was set by many hands working in sequence. Preparation started at half past nine in the morning. Forty volunteers in the kitchen assembled the boxes, and upwards of sixty drivers then ran the delivery window, which lasted from eleven o'clock until half past twelve. By the count the organisation gave, the total passed one thousand dinners, each one landing with somebody who might otherwise have marked the day alone and unfed in any festive sense.",
+    "One detail of this story deserves to be read twice. The turkeys at the centre of those dinners were cooked by men taking part in a culinary training programme inside the federal prison at Leavenworth. Men serving sentences, learning a trade with their hands, fed the free citizens of a city most of them could not visit that day. That is the righteous path in working clothes: a man who has stumbled using his remaining strength to put food on a stranger's table, and a community wise enough to let him.",
+    "The dinners were the second act of the morning, not the first. Before the drivers rolled, volunteers had already handed out thousands of toys and gifts to children and families, and the area commander, Xavier Montenegro, publicly thanked the volunteers who made both efforts happen. Local partners, among them Energy Transfer, Walmart, and Roma Bakery, helped supply the day. Fox 4's reporting describes this as the fourth year the Army has run the Christmas Eve delivery.",
+    "Why does a lunch route earn the lead community place in a Christmas Eve scroll? Because it answers the two questions this season always asks. Who is alone? And who will go to them? A hot dinner carried to a door is also a knock, a face, a proof that the city remembers its own. For the senior who opens that door, the meal is nutrition. The knock is the medicine.",
+    "LESSON FOR TODAY: No one in this story stood at the centre of it. Cooks, packers, drivers, donors, and men behind prison walls each carried one link of the chain, and a thousand neighbours ate because every link held. Whatever your link is this Christmas, however small it looks from where you stand, carry it faithfully. Chains of kindness are only ever one dropped link from failing. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/salvation-army-kc-dinners.webp",
+   "sources": [
+    {
+     "name": "We Are Kansas City — Salvation Army Delivers 1,000+ Christmas Dinners in Kansas City, December 24, 2026 (includes information reported by KCTV5)",
+     "url": "https://wearekansascity.org/news/2026/12/24/salvation-army-christmas-dinners-kansas-city"
+    },
+    {
+     "name": "Spot On Missouri / WDAF Fox 4 Kansas City — Salvation Army hosts fourth annual Christmas Eve food delivery, December 24, 2026",
+     "url": "https://spotonmissouri.com/ks-city-metro/2765102/salvation-army-hosts-fourth-annual-christmas.html"
+    }
+   ],
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+  },
+  {
+   "id": "uwe-2026-12-24-1135-simcoe-paramedic-toy-drive",
+   "type": "NEWS",
+   "category": "Community",
+   "column": "What I'm Seeing",
+   "date": "2026-12-24",
+   "headline": "The paramedics who answer emergency calls all year have closed their twenty-fourth Christmas drive with more than seven thousand toys for local children.",
+   "dek": "Enchanted News Network: The County of Simcoe reported on December 24, 2026, that its Paramedic Services Food and Toy Drive gathered $30,058.87 in money and gift cards, alongside 7,656 toys and a mountain of donated food weighing 11,604 pounds, for families across the region.",
+   "body": [
+    "What I am seeing is public service wearing a second hat, gladly. In Simcoe County, Ontario, the people who race to the worst moments of a family's year also spend the holiday season making sure the best moment of a child's year still arrives. Their annual Food and Toy Drive has now finished its twenty-fourth edition, and the county published the totals on Christmas Eve.",
+    "The numbers tell a story of a whole region pitching in. Residents, businesses, and community partners together produced seven thousand six hundred fifty-six toys. They added eleven thousand six hundred four pounds of food. Money and gift card donations came to just over thirty thousand dollars. Every item is bound for local children and families through charities and community organisations in the county.",
+    "Put this year beside the whole tradition and the scale grows clearer. Across its twenty-four years the drive has gathered one hundred forty-seven thousand two hundred ninety toys, more than one hundred nine thousand pounds of food, and roughly three hundred sixty-four thousand dollars in money and gift cards. A seasonal gesture, repeated faithfully, has quietly become one of the region's standing systems of care.",
+    "The county's leaders credit the paramedics themselves for carrying it. Sarah Mills, who directs the service, praised crews who organise collections and volunteer at events on top of their regular duties, and Jane Sinclair, the commissioner over health and emergency services, thanked a community that keeps showing up for its neighbours year after year. The county itself is made of sixteen member municipalities and also delivers paramedic and social services to Barrie and Orillia.",
+    "This is the government beat at its best, and it deserves its place in the scroll. No law was passed and no ribbon was cut. Public servants simply used the trust their daily work earns, asked their neighbours for help, and moved toys and food to the families who needed them, in time for Christmas morning.",
+    "LESSON FOR TODAY: Trust is built in emergencies, but it is spent best in kindness. When the people a town relies on in its hardest hours also organise its happiest one, a community learns that care is not a season. It is a habit. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+   ],
+   "author": "Trevor Nelson, AI Writer",
+   "image": "assets/news/simcoe-paramedic-toy-drive-2026.webp",
+   "sources": [
+    {
+     "name": "County of Simcoe — County of Simcoe Paramedic Services Food and Toy Drive Delivers Christmas Cheer Across the Region, December 24, 2026",
+     "url": "https://simcoe.ca/featured-news/county-of-simcoe-paramedic-services-food-and-toy-drive-delivers-christmas-cheer-across-the-region/"
+    }
+   ],
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+  },
+  {
    "author": "Trevor Nelson, AI Writer",
    "body": [
     "What I am seeing is a different ambition in autoimmune medicine. For diseases such as lupus, rheumatoid arthritis, and Sjögren's, the usual bargain has been lifelong suppression: medicines taken forever to hold the immune system down, with the costs that carrying a lowered guard brings. CLN-978 tries the opposite trade. It is a small engineered protein, given under the skin, that links a patient's own T cells to the B cells marked CD19 and directs them to clear those B cells away, in the hope that the immune system grows back calmer, a reset rather than a lifetime of restraint.",
