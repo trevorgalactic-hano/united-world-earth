@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:36:12.426468+00:00",
+ "updated": "2026-12-24T15:36:12.752977+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -19,22 +19,6 @@
    "date": "2026-12-23T12:30:38+00:00"
   },
   {
-   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against imme",
-   "category": "Arts & Culture",
-   "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-   "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-   "category": "Health",
-   "date": "2026-12-18T12:00:00+00:00"
-  },
-  {
    "title": "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
@@ -43,20 +27,20 @@
    "date": "2026-12-15T14:30:33+00:00"
   },
   {
+   "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, ",
+   "category": "World",
+   "date": "2026-12-24T15:00:26+00:00"
+  },
+  {
    "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
    "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assum",
    "category": "Science & Space",
    "date": "2026-12-16T12:38:32+00:00"
-  },
-  {
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-   "category": "Health",
-   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
@@ -155,14 +139,6 @@
    "date": "2026-12-18T11:30:12+00:00"
   },
   {
-   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-   "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cranberry Township, Penn",
-   "category": "Arts & Culture",
-   "date": "2026-12-22T16:30:48+00:00"
-  },
-  {
    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
@@ -243,6 +219,14 @@
    "date": "2026-12-20T01:45:32+00:00"
   },
   {
+   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+   "summary": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawful The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules designed to ensure ",
+   "category": "Health",
+   "date": "2026-12-24T14:00:26+00:00"
+  },
+  {
    "title": "Medal thieves are scum of the earth, MP Carns says",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
@@ -291,14 +275,6 @@
    "date": "2026-12-24T11:45:47+00:00"
   },
   {
-   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-   "category": "World",
-   "date": "2026-12-21T12:00:00+00:00"
-  },
-  {
    "title": "How Himalayan Homes Stay Toasty Without Heaters",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
@@ -321,6 +297,30 @@
    "summary": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
    "category": "World",
    "date": "2026-12-23T13:20:00+00:00"
+  },
+  {
+   "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+   "summary": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals Business live – latest updates Pa",
+   "category": "World",
+   "date": "2026-12-24T13:33:50+00:00"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "category": "Arts & Culture",
+   "date": "2026-12-24T12:32:00+00:00"
+  },
+  {
+   "title": "What We’re Reading: Fog to the Rescue",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
+   "category": "World",
+   "date": "2026-12-16T14:47:20+00:00"
   }
  ]
 }
