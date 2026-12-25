@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:36:06.688314+00:00",
+ "updated": "2026-12-25T12:36:11.625871+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -139,14 +139,6 @@
    "date": "2026-12-18T11:30:12+00:00"
   },
   {
-   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-   "category": "World",
-   "date": "2026-12-24T23:02:45+00:00"
-  },
-  {
    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
@@ -259,6 +251,14 @@
    "date": "2026-12-25T09:47:36+00:00"
   },
   {
+   "title": "Woman recalls how she became an organ donor for a child",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+   "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+   "category": "World",
+   "date": "2026-12-25T09:46:32+00:00"
+  },
+  {
    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
@@ -281,14 +281,6 @@
    "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer",
    "category": "Environment",
    "date": "2026-12-18T08:00:27+00:00"
-  },
-  {
-   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-   "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth",
-   "category": "Science & Space",
-   "date": "2026-12-24T11:45:47+00:00"
   },
   {
    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
@@ -320,7 +312,15 @@
    "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
    "category": "Health",
-   "date": "2026-12-25T11:27:05+00:00"
+   "date": "2026-12-25T12:34:28+00:00"
+  },
+  {
+   "title": "Hundreds brave wintery waters for Christmas Day dips",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss",
+   "summary": "Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.",
+   "category": "World",
+   "date": "2026-12-25T12:21:04+00:00"
   }
  ]
 }
