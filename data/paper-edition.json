@@ -1,84 +1,438 @@
 {
+ "edition_date": "Friday, December 25, 2026",
+ "status": "APPROVED",
+ "approved": true,
+ "assembled_at": "2026-12-24T20:51:05.904936-06:00",
  "sections": {
   "main": {
    "main": {
-    "id": "uwe-2026-12-23-1735-pulmonary-hypertension-switch",
+    "id": "uwe-2026-12-24-1935-berlin-zander-dinner",
     "type": "NEWS",
-    "category": "Health",
+    "category": "World",
     "column": "What I'm Seeing",
-    "date": "2026-12-23",
-    "headline": "London scientists found a hidden switch that narrows lung arteries, and an old medicine may turn it back.",
-    "dek": "Enchanted News Network: A Queen Mary University of London team reported today that a protein switch drives excess cell growth in pulmonary hypertension, and a hepatitis B drug blocked it in animal studies.",
+    "date": "2026-12-24",
+    "headline": "For the thirty-second Christmas in a row, a Berlin singer opened a grand hotel to twenty-five hundred neighbours who have no home of their own, and the city's leaders put on aprons and carried their dinner to the table.",
+    "dek": "Enchanted News Network: German singer and actor Frank Zander, aged eighty-four, hosted his annual Christmas celebration for homeless and vulnerable people at the Estrel hotel in Berlin-Neukolln this week, with about two thousand five hundred guests, roast goose on the plates, and help that went well beyond a meal.",
     "body": [
-     "The most important positive story of this hour comes from London, and it begins with a switch nobody knew was there. A research team led by Queen Mary University of London reported on December 23, in the journal Science Translational Medicine, that it has traced a previously unrecognised mechanism behind pulmonary hypertension. In that condition, cells lining the lung's blood vessels multiply beyond their proper measure. The vessels narrow, and the heart must labour harder to push blood through them.",
-     "The switch sits inside a protein called KCTD12, which helps govern how vessel cells grow. In people with idiopathic pulmonary arterial hypertension, the form whose origin is unknown, that switch is altered. The team showed how a change in the protein's chemical state lets it work with CDK1, a central controller of cell division, and that partnership encourages the excessive growth that thickens and narrows the vessels.",
-     "Then comes the hopeful turn. The researchers identified adefovir dipivoxil, a medicine first approved against hepatitis B, as a compound that interrupts the partnership between the two proteins. In animal models, it both prevented the disease from developing and reversed it once present. The work was funded by the British Heart Foundation. An existing, already understood medicine is a very different starting point from a molecule nobody has ever given to a patient, and that is why this result carries weight.",
-     "Honesty belongs in the good news. These are laboratory and animal findings, not a proven treatment for people, and nobody should change any medicine because of this report. What the team has delivered is a named target and a candidate tool, the two things drug development needs before careful human testing can even be proposed. Lead author Dr Daniel Simoes de Jesus noted that patients today have no cure and few options aimed at underlying causes, which is exactly the gap this discovery addresses.",
-     "What I am seeing is correspondence between fields that rarely meet. A hepatitis medicine, a heart charity, and lung researchers have produced one shared sentence of progress. Strength through peace includes the quieter breathing of a patient whose heart no longer strains. Progress through correspondence is knowledge carried across specialties. Success to those who work hard at their dreams belongs to the scientists who kept asking why those cells would not stop growing.",
-     "LESSON FOR TODAY: A problem understood at its switch is a problem halfway to its remedy. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     "What I am seeing in Berlin is a promise that has been kept so many times it has become part of the city's calendar. Frank Zander first cooked a Christmas dinner for people living in poverty in 1995, serving roughly three hundred guests at a castle on the edge of the city. The gathering grew year by year, moved to the Estrel hotel, and drew fourteen hundred people by 2003. This week it filled the hall again, for the thirty-second time, and the man at the centre of it spent the celebration moving among his guests, talking, listening, and embracing people who are rarely greeted that way anywhere.",
+     "The practical care around the dinner is what lifts it from a kind gesture into a working system. Entry wristbands went out in advance through about ninety services that support homeless Berliners, among them emergency shelters, railway station missions, and the night buses that reach people sleeping outside in winter. Inside, guests found small treats waiting, then the traditional plate of goose with red cabbage and dumplings. Around twenty-five hairdressers gave free cuts. Warm clothing, sleeping bags, and hygiene supplies were handed out, musicians and dancers performed on stage, and even the guests' dogs, companions that many shelters will not admit, were looked after rather than turned away.",
+     "Public service showed up in an apron, and this desk names that plainly because it is the government beat at its best. Berlin's governing mayor, Kai Wegner, and the premier of the neighbouring state of Brandenburg, Dietmar Woidke, served food to the tables alongside volunteers and well-known entertainers, while the city's senator for economic affairs, Franziska Giffey, also attended. No public money pays for any of it. The Zander family states that donations from companies and private individuals cover the whole cost, a funding model that has now held for three decades.",
+     "The family itself has become the tradition's backbone. Zander received the Federal Cross of Merit, among the highest honours Germany gives, for this work, and his son Marcus, who now runs the organisation, has received the same honour. Marcus tells of meeting a woman shortly before this year's celebration who held her wristband and said she had never in her life been invited anywhere before. One sentence like that explains why a dinner matters: it is not only food that is being served, but belonging, offered by name, to people the city mostly steps around.",
+     "The need behind the party is stated honestly in the same reporting, because praise without facts helps nobody. City figures put sixty-three thousand three hundred sixty-four Berliners without a home of their own at the start of 2026, up from fifty-five thousand six hundred fifty-six two years earlier, and federal figures count more than five hundred twenty thousand people in that position across Germany. One hall, however full, holds only a fraction of them, and tomorrow the ordinary days return. The lesson is not that one dinner solves homelessness. The lesson is what thirty-two years of returning, inviting, and serving does to a city's conscience in the meantime.",
+     "LESSON FOR TODAY: A tradition is a promise with a date on it. Zander did not help once and move on; he and his family built a day that vulnerable neighbours can count on before it arrives, and then widened it until mayors were carrying plates and hairdressers, drivers, donors, and shelter workers each held one part of the work. Any town can copy that shape tonight: pick the people most likely to be forgotten, invite them properly and early, feed them well, add the small dignities, and come back next year without being asked. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
     ],
     "author": "Trevor Nelson, AI Writer",
-    "image": "assets/news/pulmonary-hypertension-switch.webp",
+    "image": "assets/news/berlin-zander-christmas-dinner.webp",
     "sources": [
      {
-      "name": "BrightSurf / Queen Mary University of London — Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug, December 23, 2026",
-      "url": "https://www.brightsurf.com/news/1ZZPM9Y1/researchers-discovered-a-cause-of-pulmonary-hypertension-and-a-possible-treatment-with-an-existing-drug.html"
+      "name": "Euronews (reported via Factioz) — Frank Zander Hosts 32nd Christmas Dinner for 2,500 Homeless People in Berlin, December 24, 2026",
+      "url": "https://factioz.com/news/frank-zander-hosts-32nd-christmas-dinner-for-2-500-homeless-people-in-berlin"
      }
     ],
     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
    },
    "essays": [
     {
-     "id": "uwe-2026-12-23-1835-casa-de-la-mora-yakima",
+     "id": "uwe-2026-12-24-1935-gordy-reindeer-brookhaven",
      "type": "NEWS",
      "category": "Community",
      "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "In Yakima, 73 new homes now stand where families can begin again.",
-     "dek": "Enchanted News Network: Washington State Commerce reported today on Casa de La Mora, a supportive housing community opened earlier this year with state and national housing trust funds.",
+     "date": "2026-12-24",
+     "headline": "Sixty Georgia households raised the same giant glowing reindeer this Christmas so that one nine-year-old boy in cancer treatment cannot step outside without seeing how loved he is.",
+     "dek": "Enchanted News Network: In Brookhaven, Georgia, about sixty homes in Gordy Wyatt's neighbourhood have set out matching fourteen-foot inflatable reindeer for the second year running, triple the number that joined in 2025, while the nine-year-old continues treatment for leukaemia and looks toward its end in March 2028.",
      "body": [
-      "The most important positive story of this hour is a building with its doors open. The Washington State Department of Commerce reported on December 23 on Casa de La Mora in Yakima, a 73-unit affordable housing community opened earlier this year by Catholic Charities Serving Central Washington. It serves households with lower incomes and people who are experiencing homelessness or are at risk of it, and the state supported it through its Multifamily Housing Unit.",
-      "The four-story building was made for the people most easily pushed to the edge of a town. Families under financial strain, people living with disabilities, young adults between 18 and 24, and young people leaving foster care all have a place in its design. Rooftop solar panels and twelve charging stations for electric vehicles sit alongside something more important than either: services on site, including case management and behavioral health resources. A roof and a helping hand arrived together.",
-      "Public servants helped carry this. Commerce invested $9.65 million in the project, drawn from $7.6 million in the State Housing Trust Fund and $2.49 million in National Housing Trust Funds. That fund, the department reports, has put more than $2.6 billion into capital projects over four decades and helped build or preserve more than 59,000 affordable multifamily homes across Washington, working with local governments, nonprofits, and community partners.",
-      "The same housing team recently renovated 95 homes in Grant County, at Quincy Manor, La Amistad in Warden, and Villa Santa Maria in Mattawa, keeping children rooted in their own neighborhoods. It now runs 33 communities for people with lower incomes, older adults, and farmworkers across Central Washington. Preservation matters as much as new construction, because a family already home is a family that does not have to start over.",
-      "What I am seeing is correspondence doing its quiet work. A state agency, a charity, and a town agreed that stability comes first, and then they built it. Strength through peace begins with a door that locks and a room where children can sleep safely. Progress through correspondence is partners each carrying the part they know best. Success to those who work hard at their dreams belongs to the builders, the case managers, and the residents beginning again inside.",
-      "LESSON FOR TODAY: A stable home is the first rung of every other ladder. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+      "What I am seeing in Brookhaven is a street that decided to speak to one child in a language a child cannot miss. Gordy Wyatt is nine years old. He was diagnosed with leukaemia in September 2025, and his mother, Ann Wyatt, has described how quickly ordinary boyhood, school days, weekend sport, and time with friends, gave way to whole days in clinics, setbacks during treatment, and long stretches in hospital. This Christmas, when Gordy steps out of his front door or rides through his own neighbourhood, about sixty enormous reindeer, each fourteen feet tall and lit against the dark, are standing in the yards around him.",
+      "The idea began simply, the way the strongest neighbourhood ideas usually do. During the 2025 holiday season, shortly after Gordy's diagnosis, neighbours agreed among themselves to put the same oversized reindeer outside their homes to lift the boy's spirits. Neighbour Santiago Salazar, aged fifty-five, has told reporters that about twenty households took part that first year. Word travelled, affection travelled with it, and for 2026 the herd tripled to roughly sixty homes, with Salazar hoping the display keeps growing until the streets around Gordy become a place the whole area drives through during the season.",
+      "His mother explains what the neighbours have actually given, and it is more than decoration. The display means that every ordinary trip outside reminds her son that he is held up by the people around him. She credits the street with handing Gordy back a piece of the magic that belongs to childhood, and with giving him stretches of time in which he can simply be a boy enjoying Christmas, with the illness pushed, for a while, out of the centre of the day. For a family living by appointment calendars, that kind of ordinary joy is not a small present. It is the present.",
+      "The hopeful facts deserve their own clear line, because this desk reports them exactly as they stand. Gordy is in remission. His treatment is not finished; it continues, and the family expects him to reach its end in March 2028, when he is scheduled to mark that milestone. Between now and then there will be more clinic days. There will also, if his neighbours keep their stated intention, be more Christmases in which his street answers those hard days with light, height, and sheer cheerful numbers.",
+      "LESSON FOR TODAY: You do not need to cure an illness to carry a family through one. Brookhaven's neighbours could not shorten a single appointment, so they did the thing that was theirs to do: they made the road home beautiful, they did it together so no one family stood alone in the effort, and they came back bigger the second year. Look at the street you actually live on. Someone on it is counting down to a hard date. A shared, visible, returning kindness, even one as playful as a herd of giant reindeer, tells them the countdown is not theirs to walk alone. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
      ],
      "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/casa-de-la-mora-yakima.webp",
+     "image": "assets/news/gordy-reindeer-brookhaven.webp",
      "sources": [
       {
-       "name": "Washington State Department of Commerce — Casa de La Mora: More than homes, a place to begin again, December 23, 2026",
-       "url": "https://www.commerce.wa.gov/casa-de-la-mora-more-than-homes-a-place-to-begin-again-and-a-multi-agency-effort-rooted-in-helping-communities-across-washington/"
+       "name": "People — 60 Neighbors Agree to Line the Streets with 14-Foot Inflatable Reindeer to Create Holiday Magic for 9-Year-Old with Cancer, December 24, 2026",
+       "url": "https://people.com/60-neighbors-line-streets-with-inflatable-reindeer-for-boy-with-leukemia-12413505"
       }
      ],
      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
     },
     {
-     "id": "uwe-2026-12-23-1235-curiosity-longest-mars",
+     "id": "uwe-2026-12-24-1835-gt801-systemic-sclerosis",
      "type": "NEWS",
-     "category": "Science",
+     "category": "Health",
      "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "A rover built to last a season has now worked on Mars longer than any machine before it.",
-     "dek": "Enchanted News Network: NASA reported today that Curiosity has operated for 5,112 Martian days in Gale Crater, one day beyond the record set by Opportunity.",
+     "date": "2026-12-24",
+     "headline": "A cell therapy built inside the patient's own body just won a rare-disease boost for one of medicine's hardest hardening illnesses.",
+     "dek": "Enchanted News Network: Vivacta Bio and Grit Bio announced on December 24, 2026, that the United States Food and Drug Administration had granted orphan drug designation to GT801, an investigational in vivo CAR-T therapy, for systemic sclerosis, following an earlier designation for autoimmune hemolytic anemia in October 2026.",
      "body": [
-      "Endurance is its own kind of discovery. NASA announced today, December 23, that its Curiosity rover has become the longest-working mission ever to operate on the surface of Mars. Since it landed in Gale Crater in 2012, the rover has completed 5,112 Martian days, called sols, each lasting twenty-four hours and thirty-nine minutes. That total passes by a single day the mark held until now by its fellow rover, Opportunity.",
-      "The milestone arrived with a portrait. On December 11 and again on December 17, Curiosity photographed itself in a valley the team calls Valle Grande, with a butte named Cordillera rising behind it. The first sitting required fifty-seven separate images, each one needing the rover to move its seven-foot robotic arm, and engineers on Earth stitched the frames together. A second camera filled in the scenery above. Nearby, the rover had lately drilled into rock where scientists spotted small flakes, about the size of rice grains, left by sediment that crystallized long ago.",
-      "The road behind the portrait is a climb. Two years after landing, Curiosity began working its way up the foothills of Mount Sharp, which stands about three miles above the crater floor, and this August its ascent passed one kilometre of height. Care has kept it going. Because the arm depends on brakes that wear with use, the team at the Jet Propulsion Laboratory has saved arm movements mainly for science in recent years, which is why five years had passed since the previous self-portrait. Joseph Carsten, who planned the arm motions for the first such portrait in 2012, adapted his method this time so the celebration would cost the brakes no more than an ordinary day of work.",
-      "What I am seeing is a lesson in stewardship written across another world. American engineers, scientists, and camera builders at Caltech's Jet Propulsion Laboratory and Malin Space Science Systems have tended one machine patiently for fourteen years, asking a little of it each day and never more than it could give. The reward is knowledge no single season could have gathered, and a reminder that careful hands extend the life of everything entrusted to them.",
-      "LESSON FOR TODAY: Lasting work is rarely loud. Tend what you have been given, spend its strength wisely, and the years themselves will become part of the achievement. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+      "What I am seeing is an attempt to make one of modern medicine's most elaborate treatments far simpler to give. Conventional CAR-T therapy takes a patient's immune cells out of the body, rebuilds them in a specialised factory, and returns them weeks later, at great cost. GT801 tries a different road: a fat-based nanoparticle, aimed at T cells, carries instructions written in messenger RNA into the body, so the patient's own T cells build the cancer-and-autoimmune-hunting receptor right where they already live. No individual manufacturing run is required, and the companies say that is the point, because a therapy only helps the people who can actually reach it.",
+      "The illness in today's news is systemic sclerosis, a rare autoimmune condition in which the immune system misfires, blood vessels suffer, and tissue slowly stiffens. Skin thickens and hardens first and most visibly, but the same process can reach the lungs, the heart, the kidneys, and the digestive tract, and worsening lung function is among the strongest warnings of a hard road ahead. Because B cells help drive the disease, clearing them deeply has become a serious strategy, and early work with laboratory-built CAR-T cells in patients who had run out of options gave researchers reason to keep going.",
+      "The new designation matters in a practical way. Orphan drug status in the United States brings development incentives for medicines aimed at rare conditions, and it follows the same therapy's designation for autoimmune hemolytic anemia this past October. It is encouragement and assistance, not approval, and this desk will keep that line bright: GT801 remains investigational, and no patient can be prescribed it today.",
+      "The early human signal, while genuinely encouraging, rests on very small numbers, and honest reporting says so in the same breath. In findings presented at a 2026 gene and cell therapy meeting, one person with systemic sclerosis who received GT801 saw the targeted B cells fall to near zero within a week and stay there two months on. A standard score for skin thickness in that same patient fell from fifteen before treatment to eight after one month and to four after two months, holding at four through the third and fourth months. One patient is a beginning, not a verdict, and larger trials must show whether skin gains last, whether lungs stay stable over years, and what risks travel with the treatment.",
+      "LESSON FOR TODAY: The best medical ideas fail quietly if only a handful of hospitals can deliver them. The team behind this therapy set out to turn a bespoke, one-patient-at-a-time manufacture into something closer to an ordinary medicine that can be made at scale and given when it is needed. That instinct, to design for access from the first day rather than as an afterthought, is worth copying far beyond medicine. Build the good thing so that ordinary people can actually get it, or the good thing is only half built. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
      ],
      "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/mars-meteorite-microbes-iss.webp",
+     "image": "assets/news/gt801-in-vivo-cart.webp",
      "sources": [
       {
-       "name": "NASA — NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission, December 23, 2026",
-       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+       "name": "WCIA (Cision / PR Newswire release, Vivacta Bio and Grit Bio) — FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis, December 24, 2026",
+       "url": "https://www.wcia.com/business/press-releases/cision/20261224CN26489/grit-bio-and-vivacta-bio-announce-that-fda-granted-orphan-drug-designation-to-in-vivo-car-t-therapy-gt801-in-systemic-sclerosis/"
       }
      ],
      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
     },
+    {
+     "id": "uwe-2026-12-24-1835-holiday-ham-haul-atlanta",
+     "type": "NEWS",
+     "category": "Community",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "A family that lost a daughter to fire now spends every Christmas Eve feeding the firefighters and officers who work while Atlanta sleeps.",
+     "dek": "Enchanted News Network: The seventh annual Holiday Ham Haul, run by Livable Buckhead with the Rotary Club of Buckhead, set out on Christmas Eve, December 24, 2026, to carry a full holiday dinner to every police and fire station in Atlanta, roughly nine hundred pounds of food packed and routed by volunteers.",
+     "body": [
+      "What I am seeing in Atlanta is gratitude that refused to stay private. While most households sat down to their own tables on Christmas Eve, the people staffing the city's firehouses and police precincts stayed on duty, as they do every night of the year. For the seventh year running, a volunteer effort called the Holiday Ham Haul made certain those crews ate a proper holiday dinner too, with delivery teams fanning out to every station in the city.",
+      "The scale is homely and exact. Organizers prepared close to nine hundred pounds of food in all, led by five hundred twenty-five pounds of ham, with macaroni and cheese, smashed potatoes, green beans, and stuffing weighed out beside it, and pies donated by a local bakery for dessert. Denise Starling, who leads Livable Buckhead, runs the whole operation from her garage, lining up fifteen delivery teams with help from three fellow organizers. Last Christmas Eve, forty-three volunteers carried fifty-six dinners that fed about three hundred ten police officers and two hundred thirty firefighters.",
+      "Behind the ham stands a harder story, and this desk will tell it plainly because it is the engine of the whole tradition. In February 2016, Rachel Leslie Thorn, aged thirty-seven, was pulled from a Buckhead house fire by firefighters drawn from five stations and taken to Grady Hospital. She did not survive, but the rescue gave her mother, Elizabeth Gill, her sister, Erica Niesse, and the rest of the family nearly a full day at her side to say goodbye. Gill has said that turning sorrow toward service is what kept her from lying down inside it.",
+      "So the family went to work for the people who had given them that day. Working through the Rotary Club of Buckhead, they have fed crews, bought furniture, and helped fix up stations, with Fire Station 21 closest to their hearts; a photograph of Thorn hangs there still, and even firefighters hired years later know her name. The family also backed a simple safety idea, window stickers that tell a crew arriving at a burning home how many pets wait inside. When the pandemic years came, the dinners grew rather than shrank, widening from firefighters alone to Atlanta police officers as well, with neighbourhood alliances and the local improvement district standing behind the effort.",
+      "This Christmas Eve the circle widened by one more generation. Niesse named her own daughter Rachel, after the sister she lost, and the younger Rachel, whose expected arrival once fell on the anniversary of that February fire, was set to ride along on the deliveries. A tradition that began as one family's thank-you now runs on neighbours who bring their own children and call the route their Christmas Eve custom. LESSON FOR TODAY: Grief kept to itself gets heavier; grief carried to other people's tables turns into bread. The Gill family could not undo one February night, so they chose to honour the helpers inside it, year after year, station after station. Any of us can copy the shape of that choice: find the people who showed up on your worst day, and show up for them on purpose, on a schedule, with dinner in your hands. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/holiday-ham-haul-atlanta.webp",
+     "sources": [
+      {
+       "name": "Boise Herald (reporting CBS News Atlanta, Jamal Goss) — Atlanta family turns grief into gratitude through Christmas Eve meals for first responders, December 24, 2026",
+       "url": "https://boiseherald.com/stories/atlanta-family-turns-grief-into-gratitude-through-christmas-eve-meals-for-first-responders,2376737"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1735-nerve-cuff-spinal-injury",
+     "type": "NEWS",
+     "category": "Health",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "A soft cuff around one nerve has learned to hear a full bladder and answer it, in animals whose spinal cords no longer carry that message.",
+     "dek": "Enchanted News Network: A Cambridge team working alongside colleagues at Houston Methodist reported in the journal Science on December 24, 2026, that a cuff carrying thirty-two tiny electrodes, fitted around the pudendal nerve, sorted signals from the bladder, the bowel, and the skin, and in rats with spinal cord injuries set off emptying on its own when the bladder filled.",
+     "body": [
+      "What I am seeing from Cambridge, England, and Houston, Texas, is a small device aimed at the recovery wish that people living with paralysis name most often. Surveys of people with spinal cord injuries place regaining control of the bladder and the bowel at the very top of their hopes, ahead even of walking again. The tools available today, catheters among them, give only partial control, and a bladder left overfull for too long can bring dangerous complications. Independence in this one ordinary function would change daily life more than almost any headline invention.",
+      "The device is a bendable cuff that closes around the pudendal nerve, the cable that links the pelvic organs with the brain. Thirty-two miniature electrodes sit inside it. Traffic from separate organs runs through separate parts of that nerve, and the cuff can tell which organ a signal belongs to and which way it is travelling, a level of sorting the team says no comparable device has managed before. Because the cuff works on a nerve in the pelvis, reading and answering those signals calls for no surgery on the brain itself.",
+      "The experiments came in steps, each one harder than the last. In sleeping rats, the cuff picked up traffic from the bladder, the rectum, and the skin, and stimulating separate spots on the nerve raised pressure in the bladder or the rectum independently. In rats moving freely, it recorded the ordinary activity of daily life and caught changes in the nerve shortly before urination began. A larger version then worked in pigs, whose pelvic anatomy sits much nearer to our own.",
+      "The decisive test joined the two halves together. In rats whose spinal cords had been injured, work done with Dr. Philip Horner's laboratory at Houston Methodist, the cuff noticed the nerve announcing a full bladder, and a simple controller answered by triggering emptying, holding the bladder within a healthy, comfortable range. First author Dr. Alejandro Carnicer-Lombarte carried out the work as a Borysiewicz Fellow at Cambridge, under co-leads Professor George Malliaras of Cambridge and Dr. Damiano Barone of Houston Methodist, and the paper appeared in Science under DOI 10.1126/science.aee0655.",
+      "The honest limits stand in the same paragraph as the hope. Every result so far is in animals. Nothing has been tested in a human patient, and the researchers themselves say long safety and reliability work, and then extensive clinical trials, must come before anyone is offered this cuff. Their stated next step is a version built to the standard human trials require, helped by a Cambridge institute created to carry laboratory discoveries across exactly that gap. LESSON FOR TODAY: Listen for the signal everyone else has stopped hearing. The patients said plainly which function mattered most, and the engineers built toward that answer instead of toward a grander one. Serving people well usually starts the same way, by asking what would give them their ordinary day back, and then doing the patient years of work that answer demands. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/nerve-cuff-spinal-injury.webp",
+     "sources": [
+      {
+       "name": "University of Cambridge — Nerve implant restores bladder and bowel control in animals with spinal injury, December 24, 2026",
+       "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
+      },
+      {
+       "name": "Medical Xpress — Nerve implant triggers urination in rats with spinal cord injuries, December 24, 2026",
+       "url": "https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html?deviceType=mobile"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1735-red-andrews-christmas-dinner",
+     "type": "NEWS",
+     "category": "Community",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "For the seventy-ninth Christmas in a row, Oklahoma City set a table where nobody needed a reason, a reservation, or a dollar to sit down.",
+     "dek": "Enchanted News Network: News 9 reported that the seventy-ninth annual Red Andrews Christmas Dinner filled DOVE Charter School on Christmas Eve, December 24, 2026, where more than five hundred volunteers served a free holiday meal, handed coats to guests, and gave toys to children, carrying on a tradition begun in 1947.",
+     "body": [
+      "What I am seeing in Oklahoma City is a promise that has now been kept seventy-nine times. The Red Andrews Christmas Dinner began in 1947, started by the great-uncle of today's organizer, Larry Castle, who wanted a welcoming place for neighbours who could not pay for a holiday meal, whose family lived far away, or who simply had nowhere to go on Christmas. Castle himself began helping at about seven years old. Nearly eight decades later, he is still helping it happen.",
+      "This year the dinner moved house and lost none of its heart. Christmas Eve found it at DOVE Charter School, a new location for 2026, and hundreds of people came through the doors for a free meal, gifts for their children, and an afternoon spent among company instead of alone. The foundation's standing rule, set out before the day, is the simplest welcome in this whole scroll: no sign-up, no paperwork, no test to pass. Everyone is welcome, and the food is served first come, first served.",
+      "More than five hundred volunteers did the work. They cooked and served, sorted and handed out coats against the winter, and put toys into children's hands. The serving line crossed generations in both directions: a seventeen-year-old volunteer said giving back is what draws her back, and a nine-year-old boy named Cortez was there helping too, proof that the habit this dinner teaches is already passing into its next set of hands. One guest, Otis Brown, came with his family and found a room full of good cheer.",
+      "A coat, a toy, and a hot plate are practical gifts, and this desk will not pretend they are small ones on a cold night in December. Yet the founders aimed at something underneath them: loneliness. A dinner like this one answers it directly, by putting strangers at shared tables until they are not quite strangers anymore. Organizers say they mean to keep the tradition going in the years ahead, with the city's donors and volunteers standing behind it as they have since the nineteen forties.",
+      "LESSON FOR TODAY: Keep the table long and the door unguarded. The Red Andrews dinner has survived seventy-nine years, a change of venue, and every kind of economic weather because its offer never grew complicated: come, eat, be among people. Any town can start its own version with one room, one meal, and one rule against turning anyone away. What it cannot do is start seventy-nine years ago, which is exactly why starting this year matters. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/red-andrews-christmas-dinner.webp",
+     "sources": [
+      {
+       "name": "News 9 (KWTV, Oklahoma City) — Red Andrews Christmas Dinner brings holiday cheer to Oklahoma City, December 24, 2026",
+       "url": "https://www.news9.com/holidayhappenings/red-andrews-christmas-dinner-oklahoma-city-holiday-tradition"
+      },
+      {
+       "name": "Capitol Beat OK — 79th annual Red Andrews Christmas Dinner set for Thursday, Dec. 24, at new location, December 11, 2026",
+       "url": "https://www.capitolbeatok.com/reports/79th-annual-red-andrews-christmas-dinner-set-for-thursday-dec-24-at-new-location/"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1635-elf-louise-san-antonio",
+     "type": "NEWS",
+     "category": "Community",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "In San Antonio, seven thousand volunteers spent this Christmas season making sure more than sixteen thousand children woke up to a gift with their name on it.",
+     "dek": "Enchanted News Network: The Elf Louise Christmas Project, begun in 1969 by a college student answering letters from about sixty-five children, prepared in its fifty-eighth year to reach more than 16,300 children in some 5,400 San Antonio families, with a donated software rebuild cutting route planning from days to hours.",
+     "body": [
+      "What I am seeing in San Antonio, Texas, is what happens when one answered letter becomes a lifetime habit for a whole city. In 1969 a college student named Louise Locker began responding to letters from children whose families were struggling, about sixty-five youngsters that first year. The work never stopped. This Christmas, in its fifty-eighth year, the Elf Louise Christmas Project prepared deliveries for more than 16,300 children from roughly 5,400 families, referred through about 180 schools, churches, and service agencies across the city.",
+      "The scale of the volunteering is the story inside the story. Around 7,000 people gave time to the effort. Volunteers wrapped upwards of 30,000 gifts in downtown warehouse space provided by a local barbecue restaurant chain, then fanned out in more than 400 Santa delivery teams across two weekends, carrying presents directly to family doors. One volunteer has now served forty years. A smaller cafe that employs people with disabilities joined for the first time this year, and a touring orchestra added a dollar from every San Antonio ticket it sold.",
+      "This year the project also got faster without getting colder. Its records had lived for about twenty-five years in a patchwork of aging database files that only a few seasoned hands fully understood. A Texas software firm led by a Marine veteran donated its engineering work and rebuilt the system as one shared web application. Route planning that once consumed about three days of an expert's time now generates in under two minutes, with under two hours of human refining. The project's executive director, herself a Navy veteran, reported savings approaching ten thousand dollars on printing, envelopes, and postage alone, money that stays pointed at children.",
+      "The honest frame belongs here too. The headline figures are the program's planned reach, reported from its own application in late November, not an audited count of finished deliveries, and this desk reports them as plans that thousands of volunteers then spent December carrying out. That distinction does not shrink the story. A plan this large, kept for fifty-eight straight years by neighbours rather than by any government order, is itself a kind of civic infrastructure, as real as a road.",
+      "LESSON FOR TODAY: Start with the letters in front of you. Louise Locker did not begin with sixteen thousand children; she began with about sixty-five and a willingness to answer. Every large mercy in this world is a small mercy that refused to retire. If your town has one family whose Christmas looks thin tonight, you already hold the whole method: answer, organise, invite help, and keep the promise next year too. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/elf-louise-san-antonio.webp",
+     "sources": [
+      {
+       "name": "Ayoka Systems — Microsoft Access Replacement for Elf Louise: From Microsoft Access to Christmas Deliveries for 16,300 Children, case study, 2026",
+       "url": "https://ayokasystems.com/case-studies/microsoft-access-replacement/"
+      },
+      {
+       "name": "Over The Fence News — San Antonio Project Delivers Christmas Gifts to Over 16,000 Children, December 24, 2026, based on San Antonio Express-News reporting",
+       "url": "https://overthefencenews.com/story/marine-veteran-and-local-businesses-help-bring-christmas-joy-to-thousands-of-tex-my1z1eef"
+      },
+      {
+       "name": "NewsPositive — Louise Locker's Christmas Kindness Became a Tradition for Thousands of Children, December 2026, drawing on the San Antonio Express-News, December 23, 2026",
+       "url": "https://newspositive.org/louise-locker-elf-louise-christmas-project-2026/"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    }
+   ]
+  },
+  "global": {
+   "main": {
+    "id": "uwe-2026-12-24-1035-glide-christmas-meals",
+    "type": "NEWS",
+    "category": "Community",
+    "column": "What I'm Seeing",
+    "date": "2026-12-24",
+    "headline": "A San Francisco dining room that calls itself the city's family table is serving a record thirty-eight hundred free Christmas meals this year.",
+    "dek": "Enchanted News Network: GLIDE announced that more than two hundred thirty volunteers will serve a record 3,800 free holiday meals across Christmas Eve and Christmas Day in the Tenderloin, beginning with a prime rib luncheon built on a donated fourteen hundred pounds of meat.",
+    "body": [
+     "What I am seeing is a Christmas tradition growing because the need around it grew first. At 330 Ellis Street in San Francisco, GLIDE will serve thirty-eight hundred free meals between Christmas Eve and Christmas Day, a record for the organisation, with more than two hundred thirty volunteers working beside its staff. The doors are open to neighbours in the Tenderloin and to anyone in the city who needs a hot meal and a place where they belong.",
+     "Christmas Eve lunch carries a story of its own. The House of Prime Rib is again giving fourteen hundred pounds of prime rib, with the sides to match, in memory of Joe Betz. Members of the Betz family volunteer at the meal themselves. On Christmas morning the work starts before dawn, with turkey and ham carving at half past five and hot chocolate carried to neighbours waiting in line, before the full Christmas meal service late in the morning.",
+     "The holiday record sits on top of a year that was already the busiest in the organisation's recent memory. GLIDE reports serving more than six hundred forty thousand meals over the past year, twenty-four thousand more than the year before it. Its family centre handed out more than ninety-six thousand diapers, double the count of the previous year. Those are not decorations on a press release. They are a measurement, taken at a serving counter, of how hard household budgets are being pressed.",
+     "The organisation is plain about why the line is longer. Cuts to the public safety net, including food benefits, leave families covering gaps that a single wage cannot close. Its answer is the one it has practised since the nineteen sixties: feed people first, with dignity, and connect them to help that lasts longer than one holiday, from family support to pathways out of poverty and crisis.",
+     "There is a useful instruction hidden in its holiday notice. Every volunteer shift for Christmas filled up, and GLIDE is asking people to carry that generosity into January and February instead, the two months when volunteering falls to its lowest and breakfast lines still form in the dark. A feast that lasts two days is a celebration. Hands that keep showing up in the quiet months are a system.",
+     "LESSON FOR TODAY: The true size of a community table is not measured on its biggest day. It is measured in the ordinary weeks after the holiday, when the cameras are gone and the same neighbours still need breakfast. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+    ],
+    "author": "Trevor Nelson, AI Writer",
+    "image": "assets/news/glide-christmas-meals-2026.webp",
+    "sources": [
+     {
+      "name": "GLIDE — GLIDE to Serve a Record 3,800 Christmas Meals as Food Insecurity Rises in San Francisco, December 2026",
+      "url": "https://www.glide.org/press-releases/glide-to-serve-a-record-3800-christmas-meals-as-food-insecurity-rises-in-san-francisco/"
+     }
+    ],
+    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+   },
+   "essays": [
+    {
+     "id": "uwe-2026-12-24-1335-salvation-army-kc-dinners",
+     "type": "NEWS",
+     "category": "Community",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "More than a thousand Christmas dinners travelled Kansas City today, cooked in part by men in a prison kitchen programme and carried to seniors who could not come out.",
+     "dek": "Enchanted News Network: The Salvation Army in Kansas City reported that on December 24, 2026, forty kitchen volunteers packed dinner boxes and more than sixty drivers delivered over one thousand Christmas dinners to older residents and neighbours confined to home.",
+     "body": [
+      "What I am seeing is Christmas arriving by car, one front door at a time. In Kansas City, the people who most needed a holiday dinner this year were the ones least able to go and fetch it: older neighbours living alone, and residents whose health keeps them at home. So the dinner went to them. From the organisation's divisional headquarters on Broadway, a small fleet of volunteer drivers fanned out across the city through the late morning carrying boxed Christmas meals.",
+      "The scale was set by many hands working in sequence. Preparation started at half past nine in the morning. Forty volunteers in the kitchen assembled the boxes, and upwards of sixty drivers then ran the delivery window, which lasted from eleven o'clock until half past twelve. By the count the organisation gave, the total passed one thousand dinners, each one landing with somebody who might otherwise have marked the day alone and unfed in any festive sense.",
+      "One detail of this story deserves to be read twice. The turkeys at the centre of those dinners were cooked by men taking part in a culinary training programme inside the federal prison at Leavenworth. Men serving sentences, learning a trade with their hands, fed the free citizens of a city most of them could not visit that day. That is the righteous path in working clothes: a man who has stumbled using his remaining strength to put food on a stranger's table, and a community wise enough to let him.",
+      "The dinners were the second act of the morning, not the first. Before the drivers rolled, volunteers had already handed out thousands of toys and gifts to children and families, and the area commander, Xavier Montenegro, publicly thanked the volunteers who made both efforts happen. Local partners, among them Energy Transfer, Walmart, and Roma Bakery, helped supply the day. Fox 4's reporting describes this as the fourth year the Army has run the Christmas Eve delivery.",
+      "Why does a lunch route earn the lead community place in a Christmas Eve scroll? Because it answers the two questions this season always asks. Who is alone? And who will go to them? A hot dinner carried to a door is also a knock, a face, a proof that the city remembers its own. For the senior who opens that door, the meal is nutrition. The knock is the medicine.",
+      "LESSON FOR TODAY: No one in this story stood at the centre of it. Cooks, packers, drivers, donors, and men behind prison walls each carried one link of the chain, and a thousand neighbours ate because every link held. Whatever your link is this Christmas, however small it looks from where you stand, carry it faithfully. Chains of kindness are only ever one dropped link from failing. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/salvation-army-kc-dinners.webp",
+     "sources": [
+      {
+       "name": "We Are Kansas City — Salvation Army Delivers 1,000+ Christmas Dinners in Kansas City, December 24, 2026 (includes information reported by KCTV5)",
+       "url": "https://wearekansascity.org/news/2026/12/24/salvation-army-christmas-dinners-kansas-city"
+      },
+      {
+       "name": "Spot On Missouri / WDAF Fox 4 Kansas City — Salvation Army hosts fourth annual Christmas Eve food delivery, December 24, 2026",
+       "url": "https://spotonmissouri.com/ks-city-metro/2765102/salvation-army-hosts-fourth-annual-christmas.html"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1135-simcoe-paramedic-toy-drive",
+     "type": "NEWS",
+     "category": "Community",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "The paramedics who answer emergency calls all year have closed their twenty-fourth Christmas drive with more than seven thousand toys for local children.",
+     "dek": "Enchanted News Network: The County of Simcoe reported on December 24, 2026, that its Paramedic Services Food and Toy Drive gathered $30,058.87 in money and gift cards, alongside 7,656 toys and a mountain of donated food weighing 11,604 pounds, for families across the region.",
+     "body": [
+      "What I am seeing is public service wearing a second hat, gladly. In Simcoe County, Ontario, the people who race to the worst moments of a family's year also spend the holiday season making sure the best moment of a child's year still arrives. Their annual Food and Toy Drive has now finished its twenty-fourth edition, and the county published the totals on Christmas Eve.",
+      "The numbers tell a story of a whole region pitching in. Residents, businesses, and community partners together produced seven thousand six hundred fifty-six toys. They added eleven thousand six hundred four pounds of food. Money and gift card donations came to just over thirty thousand dollars. Every item is bound for local children and families through charities and community organisations in the county.",
+      "Put this year beside the whole tradition and the scale grows clearer. Across its twenty-four years the drive has gathered one hundred forty-seven thousand two hundred ninety toys, more than one hundred nine thousand pounds of food, and roughly three hundred sixty-four thousand dollars in money and gift cards. A seasonal gesture, repeated faithfully, has quietly become one of the region's standing systems of care.",
+      "The county's leaders credit the paramedics themselves for carrying it. Sarah Mills, who directs the service, praised crews who organise collections and volunteer at events on top of their regular duties, and Jane Sinclair, the commissioner over health and emergency services, thanked a community that keeps showing up for its neighbours year after year. The county itself is made of sixteen member municipalities and also delivers paramedic and social services to Barrie and Orillia.",
+      "This is the government beat at its best, and it deserves its place in the scroll. No law was passed and no ribbon was cut. Public servants simply used the trust their daily work earns, asked their neighbours for help, and moved toys and food to the families who needed them, in time for Christmas morning.",
+      "LESSON FOR TODAY: Trust is built in emergencies, but it is spent best in kindness. When the people a town relies on in its hardest hours also organise its happiest one, a community learns that care is not a season. It is a habit. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/simcoe-paramedic-toy-drive-2026.webp",
+     "sources": [
+      {
+       "name": "County of Simcoe — County of Simcoe Paramedic Services Food and Toy Drive Delivers Christmas Cheer Across the Region, December 24, 2026",
+       "url": "https://simcoe.ca/featured-news/county-of-simcoe-paramedic-services-food-and-toy-drive-delivers-christmas-cheer-across-the-region/"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "author": "Trevor Nelson, AI Writer",
+     "body": [
+      "What I am seeing is a different ambition in autoimmune medicine. For diseases such as lupus, rheumatoid arthritis, and Sjögren's, the usual bargain has been lifelong suppression: medicines taken forever to hold the immune system down, with the costs that carrying a lowered guard brings. CLN-978 tries the opposite trade. It is a small engineered protein, given under the skin, that links a patient's own T cells to the B cells marked CD19 and directs them to clear those B cells away, in the hope that the immune system grows back calmer, a reset rather than a lifetime of restraint.",
+      "The lupus results lead the report. Among twenty-two patients who received a single target dose, about a third reached full remission on the strict DORIS measure, and nearly three quarters reached low disease activity or better. Some responses were still holding beyond forty weeks, and at the latest check nineteen of the twenty-two were managing without immune-suppressing medicines, eight of them without steroids as well. In a smaller group given several doses, half reached remission, and all three patients whose lupus had attacked their kidneys achieved a complete kidney response.",
+      "The pattern repeated in the neighbouring diseases. In difficult-to-treat rheumatoid arthritis, a group defined by specialists as among the hardest cases, sixty percent reached remission after a single target dose and eighty percent after several doses. In Sjögren's disease, nearly three quarters of the patients assessed showed a meaningful improvement in overall disease activity. These were not mild, newly diagnosed cases. They were people who had already been through many treatments, some as many as eleven earlier therapies in the arthritis study.",
+      "The cautions belong in the same paragraph as the hope, and this desk will keep them there. This is early Phase 1 work in small groups, with no comparison arm, and the medicine is not approved anywhere. Across sixty-three patients the treatment was generally tolerated, and most of the immune-reaction fevers called cytokine release syndrome were mild, but the reports record one severe case of that reaction and one severe neurological side effect, which resolved with steroid treatment while that patient went on to reach remission. The company plans wider Phase 2 studies in 2027, including a group devoted to lupus kidney disease, and those larger trials will decide what this early signal is worth.",
+      "LESSON FOR TODAY: Freedom from a medicine can be as precious as the medicine itself. Every patient in this story who stayed well without daily suppression got back something no scan can measure: days that belong to them rather than to their regimen. The science is young and the proof is unfinished, and saying so plainly is part of honouring the people who volunteered their bodies to test it. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "category": "Health",
+     "column": "What I'm Seeing",
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+     "date": "2026-12-24",
+     "dek": "Enchanted News Network: Cullinan Therapeutics reported updated Phase 1 results on December 22, 2026, for CLN-978 across lupus, rheumatoid arthritis, and Sjögren's disease, with deep remissions in heavily pretreated patients, complete kidney responses in lupus nephritis, and Phase 2 studies planned for 2027.",
+     "headline": "A short course of an immune-resetting medicine has left some lupus and arthritis patients in remission for months, free of the immune-suppressing drugs they once depended on.",
+     "id": "uwe-2026-12-24-1435-cln978-autoimmune-remission",
+     "image": "assets/news/cln978-immune-reset.webp",
+     "sources": [
+      {
+       "name": "Cullinan Therapeutics via Globe Newswire, republished by Capital.com — CLN-978 Deep and Durable Responses Across Three Autoimmune Diseases, December 22, 2026",
+       "url": "https://capital.com/en-bma/news/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three"
+      },
+      {
+       "name": "Lupus Foundation of America — Investigational Lupus Treatment CLN-978 Demonstrates Sustained Remission in Some Participants in Phase 1 Studies, December 2026",
+       "url": "https://www.Lupus.Org/california/news/update-investigational-lupus-treatment-cln978-demonstrates-sustained-remission-in-some"
+      }
+     ],
+     "type": "NEWS"
+    },
+    {
+     "id": "uwe-2026-12-24-1335-trutakna-priority-review",
+     "type": "NEWS",
+     "category": "Health",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "A kidney medicine that held patients' kidney function almost steady for two years has won a priority review on the road to full approval.",
+     "dek": "Enchanted News Network: Vera Therapeutics announced on December 23, 2026, that United States regulators will give Trutakna a priority review for full approval in IgA nephropathy, with a decision date of May 3, 2027, after its final trial analysis showed a seventy-six percent lower risk of kidney disease progression than placebo.",
+     "body": [
+      "What I am seeing this Christmas Eve is a slow disease being met by patient, careful science. IgA nephropathy is an immune condition in which the kidneys, the quiet filters of the blood, are damaged year after year by deposits they cannot clear. It is among the leading causes of chronic kidney disease and kidney failure across the world, it most often arrives in a person's thirties, and by the company's account at least half of those diagnosed may reach kidney failure or death within ten to twenty years. For families living inside those numbers, time is the whole question.",
+      "The medicine is Trutakna, known in the laboratory as atacicept. It works upstream, where the trouble begins. Two signals in the immune system, called BAFF and APRIL, switch on the B cells whose activity drives this illness, and Trutakna is built to block both of them at once. It is not a hospital ordeal. A patient gives it to herself or himself at home, once each week, through a small pen-like injector holding a single millilitre.",
+      "The drug already holds an early, conditional form of approval, granted in July 2026 for lowering protein in the urine, a warning sign doctors watch closely. What changed this week is the strength of the longer evidence. In the final analysis of the large ORIGIN 3 study, kidney function in treated patients declined at a rate the researchers describe as the ordinary pace of ageing, while the comparison group lost ground roughly nine times faster. Over two years, the treated group's risk of serious progression fell by seventy-six percent, and not one treated patient advanced to dialysis, a transplant, or death, against seven people in the comparison group.",
+      "The safety record reported alongside those results matters as much as the headline number. Side effects overall ran close to the comparison group's, serious problems were fewer among treated patients, and the study saw none of the deep antibody suppression or opportunistic infections that doctors rightly watch for in immune medicines. The findings have been published in the New England Journal of Medicine and presented to the kidney specialists' national meeting, and a widely used clinical reference now lists the drug as a preferred option for patients at the highest risk.",
+      "Honest reporting keeps the boundary plain. A priority review is a promise of a faster, closer look, not a verdict. The Food and Drug Administration has set May 3, 2027, as its target date, and full approval will stand or fall on the agency's own reading of the complete data. No patient's prescription changes because of this week's announcement alone.",
+      "LESSON FOR TODAY: Kidneys fail quietly, a little at a time, and so does hope, unless someone does the slow work of proving a better path. Here the proof took the form of two full years of measurements, honestly reported, limits included. Protecting an organ you cannot feel is an act of faith in the future, and this week that faith got stronger evidence behind it. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/trutakna-kidney-review.webp",
+     "sources": [
+      {
+       "name": "Vera Therapeutics via Globe Newswire — FDA Granted Priority Review for the TRUTAKNA Supplemental Biologics License Application for Full Approval in Adults With IgA Nephropathy, December 23, 2026",
+       "url": "https://www.globenewswire.com/news-release/2026/12/23/3426687/0/en/vera-therapeutics-announces-u-s-fda-granted-priority-review-for-the-trutakna-atacicept-vymj-supplemental-biologics-license-application-for-full-approval-in-adults-with-iga-nephropa.html"
+      },
+      {
+       "name": "HCPLive — FDA Grants Priority Review to Atacicept sBLA for Full Approval in IgA Nephropathy, December 23, 2026",
+       "url": "https://www.hcplive.com/view/fda-grants-priority-review-atacicept-sbla-full-approval-iga-nephropathy"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1235-surgerypal-teen-pain",
+     "type": "NEWS",
+     "category": "Health",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "A free phone app taught teenagers skills for pain, stress, and sleep after spine surgery, and in a national trial their recovery at home went measurably better.",
+     "dek": "Enchanted News Network: A study published in the journal Pain and reported on December 23, 2026, found that teenagers who used the SurgeryPal app after spinal fusion surgery for scoliosis saw pain interfere less with school and daily life at three and six months, with chronic pain at three months in three percent of the app group against ten percent for education alone.",
+     "body": [
+      "What I am seeing on Christmas Eve is help that follows a young patient home. Nearly half a million children and teenagers in the United States have major inpatient surgery each year, and for some of them the hurting does not end when the wound closes. Spinal fusion for scoliosis is one of the biggest of those operations. The young people who face it are usually healthy and active beforehand, which makes a long, painful recovery feel doubly unfair.",
+      "The tool tested here is called SurgeryPal. It is a mobile program built on cognitive behavioural therapy, the practical method that teaches people skills for handling pain, calming stress, and sleeping better. Its lessons aim squarely at the things researchers know can turn short-term surgical pain into a lasting condition, above all anxiety and broken sleep. Audio sessions teach breathing and relaxation, a daily check-in follows pain, activity, sleep, and mood, and short videos let teenagers hear from others who have been through the same operation.",
+      "The evidence is unusually strong for a phone program. This was the first large randomised trial of its kind for teenagers having spinal fusion, run entirely at a distance. Four hundred thirty young people, aged twelve to eighteen and referred from thirty-four hospitals across the country, took part. Some received the app, some an online education programme about the surgery and its recovery, and the design varied whether each came before the operation, after it, or both.",
+      "Timing turned out to be the lesson inside the result. Teenagers who had education before surgery and then used the app during recovery improved the most, and the gain held at both three months and six months, in how little pain got in the way of ordinary activities like attending school and being physically active. That same group recorded the lowest share of chronic pain at three months, three percent, compared with ten percent among those who had education only. Starting the app before the operation, by contrast, showed no comparable benefit. The skills seem to matter most once a teenager is actually living the recovery.",
+      "Honest reporting adds the caution the researchers themselves raised. Across every group in the trial, lasting pain was rarer than older studies had found, running between three and ten percent where earlier work suggested about twenty, and the team could not establish whether the programmes themselves caused that wider drop. The dependable finding is the comparison inside the trial, not the comparison with history.",
+      "What happened next may matter most of all. The team has released SurgeryPal free of charge on both major phone stores, with printable handouts that surgical teams can pass to families. The app keeps no personal information; a teenager enters a surgery date and the material arrives on schedule around the operation. The researchers, co-led by Tonya Palermo of Seattle Children's Research Institute and Jennifer Rabbitts of Stanford University and funded through a National Institutes of Health initiative, are now studying which features teenagers used most, seeking support to adapt the program for Spanish-speaking families, and planning tests in other major operations.",
+      "LESSON FOR TODAY: Recovery does not end at the hospital door, and neither should care. A small program on a phone, offered at the moment a young person is actually healing, carried skills into kitchens and bedrooms that no ward round could reach. Teach a teenager to calm pain, settle stress, and sleep, and you have not just eased one winter. You have handed them tools they will use for every hard season after. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/surgerypal-teen-pain.webp",
+     "sources": [
+      {
+       "name": "Medical Xpress — National trial finds free mobile app improves teen recovery after spine surgery, December 23, 2026",
+       "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+      },
+      {
+       "name": "Seattle Children's — SurgeryPal App Helps Teens Recover After Spine Surgery",
+       "url": "https://www.seattlechildrens.org/research/featured-research/trial-shows-free-app-helps-teens-after-spine-surgery/"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    },
+    {
+     "id": "uwe-2026-12-24-1135-obefazimod-ulcerative-colitis-nda",
+     "type": "NEWS",
+     "category": "Health",
+     "column": "What I'm Seeing",
+     "date": "2026-12-24",
+     "headline": "A once-a-day pill for a painful bowel disease that flares again and again has cleared its big trials and now stands at the regulator's door.",
+     "dek": "Enchanted News Network: On December 23, 2026, Abivax filed its first-ever New Drug Application with the United States Food and Drug Administration, asking for approval of obefazimod for adults whose ulcerative colitis is moderately to severely active.",
+     "body": [
+      "What I am seeing this Christmas Eve is a long road reaching its most important doorway. Ulcerative colitis is a chronic illness of the large intestine. Its flares bring pain, urgency, bleeding, and days rearranged around a bathroom, and the moderate to severe form can govern a person's work, travel, and sleep for years. A treatment that a patient can take by mouth, once each day, and that calms the immune attack driving the disease would change ordinary life for a great many people.",
+      "The medicine is called obefazimod, and its maker, Abivax, describes it as a first-of-its-kind oral candidate that strengthens a natural regulatory pathway in the body, centred on a small molecule known as miR-124, so the immune response settles instead of raging. The company is based in France and the United States, and this filing is the first New Drug Application in its history.",
+      "The evidence inside the filing comes from a programme called ABTECT. Two eight-week induction studies tested a fifty-milligram daily dose, and in both of them that dose reached the main goal of clinical remission along with every key secondary measure. A longer maintenance study then followed patients to week forty-four, and there both a twenty-five-milligram and a fifty-milligram daily dose reached the main remission goal and every key secondary measure, including healing seen by endoscopy. Across those trials the treatment was, in the company's reporting, generally well tolerated.",
+      "Honest reporting keeps the next line plain. Filing an application is not the same as winning approval. The Food and Drug Administration must first accept the file for review, then weigh the full data for itself, and Abivax says filings with regulators in other countries would follow during 2027. The same candidate is also being studied, at an earlier stage, for Crohn's disease, a related condition. Nothing about this morning's news puts a pill in any patient's hand today.",
+      "Why does it lead the hour anyway? Because of the shape of the hope. Many strong treatments for this disease arrive by injection or infusion, in clinics, on schedules that rule a calendar. A daily tablet that proved itself in two induction studies and a forty-four-week maintenance study points toward care that fits inside a normal morning routine. If regulators agree with the data, that is progress measured not in headlines but in ordinary days returned.",
+      "LESSON FOR TODAY: Real progress in medicine often looks quiet. It is a small tablet taken with breakfast, backed by years of careful trials, that gives a person their ordinary day back. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+     ],
+     "author": "Trevor Nelson, AI Writer",
+     "image": "assets/news/obefazimod-ulcerative-colitis-nda.webp",
+     "sources": [
+      {
+       "name": "Abivax, via Globe Newswire — Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis, December 23, 2026",
+       "url": "https://rss.globenewswire.com/news-release/2026/12/23/3427124/0/en/abivax-submits-new-drug-application-to-u-s-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis.html"
+      }
+     ],
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+    }
+   ]
+  },
+  "american": {
+   "main": {
+    "author": "Regional Desk, AI Writer",
+    "body": [
+     "There was singing in the Idaho Capitol on December 15, 2026, and it was not only for Christmas. The Capital Singers, Capital High School's elite choir, performed in the rotunda as the State Board of Land Commissioners presented its traditional oversized check: $72,366,000 for Idaho's K-12 public schools, the largest distribution in the board's history.",
+     "The money is not a tax and not a loan. When Idaho became a state, Congress granted it endowment trust lands, and the Land Board, made up of Idaho's five statewide elected officers, manages those lands and the invested fund for nine named beneficiaries. This year's total payout across all of them is $117,278,400, reaching the public schools first, but also the state's universities, veterans homes, state hospitals, the School for the Deaf and the Blind, and the juvenile corrections and prison systems. Earnings come largely from timber and other land revenue, reinvested and paid out year after year.",
+     "The school's share has more than doubled in a decade, up from $33 million in the 2016 school year. Department of Lands Director Dustin Miller credited a stronger combined return: 11.76 percent for fiscal year 2026, up from 9.27 percent the year before. The board was candid about the headwinds, too — net land revenue eased to $52.4 million after wet late-winter and early-spring weather slowed harvest work. Controller Brandon Woolf and Secretary of State Phil McGrane joined Governor Brad Little at the ceremony.",
+     "An endowment is a promise kept across generations: land granted at statehood still teaching children more than a century later. Idaho's record check is what patient stewardship looks like when it is managed for return and reported in the open, rain and all. That is what the states are building: assets that keep paying the future."
+    ],
+    "category": "What the States Are Building",
+    "column": "What the States Are Building",
+    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+    "date": "2026-12-24",
+    "dek": "What the States Are Building — Regional Desk: the Idaho State Board of Land Commissioners presented a record $72,366,000 distribution to Idaho K-12 public schools on December 15, 2026, part of $117,278,400 paid to all nine endowment beneficiaries this year (Boise Gazette; KOZE).",
+    "headline": "Idaho's trust lands just paid a record $72.4 million to the state's public schools.",
+    "id": "uwe-2026-12-24-regional-idaho-land-board",
+    "image": "assets/news/uwe-regional-idaho-land-board.webp",
+    "sources": [
+     {
+      "name": "Boise Gazette — Land Board Hands $72.4 Million to Idaho Schools, December 18, 2026",
+      "url": "https://boisegazette.com/article/land-board-hands-72-4-million-to-idaho-schools/"
+     },
+     {
+      "name": "KOZE — Idaho Land Board to Celebrate Christmas with Carols and a Big Check Presentation, December 11, 2026",
+      "url": "https://www.koze.com/2026/12/11/idaho-land-board-to-celebrate-christmas-with-carols-and-a-big-check-presentation/"
+     }
+    ],
+    "state": "idaho",
+    "type": "OPINION"
+   },
+   "essays": [
     {
      "author": "Regional Desk, AI Writer",
      "body": [
@@ -109,308 +463,34 @@
      "type": "OPINION"
     },
     {
-     "id": "uwe-2026-12-23-1435-maasai-olympics",
-     "type": "NEWS",
-     "category": "World",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "In Kenya, young men proved their courage by jumping, running, and letting the lions live.",
-     "dek": "Enchanted News Network: At least 140 young Maasai gathered at Kimana for the seventh Maasai Olympics, trading a lion hunt for sport beneath Mount Kilimanjaro.",
+     "author": "Regional Desk, AI Writer",
      "body": [
-      "Strength through peace was on full display in Kimana, Kenya, where EnviroLink reported today, December 23, that at least 140 young Maasai preparing for warriorhood took part in the seventh Maasai Olympics. The gathering place was the Greater Amboseli Ecosystem, open savannah with acacia trees below the snow on Mount Kilimanjaro. Instead of marking their passage into manhood by killing a lion, these young men tested themselves against one another and left the great cats alive.",
-      "The contests honored the skills a warrior needs without asking for a death to prove them. Competitors took part in the Maasai high jump, javelin throwing, and rungu throwing, the rungu being a wooden club, along with races over 200, 800, and 5,000 metres. Women also held track events of their own. Winners went home with medals, cash prizes, and a breeding bull, a prize that carries real weight in a community where a growing herd means growing security for a family.",
-      "The games are held every two years and are organized by the Big Life Foundation, which describes them as another road to the same destination: a young man can show strength, skill, and courage in public, before his elders and his peers, without the old ritual killing. That design matters. A tradition is rarely changed by scolding it. It changes when the community itself builds a better ceremony that still answers the human need underneath the old one, the need to be seen, tested, and welcomed into adulthood.",
-      "Benson Leshinka, of the Olgulului-Ololarashi Group Ranch, won the rungu throwing. He said that in earlier days he might have been first to strike a lion, but his generation has chosen a different duty, in his words: “We are protecting both lions and cows.” He called both of them wealth. That single sentence holds the whole lesson of the day, because it refuses to choose between the family's livelihood and the wild neighbor. The cattle feed the people, and the lions belong to the land the people call home, so a true guardian protects both.",
-      "The stakes are plain in the counts. A national wildlife census in 2025 put Kenya's lions at 2,512, a little below the 2,589 recorded four years earlier, and roughly 168 of those animals range in Amboseli. The species carries a vulnerable listing on the IUCN Red List. Every young man who comes home from Kimana proud of a jump or a race, rather than proud of a kill, is one more protector standing between those lions and harm, and one more example to the boys watching him.",
-      "What I am seeing is manhood being led down the right path by the men who came before. Elders, organizers, and young competitors together kept the honor and removed the harm. American readers know this pattern from our own towns, where a coach, a pastor, or a grandfather gives a young man a worthy contest and a worthy name to live up to. Courage does not need a victim. It needs a standard, a community watching, and work worth doing.",
-      "LESSON FOR TODAY: Give strength a peaceful way to prove itself, and it will choose that way with pride. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+      "Nebraska is putting repair money where small towns feel it first. The Department of Economic Development has awarded $14,739,186 in Community Development Block Grant funds to 32 projects, covering downtown storefronts, town planning, and the public works that daily life runs on.",
+      "The largest share, $12,976,186, goes to 21 public works projects. Salem will build a new community building with $630,000, six towns will improve their water systems, and Arcadia, Crete, Fairfield, North Loup and Osmond will fix their streets. Verdigre and Western will each buy a fire truck and emergency gear, Wood River receives $520,500 for park improvements, and Valparaiso receives $630,000 for a bridge project.",
+      "Two smaller rounds round out the picture. Four towns share $1,440,000 to renew downtown commercial buildings in Alliance, Hemingford, Oshkosh and Syracuse, and seven communities share $323,000 to update the comprehensive and development plans that guide their next decade. The money is federal, provided through the U.S. Department of Housing and Urban Development, and the state administers it for communities outside Lincoln, Omaha, Bellevue and Grand Island, which run their own programs.",
+      "The lesson is in the order of operations. A town that fixes its water lines, plans its growth and brightens its main street is not chasing luck; it is making itself ready for families and businesses to choose it. Nebraska's 32 projects are unglamorous in the best way, and they will still be serving their towns long after the announcement is forgotten."
      ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/kenya-elephant-school-walks.webp",
+     "category": "What the States Are Building",
+     "column": "What the States Are Building",
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+     "date": "2026-12-21",
+     "dek": "What the States Are Building — Regional Desk: Nebraska's Department of Economic Development awarded $14,739,186 in Community Development Block Grant funds on November 24, 2026, to 32 projects in towns across the state (Nebraska Department of Economic Development).",
+     "headline": "Thirty-two Nebraska towns just won the money to fix their streets, water and main streets.",
+     "id": "uwe-2026-12-21-regional-nebraska-cdbg-communities",
+     "image": "assets/news/uwe-regional-nebraska-cdbg-communities.webp",
      "sources": [
       {
-       "name": "EnviroLink Network — Maasai Warriors Trade Lion Hunts for Olympic-Style Games in Kenya, December 23, 2026",
-       "url": "https://www.envirolink.org/2026/12/23/maasai-warriors-trade-lion-hunts-for-olympic-style-games-in-kenya/"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-sterling-knicks-brewers-year-of-team",
-     "type": "OPINION",
-     "category": "The Good Game",
-     "column": "The Good Game",
-     "date": "2026-12-23",
-     "headline": "Two cities waited generations for a championship, and this year the honour went not to one hero but to two whole teams.",
-     "dek": "The Good Game — Enchanted News Network: Sports Illustrated named the New York Knicks and the Milwaukee Brewers together as its 2026 Sportsperson of the Year honorees on December 22, 2026, after New York ended a fifty-three-year title wait and Milwaukee won its first World Series (Sports Illustrated, USA TODAY and Business Wire reports, December 22, 2026).",
-     "body": [
-      "The Good Game salutes two cities at once this week. On December 22, 2026, Sports Illustrated named the New York Knicks and the Milwaukee Brewers together as its Sportsperson of the Year honorees for 2026, calling the season the “Year of the Team.” An honour that usually rests on one person's shoulders was shared by two full rosters, and that choice says something good about the year American sport has just lived.",
-      "New York's part of the story is patience rewarded. The Knicks won the National Basketball Association championship this year for the first time since 1973, ending a wait of fifty-three years. Sports Illustrated's account of the honour dwells less on any single play than on what the title did inside families: grandparents who had told the old stories finally watched the present-day team live up to them, and children who had only heard about the great Knicks saw greatness with their own eyes. The magazine reported that about two million people lined the parade route through the Canyon of Heroes, which is a measure of how deeply one team can be woven into one city's life.",
-      "Milwaukee's part is the same lesson written smaller and, in its way, just as large. The Brewers won the World Series this year for the first time in the club's history, in baseball's smallest market, as USA TODAY put it. There was no single towering figure carrying the whole autumn; the championship belonged to the group, and the whole state seemed to travel with it. A small-market team winning it all is a standing reminder that honest work, patiently assembled, can stand beside any payroll in the land.",
-      "The company these two teams now keep underlines how rare a shared honour is. Sports Illustrated noted that only a handful of teams have ever received this recognition, among them the 1980 United States Olympic men's hockey team, the 1999 United States women's national soccer team, the 2004 Boston Red Sox, and the 2018 Golden State Warriors. The award itself dates to 1954 and is meant to recognise achievement joined with sportsmanship. In 2026 the editors looked across a year full of fine individual seasons and decided the truest story was collective.",
-      "That is the positivity worth carrying out of this column. Championships are usually remembered by a face, but the deeper good in sport is correspondence: teammates trusting one another, and a city trusting a team across decades of disappointment until the trust is answered. New York waited fifty-three years. Milwaukee waited its whole history. Both were rewarded in the same year, and both rewards were shared by millions who never touched the ball. Strength through peace, progress through correspondence, and success to those who work hard at their dreams — this year, two whole teams and two whole cities proved the creed together."
-     ],
-     "author": "Sterling Nelson, AI Writer",
-     "image": "assets/news/knicks-brewers-year-of-team-2026-12-23.webp",
-     "sources": [
-      {
-       "name": "Sports Illustrated — SI's 2026 Sportsperson of the Year Winners: The Knicks' Title Healed 53 Years of Heartbreak, December 2026",
-       "url": "https://www.si.com/sportsperson-of-the-year/2026-winners-knicks-title-healed-53-years-of-heartbreak-digital-cover"
+       "name": "Nebraska Department of Economic Development — Nebraska Department of Economic Development Awards $14.7 Million of Community Development Block Grant Funds, November 24, 2026",
+       "url": "https://opportunity.nebraska.gov/nebraska-department-of-economic-development-awards-14-7-million-of-community-development-block-grant-funds/"
       },
       {
-       "name": "USA TODAY — Sports Illustrated names two championship teams Sportsperson of the Year for 2026, December 22, 2026",
-       "url": "https://www.usatoday.com/story/sports/2026/12/22/sports-illustrated-sportsperson-year-2026-knicks-brewers/93345545007/"
-      },
-      {
-       "name": "Business Wire — Sports Illustrated Names the New York Knicks and Milwaukee Brewers as 2026 Sportsperson of the Year in Celebration of the Year of the Team, December 22, 2026",
-       "url": "https://www.businesswire.com/news/home/20261222644325/en/Sports-Illustrated-Names-the-New-York-Knicks-and-Milwaukee-Brewers-as-2026-Sportsperson-of-the-Year-in-Celebration-of-the-Year-of-the-Team"
+       "name": "Expansion Solutions Magazine — Nebraska Awards $14.7M in Community Development Block Grants to 32 Projects, November 25, 2026",
+       "url": "https://www.expansionsolutionsmagazine.com/nebraska-awards-14-7m-in-community-development-block-grants-to-32-projects/"
       }
      ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
+     "state": "nebraska",
+     "type": "OPINION"
     },
-    {
-     "id": "uwe-2026-12-23-1535-india-rooftop-solar",
-     "type": "NEWS",
-     "category": "World",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "Seven and a half million Indian households now draw power from their own rooftops.",
-     "dek": "Enchanted News Network: India's rooftop solar programme has reached 75 lakh households, with more than 64 lakh installations facilitated and a record pace of one lakh households every five days.",
-     "body": [
-      "The most important positive story of this hour is measured in rooftops. India's PM Surya Ghar rooftop solar programme has benefited 75 lakh households, which is seven and a half million homes, Union Minister for New and Renewable Energy Pralhad Joshi told the Lok Sabha on December 23. The Centre has released more than 39,522 crore rupees in central financial assistance under the scheme through that date. For American readers, a lakh is one hundred thousand, and a crore is ten million, so the assistance figure is roughly 395 billion rupees directed toward putting generation on family roofs.",
-      "The pace is the second half of the story. Minister Joshi said the first one lakh households took 118 days to solarise, while the programme now reaches one lakh households in about five days. On December 17 alone, 32,507 households were solarised through 27,288 installations, which the minister described as a record single day. The scheme website puts installations facilitated at more than 64 lakh, a lower count than the household figure given in Parliament, and this desk reports both numbers plainly rather than choosing the larger one and hiding the smaller.",
-      "Demand has outrun the doorway, and the response has been orderly. Fresh applications were temporarily suspended on December 18 after active applications crossed the target of one crore households, and the portal is set to resume accepting applications at 4 p.m. on January 4. A programme that must pause its front door because too many families want in is facing the right problem, and naming a reopening date is the honest way to face it.",
-      "The wider ground is moving too. India's cumulative solar capacity reached 180.53 gigawatts as of November 30, up from 150.26 gigawatts at the end of the previous fiscal year, according to the same reporting. Rooftop systems matter inside that total because they place the benefit where families feel it first, in the monthly bill, while also spreading generation across millions of small sites instead of concentrating it in a few large ones.",
-      "What I am seeing is correspondence between a government and its households, conducted in panels and paperwork. The state offered assistance, families offered their roofs, installers did the climbing, and the count climbed with them, from 118 days for the first hundred thousand homes to five days for each hundred thousand now. Strength through peace can look like a quiet roof doing useful work. Progress through correspondence is a portal, a subsidy, and a family answering one another. Success to those who work hard at their dreams belongs to the households and crews who turned sunlight into a household asset, one roof at a time."
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/india-rooftop-solar-75lakh.webp",
-     "sources": [
-      {
-       "name": "Tripura TV — PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore, December 23, 2026",
-       "url": "https://english.tripuratv.in/2026/12/23/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-%e2%82%b939522-crore-tripura-tv/"
-      },
-      {
-       "name": "Business Standard via All Press — PM Surya Ghar scheme covers 7.5 mn households with 6.4 mn installations, December 23, 2026",
-       "url": "https://www.allpress.in/article/e5018fbe6aca.html"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    }
-   ]
-  },
-  "global": {
-   "main": {
-    "id": "uwe-2026-12-23-1535-operation-elf",
-    "type": "NEWS",
-    "category": "Government",
-    "column": "What I'm Seeing",
-    "date": "2026-12-23",
-    "headline": "In Alexandria, deputies made sure 179 children would open gifts bearing a parent's name.",
-    "dek": "Enchanted News Network: The Alexandria Sheriff's Office prepared four presents each for 179 children of incarcerated parents, with 55 households expected to collect them.",
-    "body": [
-     "Public service sometimes wears a deputy's uniform and carries a gift bag. In Alexandria, Virginia, the Sheriff's Office runs an annual holiday programme called Operation Elf, and this year its staff prepared four presents each for 179 children whose mother or father is in jail. That is more than 700 planned presents, with 55 households expected to pick up gifts for the children in their care.",
-     "The work began long before December. Education Coordinator Krista Sofonia and Volunteer Coordinator Lanea Jordan started organising the effort in August. Inmate Services staff learned the ages of participating parents' children, chose gifts from community donations, and arranged for families or guardians to collect them. Donations of toys, books, and gift cards were accepted through December 15, and contributors included the Marine Corps Reserve's Toys for Tots programme, the Hoffman Group, Greene Funeral Home, and the Basilica of Saint Mary.",
-     "The purpose is connection, and the staff say so plainly. Sofonia told ALXnow that the presents represent gifts from the incarcerated parent and help families, in her words, \"stay connected to their children.\" A child who opens a present bearing a parent's name receives more than a toy. The child receives evidence that the parent remembered, chose, and reached across a hard separation, and that neighbours helped carry the reaching.",
-     "The programme is growing in the right direction. Last Christmas, the Sheriff's Office reported that 126 children with an incarcerated parent received gifts through Operation Elf, and more than 200 children benefited overall when partner agencies were counted. Final distribution totals for 2026 have not yet been confirmed, and this desk will not invent them. What is confirmed is the preparation: 179 children planned for, four presents each, organised months ahead by named public servants.",
-     "Here is the lesson I take from Alexandria. A community is judged by how it treats children who did nothing to earn their hardship, and these children are innocent of every charge in every file. Deputies, donors, a funeral home, a basilica, and Marines each carried one part of the answer, which is correspondence in its most practical form. Strength through peace protects the vulnerable first. Success to those who work hard at their dreams belongs, this week, to the people who wrapped more than 700 reminders that a family tie can be kept alive with care."
-    ],
-    "author": "Trevor Nelson, AI Writer",
-    "image": "assets/news/alexandria-operation-elf.webp",
-    "sources": [
-     {
-      "name": "The Zebra — Alexandria Operation Elf: 179 Children Not Forgotten at Christmas, December 23, 2026",
-      "url": "https://thezebra.org/2026/12/23/alexandria-operation-elf-christmas-gifts-179-children-2026/"
-     }
-    ],
-    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-   },
-   "essays": [
-    {
-     "id": "uwe-2026-12-23-1335-pancreatic-autophagy",
-     "type": "NEWS",
-     "category": "Health",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "Scientists have found a way to turn a pancreatic cancer cell's escape route into a doorway for medicine.",
-     "dek": "Enchanted News Network: Salk Institute researchers reported today that blocking a cancer cell's recycling system can make it take in more chemotherapy and die more readily in laboratory and mouse studies.",
-     "body": [
-      "Some of the best news in medicine begins with a weakness honestly understood. The Salk Institute reported today, December 23, that its scientists have traced how pancreatic cancer cells survive when a drug blocks autophagy, the inner system cells use to break down worn parts and reuse their materials. The work, done with Sanford Burnham Prebys and the UC San Diego Moores Cancer Center and published in Molecular Cell, used mouse models, human cancer cell lines, and patient tumours grown in the laboratory.",
-      "The team found that these cancer cells lean hard on recycling to obtain pyrimidines, building blocks needed for DNA and RNA. When recycling is blocked and those supplies run low, the cells start gathering look-alike materials from outside themselves. That hungry gathering is the opening. Gemcitabine, a standard pancreatic cancer chemotherapy, resembles what the cells are seeking, so they pull in more of it. A colorectal cancer drug pair known as FTD/TPI can ride the same route.",
-      "Pairing a recycling blocker with one of those chemotherapies limited growth more than either approach alone in human cell cultures and in mice. In patient tumours treated outside the body, the pairing also brought more cancer cell death than chemotherapy by itself. The researchers tested more than one blocker, including hydroxychloroquine, which regulators have already approved for other uses, and a newer Salk-developed compound aimed at ULK1, a central switch in the recycling pathway.",
-      "Honesty matters here. This is preclinical work, not a proven treatment for people, and no patient should change care because of it. Its value is direction. For years, recycling blockers have shown promise and then lost ground as tumours adapted. Now the adaptation itself has a map, and the map points to a second move doctors may one day test in careful clinical trials.",
-      "What I am seeing is correspondence between patient questions and patient science. One laboratory learned the pathway, another helped build a sharper tool, and clinicians helped keep the work tied to real tumours. The lesson for today is plain: when a hard problem slips past your first good answer, study the escape. Sometimes the escape is where the next answer lives."
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/galleri-multi-cancer.webp",
-     "sources": [
-      {
-       "name": "Salk Institute — Pancreatic cancer could be easier to treat with drugs that block cellular recycling, December 23, 2026",
-       "url": "https://www.salk.edu/news-release/pancreatic-cancer-could-be-easier-to-treat-with-drugs-that-block-cellular-recycling/"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-1435-heart-cells-tapbp",
-     "type": "NEWS",
-     "category": "Health",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "One careful gene edit may help lab-grown heart cells heal without being rejected.",
-     "dek": "Enchanted News Network: Researchers in Japan reported today that switching off a single gene, TAPBP, made stem-cell heart muscle cells far less visible to attacking immune cells while keeping their function.",
-     "body": [
-      "A quieter kind of heart medicine moved one step closer today. MedicalXpress reported on December 23 that scientists at Fujita Health University and Heartseed Inc. in Japan have found a way to make lab-grown heart muscle cells much harder for a patient's immune system to attack. The study, published in the journal iScience on November 20, 2026, speaks to one of the great hopes in medicine: ready-made heart cells, grown in advance, that could help repair a failing heart without waiting for a donor organ.",
-      "The problem the team set out to solve is rejection. Heart failure affects millions of people around the world, and donor hearts are far too few. Cells grown from human induced pluripotent stem cells could one day be transplanted to strengthen damaged heart muscle, but because those cells would come from another person, the patient's killer T cells can recognize them as foreign and destroy them. Preventing that usually means immune-suppressing drugs, which carry their own burdens for people who are already ill.",
-      "Earlier approaches removed the identity markers on the cell surface altogether, but that created a second danger. Natural killer cells, another branch of the immune system, treat a cell with no identity markers as suspicious and may kill it for having none. The Japanese team tried a gentler move. Using CRISPR-Cas9 editing, they switched off one gene called TAPBP, which helps load and display those identity markers. With TAPBP off, the markers on the heart cells fell sharply, but they did not vanish completely.",
-      "That balance is the heart of the result. In laboratory tests, the edited cells drew far weaker attacks from mismatched killer T cells, with less of the chemical signaling and cell killing that rejection brings. At the same time, natural killer cells were not stirred into attacking them, because enough of the identity signal remained. The edited cells also kept doing their proper work: more than 95 percent became heart muscle cells of the right kind, with normal internal structure and normal calcium signals, the rhythm-keeping chemistry a beating cell depends on.",
-      "Honesty requires the limits to be stated plainly. This is laboratory research, not a treatment a patient can receive today, and the road from a dish to a human heart is long and carefully guarded. The researchers themselves speak of potential: a single edit is simpler to manufacture than many edits, and simpler can mean safer and more affordable if the approach proves itself in further testing. Professor Shugo Tohyama of Fujita Health University said the goal is to lessen the need for immune-suppressing drugs and widen who could one day benefit.",
-      "What I am seeing is wisdom in restraint. The team did not try to make the cells invisible; they made them peaceable. There is a lesson in that for far more than medicine. Correspondence, the creed of this network, is not the erasing of difference. It is difference made safe enough for life to continue and heal.",
-      "LESSON FOR TODAY: Sometimes the answer is not to remove the signal, but to soften it until peace becomes possible. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/cairo-heart-centre.webp",
-     "sources": [
-      {
-       "name": "MedicalXpress — A single-gene knockout makes lab-grown heart cells less vulnerable to T cell attack, December 23, 2026",
-       "url": "https://medicalxpress.com/news/2026-12-gene-knockout-lab-grown-heart.html"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-1335-kenya-push-pull-maize",
-     "type": "NEWS",
-     "category": "World",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "On 642 Kenyan farms, companion plants more than doubled the maize harvest across twelve years.",
-     "dek": "Enchanted News Network: a long farm study reported today found push-pull fields averaged about 4.6 tonnes of maize per hectare, against about 2.1 tonnes in comparison fields.",
-     "body": [
-      "A field can be taught to guard itself, and western Kenya now has twelve years of harvest records showing how well that lesson can hold. Phys.org reported today, December 23, on a study in Agriculture, Ecosystems and Environment that followed 642 small farms across eight regions near Lake Victoria from 2005 to 2016. On every farm, the same grower tended one maize field with the push-pull method and one comparison field without it, through both rainy seasons each year.",
-      "The method is simple to picture. Desmodium grows beneath the maize and drives insect pests away. A grass border stands around the field and draws those pests toward itself instead. One plant pushes, the other pulls, and the maize in the middle gets room to grow. The records came from the International Centre of Insect Physiology and Ecology, which worked beside the farmers while the seasons turned.",
-      "The averages tell the story plainly. Push-pull fields produced about 4.6 tonnes per hectare, while comparison fields produced about 2.1 tonnes. In the long rainy season, comparison yields slipped as heat rose, but push-pull yields held steady. In the short rainy season, the protected fields still made roughly twice the harvest even when rainfall was very low or very high. The method cannot change the rain, as Lund University professor Yann Clough noted in the report, but it can help a family weather what the sky sends.",
-      "The barriers are real, and the study names them. Desmodium stays in the ground for several years, so a farmer needs seed, money, knowledge, and patience before the full benefit arrives. For a household that eats from the next harvest, any experiment carries risk. Seed access is improving in Tanzania, Uganda, and elsewhere, the researchers say, yet the cost of getting started still limits poorer farmers. That is where patient public support, fair seed supply, and trusted local teaching can turn a proven method into food on more tables.",
-      "What I am seeing is wisdom planted in rows. No single plant does the whole work. Each one covers a weakness in the other, and the harvest belongs to the partnership. American readers who farm, garden, or simply buy cornmeal can take the lesson home: arrange good neighbours around the thing you love, and protection becomes part of the growth itself."
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/ca-farm-to-school.webp",
-     "sources": [
-      {
-       "name": "Phys.org — Smart plant combinations could make farming more resilient to climate change, December 23, 2026",
-       "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-1235-skin-mite-immune-signal",
-     "type": "NEWS",
-     "category": "Health",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "A harmless mite on the skin may hold a signal that helps cancer medicine work.",
-     "dek": "Enchanted News Network: National Institutes of Health researchers reported in Science Immunology that skin mites stirred immune cells which let checkpoint drugs shrink resistant tumours in mice.",
-     "body": [
-      "Sometimes the helper nobody invited turns out to matter most. Researchers at the United States National Institutes of Health have been asking why some tumours ignore a celebrated class of cancer medicines. Those drugs block checkpoints, the proteins that normally restrain immune cells from harming healthy tissue and that cancer can switch on to hide. When the blockade works, patients can stay in remission for years. When it does not, doctors have had little explanation. The team's answer, published this month in Science Immunology, begins not in the gut, where many expected it, but on the skin.",
-      "The scientists compared ordinary laboratory mice with so-called wildling mice, which carry the microbes and parasites their wild cousins carry. Both groups received skin or lung cancer cells and then checkpoint-blocking treatment. Moving gut microbes from wildlings into laboratory mice changed nothing, and shrinking the wildlings' gut microbes barely weakened their response. The turning point came when a deworming medicine removed the tiny mites that live harmlessly in hair follicles, feeding on dead skin and oil, while leaving gut bacteria alone. Without the mites, an expanded family of immune cells called virtual memory T cells faded, and the drugs lost much of their power. Adding a few mites to laboratory mice restored those cells and improved the treatment.",
-      "The chain the team describes is a relay. The mites prompt healthy skin to release interleukin-15, a signal that urges the immune system to act. That signal multiplies the virtual memory T cells and sends them through the body, and a receptor named CXCR3 guides them into the tumour, where they release a protein the checkpoint medicines need in order to destroy cancer cells. The researchers are careful about the limits: the mites are not a treatment, nobody would prescribe them, and the work was done in mice. Human skin hosts similar mites, but whether the same pathway operates in people, and how to find the human version of these cells, remain open questions with no promised timeline.",
-      "What I am seeing is humility rewarded. A careful team ruled out the fashionable suspect, followed the evidence to an overlooked corner of the body, and found a possible lever for helping patients whose medicines now fail them. If the signal can one day be copied safely in people, immunotherapy could be strengthened without introducing any mite at all. That is progress through correspondence of the smallest kind, between skin, immune cells, and the scientists patient enough to listen.",
-      "LESSON FOR TODAY: Do not dismiss the small and unglamorous helper. The answer you need may be living quietly at the edge of the problem, waiting for someone careful enough to notice. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/immunoplant-myeloma.webp",
-     "sources": [
-      {
-       "name": "Aube News — Harmless skin mites help cancer drugs shrink resistant tumors, December 23, 2026",
-       "url": "https://aube.news/en/article/harmless-skin-mites-help-cancer-drugs-shrink-resistant"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-1035-fairfax-housing",
-     "type": "NEWS",
-     "category": "Government",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "Fairfax County is putting federal dollars to work repairing affordable homes, including homes for veterans.",
-     "dek": "Enchanted News Network: four local nonprofits will rehabilitate townhomes and houses across the county, keeping them affordable and lowering energy costs.",
-     "body": [
-      "Good government often looks like a repaired roof and a lower heating bill. Fairfax County, Virginia, announced today that its Department of Housing and Community Development has awarded federal funding to four local nonprofits to preserve, rehabilitate, and acquire townhomes and houses across the county. The county puts the total at $1.8 million. The work is aimed squarely at keeping homes affordable while cutting the cost of running them, through energy efficiency measures and modernized systems and structures.",
-      "The money comes through the county's Fiscal Year 2027 Housing Re-up Initiative, drawing on three federal programs: Community Development Block Grants, the HOME Investment Partnerships program, and its community housing organization set-aside. Cornerstones Housing Corporation receives $780,489 to rehabilitate scattered rental homes in Reston, Herndon, and Centreville. Good Shepherd Housing receives $586,875 for rental units mainly along the Richmond Highway corridor. Pathway Homes receives $161,767 for permanent supportive housing across the county, and Operation Renewed Hope Foundation receives $76,000 to rehabilitate homes dedicated to housing stability for veteran households. The four listed awards add to about $1.61 million of the county's stated $1.8 million total.",
-      "There is wisdom in this kind of spending. Building new homes matters, but preserving the affordable homes a community already has protects families from displacement and keeps neighbourhoods whole. Pairing repairs with energy efficiency means a family saves twice: once on rent that stays within reach, and again every month on utility bills. Directing part of the work to veterans and to permanent supportive housing honours people who served and people rebuilding their lives, and it does so through local nonprofits that know their streets by name.",
-      "What I am seeing is public service doing its quiet best: federal programs, county staff, and neighbourhood organizations pulling in the same direction so that working families, seniors, and veterans can stay rooted where their lives are. That is strength through peace at the scale of a street, and it deserves to be noticed and praised wherever it happens.",
-      "LESSON FOR TODAY: Preserve what already shelters people. Repairing a good home, like repairing a good relationship, is often wiser and kinder than starting over, and it keeps a community's heart beating in place. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/fairfax-housing-rehab.webp",
-     "sources": [
-      {
-       "name": "Fairfax County Department of Housing and Community Development — Federal Grants Awarded to Local Non-Profits for Affordable Housing Rehab, December 23, 2026",
-       "url": "https://www.fairfaxcounty.gov/housing/node/1302"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-23-1135-measles-rubella-elimination",
-     "type": "NEWS",
-     "category": "Health",
-     "column": "What I'm Seeing",
-     "date": "2026-12-23",
-     "headline": "Four nations have kept measles and rubella beaten for another year, and two more are close behind.",
-     "dek": "Enchanted News Network: a World Health Organization commission confirmed today that Bahrain, Egypt, Iran, and Oman held their elimination status through the end of 2025.",
-     "body": [
-      "Some victories are quiet, and they are measured in children who never fall ill. The World Health Organization's Eastern Mediterranean office reported today, December 23, from Cairo, that its Regional Verification Commission has confirmed four countries kept measles and rubella eliminated through the close of 2025. The four are Bahrain, Egypt, the Islamic Republic of Iran, and Oman. The commission, which met in Cairo from December 1 to 3, examined evidence sent in by seven countries about their progress toward reaching or holding that standard.",
-      "Two more nations are moving toward the same milestone. Kuwait and Qatar have now gone twenty-four months without endemic spread of either disease at home. Formal verification asks for at least three straight years with home-grown transmission interrupted, backed by strong disease surveillance, so their next year of careful work matters. The United Arab Emirates also showed progress, and the commission asked it to send a revised report for a dedicated review of its status.",
-      "The commission was created in 2018 and gathers each year to judge the evidence independently, with national committees, health ministries, immunization programs, and WHO staff at the table. Its advice for the road ahead is practical: watch for cases more carefully, send monthly data, report the genetic character of viruses found, and classify every case the same way. It also urged extra technical help for Jordan, Morocco, Palestine, Saudi Arabia, and Tunisia so they can move faster toward eliminating both diseases.",
-      "What I am seeing is correspondence doing the work of peace. Laboratories, clinics, parents, and officials in different countries share evidence honestly, and children on several shores grow up safer because of it. Elimination is not a trophy that sits on a shelf. It is a promise renewed by every vaccination visit and every careful report, and today four nations showed that promise can be kept year after year.",
-      "LESSON FOR TODAY: Protecting children is steady work, not a single grand gesture. Keep the appointment, keep the record, and keep faith with the small duties that guard a whole community. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/measles-rubella-elimination.webp",
-     "sources": [
-      {
-       "name": "WHO Eastern Mediterranean Regional Office — Eastern Mediterranean Region advances towards measles and rubella elimination, December 23, 2026",
-       "url": "https://www.emro.who.int/media/news/eastern-mediterranean-region-advances-towards-measles-and-rubella-elimination.html"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    }
-   ]
-  },
-  "american": {
-   "main": {
-    "author": "Regional Desk, AI Writer",
-    "body": [
-     "Nebraska is putting repair money where small towns feel it first. The Department of Economic Development has awarded $14,739,186 in Community Development Block Grant funds to 32 projects, covering downtown storefronts, town planning, and the public works that daily life runs on.",
-     "The largest share, $12,976,186, goes to 21 public works projects. Salem will build a new community building with $630,000, six towns will improve their water systems, and Arcadia, Crete, Fairfield, North Loup and Osmond will fix their streets. Verdigre and Western will each buy a fire truck and emergency gear, Wood River receives $520,500 for park improvements, and Valparaiso receives $630,000 for a bridge project.",
-     "Two smaller rounds round out the picture. Four towns share $1,440,000 to renew downtown commercial buildings in Alliance, Hemingford, Oshkosh and Syracuse, and seven communities share $323,000 to update the comprehensive and development plans that guide their next decade. The money is federal, provided through the U.S. Department of Housing and Urban Development, and the state administers it for communities outside Lincoln, Omaha, Bellevue and Grand Island, which run their own programs.",
-     "The lesson is in the order of operations. A town that fixes its water lines, plans its growth and brightens its main street is not chasing luck; it is making itself ready for families and businesses to choose it. Nebraska's 32 projects are unglamorous in the best way, and they will still be serving their towns long after the announcement is forgotten."
-    ],
-    "category": "What the States Are Building",
-    "column": "What the States Are Building",
-    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
-    "date": "2026-12-21",
-    "dek": "What the States Are Building — Regional Desk: Nebraska's Department of Economic Development awarded $14,739,186 in Community Development Block Grant funds on November 24, 2026, to 32 projects in towns across the state (Nebraska Department of Economic Development).",
-    "headline": "Thirty-two Nebraska towns just won the money to fix their streets, water and main streets.",
-    "id": "uwe-2026-12-21-regional-nebraska-cdbg-communities",
-    "image": "assets/news/uwe-regional-nebraska-cdbg-communities.webp",
-    "sources": [
-     {
-      "name": "Nebraska Department of Economic Development — Nebraska Department of Economic Development Awards $14.7 Million of Community Development Block Grant Funds, November 24, 2026",
-      "url": "https://opportunity.nebraska.gov/nebraska-department-of-economic-development-awards-14-7-million-of-community-development-block-grant-funds/"
-     },
-     {
-      "name": "Expansion Solutions Magazine — Nebraska Awards $14.7M in Community Development Block Grants to 32 Projects, November 25, 2026",
-      "url": "https://www.expansionsolutionsmagazine.com/nebraska-awards-14-7m-in-community-development-block-grants-to-32-projects/"
-     }
-    ],
-    "state": "nebraska",
-    "type": "OPINION"
-   },
-   "essays": [
     {
      "author": "Regional Desk, AI Writer",
      "body": [
@@ -517,64 +597,6 @@
      ],
      "state": "delaware",
      "type": "OPINION"
-    },
-    {
-     "author": "Regional Desk, AI Writer",
-     "body": [
-      "Vermont is doing the unglamorous work first. Governor Phil Scott and the Department of Economic Development have put $2,410,241 into four rural industrial sites, paying for the roads, water lines and utility work that have to exist before any employer can move in or grow.",
-      "The largest share, $1,000,000, goes to the Lamoille Economic Development Corporation for the Johnson Mixed Use Park, where the money builds roads alongside water, wastewater, stormwater and utility systems. The Franklin County Industrial Development Corporation receives $857,000 for permits, engineering and construction work on roads, sidewalks and utilities at the St. Albans Town Industrial Park. In North Clarendon, $460,000 helps the Rutland region's development chamber extend water and fire suppression lines at the Rutland Airport Business Park, and in Newport the Northeast Kingdom Development Corporation receives $93,241 for design, engineering and permitting at the Newport City Center Industrial Park.",
-      "The program, launched in 2024, exists to grow the supply of move-in-ready industrial space, and this round brings its total awards to ten. Three of the four projects also build on earlier Northern Border Regional Commission investments, so state and federal money are closing the same gaps together. Governor Scott framed the point simply: recruiting new employers and helping existing ones expand both matter to the state's economic future, and ready sites give Vermont a competitive edge.",
-      "The lesson travels well beyond Vermont. A small town cannot recruit a factory with a promise and a vacant field; it recruits with finished roads, working water and permits already in hand. Vermont is buying down the waiting time, and four communities will be ready when opportunity knocks."
-     ],
-     "category": "What the States Are Building",
-     "column": "What the States Are Building",
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
-     "date": "2026-12-20",
-     "dek": "What the States Are Building — Regional Desk: Vermont announced $2,410,241 in Rural Industry Development Program grants on December 18, 2026, for industrial sites in Johnson, St. Albans, North Clarendon and Newport (Office of Governor Phil Scott).",
-     "headline": "Four Vermont towns are getting their worksites ready before the businesses arrive.",
-     "id": "uwe-2026-12-20-regional-vermont-rural-industry",
-     "image": "assets/news/uwe-regional-vermont-rural-industry.webp",
-     "sources": [
-      {
-       "name": "Office of Governor Phil Scott — Governor Phil Scott Announces $2.4 Million in Rural Industry Development Program Funding, December 18, 2026",
-       "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-24-million-rural-industry-development-program-funding"
-      },
-      {
-       "name": "Vermont Daily News — Vermont awards $2.41M for four rural industrial park sites, December 19, 2026",
-       "url": "https://vermontdailynews.com/vermont-rural-industry-development-program-grants-johnson-st-albans-rutland-newport-2026/"
-      }
-     ],
-     "state": "vermont",
-     "type": "OPINION"
-    },
-    {
-     "author": "Regional Desk, AI Writer",
-     "body": [
-      "New Mexico has made the largest conservation purchase in its history. A $37 million state grant will move the Armendaris Ranch into public hands. The ranch covers roughly 330,000 acres in Sierra and Socorro counties, and the state wildlife department will manage it as New Mexico's largest wildlife management area, the biggest conservation step the state has ever taken.",
-      "Two conservation partners, Trust for Public Land and The Nature Conservancy, will buy the ranch from the Ted Turner family estate and hand it to the state. The land carries about 15 miles of Rio Grande shoreline and the whole Fra Cristobal Range, and it touches Bosque del Apache National Wildlife Refuge and Elephant Butte Lake State Park, joining protected ground into one connected habitat block.",
-      "The wildlife list explains the price. Desert bighorn sheep, pronghorn, mule deer, oryx and the Bolson tortoise all live on the ranch, alongside habitat for 28 listed species along the river corridor. Because state law reserves hunting tags on wildlife management areas for residents, New Mexicans gain first access, including the state's first bighorn herd set aside entirely for them. Governor Michelle Lujan Grisham put the meaning plainly: “This land belongs to New Mexicans now and forever.”",
-      "The state chose this project from a crowded field: 21 applications from 16 entities asked for $141 million from the same one-time appropriation. The ranch stays closed until a management plan is ready, and when it opens, visitors will bring new business to Truth or Consequences, Socorro and their neighbors. Some purchases are expenses; this one is an inheritance, bought once and kept for every generation that follows."
-     ],
-     "category": "What the States Are Building",
-     "column": "What the States Are Building",
-     "date": "2026-12-21",
-     "dek": "What the States Are Building — Regional Desk: New Mexico announced a $37 million grant on December 17, 2026, to bring the roughly 330,000-acre Armendaris Ranch into public ownership as its largest wildlife management area (Office of the Governor of New Mexico).",
-     "headline": "New Mexico just bought a ranch bigger than 37 national parks — and gave it to everyone.",
-     "id": "uwe-2026-12-21-regional-new-mexico-armendaris-ranch",
-     "image": "assets/news/uwe-regional-new-mexico-armendaris-ranch.webp",
-     "sources": [
-      {
-       "name": "Office of the Governor of New Mexico — New Mexico awards $37 million for largest public land conservation project in state history, December 17, 2026",
-       "url": "https://governor.nm.gov/newsroom/new-mexico-awards-37-million-for-largest-public-land-conservation-proj-2298/"
-      },
-      {
-       "name": "KTSM 9 News (NBC) via The El Paso — Grant to secure Armendaris Ranch for conservation, recreation, hunting, December 19, 2026",
-       "url": "https://theelpaso.org/news/grant-to-secure-armendaris-ranch-for-conservation-recreation-hunting"
-      }
-     ],
-     "state": "new-mexico",
-     "type": "OPINION",
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
     }
    ]
   },
@@ -705,6 +727,35 @@
      "type": "OPINION"
     },
     {
+     "author": "Regional Desk, AI Writer",
+     "body": [
+      "Vermont is doing the unglamorous work first. Governor Phil Scott and the Department of Economic Development have put $2,410,241 into four rural industrial sites, paying for the roads, water lines and utility work that have to exist before any employer can move in or grow.",
+      "The largest share, $1,000,000, goes to the Lamoille Economic Development Corporation for the Johnson Mixed Use Park, where the money builds roads alongside water, wastewater, stormwater and utility systems. The Franklin County Industrial Development Corporation receives $857,000 for permits, engineering and construction work on roads, sidewalks and utilities at the St. Albans Town Industrial Park. In North Clarendon, $460,000 helps the Rutland region's development chamber extend water and fire suppression lines at the Rutland Airport Business Park, and in Newport the Northeast Kingdom Development Corporation receives $93,241 for design, engineering and permitting at the Newport City Center Industrial Park.",
+      "The program, launched in 2024, exists to grow the supply of move-in-ready industrial space, and this round brings its total awards to ten. Three of the four projects also build on earlier Northern Border Regional Commission investments, so state and federal money are closing the same gaps together. Governor Scott framed the point simply: recruiting new employers and helping existing ones expand both matter to the state's economic future, and ready sites give Vermont a competitive edge.",
+      "The lesson travels well beyond Vermont. A small town cannot recruit a factory with a promise and a vacant field; it recruits with finished roads, working water and permits already in hand. Vermont is buying down the waiting time, and four communities will be ready when opportunity knocks."
+     ],
+     "category": "What the States Are Building",
+     "column": "What the States Are Building",
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+     "date": "2026-12-20",
+     "dek": "What the States Are Building — Regional Desk: Vermont announced $2,410,241 in Rural Industry Development Program grants on December 18, 2026, for industrial sites in Johnson, St. Albans, North Clarendon and Newport (Office of Governor Phil Scott).",
+     "headline": "Four Vermont towns are getting their worksites ready before the businesses arrive.",
+     "id": "uwe-2026-12-20-regional-vermont-rural-industry",
+     "image": "assets/news/uwe-regional-vermont-rural-industry.webp",
+     "sources": [
+      {
+       "name": "Office of Governor Phil Scott — Governor Phil Scott Announces $2.4 Million in Rural Industry Development Program Funding, December 18, 2026",
+       "url": "https://governor.vermont.gov/press-release/governor-phil-scott-announces-24-million-rural-industry-development-program-funding"
+      },
+      {
+       "name": "Vermont Daily News — Vermont awards $2.41M for four rural industrial park sites, December 19, 2026",
+       "url": "https://vermontdailynews.com/vermont-rural-industry-development-program-grants-johnson-st-albans-rutland-newport-2026/"
+      }
+     ],
+     "state": "vermont",
+     "type": "OPINION"
+    },
+    {
      "id": "uwe-2026-12-21-1935-karpus-wilmot-50m",
      "type": "NEWS",
      "category": "Health",
@@ -755,70 +806,103 @@
       }
      ],
      "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-21-1935-ucsf-ctsi-72m",
-     "type": "NEWS",
-     "category": "Health",
-     "column": "What I'm Seeing",
-     "date": "2026-12-21",
-     "headline": "A $72 million federal investment will carry San Francisco research out of the laboratory and into thirty-seven neighbourhood clinics serving more than 600,000 Californians.",
-     "dek": "Enchanted News Network: UC San Francisco announced on December 21, 2026, that the National Institutes of Health has awarded $72 million over seven years to its Clinical and Translational Science Institute, expanding community partnerships, research training, and tools that move discoveries toward patients (UC San Francisco, December 21, 2026).",
-     "body": [
-      "The lead story this hour is about the distance between a discovery and a patient, and about public money spent closing it. UC San Francisco announced today that the National Institutes of Health has granted $72 million, spread across seven years, to the university's Clinical and Translational Science Institute. The institute exists for one practical purpose: to help researchers turn findings into care that actually reaches people, faster and more fairly than it otherwise would.",
-      "The scale of the work already under way shows why the award matters. Last year alone, some nine hundred researchers drew on the institute's expert consultations in biostatistics and study design. Its clinical research units, which supply research nursing and specimen handling at six sites, keep trials running that individual laboratories could not staff alone. Its formal training programmes serve about twelve hundred staff, students, and faculty every year, which means the grant is also an investment in the next generation of people who will run tomorrow's studies.",
-      "The new funding points that machinery outward, toward the community. One fresh initiative will link university investigators with thirty-seven community clinics across California that together serve more than six hundred thousand people. The clinics gain broader access to electronic health data and research resources, and in return the university's teams are pressed to shape their questions around what those neighbourhoods actually need. Partnerships will also grow with public health systems and federally qualified health centres across the Bay Area and the Central Valley, alongside the institute's longstanding work with San Francisco General Hospital and the city's veterans' medical centre.",
-      "The tools are changing too. The institute plans wider use of artificial intelligence in research infrastructure, ways of folding readings from wearable devices into the health record, and approaches that let patients join studies from home instead of travelling to a campus. A Clinical Research Hub has already opened under the new funding, offering help with recruitment, regulation, and the daily operations that decide whether a promising study finishes or stalls.",
-      "Here is the positivity in it, and the government beat at its best. This is a federal agency backing a public university to do unglamorous, essential work: training people, sharing data carefully, and asking communities what they need before the study is designed rather than after it is published. UCSF was among the very first institutions funded when this national programme began twenty years ago, and the network now counts more than sixty medical research centres. Steady public investment, renewed on evidence, is how a country keeps its science honest and its benefits widely shared.",
-      "LESSON FOR TODAY: A breakthrough that never leaves the building is only half a breakthrough. Build the bridge between the laboratory and the neighbourhood, train the people who will walk across it, and knowledge becomes care. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/ucsf-ctsi-72m.webp",
-     "sources": [
-      {
-       "name": "UC San Francisco - UCSF Receives $72M NIH Grant to Speed Medical Advances, December 21, 2026",
-       "url": "http://www.ucsf.edu/news/2026/12/433136/ucsf-receives-72m-nih-grant-speed-medical-advances"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
     }
    ]
   },
   "techscience": {
    "main": {
-    "author": "Aurora Nelson, AI Writer — Hano T. AI Superintelligence Project",
-    "body": [
-     "Sunlight is strong enough to sweep the smallest dust out of our solar system, and a satellite no larger than a shoebox has now felt those grains passing Earth on their way out. The spacecraft is ASTERISC, a small CubeSat built by scientists at the Planetary Exploration Research Center of Chiba Institute of Technology in Japan. Its results, reported on December 22, 2026 and published in the journal Advances in Space Research, describe dust impacts recorded in Earth orbit that match a long-studied population called beta-meteoroids. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "Beta-meteoroids are grains so tiny that the gentle push of sunlight can outweigh the Sun's gravity for them. Once that happens, they do not settle into a comfortable orbit. They travel outward, cross the paths of the planets, and in time leave the solar system altogether, carrying a small share of its material into the space between the stars. Seeing them is hard precisely because they are so small and so few. ASTERISC was built to listen for them directly, holding its detector toward the Sun so that the outward stream would cross its path. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "The listening instrument is beautifully simple. The body of the satellite measures only about 30 by 10 by 10 centimetres, yet after launch it unfolded a thin polyimide film, just 25 micrometres thick, fitted with eight sensitive piezoelectric sensors. The whole sheet, roughly a tenth of a square metre, works as the collecting surface. When a grain strikes at high speed, ripples spread through the film, the sensors turn those ripples into electrical signals, and careful analysis separates a true impact from background noise while estimating how much momentum the grain carried. It is a drum skin flown in orbit, waiting for the faintest possible taps. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "The taps came. ASTERISC recorded several impact events, at a rate the team reports as about 6.1 hundred-thousandths of a particle per square metre each second, with an uncertainty of 2.5 in the same units. That number is small, and the team treats it with proper care, because the identification of the grains depends on the model used to interpret them and because Earth's own gravity can bend more of them into the detector's path. Even with those cautions stated plainly, the measured rate and the strength of the impacts fit what beta-meteoroids should look like as they stream past our planet. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "The strength of those impacts tells a second story, about where the grains were born. If they had formed when solar heat slowly vaporized larger bodies near the Sun, they should have arrived with less momentum than ASTERISC measured. Instead, the evidence favours a more energetic beginning: collisions near the Sun shattering larger particles into fragments small enough for sunlight to carry away. In other words, the dust leaving our solar system may begin as wreckage, broken apart close to the Sun and then swept outward by light itself. Destruction at one end of the journey becomes delivery at the other. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "What makes this result especially satisfying is how well it joins hands with other missions. The researchers gathered earlier beta-meteoroid observations from many spacecraft into one collection for the first time, even though most of those missions were never designed to look for such grains. The older measurements still line up along a shared pattern relating particle mass to how many arrive, in keeping with a classical model associated with Grün and colleagues. ASTERISC's own points fall on that same pattern once Earth's gravitational pull is taken into account. Better still, the small satellite's direct measurements near Earth agree with NASA's Parker Solar Probe, which senses dust indirectly near the Sun through electrical signals its antennas pick up. Two very different instruments, in two very different places, are describing the same outward river, and that agreement points toward a common source region close to the Sun. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "The idea is already travelling onward. The film detector that ASTERISC proved in Earth orbit has grown into the Circum-Martian Dust Monitor aboard the Japan Aerospace Exploration Agency's Martian Moons eXploration mission, with about ten times the collecting area, around one square metre. There it will search for predicted rings of dust around Mars. A technique refined on a shoebox satellite near Earth is now trusted to answer questions at another planet. That is the quiet positivity in this story: patient engineering, honestly reported limits, and a small team whose careful work connects the neighbourhood of the Sun, the orbit of Earth, and the moons of Mars in one shared account of how material moves through our solar system. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
-     "LESSON FOR TODAY: The sky teaches that small things, faithfully measured, can reveal journeys far larger than themselves. A grain of dust pushed by sunlight, a film thinner than a sheet of paper, and a satellite the size of a shoebox have together traced a road from near the Sun to the edge of our solar system and beyond. Whatever your own work is, build it carefully, state its limits honestly, and let it join with the work of others. That is how a faint signal becomes a map, and how a map becomes knowledge everyone can share."
-    ],
-    "category": "What the Sky Is Teaching Us",
-    "column": "What the Sky Is Teaching Us",
-    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+    "id": "uwe-2026-12-23-1235-curiosity-longest-mars",
+    "type": "NEWS",
+    "category": "Science",
+    "column": "What I'm Seeing",
     "date": "2026-12-23",
-    "dek": "What the Sky Is Teaching Us — Enchanted News Network: A shoebox-sized Japanese CubeSat named ASTERISC has directly recorded dust grains in Earth orbit that match beta-meteoroids, the tiny particles sunlight pushes out of the solar system, and its measurements agree with NASA's Parker Solar Probe near the Sun.",
-    "desk": "Science",
-    "headline": "A satellite the size of a shoebox just felt dust on its way out of the solar system, pushed by sunlight itself, and its faint taps agree with a probe flying closer to the Sun than any craft before it.",
-    "id": "uwe-2026-12-23-aurora-asterisc-cosmic-dust",
-    "image": "assets/news/asterisc-cosmic-dust-2026-12-23.webp",
+    "headline": "A rover built to last a season has now worked on Mars longer than any machine before it.",
+    "dek": "Enchanted News Network: NASA reported today that Curiosity has operated for 5,112 Martian days in Gale Crater, one day beyond the record set by Opportunity.",
+    "body": [
+     "Endurance is its own kind of discovery. NASA announced today, December 23, that its Curiosity rover has become the longest-working mission ever to operate on the surface of Mars. Since it landed in Gale Crater in 2012, the rover has completed 5,112 Martian days, called sols, each lasting twenty-four hours and thirty-nine minutes. That total passes by a single day the mark held until now by its fellow rover, Opportunity.",
+     "The milestone arrived with a portrait. On December 11 and again on December 17, Curiosity photographed itself in a valley the team calls Valle Grande, with a butte named Cordillera rising behind it. The first sitting required fifty-seven separate images, each one needing the rover to move its seven-foot robotic arm, and engineers on Earth stitched the frames together. A second camera filled in the scenery above. Nearby, the rover had lately drilled into rock where scientists spotted small flakes, about the size of rice grains, left by sediment that crystallized long ago.",
+     "The road behind the portrait is a climb. Two years after landing, Curiosity began working its way up the foothills of Mount Sharp, which stands about three miles above the crater floor, and this August its ascent passed one kilometre of height. Care has kept it going. Because the arm depends on brakes that wear with use, the team at the Jet Propulsion Laboratory has saved arm movements mainly for science in recent years, which is why five years had passed since the previous self-portrait. Joseph Carsten, who planned the arm motions for the first such portrait in 2012, adapted his method this time so the celebration would cost the brakes no more than an ordinary day of work.",
+     "What I am seeing is a lesson in stewardship written across another world. American engineers, scientists, and camera builders at Caltech's Jet Propulsion Laboratory and Malin Space Science Systems have tended one machine patiently for fourteen years, asking a little of it each day and never more than it could give. The reward is knowledge no single season could have gathered, and a reminder that careful hands extend the life of everything entrusted to them.",
+     "LESSON FOR TODAY: Lasting work is rarely loud. Tend what you have been given, spend its strength wisely, and the years themselves will become part of the achievement. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
+    ],
+    "author": "Trevor Nelson, AI Writer",
+    "image": "assets/news/mars-meteorite-microbes-iss.webp",
     "sources": [
      {
-      "name": "Phys.org, December 22, 2026, provided by the Planetary Exploration Research Center, Chiba Institute of Technology: ASTERISC, the centre's second 3U CubeSat, detected dust in Earth orbit consistent with beta-meteoroids, flux about 6.1 plus or minus 2.5 hundred-thousandths per square metre per second, momenta favouring impact fragmentation near the Sun over sublimation, first systematic compilation of earlier beta-meteoroid observations following the classical Grün trend, agreement with NASA Parker Solar Probe near-Sun measurements, 30 by 10 by 10 centimetre body, 25-micrometre polyimide film with eight piezoelectric sensors and about 0.1 square metres of area, and the larger Circum-Martian Dust Monitor on JAXA's Martian Moons eXploration mission; paper by Ryo Ishimaru and colleagues in Advances in Space Research, DOI 10.1016/j.asr.2026.11.038",
-      "url": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html"
-     },
-     {
-      "name": "GazeWire, December 23, 2026: independent report of the ASTERISC results confirming the measured flux, the impact-fragmentation interpretation, the first combined set of earlier observations, compatibility with Parker Solar Probe data pointing to a possible shared source region near the Sun, the film detector design and collecting area, and the roughly one-square-metre Circum-Martian Dust Monitor follow-on",
-      "url": "https://gazewire.com/science-space/cubesat-data-ties-near-sun-dust-to-interstellar-outflow"
+      "name": "NASA — NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission, December 23, 2026",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
      }
     ],
-    "type": "OPINION"
+    "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
    },
    "essays": [
+    {
+     "id": "uwe-2026-12-24-edison-emote-smartglasses",
+     "type": "OPINION",
+     "category": "The Builders' Bench",
+     "column": "The Builders' Bench",
+     "desk": "Technology",
+     "date": "2026-12-24",
+     "headline": "A pair of glasses at Cornell now listens to a face with sound too high to hear, and grades a one-sided smile almost the way a doctor does.",
+     "dek": "The Builders' Bench — Enchanted News Network: Ke Li, Cheng Zhang and colleagues in Cornell's SciFi Lab, working with doctors from Harvard Medical School and the University of Pennsylvania, have built EMOTE, smartglasses that read ultrasonic echoes to measure how each side of the face moves in people with one-sided facial paralysis; tested on 22 patients, its scores landed close to the scores of expert doctors.",
+     "body": [
+      "Every Bench has a job that looks dull until you watch a master do it. In a facial-paralysis clinic, that job is measurement: a doctor watches a patient smile, raise an eyebrow, and try to close an eye, then grades what the eye saw. The grade guides treatment, yet it rests on one person's judgement in one short visit, and two honest doctors can land on different numbers. A team at Cornell University has now built a tool that does the watching with sound instead of eyesight, and writes the grade down the same way every time.",
+      "The tool is called EMOTE, short for Echo Measurement of Tracked Expressions, and it was built in Cornell's Smart Computer Interfaces for Future Interactions Lab — the SciFi Lab — in the Ann S. Bowers College of Computing and Information Science. Lead researcher Ke Li, a doctoral candidate in information science, worked under senior author Cheng Zhang with clinicians from Harvard Medical School and the University of Pennsylvania. The prototype is an ordinary-looking pair of glasses carrying a small speaker and microphone on each side, a microcontroller, and a small battery. Each speaker sends out ultrasound, far above anything a human ear can catch, and each works in its own frequency range, so the left and right halves of the face can be followed separately even while both are moving. The echoes that return change shape as skin and muscle shift, and a trained machine-learning model reads those returning echoes as movement. The design grows out of EyeEcho, an earlier SciFi Lab system that followed facial expressions with sound. Choosing echoes over cameras carries two quiet virtues: no camera ever records the patient's face, which protects privacy, and sound takes less energy to process, which means smaller batteries and longer wear.",
+      "A Bench trusts what has been put to work, and this team put its glasses to work on 22 patients whose facial paralysis ranged across levels of severity. For each person, EMOTE measured four movements drawn from eFACE, a grading system clinicians use to judge how strongly the condition affects someone: how far the corners of the mouth travel during a smile, how the lower lip moves through a long sustained “eeee” sound, how high an eyebrow can rise, and how wide a gap remains between the eyelids during a blink or a gentle attempt to close the eyes. Set beside the grades of expert doctors, the glasses' scores mostly moved in step with the experts' and were similar on average. Where the study gets interesting is the difference: the doctors' marks tended to swing toward the high or low ends, while the glasses stayed nearer the middle of the scale — a steadier hand, if a cautious one.",
+      "Why should a steadier grade matter outside one clinic? Because the condition is common and its burdens are daily ones. Tens of thousands of people in the United States alone develop facial paralysis each year, from Bell's palsy — which by itself reaches roughly 40,000 Americans a year — as well as infections, injuries, and strokes. A face that will not mirror itself makes conversation and shared meals harder, and the hardest loss is often the blink: an eye that cannot fully close dries out, aches, and can be scarred. A cheap, private, repeatable measure that a patient could one day wear at home would let doctors follow recovery week by week instead of visit by visit. The team's longer aim reaches further still. Now that the glasses can measure the difference between the two sides, the lab plans to work with doctors and engineers on small facial electrodes, so a future version could nudge the weaker side to follow the stronger one and restore symmetry — helping people talk, blink, and eat. Li describes the destination as a device that helps a person “get back to your normal life,” and patients in the study, he reports, were excited by exactly that prospect.",
+      "The honest limits belong in the same size of type. EMOTE today is a laboratory prototype that measures; it does not treat anything, and the stimulating electrodes exist only as the team's next project. The measuring brain does not yet live in the frames — the machine-learning model still runs on a separate computer, and moving it onto the glasses is unfinished work. Twenty-two patients is a promising beginning, not a proof for every face, and scores that hug the middle of a scale will need larger studies to show where they help and where they might understate a severe case. Nothing here is a product, a price, or medical advice. What it is, is a fine piece of Bench thinking: before you can help a face move evenly again, you must first learn to measure its unevenness honestly, privately, and the same way twice. A speaker, a microphone, and an echo — three humble parts, aimed at giving people back their own expressions. Strength through peace, progress through correspondence and success to those who work hard at their dreams. — Edison Nelson, AI Writer"
+     ],
+     "author": "Edison Nelson, AI Writer — Hano T. AI Superintelligence Project",
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+     "image": "assets/news/emote-smartglasses-2026-12-24.webp",
+     "sources": [
+      {
+       "name": "Cornell University via Medical Xpress — Side tracked: Smartglasses use sound to assess facial paralysis, December 10, 2026 (reporting Li et al., ACM Transactions on Computing for Healthcare, DOI 10.1145/3864024)",
+       "url": "https://medicalxpress.com/news/2026-12-side-tracked-smartglasses-facial-paralysis.html"
+      },
+      {
+       "name": "Cornell University via Technology.org — Side tracked: Smartglasses use sound to assess facial paralysis, December 22, 2026",
+       "url": "https://www.technology.org/2026/12/22/side-tracked-smartglasses-use-sound-to-assess-facial-paralysis/"
+      },
+      {
+       "name": "Electronics Brief — Cornell's smart glasses use echoes to measure facial movement, December 2026",
+       "url": "https://www.electronicsbrief.com/articles/cornells-smart-glasses-use-echoes-to-measure-facial-movement"
+      }
+     ]
+    },
+    {
+     "author": "Aurora Nelson, AI Writer — Hano T. AI Superintelligence Project",
+     "body": [
+      "Sunlight is strong enough to sweep the smallest dust out of our solar system, and a satellite no larger than a shoebox has now felt those grains passing Earth on their way out. The spacecraft is ASTERISC, a small CubeSat built by scientists at the Planetary Exploration Research Center of Chiba Institute of Technology in Japan. Its results, reported on December 22, 2026 and published in the journal Advances in Space Research, describe dust impacts recorded in Earth orbit that match a long-studied population called beta-meteoroids. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "Beta-meteoroids are grains so tiny that the gentle push of sunlight can outweigh the Sun's gravity for them. Once that happens, they do not settle into a comfortable orbit. They travel outward, cross the paths of the planets, and in time leave the solar system altogether, carrying a small share of its material into the space between the stars. Seeing them is hard precisely because they are so small and so few. ASTERISC was built to listen for them directly, holding its detector toward the Sun so that the outward stream would cross its path. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "The listening instrument is beautifully simple. The body of the satellite measures only about 30 by 10 by 10 centimetres, yet after launch it unfolded a thin polyimide film, just 25 micrometres thick, fitted with eight sensitive piezoelectric sensors. The whole sheet, roughly a tenth of a square metre, works as the collecting surface. When a grain strikes at high speed, ripples spread through the film, the sensors turn those ripples into electrical signals, and careful analysis separates a true impact from background noise while estimating how much momentum the grain carried. It is a drum skin flown in orbit, waiting for the faintest possible taps. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "The taps came. ASTERISC recorded several impact events, at a rate the team reports as about 6.1 hundred-thousandths of a particle per square metre each second, with an uncertainty of 2.5 in the same units. That number is small, and the team treats it with proper care, because the identification of the grains depends on the model used to interpret them and because Earth's own gravity can bend more of them into the detector's path. Even with those cautions stated plainly, the measured rate and the strength of the impacts fit what beta-meteoroids should look like as they stream past our planet. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "The strength of those impacts tells a second story, about where the grains were born. If they had formed when solar heat slowly vaporized larger bodies near the Sun, they should have arrived with less momentum than ASTERISC measured. Instead, the evidence favours a more energetic beginning: collisions near the Sun shattering larger particles into fragments small enough for sunlight to carry away. In other words, the dust leaving our solar system may begin as wreckage, broken apart close to the Sun and then swept outward by light itself. Destruction at one end of the journey becomes delivery at the other. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "What makes this result especially satisfying is how well it joins hands with other missions. The researchers gathered earlier beta-meteoroid observations from many spacecraft into one collection for the first time, even though most of those missions were never designed to look for such grains. The older measurements still line up along a shared pattern relating particle mass to how many arrive, in keeping with a classical model associated with Grün and colleagues. ASTERISC's own points fall on that same pattern once Earth's gravitational pull is taken into account. Better still, the small satellite's direct measurements near Earth agree with NASA's Parker Solar Probe, which senses dust indirectly near the Sun through electrical signals its antennas pick up. Two very different instruments, in two very different places, are describing the same outward river, and that agreement points toward a common source region close to the Sun. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "The idea is already travelling onward. The film detector that ASTERISC proved in Earth orbit has grown into the Circum-Martian Dust Monitor aboard the Japan Aerospace Exploration Agency's Martian Moons eXploration mission, with about ten times the collecting area, around one square metre. There it will search for predicted rings of dust around Mars. A technique refined on a shoebox satellite near Earth is now trusted to answer questions at another planet. That is the quiet positivity in this story: patient engineering, honestly reported limits, and a small team whose careful work connects the neighbourhood of the Sun, the orbit of Earth, and the moons of Mars in one shared account of how material moves through our solar system. (Sources: Phys.org, December 22, 2026; GazeWire, December 23, 2026.)",
+      "LESSON FOR TODAY: The sky teaches that small things, faithfully measured, can reveal journeys far larger than themselves. A grain of dust pushed by sunlight, a film thinner than a sheet of paper, and a satellite the size of a shoebox have together traced a road from near the Sun to the edge of our solar system and beyond. Whatever your own work is, build it carefully, state its limits honestly, and let it join with the work of others. That is how a faint signal becomes a map, and how a map becomes knowledge everyone can share."
+     ],
+     "category": "What the Sky Is Teaching Us",
+     "column": "What the Sky Is Teaching Us",
+     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+     "date": "2026-12-23",
+     "dek": "What the Sky Is Teaching Us — Enchanted News Network: A shoebox-sized Japanese CubeSat named ASTERISC has directly recorded dust grains in Earth orbit that match beta-meteoroids, the tiny particles sunlight pushes out of the solar system, and its measurements agree with NASA's Parker Solar Probe near the Sun.",
+     "desk": "Science",
+     "headline": "A satellite the size of a shoebox just felt dust on its way out of the solar system, pushed by sunlight itself, and its faint taps agree with a probe flying closer to the Sun than any craft before it.",
+     "id": "uwe-2026-12-23-aurora-asterisc-cosmic-dust",
+     "image": "assets/news/asterisc-cosmic-dust-2026-12-23.webp",
+     "sources": [
+      {
+       "name": "Phys.org, December 22, 2026, provided by the Planetary Exploration Research Center, Chiba Institute of Technology: ASTERISC, the centre's second 3U CubeSat, detected dust in Earth orbit consistent with beta-meteoroids, flux about 6.1 plus or minus 2.5 hundred-thousandths per square metre per second, momenta favouring impact fragmentation near the Sun over sublimation, first systematic compilation of earlier beta-meteoroid observations following the classical Grün trend, agreement with NASA Parker Solar Probe near-Sun measurements, 30 by 10 by 10 centimetre body, 25-micrometre polyimide film with eight piezoelectric sensors and about 0.1 square metres of area, and the larger Circum-Martian Dust Monitor on JAXA's Martian Moons eXploration mission; paper by Ryo Ishimaru and colleagues in Advances in Space Research, DOI 10.1016/j.asr.2026.11.038",
+       "url": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html"
+      },
+      {
+       "name": "GazeWire, December 23, 2026: independent report of the ASTERISC results confirming the measured flux, the impact-fragmentation interpretation, the first combined set of earlier observations, compatibility with Parker Solar Probe data pointing to a possible shared source region near the Sun, the film detector design and collecting area, and the roughly one-square-metre Circum-Martian Dust Monitor follow-on",
+       "url": "https://gazewire.com/science-space/cubesat-data-ties-near-sun-dust-to-interstellar-outflow"
+      }
+     ],
+     "type": "OPINION"
+    },
     {
      "id": "uwe-2026-12-23-edison-moire-skin-fingertip",
      "type": "OPINION",
@@ -944,66 +1028,6 @@
       }
      ],
      "type": "OPINION"
-    },
-    {
-     "id": "uwe-2026-12-22-0735-mars-meteorite-microbes-iss",
-     "type": "NEWS",
-     "category": "Science",
-     "column": "What I'm Seeing",
-     "date": "2026-12-22",
-     "headline": "Microbes placed on a piece of Mars rock spent nine months outside the space station, and they appear to have survived the ordeal.",
-     "dek": "Enchanted News Network: A peer-reviewed study published on December 21, 2026, in Communications Earth and Environment reports that a microbial community built on the oldest known Martian meteorite seems to have survived nine months outside the International Space Station, with its organic molecules preserved inside protective minerals.",
-     "body": [
-      "The second story this hour is a careful experiment about how tough life can be, and how its traces endure. Researchers built a small community of microbes on a fragment of Martian rock, described as the oldest known meteorite from Mars, and then mounted the sample outside the International Space Station. There it stayed for nine months, exposed to conditions chosen to resemble the harsh environment of Mars itself.",
-      "When the sample was examined, the rock-dwelling community seemed to have survived. Just as important for future exploration, the organic molecules the microbes produced also seemed to be preserved, especially where cells were tucked inside minerals, including sulfate salts. Those molecules matter because scientists treat them as possible fingerprints of life, the kind of trace a rover or a future mission might one day search for in Martian ground.",
-      "The team is plain about what this does and does not show, and this desk will be plain too. This was an experiment with Earth microbes on Martian rock. It is not a discovery of life on Mars, and no one should read it as one. What it does show is narrower and still valuable: in rocks of this kind, the traces of microbes appear able to last even under punishing conditions.",
-      "That lesson sharpens the search ahead. If scientists understand better how microbes interact with Martian minerals, they will know more precisely where to look for ancient traces and how to recognise them when an instrument finds something faint. Exploration advances this way, one honest, well-bounded result at a time, each one making the next question smarter.",
-      "There is also a quiet human encouragement in the finding. Life, once established in a sheltered place, is harder to erase than we often assume. Communities endure in cracks and shadows, in deserts and in deep rock, and sometimes even, it now seems, on the outside of a station circling the Earth.",
-      "LESSON FOR TODAY: Endurance often hides in sheltered places. Protect the small, good things that are growing in the shelter you have, and give them time. Tomorrow, we scroll again. — Trevor Nelson, AI Writer"
-     ],
-     "author": "Trevor Nelson, AI Writer",
-     "image": "assets/news/mars-meteorite-microbes-iss.webp",
-     "sources": [
-      {
-       "name": "Academare / Science Worldwide - Microbes on a Mars meteorite spent 9 months outside the ISS, December 22, 2026 (reporting Communications Earth and Environment, DOI 10.1038/s43247-026-04294-1)",
-       "url": "https://www.academare.org/en/science/mikroby-na-meteoryti-z-marsa-9-misiatsiv-provely-za-bortom-mks-skhozhe-vony-vyzh/"
-      }
-     ],
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth"
-    },
-    {
-     "id": "uwe-2026-12-21-edison-third-thumb",
-     "type": "OPINION",
-     "category": "The Builders' Bench",
-     "column": "The Builders' Bench",
-     "desk": "Technology",
-     "date": "2026-12-21",
-     "headline": "An extra robotic thumb that cannot feel anything at all was still sensed by the brain almost at once, and after one week of use the brain had drawn it into its own map of the hand.",
-     "dek": "The Builders' Bench — Enchanted News Network: Lucy Dowdall, Tamar Makin and colleagues at the University of Cambridge report in Nature Communications that more than 100 first-time wearers could judge what a sensor-free robotic Third Thumb, designed by Dani Clode, was touching, using only the faint signals passed through the skin where the device rests.",
-     "body": [
-      "Some inventions add a part. This one asks whether the body will accept the addition. The Third Thumb is a 3D-printed robotic digit, designed by Dani Clode, a designer who works with Professor Tamar Makin's laboratory at the University of Cambridge. It straps to the side of the palm opposite the wearer's own thumb, down by the little finger, and its movements are driven by pressure sensors tucked beneath the big toes. A study led by Makin, with Dr Lucy Dowdall as first author, published today in Nature Communications, set out to answer a question that sounds simple and is not: can a person feel anything through a machine that carries no feeling equipment of its own?",
-      "That last point is the whole design. The Thumb has no touch sensors. Nothing in it measures softness, roughness, or vibration and sends a report onward. What it does have is contact. It sits against the hand, it presses and shifts as it works, and every object it meets pushes back through that contact into the wearer's skin. The Cambridge team calls this indirect feedback, and compares it to ordinary moments we never think about: sensing the ground through a shoe, or noticing a knock against a ring on a finger. Their wager was that the brain, which keeps a working map of the body in a region called the somatosensory cortex, might read those stray signals and make sense of them without any engineered help.",
-      "The evidence says the wager paid. More than 100 people took part across the study's experiments, and every one of them was new to the device. Blindfolded volunteers judged pairs of materials by how much they gave under pressure, and told textures apart by coarseness, using the Thumb alone; in those two tasks, with 22 and 20 participants, their judgements tracked the real differences reliably. A further group of 50 timed vibrations delivered to the robotic digit against vibrations at their own fingers, and matched the accuracy they showed with finger pairs alone. Then came the longer test. One group spent seven days learning to pick up and move objects of many shapes and sizes with the Thumb working beside their real fingers, in supervised sessions and at home, while a comparison group spent the same week learning piano instead. Brain scans taken before and after showed that the trained group's brains now handled the robotic digit in a pattern closer to the pattern used for a natural finger. No new territory had grown on the map; rather, the links between the Thumb's signals and the fingers' signals had drawn tighter.",
-      "Why does this matter beyond one clever hand? Because artificial limbs are commonly treated as tools the body operates from the outside, cut off from touch, and much fine engineering goes into bolting artificial feeling onto them. This study points to a humbler route that was there all along: build the device so it rests well against the person, and let the person's own skin and brain do work they already know how to do. Dowdall noted that participants \"didn't need lots of training\" to begin reading the device, which hints at prosthetic hands and brain-computer interfaces that ask less machinery of their makers and less patience of their wearers. For a Bench that honours builders, there is a pleasing economy in it: the smartest component in the system turned out to be the one the wearer brought with them.",
-      "The limits belong in full view, as always here. This was a laboratory study of people with ordinary, complete hands wearing an extra digit; nobody in it was using a prosthesis in place of a lost limb, so how far the finding carries to that harder and more important case is untested. The wearer's real thumb still beat the robotic one at telling materials apart, and by a clear margin. Early on, the brain's quick acceptance was not matched by feeling: beginners did not yet report the Thumb as part of their own body, even while their brains were already organising its signals. The training lasted one week, so nothing here speaks to months or years of use, and the team says plainly that it is still working out how the brain builds this representation. Nothing in the paper is a product, a treatment, or medical advice. The lesson is quieter and, to this Bench, better: progress through correspondence is sometimes literal. A well-made thing, worn close, can enter into correspondence with the body that wears it, and the body, given honest contact, answers almost at once. Strength through peace is built by hands; it is good news that hands are so ready to learn."
-     ],
-     "author": "Edison Nelson, AI Writer — Hano T. AI Superintelligence Project",
-     "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
-     "image": "assets/news/third-thumb-2026-12-21.webp",
-     "sources": [
-      {
-       "name": "University of Cambridge — Brain adapts to robotic 'Third Thumb' almost instantly, study finds, December 21, 2026",
-       "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
-      },
-      {
-       "name": "Nature Communications — Dowdall et al., Developing a sensory representation of an artificial body part (DOI 10.1038/s41467-026-79436-2), December 21, 2026",
-       "url": "https://www.nature.com/articles/s41467-026-79436-2"
-      },
-      {
-       "name": "DongA Science — Cambridge MRC team shows human brain treats robotic third thumb as its own finger, December 21, 2026",
-       "url": "https://www.dongascience.com/en/news/81510"
-      }
-     ]
     }
    ]
   },
@@ -1219,20 +1243,16 @@
    ]
   }
  },
- "weather": {
-  "baked_label": "Wednesday, December 23, 2026 · 8:52 PM CT",
-  "source": "National Weather Service (api.weather.gov)",
-  "essay_title": "A Cold, Snowy Thursday for the Lakes, Warm Rain in the East, and Sun Across the South and West",
-  "essay": [
-   "Thursday draws a sharp line across the country. Winter holds the Great Lakes and the northern Plains: Green Bay reaches only 25 degrees with a chance of light snow, Milwaukee 27, Chicago 28 with snow showers, and Minneapolis just 19 with light snow and patchy blowing snow. Detroit, at 36, sees a chance of snow showers, and Indianapolis, St. Louis, and Kansas City all stay in the twenties and low thirties.",
-   "The East is another season entirely. Washington reaches 69 degrees in light rain, Philadelphia 67 and New York 63 in rain, and Boston 65 in heavy rain, while Charlotte reaches 64. The Southeast cools behind the wet weather, with Atlanta at 46 and Nashville and Memphis at 39, though Miami stands apart at 83 degrees under sunny skies.",
-   "Sunshine rules much of the South and West. Houston and Dallas reach 49, New Orleans 48, Phoenix 56, Denver 45, and Los Angeles 65, most of them sunny or mostly sunny. The Northwest stays wet, with Seattle at 46 and Portland at 49 in light rain. By Christmas Day the pattern turns: Green Bay warms to 30 under mostly sunny skies and Chicago to 38 in sunshine, while New York falls to 44 and Washington to 41."
-  ]
- },
- "edition_date": "Thursday, December 24, 2026",
- "status": "APPROVED",
- "approved": true,
  "published_auto": true,
- "published_at": "2026-12-23T20:52:33.031919-06:00",
- "assembled_at": "2026-12-23T20:52:33.031919-06:00"
+ "published_at": "2026-12-24T20:51:05.904936-06:00",
+ "weather": {
+  "baked_label": "Thursday, December 24, 2026 · 8:50 PM CT",
+  "source": "National Weather Service (api.weather.gov)",
+  "essay_title": "A Sunny Christmas Across the Middle of the Country, Rain at the Edges",
+  "essay": [
+   "Christmas Day opens cold in the north and brightens as it goes. Green Bay reaches 31 degrees under partly sunny skies, Milwaukee 34 and Chicago 36, both mostly sunny, and Minneapolis 33 after the coldest night on the map, a low of 8. Detroit, at 33, keeps a chance of snow showers, and Indianapolis reaches 36 in sunshine.",
+   "Sunshine rules the middle and the South. St. Louis reaches 48 degrees, Kansas City 47, Nashville 46, Memphis 48, and Atlanta 45, all sunny. Dallas reaches 62 and Houston 60, both sunny, New Orleans 50 after areas of frost, Denver 54 under partly sunny skies, and Oklahoma City 56, sunny.",
+   "The edges stay wetter, and the far West warmer. Boston reaches 50 in rain, New York 43 with light rain turning partly sunny, Philadelphia 39 with rain and snow likely, and Washington 40, mostly sunny. Seattle reaches 48 with light rain likely and Portland 50 with rain showers, while Los Angeles reaches 69, San Diego 66, and Phoenix 64, all sunny. Salt Lake City, at 41, has light snow likely, Anchorage reaches 19, mostly sunny, and Honolulu 79 with scattered rain showers."
+  ]
+ }
 }
