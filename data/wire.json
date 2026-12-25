@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:36:10.661823+00:00",
+ "updated": "2026-12-25T10:36:16.793870+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -259,6 +259,14 @@
    "date": "2026-12-23T05:05:00+00:00"
   },
   {
+   "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+   "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham Queen Camilla will miss the royal ⁠family’s traditional Christmas Day church service as she recovers ⁠from flu, ⁠Buckingham ​Palace said.",
+   "category": "Community",
+   "date": "2026-12-25T10:30:52+00:00"
+  },
+  {
    "title": "Famous fans celebrate 50 years of Aardman's animation magic",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
@@ -273,6 +281,14 @@
    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
    "category": "World",
    "date": "2026-12-24T10:00:00+00:00"
+  },
+  {
+   "title": "Morning news brief",
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+   "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+   "category": "Arts & Culture",
+   "date": "2026-12-25T09:47:36+00:00"
   },
   {
    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
@@ -305,22 +321,6 @@
    "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth",
    "category": "Science & Space",
    "date": "2026-12-24T11:45:47+00:00"
-  },
-  {
-   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "source": "NPR News",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-   "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-   "category": "Community",
-   "date": "2026-12-24T19:39:49+00:00"
-  },
-  {
-   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-   "category": "World",
-   "date": "2026-12-21T12:00:00+00:00"
   }
  ]
 }
