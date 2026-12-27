@@ -1,15 +1,7 @@
 {
- "updated": "2026-12-27T10:36:10.483490+00:00",
+ "updated": "2026-12-27T11:36:07.324979+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
-  {
-   "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-   "summary": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding America, the nation",
-   "category": "Community",
-   "date": "2026-12-16T16:05:41+00:00"
-  },
   {
    "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
    "source": "Good News Network",
@@ -17,14 +9,6 @@
    "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned",
    "category": "Arts & Culture",
    "date": "2026-12-23T12:30:38+00:00"
-  },
-  {
-   "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-   "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against imme",
-   "category": "Arts & Culture",
-   "date": "2026-12-22T12:00:00+00:00"
   },
   {
    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
@@ -65,14 +49,6 @@
    "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assum",
    "category": "Science & Space",
    "date": "2026-12-16T12:38:32+00:00"
-  },
-  {
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-   "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-   "category": "Health",
-   "date": "2026-12-23T12:00:00+00:00"
   },
   {
    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
@@ -139,22 +115,6 @@
    "date": "2026-12-22T14:00:55+00:00"
   },
   {
-   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-   "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-   "category": "Health",
-   "date": "2026-12-24T12:00:00+00:00"
-  },
-  {
-   "title": "Christmas in Gaza: Wishes of peace and justice for all",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-   "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safe",
-   "category": "Community",
-   "date": "2026-12-25T12:00:00+00:00"
-  },
-  {
    "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
@@ -201,6 +161,14 @@
    "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, wondered what had bec",
    "category": "World",
    "date": "2026-12-18T11:30:12+00:00"
+  },
+  {
+   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the ",
+   "category": "Environment",
+   "date": "2026-12-25T19:00:31+00:00"
   },
   {
    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
@@ -321,6 +289,38 @@
    "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
    "category": "World",
    "date": "2026-12-21T22:01:00+00:00"
+  },
+  {
+   "title": "Montana’s Speedy New Path to In-Demand Jobs",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+   "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying job in health care w",
+   "category": "Health",
+   "date": "2026-12-10T15:53:44+00:00"
+  },
+  {
+   "title": "The Traveling Museum of Palestinian Nature",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+   "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer",
+   "category": "Environment",
+   "date": "2026-12-18T08:00:27+00:00"
+  },
+  {
+   "title": "Commanders keep play-off hopes alive as Bengals win",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
+   "category": "Health",
+   "date": "2026-12-27T10:44:03+00:00"
+  },
+  {
+   "title": "How Himalayan Homes Stay Toasty Without Heaters",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+   "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce. But what if a house",
+   "category": "World",
+   "date": "2026-12-11T08:00:28+00:00"
   }
  ]
 }
