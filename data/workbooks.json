@@ -1641,6 +1641,636 @@
      }
     }
    }
+  },
+  {
+   "id": "2026-12-27",
+   "books": {
+    "english": {
+     "beginner": {
+      "title": "Action Words: What People and Animals Do",
+      "intro": "This book teaches you action words, called verbs. A verb tells what a person, an animal, or a thing does. By the end, you will be able to find the verb in a sentence and choose verbs that show exactly what is happening.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "verb — a word that tells an action, such as run, eat, or sing.",
+         "action — something that a person, an animal, or a thing does.",
+         "sentence — a group of words that tells a complete thought and ends with a period."
+        ]
+       },
+       {
+        "h": "Find the action word",
+        "items": [
+         "The bird flies over the roof. Which word tells what the bird does?",
+         "Sam kicks the ball. Which word tells what Sam does?",
+         "The soup cooks on the stove. Which word tells what the soup does?",
+         "My sister reads every night. Which word tells what my sister does?"
+        ]
+       },
+       {
+        "h": "Choose the right verb",
+        "items": [
+         "The horse ___ across the field. (runs / sleeps)",
+         "We ___ lunch at noon. (eat / swim)",
+         "The baby ___ when she is tired. (cries / writes)",
+         "Birds ___ songs in the morning. (sing / drive)"
+        ]
+       },
+       {
+        "h": "Use verbs to write",
+        "items": [
+         "Write a sentence about a dog. Underline the verb that tells what the dog does.",
+         "Write a sentence about yourself at school. Underline the verb.",
+         "In your own words, what is a verb? Give two examples of your own."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Prepositions That Show Place and Time",
+      "intro": "This book teaches you prepositions, the small words that show where something is or when something happens, such as in, on, at, under, and between. By the end, you will be able to choose the right preposition and write sentences that place people, things, and events clearly.",
+      "sections": [
+       {
+        "h": "Words to know",
+        "items": [
+         "preposition — a word that shows how a noun connects to another word, often by place or time.",
+         "place preposition — a word such as in, on, under, beside, or between that shows where something is.",
+         "time preposition — a word such as at, on, or in that shows when something happens."
+        ]
+       },
+       {
+        "h": "Place: where is it?",
+        "items": [
+         "The cat sleeps under the chair. Which preposition shows where the cat sleeps?",
+         "Put the book ___ the shelf, please. (on / at)",
+         "The park stands ___ the school and the library. (between / during)",
+         "Write a sentence that tells where a cup is, using the preposition beside."
+        ]
+       },
+       {
+        "h": "Time: when does it happen?",
+        "items": [
+         "We eat breakfast at seven o'clock. Use at for a clock time.",
+         "School starts ___ Monday. (on / in)",
+         "The garden grows best ___ spring. (in / at)",
+         "Write a sentence about a game, using on with a day of the week."
+        ]
+       },
+       {
+        "h": "Write with prepositions",
+        "items": [
+         "Write two sentences about your classroom. Use a different place preposition in each sentence and underline it.",
+         "Write two sentences about your week. Use at in one sentence and on in the other.",
+         "In your own words, what does a preposition do? Give one place example and one time example."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Quotation Marks: Writing Dialogue That Reads Clearly",
+      "intro": "This book teaches you how to punctuate dialogue with quotation marks, commas, and end punctuation, so a reader always knows who is speaking and where each speech begins and ends. By the end, you will be able to punctuate spoken lines correctly and write a short, clear conversation.",
+      "sections": [
+       {
+        "h": "The lesson",
+        "items": [
+         "Quotation marks stand around the exact words a speaker says. The words inside the marks begin with a capital letter.",
+         "When a speech tag such as she said comes after the spoken words, a comma stands inside the closing quotation mark: “We leave at dawn,” she said.",
+         "When the spoken words are a question or an exclamation, that mark stands inside the quotation marks instead: “Are we ready?” he asked.",
+         "When the speech tag comes first, a comma follows the tag: She said, “We leave at dawn.”"
+        ]
+       },
+       {
+        "h": "Place the punctuation",
+        "items": [
+         "Add quotation marks and punctuation: Maria said The train is waiting",
+         "Add quotation marks and punctuation: Are we nearly home asked Jonah",
+         "Add quotation marks and punctuation: The guide pointed north and said The river is close now",
+         "Which sentence is punctuated correctly? (a) “Let us begin”, said Ana. (b) “Let us begin,” said Ana. Explain your choice."
+        ]
+       },
+       {
+        "h": "Write the conversation",
+        "items": [
+         "Write a four-line conversation between two friends who are planning a walk. Give each speaker at least one line of dialogue, and punctuate every line.",
+         "Read your conversation aloud. Mark the place where a reader could lose track of who is speaking, and revise that line."
+        ]
+       },
+       {
+        "h": "Edit for clarity",
+        "items": [
+         "This line is unclear: He said he would bring the map and she said she would bring the water and they left. Rewrite it as two lines of punctuated dialogue.",
+         "In your own words, state the rule for where a comma stands when a speech tag follows the spoken words."
+        ]
+       }
+      ]
+     }
+    },
+    "reading": {
+     "beginner": {
+      "title": "The Cardinal: A Red Bird That Stays All Winter",
+      "intro": "This book teaches you about the northern cardinal, a real bird of North America that stays in its home area all year. Read the passage slowly, then answer the questions in full sentences.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "The northern cardinal is a songbird that lives in the eastern and central parts of North America, in gardens, woods, and the edges of fields. The male is bright red, with a black mask around his strong, thick beak. The female is a softer brown with warm red touches on her wings and tail. Both birds wear a pointed crest, a tuft of feathers that stands up on top of the head.",
+         "Cardinals do not migrate. When winter comes and many birds fly south, the cardinal stays. Its thick beak is built for cracking hard seeds, so it can find food even in cold months. A red male on a snowy branch is one of winter's clearest sights.",
+         "Cardinals sing clear, whistled songs. In most songbird kinds, the male does nearly all the singing, but female cardinals sing too. A pair often sings back and forth to each other, as if they were answering across the garden."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Where does the northern cardinal live?",
+         "How are the male and the female cardinal different in colour?",
+         "Why can a cardinal find food in winter? Use its beak in your answer.",
+         "What is unusual about the female cardinal's singing?",
+         "In your own words, what did this passage teach you about cardinals?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Grand Canyon: A River Carved in Stone",
+      "intro": "This book teaches you how the Grand Canyon in Arizona was formed, and what its rock layers record. Read the passage carefully, then answer the questions in full sentences.",
+      "sections": [
+       {
+        "h": "The story",
+        "items": [
+         "The Grand Canyon is a vast gorge in northern Arizona, in the United States. It runs for about 277 miles, stretches up to 18 miles wide, and cuts more than a mile deep. Visitors who stand at its rim look down through layer upon layer of rock, banded in red, orange, and pale stone.",
+         "The Colorado River runs along the canyon floor, and the river did the carving. Over millions of years, the land of the Colorado Plateau rose slowly upward while the river kept cutting downward through the rock. Wind and rain widened the canyon by wearing at its walls. The deeper the layer, the older the rock: some stone near the river is close to two billion years old.",
+         "The canyon became a national park in 1919. Today its trails, viewpoints, and ranger talks help millions of visitors read the rock layers like the pages of a very old book, each layer a chapter from a time when seas, deserts, and rivers covered this land in turn."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "How long, how wide, and how deep is the Grand Canyon?",
+         "Which river carved the canyon, and how did the rising land help the river cut so deep?",
+         "What does the depth of a rock layer tell you about its age?",
+         "Why does the passage compare the rock layers to the pages of a book?",
+         "In your own words, explain how the Grand Canyon formed, in three sentences or fewer."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Braille: Reading by Touch",
+      "intro": "This book teaches you how Braille, the reading system for blind people, was invented by Louis Braille and how its six-dot cell works. Read the passage carefully, then answer the questions in full sentences.",
+      "sections": [
+       {
+        "h": "The essay",
+        "items": [
+         "Louis Braille was born in France in 1809 and lost his sight after a childhood accident in his father's workshop. At the school for blind students that he attended in Paris, most books were printed with large raised letters. They were slow to read and almost impossible to write by hand, so students had few books and no easy way to take notes.",
+         "As a teenager, Braille learned of a system called night writing, which soldiers used to send messages in the dark. It used twelve raised dots in each cell, and it was too large for a fingertip to read at one touch. Braille set out to make it smaller and simpler. In 1829, when he was twenty years old, he published his own system: a cell of only six dots, arranged two across and three down.",
+         "Six dots can be raised or left flat in 63 different combinations, enough for letters, numbers, punctuation, and signs for common letter groups. A trained reader moves the fingertips across the dots and reads at a steady pace, and a writer can press the same dots with a simple frame and pointed tool. Braille's system spread across the world and is still the foundation of reading and writing for blind people today."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "Why were the raised-letter books at Braille's school hard to use?",
+         "What problem did night writing have, and how did Braille's cell solve it?",
+         "How many dot positions are in one Braille cell, and how are they arranged?",
+         "Why does a total of 63 combinations matter for a reading system?",
+         "In your own words, what did Louis Braille's invention change for blind readers?"
+        ]
+       }
+      ]
+     }
+    },
+    "writing": {
+     "beginner": {
+      "title": "Four Sentences About an Animal You Love",
+      "intro": "This book teaches you how to write four clear sentences about one animal: name it, describe how it looks, tell what it does, and say why you like it. By the end, you will have written a short, complete piece of your own.",
+      "sections": [
+       {
+        "h": "The four sentences",
+        "items": [
+         "Sentence one names your animal: My animal is a grey squirrel.",
+         "Sentence two describes how it looks: It has a long, bushy tail and bright eyes.",
+         "Sentence three tells what it does: It climbs trees and buries nuts for winter.",
+         "Sentence four says why you like it: I like it because it is quick and cheerful."
+        ]
+       },
+       {
+        "h": "Plan your animal",
+        "items": [
+         "Choose one animal you know well. Write its name.",
+         "Write two words that describe how your animal looks.",
+         "Write two things your animal does.",
+         "Write one reason you like this animal."
+        ]
+       },
+       {
+        "h": "Write your four sentences",
+        "items": [
+         "Write sentence one: name your animal.",
+         "Write sentence two: describe how it looks, using one of your describing words.",
+         "Write sentence three: tell what it does.",
+         "Write sentence four: begin with I like it because, and finish the sentence with your reason."
+        ]
+       },
+       {
+        "h": "Read and check",
+        "items": [
+         "Read your four sentences aloud. Does each sentence start with a capital letter and end with a period?",
+         "In your own words, what are the jobs of the four sentences in this kind of writing?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Instructions That Anyone Can Follow",
+      "intro": "This book teaches you how to write instructions: a numbered list of steps, in order, with exact verbs and amounts, so that a reader who has never done the task can follow them and succeed. By the end, you will have written and tested a set of instructions of your own.",
+      "sections": [
+       {
+        "h": "What good instructions do",
+        "items": [
+         "Good instructions name the task in the title, list everything the reader needs before step one, and then give one action per step, in the order the actions must happen.",
+         "Each step begins with an exact verb: fold, pour, tighten, wait. Vague verbs cause mistakes; exact verbs prevent them.",
+         "Amounts and times belong in the steps themselves: Add two cups of flour. Wait five minutes. A reader should never have to guess how much or how long."
+        ]
+       },
+       {
+        "h": "Sequence words",
+        "items": [
+         "Sequence words show order: first, next, then, after that, finally.",
+         "Rewrite this step so it begins with a sequence word: Pour the water into the pot.",
+         "Which step must come first, and why? (a) Drink the soup. (b) Heat the soup. (c) Pour the soup into a bowl."
+        ]
+       },
+       {
+        "h": "Write your instructions",
+        "items": [
+         "Choose a simple task you know well, such as planting a seed, making a sandwich, or setting up a board game. Write its title and its list of things the reader needs.",
+         "Write at least five numbered steps for your task. Give each step one action, an exact verb, and any amount or time the reader needs.",
+         "End with a final step that tells the reader how to know the task is finished."
+        ]
+       },
+       {
+        "h": "Test and revise",
+        "items": [
+         "Read your steps slowly, in order. Mark any step where a new reader could do the wrong thing, and rewrite that step more exactly.",
+         "In your own words, what makes instructions easy to follow? Name two things."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "The Book Review: An Opinion Backed by Evidence",
+      "intro": "This book teaches you how to write a book review: a short summary that gives nothing important away, an opinion stated plainly, evidence from the book itself, and a recommendation that names the readers who will enjoy it most. By the end, you will have drafted a complete review of a book you have read.",
+      "sections": [
+       {
+        "h": "The parts of a review",
+        "items": [
+         "A review has four parts: the hook, one or two opening lines that earn attention; the summary, a brief account of the book without spoiling its ending; the judgment, your opinion with evidence; and the recommendation, which names the readers the book suits best.",
+         "A summary tells what kind of book it is and what it is about. It never reveals the ending or the solution to the book's central problem.",
+         "Evidence in a review is specific: a scene, a character's choice, or a short quotation, offered to show the reader why your judgment is fair."
+        ]
+       },
+       {
+        "h": "State a judgment with evidence",
+        "items": [
+         "Weak: This book is boring. Stronger: The middle chapters repeat the same argument three times, so the story slows just as it should be gathering speed.",
+         "Write one judgment sentence about a book you have read, then write the evidence sentence that supports it.",
+         "Why must a review give evidence instead of only opinion? Answer in two sentences."
+        ]
+       },
+       {
+        "h": "Draft your review",
+        "items": [
+         "Choose a book you have read in full. Write its title and author, then write a two-sentence summary that does not spoil the ending.",
+         "Write your judgment paragraph: your opinion, two pieces of evidence from the book, and one honest weakness, if the book has one.",
+         "Write your recommendation: name the readers who will enjoy this book most, and say why in one or two sentences."
+        ]
+       },
+       {
+        "h": "Revise the review",
+        "items": [
+         "Read your draft and cut any sentence that reveals the ending. Replace it with a sentence about the book's kind or its opening situation.",
+         "In your own words, what is the difference between a summary and a review?"
+        ]
+       }
+      ]
+     }
+    },
+    "math": {
+     "beginner": {
+      "title": "Number Bonds to 20: Adding and Subtracting with Confidence",
+      "intro": "This book teaches you one method: use number bonds to 20. A number bond is a pair of numbers that join to make a total, such as 7 and 13 making 20. By the end, you will be able to add and subtract numbers up to 20 by first making ten, and then finishing the problem.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "To add 8 + 5, first make ten: 8 needs 2 to reach 10, so split 5 into 2 and 3. Then 10 + 3 = 13, so 8 + 5 = ?",
+         "Number bonds to 10 help you: 1 and 9, 2 and 8, 3 and 7, 4 and 6, and 5 and 5 each make 10.",
+         "To subtract, think of the bond in reverse: if 7 + 13 = 20, then 20 - 7 = 13."
+        ]
+       },
+       {
+        "h": "Adding practice",
+        "items": [
+         "7 + 6 = ?",
+         "9 + 4 = ?",
+         "12 + 7 = ?",
+         "15 + 4 = ?",
+         "11 + 8 = ?"
+        ]
+       },
+       {
+        "h": "Subtracting practice",
+        "items": [
+         "20 - 7 = ?",
+         "17 - 8 = ?",
+         "14 - 6 = ?",
+         "19 - 9 = ?"
+        ]
+       },
+       {
+        "h": "Real-life problems",
+        "items": [
+         "Sam has 9 stickers and his friend gives him 8 more. How many stickers does Sam have now? 9 + 8 = ?",
+         "Lena had 19 marbles and gave 6 to her brother. How many marbles does Lena have left? 19 - 6 = ?",
+         "A shop shelf holds 11 red pens and 8 blue pens. How many pens are on the shelf in all? 11 + 8 = ?",
+         "In your own words, explain how making ten helps you add 8 + 5."
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "The Area of Rectangles: Covering a Surface",
+      "intro": "This book teaches you one method: find the area of a rectangle by multiplying its length by its width. Area measures the surface a shape covers, and it is counted in square units. By the end, you will be able to find the area of rooms, gardens, and pages, and work out a missing side when you know the area.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "Area of a rectangle = length × width. A rectangle that is 6 metres long and 4 metres wide has an area of 6 × 4 = 24 square metres.",
+         "Always write the unit as square units: square centimetres, square metres, or square feet. Area without its unit is an unfinished answer.",
+         "A square is a rectangle with equal sides, so its area is side × side."
+        ]
+       },
+       {
+        "h": "Find the area",
+        "items": [
+         "A rectangle is 6 cm long and 4 cm wide. Its area is 6 × 4 = ?",
+         "A rectangle is 9 cm long and 3 cm wide. Its area is 9 × 3 = ?",
+         "A classroom floor is 12 feet long and 5 feet wide. Its area is 12 × 5 = ?",
+         "A garden bed is 8 metres long and 7 metres wide. Its area is 8 × 7 = ?"
+        ]
+       },
+       {
+        "h": "Compare and solve",
+        "items": [
+         "Room A is 5 metres by 4 metres. Room B is 6 metres by 3 metres. Work out both areas, and say which room is larger and by how many square metres.",
+         "A rectangle has an area of 36 square centimetres and a width of 4 centimetres. What is its length? 36 / 4 = ?",
+         "A square tile has sides of 5 centimetres. What is its area? 5 × 5 = ?"
+        ]
+       },
+       {
+        "h": "Real-life problems",
+        "items": [
+         "A rug is 3 metres long and 2 metres wide. How many square metres of floor does it cover? 3 × 2 = ?",
+         "One litre of paint covers 10 square metres. A wall has an area of 40 square metres. How many litres are needed? 40 / 10 = ?",
+         "In your own words, what does area measure, and how is it different from length?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Simple Interest: How Savings Grow Over Time",
+      "intro": "This book teaches you one method: work out simple interest with the formula Interest = Principal × Rate × Time, where the rate is written as a decimal. By the end, you will be able to calculate the interest on a savings amount, find the total after a set time, and compare two savings choices fairly.",
+      "sections": [
+       {
+        "h": "The method",
+        "items": [
+         "The principal is the starting amount of money. The rate is the yearly interest rate, written as a decimal: 5 percent becomes 0.05. Time is measured in years.",
+         "Interest = Principal × Rate × Time. For $200 saved at 5 percent for 2 years: 200 × 0.05 × 2 = $20 of interest, and the total is $200 + $20 = $220.",
+         "Simple interest is worked out on the principal only, so the interest earned each year stays the same."
+        ]
+       },
+       {
+        "h": "Calculate the interest",
+        "items": [
+         "$500 is saved at 4 percent for 3 years. The interest is 500 × 0.04 × 3 = ?",
+         "$1,000 is saved at 3 percent for 1 year. The interest is 1000 × 0.03 × 1 = ?",
+         "$750 is saved at 6 percent for 2 years. The interest is 750 × 0.06 × 2 = ?",
+         "$300 is saved at 5 percent for 4 years. What is the interest, and what is the total at the end?"
+        ]
+       },
+       {
+        "h": "Compare two choices",
+        "items": [
+         "Choice A: $400 at 4 percent for 2 years. Choice B: $400 at 5 percent for 2 years. Work out the interest for each choice, and say which earns more and by how much.",
+         "Why must two savings choices be compared over the same length of time to be fair? Answer in two sentences."
+        ]
+       },
+       {
+        "h": "Real-life problems",
+        "items": [
+         "A family saves $600 for a bicycle fund at 5 percent for 2 years. How much interest does the fund earn? 600 × 0.05 × 2 = ?",
+         "You want to earn $50 of interest on $500 in 2 years. What rate do you need? Use Interest / (Principal × Time). 50 / (500 × 2) = ?",
+         "In your own words, name the three numbers the simple interest formula needs, and say what each one means."
+        ]
+       }
+      ]
+     }
+    },
+    "science": {
+     "beginner": {
+      "title": "Shadows Change Through the Day",
+      "intro": "This book teaches you why shadows change length and direction during the day. A shadow forms where an object blocks sunlight, and it moves because the Sun appears to travel across the sky. By the end, you will be able to predict where a shadow will fall in the morning and in the afternoon.",
+      "sections": [
+       {
+        "h": "The lesson",
+        "items": [
+         "A shadow is the dark shape made when an object blocks light. The shadow always falls on the side of the object that faces away from the Sun.",
+         "The Sun rises in the east in the morning and sets in the west in the evening. It only appears to move: in truth, the Earth is turning, and that turning carries us from morning to night.",
+         "In the morning, when the Sun is low in the east, shadows are long and point west. Near midday, when the Sun is high, shadows are short. In the afternoon, shadows grow long again and point east."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What makes a shadow form?",
+         "On which side of a tree does its morning shadow fall, and why?",
+         "When are shadows shortest during the day?",
+         "Does the Sun really travel around the Earth each day? Explain in one sentence what is really moving."
+        ]
+       },
+       {
+        "h": "Try it safely",
+        "items": [
+         "Stand a stick upright in the ground in the morning and mark the end of its shadow with a stone. Mark it again near midday and in the afternoon. Never look directly at the Sun.",
+         "Write two sentences about how the stick's shadow changed, and why it changed.",
+         "In your own words, what did this book teach you about shadows?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Simple Machines: Levers, Ramps, and Wheels",
+      "intro": "This book teaches you how simple machines make work easier. A simple machine changes the size or the direction of a force, so a person can move or lift a load that would otherwise be too hard. By the end, you will be able to name the main simple machines and spot them in everyday tools.",
+      "sections": [
+       {
+        "h": "The lesson",
+        "items": [
+         "A lever is a stiff bar that turns on a fixed point called the fulcrum. A seesaw is a lever, and so is a crowbar: push down on the long end, and the short end lifts a heavy load.",
+         "An inclined plane is a ramp. A ramp lets you raise a load gradually over a longer distance instead of lifting it straight up, so each push takes less force.",
+         "A wheel and axle turns together to move loads with less friction, as on a cart or a bicycle. A pulley is a wheel with a rope over it: one pulley changes the direction of a pull, and several pulleys together can share a heavy load."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "What is a fulcrum, and which simple machine needs one?",
+         "Why does a ramp make it easier to raise a heavy box onto a truck?",
+         "Name the simple machine in each tool: a bicycle wheel, a flagpole rope, a bottle opener.",
+         "What does a pulley change about a pull, even when it does not make the load lighter?"
+        ]
+       },
+       {
+        "h": "Find machines at work",
+        "items": [
+         "Write about one job in your home or school that uses a lever. Name the job, the lever, and where its fulcrum is.",
+         "A worker must lift a piano onto a stage. Describe two simple machines that could help, and say how each one helps.",
+         "In your own words, what do all simple machines have in common?"
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "The Carbon Cycle: How Carbon Travels",
+      "intro": "This book teaches you the carbon cycle: how carbon moves between the air, living things, the soil, and the oceans. By the end, you will be able to trace one carbon atom's journey through the cycle and explain how plants, animals, and the oceans each play a part.",
+      "sections": [
+       {
+        "h": "The lesson",
+        "items": [
+         "Carbon is an element found in every living thing. In the air, carbon travels mainly as carbon dioxide, a gas that makes up a small part of the atmosphere.",
+         "Plants take carbon dioxide from the air for photosynthesis, building it into sugars and plant tissue. Animals eat plants, or eat animals that ate plants, so carbon passes along food chains. Living things release carbon dioxide again through respiration, and decomposers release it when they break down dead material.",
+         "The oceans hold far more carbon than the air does. Ocean water dissolves carbon dioxide at the surface, and tiny sea plants take it up for photosynthesis. Some carbon sinks slowly into deep water and into sediments, where it can stay stored for a very long time. Coal, oil, and natural gas are the remains of ancient living things, so their carbon was stored underground for millions of years until people began burning those fuels, which returns the carbon to the air."
+        ]
+       },
+       {
+        "h": "Questions",
+        "items": [
+         "In what form does carbon travel in the air?",
+         "Name two ways carbon leaves living things and returns to the air.",
+         "Why do the oceans matter so much in the carbon cycle?",
+         "Where was the carbon in coal stored before people burned it, and for how long?"
+        ]
+       },
+       {
+        "h": "Trace the journey",
+        "items": [
+         "Trace one carbon atom in four steps: begin inside a leaf, pass through an animal, and end in the ocean. Write one sentence for each step.",
+         "Draw the cycle as a diagram with arrows. Label each arrow with the process that moves the carbon: photosynthesis, respiration, decomposition, or dissolving.",
+         "In your own words, explain why the carbon cycle is called a cycle and not a line."
+        ]
+       }
+      ]
+     }
+    },
+    "creativity": {
+     "beginner": {
+      "title": "Paper Snowflakes: Folding, Cutting, and Symmetry",
+      "intro": "This book teaches you one technique: make a paper snowflake by folding a square of paper and cutting shapes into the folded edges, so the cuts repeat evenly when the paper opens. By the end, you will have made a snowflake of your own that shows symmetry, the same pattern on every side.",
+      "sections": [
+       {
+        "h": "The technique",
+        "items": [
+         "Symmetry means that one part of a shape matches another part exactly, as if a mirror stood between them. Real snowflakes grow with six matching sides.",
+         "Folding first is the trick: a cut made through folded paper appears in every layer at once, so one small cut becomes a ring of matching shapes when you unfold the paper.",
+         "Cut the folded edges, not the folded point in the middle, unless you want a hole in the centre of your snowflake."
+        ]
+       },
+       {
+        "h": "Make your snowflake",
+        "items": [
+         "Start with a square of paper. Fold it in half to make a triangle, then fold that triangle in half again, and once more, so you hold a slim wedge.",
+         "Cut small shapes into both long edges of the wedge: triangles, curves, and notches. Make at least four cuts.",
+         "Unfold the paper slowly, one fold at a time, and lay your snowflake flat."
+        ]
+       },
+       {
+        "h": "Look and improve",
+        "items": [
+         "Count how many matching points your snowflake has. Where do you see the same cut repeated?",
+         "Make a second snowflake. Change one thing on purpose: cut deeper, or cut a new shape. Write one sentence about how the second snowflake is different.",
+         "In your own words, why does folding the paper first make the cuts come out even?"
+        ]
+       }
+      ]
+     },
+     "intermediate": {
+      "title": "Invent a Board Game from a Story",
+      "intro": "This book teaches you how to design a board game: give the players a goal, a path to travel, rules that are fair, and a clear way to win. By the end, you will have designed and test-played a board game based on a story you choose.",
+      "sections": [
+       {
+        "h": "The parts of a game",
+        "items": [
+         "Every board game needs four parts: a goal the players aim for, a path or board they move across, rules that say what a player may do on a turn, and a winning condition that ends the game.",
+         "Chance, such as a die or a spinner, keeps a game surprising. Choice keeps it interesting: a game is strongest when players both hope for luck and make real decisions.",
+         "A story gives a game its world. The players can be travellers, rescuers, builders, or explorers, and the spaces on the path can be places from the story."
+        ]
+       },
+       {
+        "h": "Design your game",
+        "items": [
+         "Choose a story, real or invented, and write the game's goal in one sentence: what are the players trying to do?",
+         "Sketch a path of at least twenty spaces from start to finish. Mark five special spaces and write what happens on each one.",
+         "Write your rules: how many players, how a player moves, what happens on a special space, and exactly how a player wins."
+        ]
+       },
+       {
+        "h": "Test and improve",
+        "items": [
+         "Play your game once with a friend or family member, or play both sides yourself. Write down one place where the game was too easy, too hard, or confusing.",
+         "Change one rule to fix that place, and write the new rule clearly.",
+         "In your own words, what makes a board game fair? Name two things."
+        ]
+       }
+      ]
+     },
+     "advanced": {
+      "title": "Writing a Song Hook: Verse, Chorus, and the Line That Stays",
+      "intro": "This book teaches you one songwriting technique: build a song around a hook, the short, memorable line in the chorus that carries the song's main idea and returns again and again. By the end, you will have written a four-line chorus with a hook of your own.",
+      "sections": [
+       {
+        "h": "The technique",
+        "items": [
+         "A verse tells the story of a song: it changes from verse to verse as the story moves forward. A chorus states the song's main idea, and its words stay nearly the same each time it returns.",
+         "The hook is the strongest line of the chorus, usually its first or last line. A good hook is short, says one clear thing, and is easy to sing and to remember after one hearing.",
+         "Repetition is the hook's engine: the listener hears the line, hears it again, and by the third hearing is ready to sing it. Songwriters place the hook where it returns often enough to be remembered, but not so often that it wears out."
+        ]
+       },
+       {
+        "h": "Study the structure",
+        "items": [
+         "Think of a song you know well. Write its hook in one line. Which part of the chorus does it come from, and how many times does it return?",
+         "Write the main idea of a song you would like to write, in one plain sentence. This sentence is the seed of your hook.",
+         "Turn your sentence into a hook of eight words or fewer. Read it aloud: is every word needed? Cut any word that is not."
+        ]
+       },
+       {
+        "h": "Write your chorus",
+        "items": [
+         "Write a four-line chorus. Place your hook as the first line, the last line, or both.",
+         "Write one verse of four lines that tells a small story leading into your chorus. The verse should end in a way that makes the chorus feel like the answer.",
+         "Sing or speak your chorus three times. Change one word that is hard to sing, and write the final version."
+        ]
+       },
+       {
+        "h": "Judge your work",
+        "items": [
+         "Ask a listener to hear your chorus once and repeat the hook back to you. If they cannot, shorten the hook and try again.",
+         "In your own words, what is the difference between a verse and a chorus?"
+        ]
+       }
+      ]
+     }
+    }
+   }
   }
  ]
 }
