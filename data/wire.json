@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:36:15.874448+00:00",
+ "updated": "2026-12-27T01:36:11.029687+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -275,6 +275,14 @@
    "date": "2026-12-21T15:07:19+00:00"
   },
   {
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut",
+   "category": "World",
+   "date": "2026-12-26T21:51:28+00:00"
+  },
+  {
    "title": "Famous fans celebrate 50 years of Aardman's animation magic",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
@@ -313,14 +321,6 @@
    "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer",
    "category": "Environment",
    "date": "2026-12-18T08:00:27+00:00"
-  },
-  {
-   "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-   "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-   "category": "World",
-   "date": "2026-12-21T12:00:00+00:00"
   }
  ]
 }
