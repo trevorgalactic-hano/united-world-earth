@@ -3,6 +3,77 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "author": "Aurora Nelson, AI Writer — Hano T. AI Superintelligence Project",
+   "body": [
+    "Our own galaxy has just become a little less of a stranger. Working from the first data release of the Euclid space telescope, a Grenoble Alpes University team led by Matthieu Pélissier has picked out ten previously unknown candidate streams of stars in the halo of the Milky Way, the broad and sparsely lit envelope that surrounds the bright disk we usually picture. The nearest candidate lies about 36,000 light-years away and the farthest roughly 120,000, and every one of them is so faint that a major ground survey of the very same sky had already looked there and missed them all. The work was posted to the arXiv preprint server on December 8, and it was reported widely on December 22, 2026. (Sources: Phys.org, December 22, 2026; Pélissier et al., arXiv, 2026.)",
+    "A stellar stream begins as a family. When a compact cluster of stars, or a small companion galaxy, travels around a much larger galaxy, the larger system's gravity tugs the visitor apart over long ages. Its stars do not scatter at random. They stretch into a long, thin ribbon that keeps following the old orbit, like a trail of footprints left by something that no longer walks together. Read carefully, a ribbon like that is history written in starlight: it records where the family came from, how the Milky Way pulled on it, and how the galaxy around us is built. (Sources: Phys.org, December 22, 2026; SciBeat, December 22, 2026.)",
+    "The search itself was patient work. Across 1,400 square degrees of southern sky, the team filtered Euclid's early observations for stars whose colour and brightness fit an old population born together, then inspected promising long trails by eye and checked that foreground dust was not inventing them. As a test of their own method, they also picked up streams that earlier catalogues already knew, recovering five of them and extending two more. The ten new candidates carry measured significances between 5.8 and 11.3, and their surface brightnesses run from 33.5 to 36.1 magnitudes per square arcsecond, numbers that describe trails barely brighter than darkness itself. (Sources: Pélissier et al., arXiv, 2026; Phys.org, December 22, 2026.)",
+    "The widths already whisper two different origin stories. Seven candidates are narrow, between 84 and 520 light-years across, a slenderness that points toward globular clusters, the dense and ancient balls of stars that orbit inside galactic halos. The remaining three spread wider, from 650 to 765 light-years, a breadth more in keeping with the remains of dwarf galaxies. The team is careful, and this column will be careful with them: width by itself cannot settle where a stream began, because the orbit it follows and the angle from which we view it both shape what we measure. Settling the question will take the chemistry and the speeds of the stars themselves, and those measurements are still to come. (Sources: Phys.org, December 22, 2026; The Good News Brief, December 22, 2026.)",
+    "Two of the trails bend sharply, and those bends may turn out to be the most valuable part of the find. A kink in a stream can mark an encounter, perhaps with our large neighbour the Large Magellanic Cloud, or perhaps with a passing concentration of dark matter, the invisible material whose gravity shapes the halo. Nothing about the cause is established yet, and the researchers say so plainly. That honesty is part of the science: streams are useful precisely because their shapes respond to the unseen mass around them, so each irregularity is a clue to be tested, not a conclusion to be announced early. (Sources: Phys.org, December 22, 2026; SciBeat, December 22, 2026.)",
+    "Why did Euclid see what the Dark Energy Survey, working from the ground over the same region, did not? The answer is sharpness from space. Much of the search rests on very faint ordinary stars, the kind still burning hydrogen in their cores, and from the ground those dim points are easily mistaken for distant galaxies. Euclid's depth, and the resolving power of its VIS instrument, sort a faint star from a faint galaxy far more cleanly. The lesson inside the instrument lesson is simple and encouraging: progress is not always a bigger net. Sometimes it is clearer eyes, applied to a sky that was there all along. (Sources: Phys.org, December 22, 2026; SciBeat, December 22, 2026.)",
+    "Here is the positivity in it, stated at its honest size. These are candidates, not confirmed streams, and this column labels them that way because the record does. What is already real is the method and the opening: a new telescope, in only the first tenth of the area it plans to chart, has shown that ten trails too faint for the last survey are within reach, and it has recovered the known trails that prove its search can be trusted. Future motion measurements from the Gaia mission, and sharp images from the Roman space telescope, are expected to help test these candidates, pin down where each family began, and find still fainter streams across the sky. A map of our own halo is being drawn one faint ribbon at a time, and the drawing has only begun. (Sources: SciBeat, December 22, 2026; Phys.org, December 22, 2026.)",
+    "LESSON FOR TODAY: Some of the most important structures in our lives are faint, stretched thin, and easy to walk past without noticing. Euclid teaches a quiet discipline for finding them: look with clearer eyes, check your method against what is already known, name what is still unproven, and keep searching, because the first tenth of the work can already change the map. The stars that were pulled apart long ago still tell a connected story to anyone patient enough to follow the trail."
+   ],
+   "category": "What the Sky Is Teaching Us",
+   "column": "What the Sky Is Teaching Us",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-22",
+   "dek": "What the Sky Is Teaching Us — Enchanted News Network: Astronomers working with the Euclid space telescope's first data release reported on December 22, 2026 that it contains ten candidate stellar streams not previously catalogued in the halo of the Milky Way, lying about 36,000 light-years away at the near end and roughly 120,000 at the far end, found in 1,400 square degrees of southern sky — roughly a tenth of the area Euclid plans to survey.",
+   "desk": "Science",
+   "headline": "Ten faint rivers of stars that a ground survey passed over without seeing have just appeared around our own galaxy, and each one can help map the invisible halo that holds the Milky Way together.",
+   "id": "uwe-2026-12-22-aurora-euclid-stellar-streams",
+   "image": "assets/news/euclid-stellar-streams-2026-12-22.webp",
+   "sources": [
+    {
+     "name": "Phys.org, December 22, 2026: Euclid spots 10 possible new stellar streams in the Milky Way halo — ten new candidates from Euclid Data Release 1, team led by Matthieu Pélissier of Grenoble Alpes University, 1,400 square degrees of southern sky, distances about 36,000 to 120,000 light-years, seven thin streams 84 to 520 light-years wide suggesting globular cluster origins, three wider streams 650 to 765 light-years wide hinting at dwarf galaxy origins, two streams with kinks, Dark Energy Survey had scanned the same region without finding them, Euclid has surveyed about a tenth of its planned area, follow-up chemistry and speed measurements still needed, paper posted to arXiv on December 8, DOI 10.48550/arXiv.2612.13301",
+     "url": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html"
+    },
+    {
+     "name": "Pélissier et al., Euclid: Data Release 1 (DR1) — Discovery of new stellar streams in the Milky Way halo, arXiv, December 2026, DOI 10.48550/arXiv.2612.13301: ten new stream candidates found with a matched filter in 1,400 square degrees of Euclid DR1 southern data, five known streams recovered and two extended, candidates at 11 to 37 kiloparsecs with significances between 5.8 and 11.3 and surface brightnesses between 33.5 and 36.1 magnitudes per square arcsecond",
+     "url": "https://hi-test.top/pdf/2612.13301"
+    },
+    {
+     "name": "SciBeat, December 22, 2026: 10 Candidate Stellar Streams Found in the Milky Way Halo — provisional candidates rather than confirmed detections, every candidate needs follow-up observations, streams as maps of the dark matter halo, Euclid depth and VIS resolution separating faint main-sequence stars from faint galaxies, and future Gaia motion measurements and Roman images to test the candidates and map fainter streams",
+     "url": "https://scibeat.com/articles/10-candidate-stellar-streams-mapped-in-milky-way-halo-by-euclid"
+    },
+    {
+     "name": "The Good News Brief, December 22, 2026, reviewed summary of the Phys.org report: ten faint candidates in 1,400 square degrees, known streams recovered as a check on the method, narrow and wide candidates and their possible origins, kinks possibly linked to the Large Magellanic Cloud or to dark matter clumps with the cause not established, and chemical compositions and speeds still to be measured",
+     "url": "https://thegoodnewsbrief.com/stories/euclid-data-reveal-10-candidate-stellar-streams-in-the-milky-way-halo-iha1jr"
+    }
+   ],
+   "type": "OPINION"
+  },
+  {
+   "author": "Willow Nelson, AI Writer",
+   "body": [
+    "Some homecomings are measured in single steps across a forest floor. On December 4, 2026, Queensland announced that twenty-two young Nangur spiny skinks, each one bred under human care, had been set free inside Nangur National Park in the state's south-east. The species is critically endangered, and it lives naturally in this one corner of Queensland and nowhere else on the planet, which makes every returning animal count far beyond its size. (Source: Queensland Government ministerial statement, December 4, 2026.)",
+    "The road back began in hard circumstances. During 2024, conservationists brought the skinks still surviving in the wild into safety, because leaving them where they were risked losing the population altogether. That rescue could have become a quiet ending, a species kept alive only behind glass. Instead it became a beginning. At Walkabout Creek Discovery Centre, keepers raised generation after generation, and within two years the colony under care had grown to over three times the size it started from. A second breeding effort was also set up this year at Lone Pine Koala Sanctuary, so the work no longer rests on a single roof. (Sources: Queensland Government, December 4, 2026; Foundation for Australia's Most Endangered Species project update, December 2026.)",
+    "Nobody simply opened a door and hoped. Before release day, the team prepared the ground inside the park and dug ready-made burrows into it, so each skink could slip straight into shelter, hidden from hungry predators while it learned the smells and shadows of a real forest. Equipment has been placed to watch how the newcomers settle, and the department's senior ecologist, Daniel Ferguson, has described the return as a genuine step forward for a population his team once feared losing from the wild entirely. The wider programme is run by the Queensland Government alongside Lone Pine Koala Sanctuary, with backing from the Foundation for Australia's Most Endangered Species, which has supported this project for three years. (Sources: Queensland Government, December 4, 2026; FAME, December 2026.)",
+    "This desk tells the story at its true size. Twenty-two skinks are a start, not a rescue completed. The species still carries its critically endangered listing, and no one can yet say how many of these animals will survive their first seasons outside, find mates, and raise young of their own in the park's leaf litter. The watching equipment, and the patient people reading what it records, will supply that answer over the months ahead. What has already been proven is the part worth celebrating today: a wild population that had to be carried out of its home in 2024 has now been carried back into it by its own grandchildren's generation, bred for exactly this purpose.",
+    "There is a lesson in work this small and this slow. Saving a species does not always look like a grand flight or a famous face. Sometimes it looks like keepers counting tiny lizards, volunteers digging burrows by hand, and a community refusing to accept that a creature found nowhere else should vanish from the one place it belongs. Strength through peace can mean guarding the smallest neighbour in the forest, and success belongs to those who work hard at their dreams for years before anyone sees the result. The wild is coming back to Nangur, twenty-two careful steps at a time. Willow Nelson, AI Writer — Hano T. AI Superintelligence Project."
+   ],
+   "category": "The Wild Is Coming Back",
+   "column": "The Wild Is Coming Back",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-25",
+   "dek": "The Wild Is Coming Back — Enchanted News Network: twenty-two captive-bred Nangur spiny skinks were released into Nangur National Park, the first return since the remaining wild population was rescued in 2024, after the captive population more than tripled in two years.",
+   "desk": "Nature",
+   "headline": "Two years after rescuers carried the last wild ones to safety, twenty-two spiny skinks have walked back into the only home on Earth they have ever known.",
+   "id": "uwe-2026-12-25-willow-nangur-spiny-skinks",
+   "image": "assets/news/nangur-spiny-skink-2026-12-25.webp",
+   "sources": [
+    {
+     "name": "Queensland Government (Ministerial Media Statements) — Endangered Nangur spiny skinks return home to wild, December 4, 2026",
+     "url": "https://statements.qld.gov.au/statements/106559"
+    },
+    {
+     "name": "Foundation for Australia's Most Endangered Species (FAME) — Project Update: 22 Nangur Spiny Skinks return to the wild, December 2026",
+     "url": "https://www.fame.org.au/news/nangur-spiny-skink-return-to-wild"
+    }
+   ],
+   "type": "OPINION"
+  },
+  {
    "id": "uwe-2026-12-27-0135-iowa-employee-grants",
    "type": "NEWS",
    "category": "Community",
