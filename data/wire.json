@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:36:14.065956+00:00",
+ "updated": "2026-12-29T23:36:12.628417+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -67,6 +67,14 @@
    "date": "2026-12-29T16:38:44+00:00"
   },
   {
+   "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+   "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to ",
+   "category": "Science & Space",
+   "date": "2026-12-29T06:13:07+00:00"
+  },
+  {
    "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
@@ -99,12 +107,28 @@
    "date": "2026-12-26T11:00:00+00:00"
   },
   {
+   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery",
+   "category": "Health",
+   "date": "2026-12-21T10:18:40+00:00"
+  },
+  {
    "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
    "summary": "A 6-year-old boy who spent a freezing night alone in the rugged Arizona mountains was found alive and smiling by rescuers, after more than 50 people joined an extensive search Genghis Ahmed had become separated from his family during a hike",
    "category": "Community",
    "date": "2026-12-22T14:00:55+00:00"
+  },
+  {
+   "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "summary": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh",
+   "category": "Science & Space",
+   "date": "2026-12-29T15:52:13+00:00"
   },
   {
    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
@@ -131,12 +155,76 @@
    "date": "2026-12-25T12:00:00+00:00"
   },
   {
+   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how ",
+   "category": "Science & Space",
+   "date": "2026-12-17T11:43:09+00:00"
+  },
+  {
+   "title": "The “impossible” LED breakthrough that could change everything",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+   "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer d",
+   "category": "Science & Space",
+   "date": "2026-12-29T23:07:29+00:00"
+  },
+  {
+   "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancie",
+   "category": "Science & Space",
+   "date": "2026-12-28T09:53:23+00:00"
+  },
+  {
+   "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve mod",
+   "category": "Science & Space",
+   "date": "2026-12-29T12:31:37+00:00"
+  },
+  {
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "category": "Community",
+   "date": "2026-12-29T22:29:08+00:00"
+  },
+  {
+   "title": "A common mineral may hold the key to shutting down gut inflammation",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+   "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel di",
+   "category": "Science & Space",
+   "date": "2026-12-28T15:23:23+00:00"
+  },
+  {
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "source": "Science Daily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, rev",
+   "category": "Science & Space",
+   "date": "2026-12-21T08:45:11+00:00"
+  },
+  {
    "title": "NASA Awards Program Analysis, Support Services Contract",
    "source": "NASA",
    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
    "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering",
    "category": "Science & Space",
    "date": "2026-12-29T21:05:59+00:00"
+  },
+  {
+   "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2rvxr6969o?at_medium=RSS&at_campaign=rss",
+   "summary": "Rosie Mulligan and Alistair Abbott played the traditional Scottish sport as children - now they're helping to grow the game down south.",
+   "category": "World",
+   "date": "2026-12-29T22:49:40+00:00"
   },
   {
    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -233,30 +321,6 @@
    "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditi",
    "category": "World",
    "date": "2026-12-29T20:07:37+00:00"
-  },
-  {
-   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-   "category": "World",
-   "date": "2026-12-29T11:19:52+00:00"
-  },
-  {
-   "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-   "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-   "category": "Arts & Culture",
-   "date": "2026-12-23T00:52:55+00:00"
-  },
-  {
-   "title": "What We’re Reading: Fog to the Rescue",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
-   "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, peatlands hold water na",
-   "category": "World",
-   "date": "2026-12-16T14:47:20+00:00"
   }
  ]
 }
