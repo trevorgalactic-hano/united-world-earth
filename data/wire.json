@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:36:07.359612+00:00",
+ "updated": "2026-12-29T21:36:15.702307+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -91,6 +91,14 @@
    "date": "2026-12-27T23:04:42+00:00"
   },
   {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering",
+   "category": "Science & Space",
+   "date": "2026-12-29T21:05:59+00:00"
+  },
+  {
    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
    "source": "NASA",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
@@ -115,28 +123,20 @@
    "date": "2026-12-27T05:05:00+00:00"
   },
   {
-   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-   "source": "NASA",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-   "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
-   "category": "Science & Space",
-   "date": "2026-12-26T05:05:00+00:00"
-  },
-  {
    "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
    "source": "Smithsonian Magazine",
    "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
-   "summary": "Recent storms and high tides have dislodged oil from the S.S. Jacob Luckenbach, a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
+   "summary": "Recent storms and high tides have dislodged oil from the S.S. \"Jacob Luckenbach,\" a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog",
    "category": "Community",
    "date": "2026-12-29T14:34:45+00:00"
   },
   {
-   "title": "Bunting sends Barney packing as Chisnall wins again",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.",
-   "category": "Environment",
-   "date": "2026-12-29T17:03:54+00:00"
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , comp",
+   "category": "Science & Space",
+   "date": "2026-12-29T21:03:34+00:00"
   },
   {
    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
