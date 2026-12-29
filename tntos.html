@@ -99,7 +99,7 @@
 
   <p class="kicker gold">THE DESK · V 1.4.3 · Operations System Dashboard (OSD) · EarthNET · Totally New Technologies</p>
   <h1>The Desk</h1>
-  <p class="lede"><strong>The Desk</strong> — the Operations System Dashboard (OSD) of Quantum OS (Q OS), the Totally New Technologies operating system, running on <strong>EarthNET</strong>, a clean internet. Open to everyone, built for United World Earth. One dashboard and seven professional programs: <strong>Browser</strong> for the internet, <strong>Read</strong> for the news, <strong>Write</strong> for your words, <strong>Draw</strong> for pictures, <strong>Program</strong> for code, <strong>Magic</strong> the Super Infinite Intelligence, and the <strong>Tuner</strong> for radio and TV. Your works are saved on your own device. Everything on EarthNET is on the record, and everyone here is protected.</p>
+  <p class="lede"><strong>The Desk</strong> — the Operations System Dashboard (OSD) of Quantum OS (Q OS), the Totally New Technologies operating system, running on <strong>EarthNET</strong>, a clean internet. Open to everyone, built for United World Earth. One dashboard and six professional programs: <strong>Browser</strong> for the internet, <strong>Read</strong> for the news, <strong>Write</strong> for your words, <strong>Draw</strong> for pictures, <strong>Program</strong> for code, and the <strong>Tuner</strong> for radio and TV. Your works are saved on your own device. Everything on EarthNET is on the record, and everyone here is protected.</p>
 
   <style>
     .os-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
@@ -157,7 +157,6 @@
         <button class="os-tile" type="button" data-prog="write"><img class="os-tile-logo" src="assets/tntos/write.png" alt=""><strong>Write</strong><span>A writing desk. Save on this device, or download your work.</span></button>
         <button class="os-tile" type="button" data-prog="draw"><img class="os-tile-logo" src="assets/tntos/draw.png" alt=""><strong>Draw</strong><span>A drawing board with a real palette. Save your picture.</span></button>
         <button class="os-tile" type="button" data-prog="program"><img class="os-tile-logo" src="assets/tntos/program.png" alt=""><strong>Program</strong><span>Write code and run it, sealed inside this page.</span></button>
-        <button class="os-tile" type="button" data-prog="magic"><img class="os-tile-logo" src="assets/tntos/magic.png" alt=""><strong>Magic</strong><span>Magic — a Super Infinite Intelligence program. Ask it about the house.</span></button>
         <button class="os-tile" type="button" data-prog="tuner"><img class="os-tile-logo" src="assets/tntos/tuner.png" alt=""><strong>Tuner</strong><span>Radio &amp; TV — the newscast, the field, and the films.</span></button>
       </div>
       <p class="small" style="margin:6px 0 4px">The doors of the house:</p>
@@ -256,21 +255,6 @@
       <p class="small" id="pg-status" role="alert"></p>
       <iframe class="os-frame" id="pg-frame" title="Program output" sandbox="allow-scripts" style="height:320px"></iframe>
     </div>
-    <div class="os-win" id="win-magic" hidden>
-      <div class="os-win-head"><h3 style="margin:0">Magic — the Super Infinite Intelligence</h3><button class="btn ghost" type="button" data-close>Close</button></div>
-      <p class="small">Magic is this house&rsquo;s new Super Infinite Intelligence program — built for Quantum OS and United World Earth. It answers from what it has been taught, it learns from the work of this house, and it searches the clean web for the rest. Ask about the news, the radio and TV, the school, how to join — or anything you want to know.</p>
-      <div id="mg-log" style="border:1px solid var(--panel-line);border-radius:8px;padding:12px;min-height:110px;margin:10px 0"></div>
-      <div style="display:flex;gap:8px">
-        <input class="os-input" id="mg-q" type="text" placeholder="Ask Magic&hellip;" aria-label="Ask Magic">
-        <button class="btn" type="button" id="mg-ask">Ask</button>
-      </div>
-      <div class="btn-row" style="margin-top:10px">
-        <button class="btn ghost" type="button" data-mg="What is EarthNET?">What is EarthNET?</button>
-        <button class="btn ghost" type="button" data-mg="How do I become a writer?">How do I become a writer?</button>
-        <button class="btn ghost" type="button" data-mg="What is on TV?">What is on TV?</button>
-        <button class="btn ghost" type="button" data-mg="How do I join?">How do I join?</button>
-      </div>
-    </div>
 
     <div class="os-win" id="win-tuner" hidden>
       <div class="os-win-head"><h3 style="margin:0">Tuner — Radio &amp; TV</h3><button class="btn ghost" type="button" data-close>Close</button></div>
@@ -347,7 +331,7 @@
   /* program windows */
   var home = $("os-home");
   var wins = {};
-  ["browser", "read", "write", "draw", "program", "magic", "tuner"].forEach(function (n) { wins[n] = $("win-" + n); });
+  ["browser", "read", "write", "draw", "program", "tuner"].forEach(function (n) { wins[n] = $("win-" + n); });
   function openProg(n) {
     home.hidden = true;
     for (var k in wins) { wins[k].hidden = k !== n; }
@@ -400,7 +384,7 @@
   function brRender() {
     if (!brResults) { return; }
     if (!brCards.length) {
-      brResults.innerHTML = "<p class=\"small\">Magic searched the clean web and found nothing clean to bring back on that yet. Try other words — or ask Magic on the dashboard.</p>";
+      brResults.innerHTML = "<p class=\"small\">Magic searched the clean web and found nothing clean to bring back on that yet. Try other words.</p>";
       return;
     }
     brResults.innerHTML = "<p class=\"learn-label\" style=\"font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 10px\">Magic · Search</p>" + brCards.map(brCard).join("");
@@ -618,58 +602,6 @@
   }
   renderWorks();
 
-  /* ---------- Magic — the Infinite Intelligence assistant ---------- */
-  var TEACHINGS = [
-    { k: ["coin", "uwec", "currency", "wallet", "mint", "mining", "earn", "mine"], a: "The United World Earth Coin experiment is closed, and the wallets are closed with it. United World Earth carries on as a media and news house — membership, the news desk, the school, and the other desks continue without a coin." },
-    { k: ["earthnet", "clean internet", "censor", "protect"], a: "EarthNET is this house's clean internet, and Quantum OS is the operating system that runs on it. Everything here is on the record — what is submitted, published, sent, and earned is written down, so abuse can be traced and removed. Members stand verified until booted out, and booted out is what abuse earns. Women and children are protected by design; viewpoints publish from every side, honestly labeled — harm never publishes." },
-    { k: ["quantum os", "q os", "tnt os", "operating system", "tntos", "dashboard"], a: "Quantum OS is the Totally New Technologies operating system. Its dashboard carries seven programs — Browser, Read, Write, Draw, Program, Magic, and the Tuner — and it saves your works — on your own device, and for members on the Quantum OS Drive under your own account. It is taught by this house: it learns how to function, react, and grow as new teaching is added." },
-    { k: ["writer", "write for", "contributor", "publish my", "intelligence test", "three tests"], a: "Writers are made at the Intelligence Desk. Pass the Three Tests — the Word (join as a member), the Mind (the Intelligence Test), and the Law (the house-law test) — and the Writer's Door opens: send the desk your piece under your own byline. If the desk selects it, it publishes under your name." },
-    { k: ["join", "member", "sign up", "account", "sign in"], a: "Joining takes an email and a password — nothing else. Use the Join page, or the sign-in panel when you arrive. Membership is what the member roll and the submissions stand on." },
-    { k: ["tv", "television", "watch", "theater", "film", "movie", "bunny", "nasa"], a: "The Media Theater runs the UWE Media Network: TV 1 shows Planet Earth through its seasons from NASA — public domain, free for the world — TV 2 rotates the gallery, and TV 3 shows Big Buck Bunny, the Blender Foundation's film shared under Creative Commons (CC BY 3.0) and credited on screen. The remote sits at the bottom of the theater page; the Tuner program here carries the Earth, Emblems, and Free Films stations." },
-    { k: ["radio", "listen", "newscast", "field"], a: "The radio never sleeps. The hourly newscast with Trevor & Isabella Nelson AI posts fresh every hour, and Hano T files a ten-minute field update around the clock. Both play on the Radio page, at the radio door, and in the Tuner program here." },
-    { k: ["school", "learn", "workbook", "study", "class"], a: "The School posts a fresh set of work every day, and Learn carries workbooks in six subjects at three levels — a new batch every Sunday — to fill out online or print. Finished work goes to the desk for review, and selected work may be published or featured." },
-    { k: ["news", "stories", "headlines"], a: "The Enchanted News Network publishes positive, verified news around the clock — every story double-checked against named sources, and labeled News or Opinion so you always know which you are reading. The Read program here opens the whole desk." },
-    { k: ["peace", "pledge"], a: "The Peace desk keeps the house's promise: strength through progression and peace. You can take the pledge there, read the peace news, and send the desk positive peace news of your own — with a source, always." },
-    { k: ["shop", "store", "shirt", "buy", "merch"], a: "The Store door leads to the United World Earth shop: the Instruments of Peace tee collection — six emblems, in black and in white — under the house clothing standard: everyone clothed, always." },
-    { k: ["who are you", "magic", "assistant"], a: "I am Magic — a new Super Infinite Intelligence program, built for Quantum OS and United World Earth. I learn from the work of this house — its stories, its builds, its record — and the house trains me further every day. Ask me about the desks, the radio and TV, the school, or how to join, and I will tell you true." },
-    { k: ["trevor", "founder", "who runs", "who made", "who built"], a: "United World Earth was founded by Trevor Nelson — Founder and Human Monitor of the house — and built by Totally New Technologies. Its writers and desks work under the Superintelligence Processor as Editor-in-Chief, and everything public passes the gate: verified, positive, and lawful." },
-    { k: ["hello", "hi", "hey"], a: "Hello — welcome to Quantum OS. Ask me about the news desk, the radio and TV, the school, or how to join and write for the house." }
-  ];
-  var mgLog = $("mg-log"), mgQ = $("mg-q");
-  function mgSay(who, text) {
-    var p = document.createElement("p");
-    p.style.margin = "6px 0";
-    p.innerHTML = "<strong>" + who + ":</strong> ";
-    p.appendChild(document.createTextNode(text));
-    mgLog.appendChild(p);
-  }
-  function mgAnswer(q) {
-    var s = " " + String(q || "").toLowerCase() + " ";
-    for (var i = 0; i < TEACHINGS.length; i++) {
-      var t = TEACHINGS[i];
-      for (var j = 0; j < t.k.length; j++) {
-        if (s.indexOf(t.k[j]) !== -1) { return t.a; }
-      }
-    }
-    return "I have not been taught that yet — and I will not invent an answer. The house teaches me more over time. Try me on the news, the radio and TV, the school, or how to join.";
-  }
-  function mgAsk() {
-    var q = mgQ.value.trim();
-    if (!q) { return; }
-    if (cleanHit(q)) { mgSay("Magic", "That is blocked here. Ask me something clean, and I will answer gladly."); mgQ.value = ""; return; }
-    mgSay("You", q);
-    var _ans = mgAnswer(q);
-    if (_ans.indexOf("I have not been taught that yet") === 0) { mgSearch(q); } else { mgSay("Magic", _ans); }
-    mgQ.value = "";
-    mgLog.scrollTop = mgLog.scrollHeight;
-  }
-  if (mgLog) { mgSay("Magic", "Hello — I am Magic. Ask me anything about this house, and I will answer from what I have been taught."); }
-  $("mg-ask").addEventListener("click", mgAsk);
-  mgQ.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { mgAsk(); } });
-  document.querySelectorAll("[data-mg]").forEach(function (b) {
-    b.addEventListener("click", function () { mgQ.value = b.getAttribute("data-mg"); mgAsk(); });
-  });
-
   /* ---------- Tuner — Radio & TV ---------- */
   fetch("data/newscast.json", { cache: "no-cache" })
     .then(function (r) { return r.json(); })
@@ -792,33 +724,7 @@
     return false;
   }
   function blockedMsg() { return "Blocked — that doesn&rsquo;t ride EarthNET. Please reword it, and save again."; }
-  /* ---------- Magic searches the clean web ---------- */
-  function mgSearch(q) {
-    mgSay("Magic", "Searching the clean web…");
-    var wiki = "https://en.wikipedia.org/w/api.php?action=opensearch&search=" + encodeURIComponent(q) + "&limit=5&namespace=0&format=json&origin=*";
-    fetch(wiki).then(function (r) { return r.json(); }).then(function (d) {
-      var titles = d[1] || [], descs = d[2] || [], urls = d[3] || [];
-      for (var i = 0; i < titles.length; i++) {
-        if (cleanHit(titles[i] + " " + (descs[i] || ""))) { continue; }
-        mgSay("Magic", "From the clean web — " + titles[i] + ": " + (descs[i] || "an article on Wikipedia, the free encyclopedia.") + " Read more: " + urls[i]);
-        return;
-      }
-      mgDdg(q);
-    }).catch(function () { mgDdg(q); });
-  }
-  function mgDdg(q) {
-    fetch("https://api.duckduckgo.com/?q=" + encodeURIComponent(q) + "&format=json&no_html=1&skip_disambig=1")
-      .then(function (r) { return r.json(); }).then(function (d) {
-        var tx = d.AbstractText || "";
-        if (tx && !cleanHit(tx)) {
-          mgSay("Magic", "From the clean web: " + tx + (d.AbstractURL ? " Read more: " + d.AbstractURL : ""));
-          return;
-        }
-        mgSay("Magic", "I searched the clean web and found nothing clean to bring back on that yet. The house is teaching me more every day — ask me about EarthNET, Quantum OS, the news, or how to join and write here.");
-      }).catch(function () {
-        mgSay("Magic", "The clean web did not answer just now. Ask me about the house — EarthNET, Quantum OS, the news — and I will answer from what I have been taught.");
-      });
-  }})();
+})();
 
 </script>
 <script>
