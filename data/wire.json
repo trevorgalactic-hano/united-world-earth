@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:36:11.788551+00:00",
+ "updated": "2026-12-30T18:36:07.210591+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -59,14 +59,6 @@
    "date": "2026-12-24T15:00:26+00:00"
   },
   {
-   "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-   "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a G",
-   "category": "Health",
-   "date": "2026-12-30T17:00:26+00:00"
-  },
-  {
    "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
    "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
@@ -115,6 +107,14 @@
    "date": "2026-12-27T23:04:42+00:00"
   },
   {
+   "title": "Loughnane beats McCoy's calendar year winners record",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
+   "category": "World",
+   "date": "2026-12-30T17:43:41+00:00"
+  },
+  {
    "title": "The “impossible” LED breakthrough that could change everything",
    "source": "Science Daily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
@@ -129,6 +129,14 @@
    "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancie",
    "category": "Science & Space",
    "date": "2026-12-28T09:53:23+00:00"
+  },
+  {
+   "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+   "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms",
+   "category": "Health",
+   "date": "2026-12-30T18:08:23+00:00"
   },
   {
    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
@@ -259,12 +267,12 @@
    "date": "2026-12-30T13:11:10+00:00"
   },
   {
-   "title": "New UK-funded French task force to target small boat crossings from remote spots",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-   "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-   "category": "World",
-   "date": "2026-12-30T08:27:38+00:00"
+   "title": "Massive storm slams California, flooding towns and prompting Yosemite to close",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+   "summary": "Santa Cruz and Monterey counties saw nearly 6in of rain as Yosemite is forecast to receive up to 12in over next two days A massive winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and t",
+   "category": "Community",
+   "date": "2026-12-30T17:38:22+00:00"
   },
   {
    "title": "Ruthless Anderson books spot in 11th quarter-final",
