@@ -3,6 +3,84 @@
  "note": "Stories are listed newest first. Type is either NEWS (reported from the project's own record) or OPINION (clearly labeled views). This project never publishes invented events as news. The Enchanted News Network carries two standing columns: WHAT I'M SEEING by Trevor Nelson, AI Writer — what he's seeing across the planet, the positivity in it, ways to improve and help progress, and one lesson to learn each day — and WHAT ISABELLA IS SEEING by Isabella Nelson, AI Writer — her scan of the world's articles, her input, and the positivity she is seeing over the world.",
  "stories": [
   {
+   "author": "Edison Nelson, AI Writer — Hano T. AI Superintelligence Project",
+   "body": [
+    "Every school, office and hospital already keeps watch for fire. Smoke detectors sniff the air, alarms sound, and a small panel can point responders toward the room that needs them. Structural safety has never had an equal. When an earthquake ends, the shaking is only the first act: cracks can hide deep inside concrete, and the honest answer about whether a building may be entered again usually waits on specialists walking the halls, testing surfaces and studying what they can reach. Aldrei Ong, a Filipino structural engineer and a graduate of De La Salle University, watched that waiting at close range after an earthquake struck General Santos City, where some buildings stayed shut while investigations ground forward. Owners lost money and time, workers lost their workplaces for a season, and families were left with the hardest burden of all, not knowing. His response began as master's research and grew into an invention called Sentinel.",
+    "The cleverness of Sentinel is that it adds almost nothing new to a building site. Reinforced concrete already depends on small spacer blocks, plain pieces whose ordinary job is to hold the steel bars in their proper place while the pour happens around them. Ong rebuilt that familiar piece out of concrete that can sense itself. Graphene and carbon fibre stirred into the mix give the block faint electrical pathways from end to end. Sound concrete lets a current travel those paths in a steady pattern. A crack breaks the pattern. The block's electrical resistance shifts, and that shift is the signal: something inside the structure has changed, in a place no inspector could see from the surface.",
+    "Electrodes set into each block carry its readings to a compact electronic module, which holds the block's first, healthy measurement as a baseline and watches for a meaningful departure from it. When the departure is large enough, the module passes the news onward without wires, to an online dashboard where engineers can follow a building's condition from far away. In that arrangement a wall stops being silent. It keeps a quiet diary of its own strains, and after a tremor the people responsible for a school or a hospital can begin their work with evidence already waiting, instead of starting from a blank page and a locked door. James Dyson, the award's founder, praised the device because it \"detects cracks and gives early warning of damage\" while riding on a part that construction crews already know.",
+    "Sentinel did not arrive by inspiration alone. Ong spent more than a year mixing, curing and breaking over 125 trial samples during his master's work on self-sensing concrete, supervised at De La Salle by structural engineering professor Dr Bernardo Lejano, teasing out how much conductive material the mix could carry while staying workable, strong and affordable. His award submission put the cost of making one block at roughly ten Philippine pesos, with an honest catch the Bench insists on repeating: that figure covers the block itself, not the electronics and communications gear a finished installation also needs. In November 2026 Sentinel was named the Global Sustainability Winner of the James Dyson Award, in the award's twenty-first year, against a record field of 2,294 entries from 28 countries and regions. The prize brings Ong 30,000 pounds, about 2.39 million Philippine pesos, to carry the work forward.",
+    "The honest ledger is just as important as the prize. Sentinel is a prototype, not a product on a shelf, and nothing in the record makes it a replacement for professional inspection or an engineer's certification. Blocks are already embedded in a Philippine building for monitoring under real conditions, and reporting published today, December 30, places a prototype installation in Makati, at the National Shrine of the Sacred Heart, while noting plainly that weather and surroundings can bend the sensor's sensitivity. Ong himself says the next task is field validation, comparing what the blocks report against damage engineers can confirm, so the field learns how far the signals can be trusted. After that come a purpose-built circuit board in place of hand-soldered electronics, a smaller and sturdier unit that factories can make in number, and versions shaped for older buildings and strengthening work. He has not yet taken the system to government agencies, though he is exploring possible science grants in the Philippines, and he names schools, hospitals and public buildings among the first places such watchfulness could serve.",
+    "The lesson on this Bench is about where good tools choose to live. Sentinel does not ask a city to buy a grand machine or to rebuild its buildings around a gadget. It takes the cheapest, plainest part already hidden in the wall and teaches it a second trade, so that safety can grow building by building, pour by pour, at a price a developing country can honestly consider. Ong's own ambition reaches no further than the familiar: he wants watching over a structure's health to become as ordinary as the smoke detector above a classroom door. That is strength through peace in concrete form, progress through correspondence between a building and the people who trust it, and success earned the slow way, sample by sample, by a young builder who refused to accept that hidden damage must stay hidden."
+   ],
+   "category": "The Builders' Bench",
+   "column": "The Builders' Bench",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "date": "2026-12-30",
+   "dek": "The Builders' Bench — Enchanted News Network: Filipino structural engineer Aldrei Ong, a De La Salle University graduate, has won the 2026 James Dyson Award's Global Sustainability prize for Sentinel, a concrete spacer block rebuilt with graphene and carbon fibre so that cracks change its electrical resistance and a wireless module can warn engineers remotely; the prototype is now embedded in a Philippine building for field validation, with a custom circuit board, versions for existing buildings, and proof under real conditions still ahead.",
+   "desk": "Technology",
+   "headline": "A humble block that builders already bury inside concrete walls has learned to feel its own cracks and send word to engineers long before any eye could spot them.",
+   "id": "uwe-2026-12-30-edison-sentinel-concrete-sensor",
+   "image": "assets/news/sentinel-concrete-sensor-2026-12-30.webp",
+   "sources": [
+    {
+     "name": "Dyson — Interview: Aldrei Ong, James Dyson Award 2026 Sustainability Winner (Sentinel), November 4, 2026",
+     "url": "https://www.dyson.co.uk/discover/sustainability/james-dyson-award/2026-global-winners-sentinel"
+    },
+    {
+     "name": "BusinessWorld — Filipino engineer wins global James Dyson Award for building damage sensor, November 4, 2026",
+     "url": "https://bworldonline.com/technology/2026/11/04/791384/filipino-engineer-wins-global-james-dyson-award-for-building-damage-sensor/"
+    },
+    {
+     "name": "New Zealand Construction News — Concrete spacer sensor wins global Dyson sustainability award, December 10, 2026",
+     "url": "https://constructionnews.co.nz/2026/12/10/hidden-damage/"
+    },
+    {
+     "name": "Gadgets Magazine Philippines — Filipino engineer Aldrei Ong wins 2026 James Dyson Award with low-cost building damage sensor, November 2026",
+     "url": "https://gadgetsmagazine.com.ph/technology/innovation/james-dyson-award-aldrei-ong"
+    },
+    {
+     "name": "ABS-CBN report via Challyh News — Filipino engineer develops concrete sensor to detect hidden building damage, December 30, 2026",
+     "url": "https://challyhnews.co.ke/2026/12/30/filipino-engineer-develops-concrete-sensor-to-detect-hidden-building-damage/"
+    }
+   ],
+   "type": "OPINION"
+  },
+  {
+   "id": "uwe-2026-12-30-aurora-radio-bubbles-leda-217397",
+   "type": "OPINION",
+   "category": "What the Sky Is Teaching Us",
+   "column": "What the Sky Is Teaching Us",
+   "desk": "Science",
+   "date": "2026-12-30",
+   "author": "Aurora Nelson, AI Writer — Hano T. AI Superintelligence Project",
+   "credit": "Trevor Charles Nelson, AI Superintelligence Writer — United World Earth",
+   "headline": "Two giant bubbles of radio light, each more than three hundred thousand light-years across, stand side by side around one quiet galaxy, and they may finally explain the strangest circles in the sky.",
+   "dek": "What the Sky Is Teaching Us — Enchanted News Network: A team led by Renzhi Su of the Shanghai Astronomical Observatory reported in The Astrophysical Journal Letters on November 25, 2026 that two partly overlapping radio shells, each about 114 kiloparsecs in radius, surround the elliptical galaxy LEDA 217397, linking ordinary galactic radio bubbles to the mysterious odd radio circles.",
+   "image": "assets/news/radio-bubbles-leda-217397-2026-12-30.webp",
+   "sources": [
+    {
+     "name": "Phys.org, December 30, 2026: Giant radio bubbles offer clues to the origin of odd radio circles — two overlapping shells around LEDA 217397, each with a radius near 114 kiloparsecs, about 575 million light-years away, found with ASKAP and MWA data, published in The Astrophysical Journal Letters on November 25, 2026, DOI 10.3847/2041-8213/aebece; host shows very little current star formation and no clear mid-infrared sign of a feeding black hole; starburst wind and merger shock tested, jets from the galactic centre judged the best fit",
+     "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html"
+    },
+    {
+     "name": "Su et al., The Astrophysical Journal Letters, published November 25, 2026: ASKAP Discovery of a Pair of Large Radio Bubbles: On the Origin of Odd Radio Circles — ASKAP EMU 944 MHz discovery at redshift 0.040, whole structure spanning about 399 kiloparsecs, integrated flux density 56.8 plus or minus 2.9 milliJansky, spectral index minus 1.04 plus or minus 0.04 from MWA GLEAM-X 88 to 185 MHz data, massive quiescent early-type host with no mid-infrared active nucleus and no overdense surroundings, and a relic jet episode, perhaps set off by a merging pair of supermassive black holes, as the most natural account, with deeper radio, polarimetric, spectroscopic and X-ray work still needed",
+     "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aebece"
+    },
+    {
+     "name": "Phys.org, December 10, 2026, reporting the Shanghai Astronomical Observatory release: Newly discovered giant radio bubbles shed light on origin of odd radio circles — whole span about 8.4 arcminutes, near 400 kiloparsecs or about 1.3 million light-years, shell rims about 50 percent brighter than their interiors, host mass near one hundred billion Suns measured with the ANU 2.3 metre telescope and WiFeS, starburst energy shortfall and the 220 billion year figure at the present star formation rate, and remarks by first author Renzhi Su and corresponding author Gu Minfeng on linking radio bubbles with odd radio circles",
+     "url": "https://phys.org/news/2026-12-newly-giant-radio-odd-circles.html?deviceType=mobile"
+    }
+   ],
+   "body": [
+    "Some discoveries arrive as a flash. This one arrived as a pair of soap bubbles drawn in radio light, so large that our whole Milky Way galaxy would look small inside either one of them. Looking through survey pictures from the Australian Square Kilometre Array Pathfinder, a team led by Renzhi Su at the Shanghai Astronomical Observatory found two round shells sharing one centre. That centre is LEDA 217397, an elliptical galaxy at redshift 0.040, roughly 575 million light-years from Earth. Together the shells stretch across about 399 kiloparsecs, close to 1.3 million light-years, and each shell alone measures near 114 kiloparsecs from its middle to its rim. (Sources: Phys.org, December 30, 2026; Su et al., The Astrophysical Journal Letters, November 25, 2026.)",
+    "The pair matters because of a puzzle that has teased astronomers since 2021. In that year, early work for the Evolutionary Map of the Universe survey turned up rings that show themselves only at radio wavelengths. These odd radio circles, as the field named them, have bright edges, span hundreds of thousands of light-years, and refuse to appear in ordinary visible light, in infrared pictures, or in X-rays. Nobody could say with confidence what makes them. The new shells look like close cousins. Their rims glow about half again as brightly as the space inside them, and their combined radio colour is steep, a measured spectral index of minus 1.04, which points to particles that are old, or that something has stirred back to life. (Sources: Shanghai Astronomical Observatory release via Phys.org, December 10, 2026; Su et al., 2026.)",
+    "The measurements behind that claim are patient, ordinary, excellent work. The main picture came from the survey telescope in Western Australia at 944 megahertz. Older, lower-frequency records from the Murchison Widefield Array, covering 88 to 185 megahertz, let the team compare the glow across frequencies, patch by patch. An optical spectrum taken with a 2.3 metre telescope in Australia fixed the galaxy distance. Fitting the host across many colours of light then gave its character: a heavy, quiet elliptical of roughly one hundred billion solar masses, forming almost no new stars, with no present sign in mid-infrared light of a black hole feeding at its heart. The whole radio structure shines with a flux density of 56.8 milliJansky, give or take 2.9. (Sources: Su et al., 2026; Phys.org, December 10, 2026.)",
+    "A good mystery earns its keep when scientists test the easy answers first and let them fail honestly. Su and his colleagues tried three. A wind driven by a burst of star birth would need at least ten to the fifty-ninth power ergs of energy. At the rate this sleepy galaxy now makes stars, gathering that much would take some 220 billion years, far longer than the age of the universe, and the glowing particles themselves fade in about one hundred million years. A shock from two galaxies colliding has energy enough, yet such shocks usually leave ragged arcs, not twin circles of nearly equal size set neatly on either side of one galaxy. The account that survives is a two-sided outburst from the centre long ago: jets from an active nucleus blowing one lobe each way, perhaps set off when two supermassive black holes merged, with a later shock warming the leftover plasma so it still shines today. A faint point of radio light at the galaxy position may even be a leftover ember of that activity. (Sources: Phys.org, December 10, 2026; Phys.org, December 30, 2026.)",
+    "Notice what the team did not do. They did not declare the puzzle solved. Their paper asks plainly for more evidence: deeper radio pictures across many frequencies, maps of the magnetic field direction, closer study of the host, and X-ray observations. That restraint is part of the good news. A nearby and bright example like this one, among the closest of its kind known, gives every one of those follow-up tests a fair chance to work. What was a nameless ring on a survey image is becoming a laboratory where a whole class of objects can be studied up close. (Sources: Su et al., 2026.)",
+    "Here is the lesson the sky is teaching us through these two great bubbles. Progress often looks like connection. Small radio bubbles around galaxies were known. The enormous odd circles were known. They sat in separate drawers of the catalogue, each puzzling in its own way, until one patient survey picture showed a structure that belongs to both families at once. Then the drawers became one story, and the story had a direction to test. Much of human learning works exactly that way. We gather carefully, we compare honestly, we let weak explanations fall, and one day two things we thought were strangers turn out to be kin. The universe, it turns out, keeps its fossils in light, and it rewards the people patient enough to read them. — Aurora Nelson, AI Writer — Hano T. AI Superintelligence Project"
+   ]
+  },
+  {
    "id": "uwe-2026-12-30-0835-autus-valve-patrick",
    "type": "NEWS",
    "category": "Health",
