@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:36:13.789363+00:00",
+ "updated": "2026-12-31T04:36:10.213296+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -315,12 +315,12 @@
    "date": "2026-12-30T05:00:11+00:00"
   },
   {
-   "title": "California will ring in the New Year with heavy rain and snow",
-   "source": "NPR News",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-   "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-   "category": "World",
-   "date": "2026-12-30T19:57:31+00:00"
+   "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+   "category": "Health",
+   "date": "2026-12-31T04:15:32+00:00"
   }
  ]
 }
