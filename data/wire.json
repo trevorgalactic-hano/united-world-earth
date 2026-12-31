@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:36:16.066689+00:00",
+ "updated": "2026-12-31T12:36:11.576755+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -251,6 +251,14 @@
    "date": "2026-12-31T00:58:09+00:00"
   },
   {
+   "title": "New year flu surge possible in England after Christmas meet-ups, despite fall in cases",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+   "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "category": "Health",
+   "date": "2026-12-31T10:50:55+00:00"
+  },
+  {
    "title": "'I started a petition as a worried mum' - honours for social media campaigners",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
@@ -313,14 +321,6 @@
    "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A stree",
    "category": "Environment",
    "date": "2026-12-30T05:00:11+00:00"
-  },
-  {
-   "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-   "category": "Health",
-   "date": "2026-12-31T04:15:32+00:00"
   }
  ]
 }
