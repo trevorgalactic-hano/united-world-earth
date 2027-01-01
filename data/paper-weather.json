@@ -1,1136 +1,1135 @@
 {
- "baked_label": "Wednesday, December 30, 2026 · 8:51 PM CT",
- "source": "National Weather Service (api.weather.gov)",
- "essay_title": "Sun in the East and South, Rain on the West Coast for New Year's Eve",
- "essay": [
-  "Thursday, the last day of 2026, opens with two different countries side by side. Along the West Coast it is a wet day: light rain in San Francisco at 56 degrees and in Los Angeles at 64, rain showers in San Diego at 66, light rain turning to showers and thunderstorms likely in Sacramento at 54, rain showers likely in Las Vegas at 62, and light rain likely in Salt Lake City at 49. Portland reaches 48 with a slight chance of light rain, and Seattle reaches 46 with a slight chance of light rain before turning mostly cloudy. Anyone travelling the coast for New Year's Eve should keep the raincoat close and the headlights on.",
-  "The East and the South, by contrast, spend the day in the sun. Philadelphia is sunny at 46 degrees, Washington sunny at 47, Atlanta sunny at 51, Charlotte sunny at 48, Memphis sunny at 54, and New Orleans sunny at 61. New York reaches 46 under mostly sunny skies, Boston 40 and mostly sunny, and Miami 70, where isolated rain showers give way to mostly sunny skies. Nashville starts with patchy fog and then turns sunny at 52.",
-  "The heartland begins its morning under fog and finishes it under clearing skies. Chicago sees patchy fog, then turns partly sunny at 45; Indianapolis sees patchy fog, then mostly sunny at 43; Minneapolis has areas of freezing fog, then partly sunny at 38, so morning drivers there should go slow. Houston and Dallas both open with patchy fog before the sun takes over, Houston reaching 71 and Dallas 68. Green Bay, the paper's home city, stays mostly cloudy at 39, with a low of 29 at night.",
-  "The warmest ground on the map runs across the South and the desert Southwest. Phoenix is partly sunny at 70 degrees, Oklahoma City mostly sunny at 65, and Albuquerque mostly sunny at 56, while Denver enjoys a mild, partly sunny 61 in the middle of winter. At the far edges of the map the contrast is sharpest: Anchorage stands at 18 degrees with light snow, and Honolulu at 79 and mostly sunny.",
-  "The days ahead keep the pattern gentle. Green Bay holds near 38 to 39 degrees and mostly cloudy through New Year's Day and Saturday; Houston stays warm at 75 on both New Year's Day and Saturday; Denver is sunny at 60 on New Year's Day before a chance of rain and snow arrives Saturday; and New York turns to a chance of rain and snow on Saturday after two mostly sunny days. It is, on the whole, a calm and kind forecast with which to close the year."
- ],
- "cities": [
-  {
-   "name": "Green Bay, Wisconsin",
-   "home": true,
-   "anchor": true,
-   "lat": 44.5133,
-   "lon": -88.0133,
-   "days": [
+  "baked_label": "Thursday, December 31, 2026 · 8:51 PM CT",
+  "source": "National Weather Service (api.weather.gov)",
+  "essay_title": "A Sunny East, a Warm South, and Rain on the West Coast Open the New Year",
+  "essay": [
+    "Friday, New Year's Day, opens wet along the West Coast. Los Angeles has rain at 64 degrees, San Diego has showers and thunderstorms at 67, and Las Vegas starts with light rain before showers and thunderstorms become likely at 61. Salt Lake City has light rain likely at 52, San Francisco has a chance of light rain at 54, and Sacramento has a chance of light rain at 50. Seattle is mostly cloudy at 46, while Portland begins with areas of frost and then turns partly sunny at 47, so drivers on early western roads should watch for slick spots.",
+    "The East, by contrast, spends the first day of 2027 in the sun. New York is sunny at 46 degrees, Boston sunny at 42, Philadelphia sunny at 47, and Washington sunny at 48. Atlanta is mostly sunny at 56 and Charlotte mostly sunny at 53, and Miami is sunny at 73, the warmest sunny city on the eastern seaboard that day. It is a bright, cold-edged start to the year for the Northeast and a mild one for the Southeast.",
+    "The heartland begins its morning under fog in several places and finishes under cloud or clearing skies. Minneapolis has areas of fog, then turns cloudy at 38; Kansas City has patchy fog, then turns mostly cloudy at 58; Houston opens with patchy fog before a slight chance of rain showers at 75, and Dallas and Oklahoma City both open with patchy fog before turning mostly sunny, Dallas reaching 73 and Oklahoma City 67. Chicago is partly sunny at 42, Milwaukee mostly cloudy at 40, Detroit partly sunny with a slight chance of drizzle later at 43, and Indianapolis mostly cloudy at 47. Green Bay, the paper's home city, is partly sunny at 34, with a low of 28 at night.",
+    "The warmest ground on the map runs across Hawaii, the desert Southwest, and Texas. Honolulu is sunny at 79 degrees, the highest reading in the country, and Phoenix is sunny at 76. Denver is mostly sunny at 61 and Albuquerque mostly sunny at 59, while New Orleans has areas of fog, then turns mostly sunny at 68. At the other end of the map, Anchorage is partly sunny with a slight chance of light snow at 21, the coldest reading of the day — a reminder, on the year's first morning, that one country can hold summer warmth and winter snow at the same hour."
+  ],
+  "cities": [
     {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 26,
-     "word": "Mostly Cloudy then Patchy Fog"
+      "name": "Green Bay, Wisconsin",
+      "home": true,
+      "anchor": true,
+      "lat": 44.5133,
+      "lon": -88.0133,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 31,
+          "word": "Patchy Fog then Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 34,
+          "lo": 28,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 38,
+          "lo": 30,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 41,
+          "lo": 36,
+          "word": "Partly Sunny"
+        }
+      ]
     },
     {
-     "label": "Thursday",
-     "hi": 39,
-     "lo": 29,
-     "word": "Mostly Cloudy"
+      "name": "New York, New York",
+      "home": false,
+      "anchor": true,
+      "lat": 40.7128,
+      "lon": -74.006,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 46,
+          "lo": 39,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 44,
+          "lo": 33,
+          "word": "Chance Rain And Snow"
+        },
+        {
+          "label": "Sunday",
+          "hi": 43,
+          "lo": 31,
+          "word": "Sunny"
+        }
+      ]
     },
     {
-     "label": "New Year's Day",
-     "hi": 38,
-     "lo": 28,
-     "word": "Mostly Cloudy"
+      "name": "Chicago, Illinois",
+      "home": false,
+      "anchor": true,
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 36,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 42,
+          "lo": 36,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 42,
+          "lo": 34,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 46,
+          "lo": 42,
+          "word": "Partly Sunny"
+        }
+      ]
     },
     {
-     "label": "Saturday",
-     "hi": 38,
-     "lo": 31,
-     "word": "Partly Sunny"
+      "name": "Houston, Texas",
+      "home": false,
+      "anchor": true,
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 61,
+          "word": "Mostly Cloudy then Patchy Fog"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 75,
+          "lo": 64,
+          "word": "Patchy Fog then Slight Chance Rain Showers"
+        },
+        {
+          "label": "Saturday",
+          "hi": 75,
+          "lo": 66,
+          "word": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 73,
+          "lo": 58,
+          "word": "Showers And Thunderstorms"
+        }
+      ]
+    },
+    {
+      "name": "Denver, Colorado",
+      "home": false,
+      "anchor": true,
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 32,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 61,
+          "lo": 31,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 59,
+          "lo": 35,
+          "word": "Partly Sunny then Slight Chance Rain And Snow"
+        },
+        {
+          "label": "Sunday",
+          "hi": 51,
+          "lo": 31,
+          "word": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles, California",
+      "home": false,
+      "anchor": true,
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 54,
+          "word": "Rain"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 64,
+          "lo": 48,
+          "word": "Rain"
+        },
+        {
+          "label": "Saturday",
+          "hi": 63,
+          "lo": 44,
+          "word": "Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 62,
+          "lo": 49,
+          "word": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "name": "Seattle, Washington",
+      "home": false,
+      "anchor": true,
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "days": [
+        {
+          "label": "This Afternoon",
+          "hi": 46,
+          "lo": 37,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 46,
+          "lo": 36,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 44,
+          "lo": 37,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 45,
+          "lo": 39,
+          "word": "Light Rain"
+        }
+      ]
+    },
+    {
+      "name": "Miami, Florida",
+      "home": false,
+      "anchor": true,
+      "lat": 25.7617,
+      "lon": -80.1918,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 61,
+          "word": "Mostly Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 73,
+          "lo": 58,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 73,
+          "lo": 60,
+          "word": "Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 74,
+          "lo": 65,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Boston, Massachusetts",
+      "home": false,
+      "anchor": false,
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 26,
+          "word": "Mostly Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 42,
+          "lo": 29,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 41,
+          "lo": 24,
+          "word": "Slight Chance Light Snow"
+        },
+        {
+          "label": "Sunday",
+          "hi": 39,
+          "lo": 26,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia, Pennsylvania",
+      "home": false,
+      "anchor": false,
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 26,
+          "word": "Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 47,
+          "lo": 33,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 44,
+          "lo": 26,
+          "word": "Chance Light Rain"
+        },
+        {
+          "label": "Sunday",
+          "hi": 43,
+          "lo": 25,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Washington, District of Columbia",
+      "home": false,
+      "anchor": false,
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 48,
+          "lo": 36,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 47,
+          "lo": 28,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 44,
+          "lo": 26,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Atlanta, Georgia",
+      "home": false,
+      "anchor": false,
+      "lat": 33.749,
+      "lon": -84.388,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 56,
+          "lo": 41,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 59,
+          "lo": 46,
+          "word": "Slight Chance Rain Showers"
+        },
+        {
+          "label": "Sunday",
+          "hi": 54,
+          "lo": 40,
+          "word": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "name": "Charlotte, North Carolina",
+      "home": false,
+      "anchor": false,
+      "lat": 35.2271,
+      "lon": -80.8431,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 26,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 53,
+          "lo": 33,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 60,
+          "lo": 33,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 50,
+          "lo": 29,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Detroit, Michigan",
+      "home": false,
+      "anchor": false,
+      "lat": 42.3314,
+      "lon": -83.0458,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 43,
+          "lo": 31,
+          "word": "Partly Sunny then Slight Chance Drizzle"
+        },
+        {
+          "label": "Saturday",
+          "hi": 40,
+          "lo": 29,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 41,
+          "lo": 32,
+          "word": "Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Milwaukee, Wisconsin",
+      "home": false,
+      "anchor": false,
+      "lat": 43.0389,
+      "lon": -87.9065,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 33,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 40,
+          "lo": 33,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 40,
+          "lo": 35,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 44,
+          "lo": 39,
+          "word": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Minneapolis, Minnesota",
+      "home": false,
+      "anchor": false,
+      "lat": 44.9778,
+      "lon": -93.265,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 27,
+          "word": "Areas Of Fog then Areas Of Freezing Fog"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 38,
+          "lo": 30,
+          "word": "Areas Of Fog then Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 39,
+          "lo": 34,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Sunday",
+          "hi": 44,
+          "lo": 41,
+          "word": "Light Rain Likely"
+        }
+      ]
+    },
+    {
+      "name": "Indianapolis, Indiana",
+      "home": false,
+      "anchor": false,
+      "lat": 39.7684,
+      "lon": -86.1581,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 32,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 47,
+          "lo": 35,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 45,
+          "lo": 32,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 47,
+          "lo": 41,
+          "word": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "St. Louis, Missouri",
+      "home": false,
+      "anchor": false,
+      "lat": 38.627,
+      "lon": -90.1994,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 39,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 58,
+          "lo": 44,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 56,
+          "lo": 45,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Sunday",
+          "hi": 60,
+          "lo": 51,
+          "word": "Chance Light Rain"
+        }
+      ]
+    },
+    {
+      "name": "Kansas City, Missouri",
+      "home": false,
+      "anchor": false,
+      "lat": 39.0997,
+      "lon": -94.5786,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 41,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 58,
+          "lo": 44,
+          "word": "Patchy Fog then Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 61,
+          "lo": 55,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Sunday",
+          "hi": 61,
+          "lo": 43,
+          "word": "Light Rain"
+        }
+      ]
+    },
+    {
+      "name": "Nashville, Tennessee",
+      "home": false,
+      "anchor": false,
+      "lat": 36.1627,
+      "lon": -86.7816,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 57,
+          "lo": 46,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 59,
+          "lo": 46,
+          "word": "Areas Of Fog then Mostly Cloudy"
+        },
+        {
+          "label": "Sunday",
+          "hi": 62,
+          "lo": 46,
+          "word": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "name": "Memphis, Tennessee",
+      "home": false,
+      "anchor": false,
+      "lat": 35.1495,
+      "lon": -90.049,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 41,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 59,
+          "lo": 54,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Saturday",
+          "hi": 64,
+          "lo": 54,
+          "word": "Rain Showers Likely"
+        },
+        {
+          "label": "Sunday",
+          "hi": 67,
+          "lo": 55,
+          "word": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "New Orleans, Louisiana",
+      "home": false,
+      "anchor": false,
+      "lat": 29.9511,
+      "lon": -90.0715,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 48,
+          "word": "Mostly Clear then Areas Of Fog"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 68,
+          "lo": 53,
+          "word": "Areas Of Fog then Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 69,
+          "lo": 56,
+          "word": "Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 69,
+          "lo": 62,
+          "word": "Partly Sunny then Slight Chance Rain Showers"
+        }
+      ]
+    },
+    {
+      "name": "Dallas, Texas",
+      "home": false,
+      "anchor": false,
+      "lat": 32.7767,
+      "lon": -96.797,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 57,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 73,
+          "lo": 62,
+          "word": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 77,
+          "lo": 61,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "Sunday",
+          "hi": 74,
+          "lo": 48,
+          "word": "Showers And Thunderstorms then Partly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Oklahoma City, Oklahoma",
+      "home": false,
+      "anchor": false,
+      "lat": 35.4676,
+      "lon": -97.5164,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 43,
+          "word": "Partly Cloudy then Patchy Fog"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 67,
+          "lo": 49,
+          "word": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 69,
+          "lo": 56,
+          "word": "Partly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 66,
+          "lo": 43,
+          "word": "Slight Chance Showers And Thunderstorms then Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Albuquerque, New Mexico",
+      "home": false,
+      "anchor": false,
+      "lat": 35.0844,
+      "lon": -106.6504,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 30,
+          "word": "Partly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 59,
+          "lo": 33,
+          "word": "Mostly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 52,
+          "lo": 29,
+          "word": "Rain And Snow Showers Likely"
+        },
+        {
+          "label": "Sunday",
+          "hi": 48,
+          "lo": 25,
+          "word": "Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Phoenix, Arizona",
+      "home": false,
+      "anchor": false,
+      "lat": 33.4484,
+      "lon": -112.074,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 47,
+          "word": "Mostly Clear"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 76,
+          "lo": 53,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 64,
+          "lo": 41,
+          "word": "Showers And Thunderstorms"
+        },
+        {
+          "label": "Sunday",
+          "hi": 63,
+          "lo": 41,
+          "word": "Areas Of Fog then Mostly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Las Vegas, Nevada",
+      "home": false,
+      "anchor": false,
+      "lat": 36.1699,
+      "lon": -115.1398,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 49,
+          "word": "Chance Light Rain"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 61,
+          "lo": 47,
+          "word": "Light Rain then Showers And Thunderstorms Likely"
+        },
+        {
+          "label": "Saturday",
+          "hi": 57,
+          "lo": 35,
+          "word": "Chance Rain Showers"
+        },
+        {
+          "label": "Sunday",
+          "hi": 54,
+          "lo": 40,
+          "word": "Partly Sunny"
+        }
+      ]
+    },
+    {
+      "name": "Salt Lake City, Utah",
+      "home": false,
+      "anchor": false,
+      "lat": 40.7608,
+      "lon": -111.891,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 40,
+          "word": "Light Rain"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 52,
+          "lo": 40,
+          "word": "Light Rain Likely"
+        },
+        {
+          "label": "Saturday",
+          "hi": 47,
+          "lo": 28,
+          "word": "Light Rain"
+        },
+        {
+          "label": "Sunday",
+          "hi": 41,
+          "lo": 32,
+          "word": "Partly Sunny then Chance Rain And Snow"
+        }
+      ]
+    },
+    {
+      "name": "San Diego, California",
+      "home": false,
+      "anchor": false,
+      "lat": 32.7157,
+      "lon": -117.1611,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 57,
+          "word": "Showers And Thunderstorms"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 67,
+          "lo": 52,
+          "word": "Showers And Thunderstorms"
+        },
+        {
+          "label": "Saturday",
+          "hi": 63,
+          "lo": 51,
+          "word": "Rain Showers"
+        },
+        {
+          "label": "Sunday",
+          "hi": 63,
+          "lo": 50,
+          "word": "Chance Rain Showers"
+        }
+      ]
+    },
+    {
+      "name": "San Francisco, California",
+      "home": false,
+      "anchor": false,
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "days": [
+        {
+          "label": "This Afternoon",
+          "hi": 57,
+          "lo": 45,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 54,
+          "lo": 46,
+          "word": "Chance Light Rain"
+        },
+        {
+          "label": "Saturday",
+          "hi": 56,
+          "lo": 48,
+          "word": "Sunny then Slight Chance Light Rain"
+        },
+        {
+          "label": "Sunday",
+          "hi": 59,
+          "lo": 49,
+          "word": "Showers And Thunderstorms then Rain"
+        }
+      ]
+    },
+    {
+      "name": "Sacramento, California",
+      "home": false,
+      "anchor": false,
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 41,
+          "word": "Slight Chance Light Rain"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 50,
+          "lo": 38,
+          "word": "Chance Light Rain"
+        },
+        {
+          "label": "Saturday",
+          "hi": 52,
+          "lo": 42,
+          "word": "Patchy Fog then Mostly Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 52,
+          "lo": 42,
+          "word": "Light Rain"
+        }
+      ]
+    },
+    {
+      "name": "Portland, Oregon",
+      "home": false,
+      "anchor": false,
+      "lat": 45.5152,
+      "lon": -122.6784,
+      "days": [
+        {
+          "label": "Tonight",
+          "hi": null,
+          "lo": 36,
+          "word": "Mostly Cloudy"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 47,
+          "lo": 34,
+          "word": "Areas Of Frost then Partly Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 45,
+          "lo": 39,
+          "word": "Areas Of Frost then Light Rain Likely"
+        },
+        {
+          "label": "Sunday",
+          "hi": 47,
+          "lo": 40,
+          "word": "Light Rain"
+        }
+      ]
+    },
+    {
+      "name": "Anchorage, Alaska",
+      "home": false,
+      "anchor": false,
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "days": [
+        {
+          "label": "This Afternoon",
+          "hi": 14,
+          "lo": 12,
+          "word": "Chance Light Snow"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 21,
+          "lo": 21,
+          "word": "Partly Sunny then Slight Chance Light Snow"
+        },
+        {
+          "label": "Saturday",
+          "hi": 26,
+          "lo": 23,
+          "word": "Slight Chance Light Snow"
+        },
+        {
+          "label": "Sunday",
+          "hi": 27,
+          "lo": 18,
+          "word": "Mostly Cloudy"
+        }
+      ]
+    },
+    {
+      "name": "Honolulu, Hawaii",
+      "home": false,
+      "anchor": false,
+      "lat": 21.3099,
+      "lon": -157.8581,
+      "days": [
+        {
+          "label": "This Afternoon",
+          "hi": 80,
+          "lo": 71,
+          "word": "Sunny"
+        },
+        {
+          "label": "New Year's Day",
+          "hi": 79,
+          "lo": 70,
+          "word": "Sunny"
+        },
+        {
+          "label": "Saturday",
+          "hi": 79,
+          "lo": 70,
+          "word": "Sunny"
+        },
+        {
+          "label": "Sunday",
+          "hi": 80,
+          "lo": 68,
+          "word": "Sunny"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "New York, New York",
-   "home": false,
-   "anchor": true,
-   "lat": 40.7128,
-   "lon": -74.006,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 35,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 46,
-     "lo": 36,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 46,
-     "lo": 40,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 45,
-     "lo": 33,
-     "word": "Chance Rain And Snow"
-    }
-   ]
-  },
-  {
-   "name": "Chicago, Illinois",
-   "home": false,
-   "anchor": true,
-   "lat": 41.8781,
-   "lon": -87.6298,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 31,
-     "word": "Partly Cloudy then Patchy Fog"
-    },
-    {
-     "label": "Thursday",
-     "hi": 45,
-     "lo": 36,
-     "word": "Patchy Fog then Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 46,
-     "lo": 37,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 43,
-     "lo": 37,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Houston, Texas",
-   "home": false,
-   "anchor": true,
-   "lat": 29.7604,
-   "lon": -95.3698,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 51,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 71,
-     "lo": 60,
-     "word": "Patchy Fog then Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 75,
-     "lo": 61,
-     "word": "Patchy Fog then Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 75,
-     "lo": 66,
-     "word": "Patchy Fog then Mostly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Denver, Colorado",
-   "home": false,
-   "anchor": true,
-   "lat": 39.7392,
-   "lon": -104.9903,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 32,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 61,
-     "lo": 32,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 60,
-     "lo": 30,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 55,
-     "lo": 34,
-     "word": "Partly Sunny then Chance Rain And Snow"
-    }
-   ]
-  },
-  {
-   "name": "Los Angeles, California",
-   "home": false,
-   "anchor": true,
-   "lat": 34.0522,
-   "lon": -118.2437,
-   "days": [
-    {
-     "label": "This Afternoon",
-     "hi": 63,
-     "lo": 55,
-     "word": "Light Rain"
-    },
-    {
-     "label": "Thursday",
-     "hi": 64,
-     "lo": 54,
-     "word": "Light Rain"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 62,
-     "lo": 47,
-     "word": "Rain"
-    },
-    {
-     "label": "Saturday",
-     "hi": 63,
-     "lo": 45,
-     "word": "Chance Light Rain then Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Seattle, Washington",
-   "home": false,
-   "anchor": true,
-   "lat": 47.6062,
-   "lon": -122.3321,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 38,
-     "word": "Chance Light Rain"
-    },
-    {
-     "label": "Thursday",
-     "hi": 46,
-     "lo": 37,
-     "word": "Slight Chance Light Rain then Mostly Cloudy"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 46,
-     "lo": 36,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 44,
-     "lo": 39,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Miami, Florida",
-   "home": false,
-   "anchor": true,
-   "lat": 25.7617,
-   "lon": -80.1918,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 58,
-     "word": "Scattered Rain Showers"
-    },
-    {
-     "label": "Thursday",
-     "hi": 70,
-     "lo": 62,
-     "word": "Isolated Rain Showers then Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 74,
-     "lo": 62,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 74,
-     "lo": 61,
-     "word": "Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Boston, Massachusetts",
-   "home": false,
-   "anchor": false,
-   "lat": 42.3601,
-   "lon": -71.0589,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 26,
-     "word": "Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 40,
-     "lo": 26,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 43,
-     "lo": 28,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 41,
-     "lo": 27,
-     "word": "Chance Light Snow"
-    }
-   ]
-  },
-  {
-   "name": "Philadelphia, Pennsylvania",
-   "home": false,
-   "anchor": false,
-   "lat": 39.9526,
-   "lon": -75.1652,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 27,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 46,
-     "lo": 26,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 47,
-     "lo": 34,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 45,
-     "lo": 28,
-     "word": "Chance Light Rain"
-    }
-   ]
-  },
-  {
-   "name": "Washington, District of Columbia",
-   "home": false,
-   "anchor": false,
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 29,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 47,
-     "lo": 28,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 48,
-     "lo": 37,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 48,
-     "lo": 30,
-     "word": "Slight Chance Light Rain"
-    }
-   ]
-  },
-  {
-   "name": "Atlanta, Georgia",
-   "home": false,
-   "anchor": false,
-   "lat": 33.749,
-   "lon": -84.388,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 29,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 51,
-     "lo": 31,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 56,
-     "lo": 42,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 60,
-     "lo": 44,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Charlotte, North Carolina",
-   "home": false,
-   "anchor": false,
-   "lat": 35.2271,
-   "lon": -80.8431,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 26,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 48,
-     "lo": 26,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 52,
-     "lo": 35,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 60,
-     "lo": 36,
-     "word": "Mostly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Detroit, Michigan",
-   "home": false,
-   "anchor": false,
-   "lat": 42.3314,
-   "lon": -83.0458,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 25,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 40,
-     "lo": 32,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 42,
-     "lo": 32,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Saturday",
-     "hi": 41,
-     "lo": 29,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Milwaukee, Wisconsin",
-   "home": false,
-   "anchor": false,
-   "lat": 43.0389,
-   "lon": -87.9065,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 28,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 45,
-     "lo": 32,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 44,
-     "lo": 34,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 41,
-     "lo": 36,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Minneapolis, Minnesota",
-   "home": false,
-   "anchor": false,
-   "lat": 44.9778,
-   "lon": -93.265,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 27,
-     "word": "Mostly Cloudy then Areas Of Freezing Fog"
-    },
-    {
-     "label": "Thursday",
-     "hi": 38,
-     "lo": 28,
-     "word": "Areas Of Freezing Fog then Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 38,
-     "lo": 29,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 38,
-     "lo": 34,
-     "word": "Mostly Cloudy"
-    }
-   ]
-  },
-  {
-   "name": "Indianapolis, Indiana",
-   "home": false,
-   "anchor": false,
-   "lat": 39.7684,
-   "lon": -86.1581,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 27,
-     "word": "Partly Cloudy then Patchy Fog"
-    },
-    {
-     "label": "Thursday",
-     "hi": 43,
-     "lo": 32,
-     "word": "Patchy Fog then Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 48,
-     "lo": 37,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 46,
-     "lo": 34,
-     "word": "Slight Chance Light Rain then Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "St. Louis, Missouri",
-   "home": false,
-   "anchor": false,
-   "lat": 38.627,
-   "lon": -90.1994,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 28,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 53,
-     "lo": 40,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 59,
-     "lo": 45,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 57,
-     "lo": 46,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Kansas City, Missouri",
-   "home": false,
-   "anchor": false,
-   "lat": 39.0997,
-   "lon": -94.5786,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 38,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 55,
-     "lo": 42,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 59,
-     "lo": 43,
-     "word": "Patchy Fog then Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 60,
-     "lo": 53,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Nashville, Tennessee",
-   "home": false,
-   "anchor": false,
-   "lat": 36.1627,
-   "lon": -86.7816,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 23,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 52,
-     "lo": 32,
-     "word": "Patchy Fog then Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 56,
-     "lo": 46,
-     "word": "Mostly Cloudy then Chance Rain Showers"
-    },
-    {
-     "label": "Saturday",
-     "hi": 60,
-     "lo": 44,
-     "word": "Patchy Fog then Mostly Cloudy"
-    }
-   ]
-  },
-  {
-   "name": "Memphis, Tennessee",
-   "home": false,
-   "anchor": false,
-   "lat": 35.1495,
-   "lon": -90.049,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 29,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 54,
-     "lo": 42,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 59,
-     "lo": 52,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Saturday",
-     "hi": 64,
-     "lo": 53,
-     "word": "Slight Chance Rain Showers then Mostly Cloudy"
-    }
-   ]
-  },
-  {
-   "name": "New Orleans, Louisiana",
-   "home": false,
-   "anchor": false,
-   "lat": 29.9511,
-   "lon": -90.0715,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 42,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 61,
-     "lo": 47,
-     "word": "Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 68,
-     "lo": 51,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 69,
-     "lo": 57,
-     "word": "Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Dallas, Texas",
-   "home": false,
-   "anchor": false,
-   "lat": 32.7767,
-   "lon": -96.797,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 45,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 68,
-     "lo": 58,
-     "word": "Patchy Fog then Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 74,
-     "lo": 62,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 76,
-     "lo": 61,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Oklahoma City, Oklahoma",
-   "home": false,
-   "anchor": false,
-   "lat": 35.4676,
-   "lon": -97.5164,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 43,
-     "word": "Mostly Clear"
-    },
-    {
-     "label": "Thursday",
-     "hi": 65,
-     "lo": 48,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 68,
-     "lo": 50,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 67,
-     "lo": 55,
-     "word": "Partly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Albuquerque, New Mexico",
-   "home": false,
-   "anchor": false,
-   "lat": 35.0844,
-   "lon": -106.6504,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 28,
-     "word": "Partly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 56,
-     "lo": 30,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 60,
-     "lo": 34,
-     "word": "Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 50,
-     "lo": 29,
-     "word": "Rain And Snow Showers"
-    }
-   ]
-  },
-  {
-   "name": "Phoenix, Arizona",
-   "home": false,
-   "anchor": false,
-   "lat": 33.4484,
-   "lon": -112.074,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 48,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Thursday",
-     "hi": 70,
-     "lo": 48,
-     "word": "Partly Sunny"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 76,
-     "lo": 50,
-     "word": "Mostly Sunny then Chance Rain Showers"
-    },
-    {
-     "label": "Saturday",
-     "hi": 63,
-     "lo": 42,
-     "word": "Showers And Thunderstorms Likely"
-    }
-   ]
-  },
-  {
-   "name": "Las Vegas, Nevada",
-   "home": false,
-   "anchor": false,
-   "lat": 36.1699,
-   "lon": -115.1398,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 49,
-     "word": "Mostly Cloudy then Chance Rain Showers"
-    },
-    {
-     "label": "Thursday",
-     "hi": 62,
-     "lo": 51,
-     "word": "Rain Showers Likely"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 59,
-     "lo": 44,
-     "word": "Rain Showers"
-    },
-    {
-     "label": "Saturday",
-     "hi": 56,
-     "lo": 35,
-     "word": "Chance Rain Showers"
-    }
-   ]
-  },
-  {
-   "name": "Salt Lake City, Utah",
-   "home": false,
-   "anchor": false,
-   "lat": 40.7608,
-   "lon": -111.891,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 42,
-     "word": "Chance Light Rain"
-    },
-    {
-     "label": "Thursday",
-     "hi": 49,
-     "lo": 38,
-     "word": "Light Rain Likely"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 50,
-     "lo": 39,
-     "word": "Light Rain Likely"
-    },
-    {
-     "label": "Saturday",
-     "hi": 46,
-     "lo": 30,
-     "word": "Light Rain then Rain And Snow"
-    }
-   ]
-  },
-  {
-   "name": "San Diego, California",
-   "home": false,
-   "anchor": false,
-   "lat": 32.7157,
-   "lon": -117.1611,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 56,
-     "word": "Chance Rain Showers"
-    },
-    {
-     "label": "Thursday",
-     "hi": 66,
-     "lo": 57,
-     "word": "Rain Showers"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 65,
-     "lo": 50,
-     "word": "Showers And Thunderstorms"
-    },
-    {
-     "label": "Saturday",
-     "hi": 63,
-     "lo": 51,
-     "word": "Showers And Thunderstorms"
-    }
-   ]
-  },
-  {
-   "name": "San Francisco, California",
-   "home": false,
-   "anchor": false,
-   "lat": 37.7749,
-   "lon": -122.4194,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 49,
-     "word": "Light Rain"
-    },
-    {
-     "label": "Thursday",
-     "hi": 56,
-     "lo": 45,
-     "word": "Light Rain"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 54,
-     "lo": 46,
-     "word": "Light Rain Likely"
-    },
-    {
-     "label": "Saturday",
-     "hi": 56,
-     "lo": 48,
-     "word": "Mostly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Sacramento, California",
-   "home": false,
-   "anchor": false,
-   "lat": 38.5816,
-   "lon": -121.4944,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 46,
-     "word": "Light Rain"
-    },
-    {
-     "label": "Thursday",
-     "hi": 54,
-     "lo": 42,
-     "word": "Light Rain then Showers And Thunderstorms Likely"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 50,
-     "lo": 38,
-     "word": "Light Rain Likely"
-    },
-    {
-     "label": "Saturday",
-     "hi": 54,
-     "lo": 42,
-     "word": "Mostly Sunny"
-    }
-   ]
-  },
-  {
-   "name": "Portland, Oregon",
-   "home": false,
-   "anchor": false,
-   "lat": 45.5152,
-   "lon": -122.6784,
-   "days": [
-    {
-     "label": "Tonight",
-     "hi": null,
-     "lo": 38,
-     "word": "Light Rain Likely"
-    },
-    {
-     "label": "Thursday",
-     "hi": 48,
-     "lo": 37,
-     "word": "Slight Chance Light Rain"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 47,
-     "lo": 35,
-     "word": "Mostly Cloudy"
-    },
-    {
-     "label": "Saturday",
-     "hi": 46,
-     "lo": 40,
-     "word": "Areas Of Frost then Slight Chance Light Rain"
-    }
-   ]
-  },
-  {
-   "name": "Anchorage, Alaska",
-   "home": false,
-   "anchor": false,
-   "lat": 61.2181,
-   "lon": -149.9003,
-   "days": [
-    {
-     "label": "This Afternoon",
-     "hi": 18,
-     "lo": 12,
-     "word": "Light Snow"
-    },
-    {
-     "label": "Thursday",
-     "hi": 15,
-     "lo": 14,
-     "word": "Light Snow Likely"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 23,
-     "lo": 19,
-     "word": "Slight Chance Light Snow"
-    },
-    {
-     "label": "Saturday",
-     "hi": 27,
-     "lo": 20,
-     "word": "Slight Chance Light Snow then Mostly Cloudy"
-    }
-   ]
-  },
-  {
-   "name": "Honolulu, Hawaii",
-   "home": false,
-   "anchor": false,
-   "lat": 21.3099,
-   "lon": -157.8581,
-   "days": [
-    {
-     "label": "This Afternoon",
-     "hi": 79,
-     "lo": 71,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Thursday",
-     "hi": 80,
-     "lo": 71,
-     "word": "Isolated Rain Showers"
-    },
-    {
-     "label": "New Year's Day",
-     "hi": 79,
-     "lo": 70,
-     "word": "Mostly Sunny"
-    },
-    {
-     "label": "Saturday",
-     "hi": 79,
-     "lo": 70,
-     "word": "Isolated Rain Showers then Mostly Sunny"
-    }
-   ]
-  }
- ]
+  ]
 }
