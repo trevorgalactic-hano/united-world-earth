@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:36:15.349941+00:00",
+ "updated": "2027-01-01T08:36:14.130066+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -107,14 +107,6 @@
    "date": "2026-12-21T10:18:40+00:00"
   },
   {
-   "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-   "summary": "A 6-year-old boy who spent a freezing night alone in the rugged Arizona mountains was found alive and smiling by rescuers, after more than 50 people joined an extensive search Genghis Ahmed had become separated from his family during a hike",
-   "category": "Community",
-   "date": "2026-12-22T14:00:55+00:00"
-  },
-  {
    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
    "source": "UN News",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
@@ -131,20 +123,20 @@
    "date": "2026-12-27T23:04:42+00:00"
   },
   {
+   "title": "Good News in History, December 28",
+   "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/events061228/",
+   "summary": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for acting while working at a",
+   "category": "World",
+   "date": "2026-12-28T08:00:00+00:00"
+  },
+  {
    "title": "Christmas in Gaza: Wishes of peace and justice for all",
    "source": "UN News",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
    "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safe",
    "category": "Community",
    "date": "2026-12-25T12:00:00+00:00"
-  },
-  {
-   "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-   "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becom",
-   "category": "Health",
-   "date": "2027-01-01T05:00:10+00:00"
   },
   {
    "title": "The “impossible” LED breakthrough that could change everything",
@@ -275,14 +267,6 @@
    "date": "2026-12-31T20:25:07+00:00"
   },
   {
-   "title": "Montana’s Speedy New Path to In-Demand Jobs",
-   "source": "Reasons to be Cheerful",
-   "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
-   "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying job in health care w",
-   "category": "Health",
-   "date": "2026-12-10T15:53:44+00:00"
-  },
-  {
    "title": "The Traveling Museum of Palestinian Nature",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
@@ -299,12 +283,12 @@
    "date": "2026-12-31T22:01:34+00:00"
   },
   {
-   "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
    "source": "BBC News",
    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
    "category": "Arts & Culture",
-   "date": "2027-01-01T06:56:01+00:00"
+   "date": "2027-01-01T08:26:42+00:00"
   },
   {
    "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
@@ -321,6 +305,22 @@
    "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come",
    "category": "World",
    "date": "2026-12-31T08:00:58+00:00"
+  },
+  {
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "category": "World",
+   "date": "2027-01-01T02:52:11+00:00"
+  },
+  {
+   "title": "How Himalayan Homes Stay Toasty Without Heaters",
+   "source": "Reasons to be Cheerful",
+   "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+   "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce. But what if a house",
+   "category": "World",
+   "date": "2026-12-11T08:00:28+00:00"
   }
  ]
 }
