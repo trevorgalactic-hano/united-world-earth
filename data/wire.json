@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:36:11.553768+00:00",
+ "updated": "2027-01-01T03:36:13.596342+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -267,14 +267,6 @@
    "date": "2026-12-31T20:25:07+00:00"
   },
   {
-   "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-   "category": "Arts & Culture",
-   "date": "2026-12-30T22:32:39+00:00"
-  },
-  {
    "title": "Montana’s Speedy New Path to In-Demand Jobs",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
@@ -321,6 +313,14 @@
    "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come",
    "category": "World",
    "date": "2026-12-31T08:00:58+00:00"
+  },
+  {
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "category": "World",
+   "date": "2027-01-01T02:52:11+00:00"
   }
  ]
 }
