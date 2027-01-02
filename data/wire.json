@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:36:11.327741+00:00",
+ "updated": "2027-01-02T11:36:08.305262+00:00",
  "engine": "Super Intelligence Web Crawler — United World Earth (Totally New Technologies)",
  "stories": [
   {
@@ -85,6 +85,14 @@
   {
    "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
    "source": "Good News Network",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-1-2-2027/",
+   "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated w",
+   "category": "Arts & Culture",
+   "date": "2027-01-02T11:00:02+00:00"
+  },
+  {
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "source": "Good News Network",
    "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
    "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated w",
    "category": "Arts & Culture",
@@ -153,14 +161,6 @@
    "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of",
    "category": "Science & Space",
    "date": "2026-12-30T20:20:27+00:00"
-  },
-  {
-   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-   "source": "Good News Network",
-   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-   "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the ",
-   "category": "Environment",
-   "date": "2026-12-25T19:00:31+00:00"
   },
   {
    "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
@@ -291,14 +291,6 @@
    "date": "2026-12-18T08:00:27+00:00"
   },
   {
-   "title": "California starts new year drenched by powerful winter storm",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-   "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern",
-   "category": "Environment",
-   "date": "2027-01-01T19:29:08+00:00"
-  },
-  {
    "title": "The Year in Cheer",
    "source": "Reasons to be Cheerful",
    "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
@@ -321,6 +313,14 @@
    "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce. But what if a house",
    "category": "World",
    "date": "2026-12-11T08:00:28+00:00"
+  },
+  {
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "category": "World",
+   "date": "2027-01-01T22:23:24+00:00"
   }
  ]
 }
